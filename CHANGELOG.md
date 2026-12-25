@@ -2,6 +2,12 @@
 
 Builds are numbered 0.x.y, starting at 0.1.0.
 
+## 0.8.0 — 2026-12-26 (first release, for the Azahar emulator; not tested on hardware)
+- Same game files as 0.1.28, byte for byte. The version number marks the first release.
+- Released as one xdelta patch for the decrypted `.cxi`. The electronic manual is not in it, because it is a separate
+  part of the title.
+- `tools/onefile.py` creates its output folder.
+
 ## 0.1.28 — 2026-12-25 (local build, checked in the Azahar emulator, not on hardware)
 - **Numbers level with their text:** the game's bold number font sits one pixel above the small text. English now lowers
   the number by one with the game's own height code: storage and stored money at the inn, explorers and Guild Cards at

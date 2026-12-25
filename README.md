@@ -14,19 +14,32 @@ proofreading or playtesting — please join my Discord:
 
 ## Play it
 
-**No patch has been published yet.** The current version is 0.1.28, a local test build.
-Downloads will appear on the [releases page](https://github.com/retro-trans/Etrian-Mystery-Dungeon-2/releases)
-once there is one. Until then you can build it from your own copy of the game, see
-[Translate it](#translate-it).
+**[Download v0.8.0](https://github.com/retro-trans/Etrian-Mystery-Dungeon-2/releases/tag/v0.8.0)**, the first
+public release: all the text a player normally reads is in English.
 
-The patch is a folder of replacement files, so your game image is not modified.
+### Apply
 
-| Where you play | Where the files go |
+You need your own copy of the Japanese game as a **decrypted `.cxi`** (the main content of the
+digital version). Encrypted files, and `.cia` or `.3ds` files, do not match the patch.
+
+| Your file | Patch |
 |---|---|
-| Azahar emulator | the `00040000001B2500` folder into `load/mods/` in Azahar's user folder |
-| 3DS with Luma3DS | the `titles` folder into `/luma/` on the SD card, with game patching enabled |
+| Japanese version, CTR-P-BD5J, decrypted `.cxi`, 878,178,304 bytes | `EMD2-English-v0.8.0.xdelta` |
 
-It is played in Azahar 2127.1.1. **It has not been tested on a real 3DS.**
+Its SHA-256 must be `099ee9e6a96ee3d7d38d2169e9cb764cc9d55905a20095406a627c97967474c2`.
+[docs/source.md](docs/source.md) records how this copy was decrypted; another tool can set a header
+byte differently, and then the checksum does not match.
+
+Use [Retro Trans](https://github.com/retro-trans/retro-trans-tools), or apply the patch with
+DeltaPatcher or xdelta3:
+
+```sh
+xdelta3 -d -s "my_game.cxi" EMD2-English-v0.8.0.xdelta "EMD2-English-v0.8.0.cxi"
+```
+
+Open the new `.cxi` in the Azahar emulator. It was tested in Azahar 2127.1.1. **It has not been tested
+on a real 3DS**, and a console cannot run a `.cxi` directly. If you build the translation yourself,
+you also get a `luma` folder for Luma3DS game patching, which is untested too.
 
 ## Translate it
 
@@ -103,7 +116,7 @@ The translation is a work in progress. `CHANGELOG.md` is the honest record, incl
 builds that broke something and why.
 
 **Translated:** story, quests, menus, items, skills, monsters, dungeon messages, tutorials,
-picture text, the title logo and the electronic manual.
+picture text and the title logo.
 
 **Still in Japanese on purpose:** the kana and kanji name-entry keys, programmer error
 messages and the title on the HOME Menu.
@@ -115,8 +128,8 @@ chapters 2 to 9, viewed one at a time with test shortcuts.
 **Not tested yet:** the story played in order, a fort battle, bosses other than the second
 labyrinth's, the electronic manual inside the game, and real hardware.
 
-The manual is not part of the patch folder. The game loads it from a separate part of the
-title that replacement files cannot reach.
+The electronic manual is translated here, but it is not in the released patch: it lives in a
+separate part of the title, outside the `.cxi`.
 
 ### Human proofreading
 

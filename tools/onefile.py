@@ -121,6 +121,7 @@ def rebuild(img, new, path):
     struct.pack_into('<I', h, 8, s0)
     for at, off, size in ((0x0C, 0, s1), (0x24, up(s1), s2), (0x3C, up(s1) + up(s2), n3)):
         struct.pack_into('<QQ', h, at, off, size)
+    os.makedirs(os.path.dirname(os.path.abspath(path)), exist_ok=True)
     with open(path, 'w+b') as f:
         f.seek(l3)
         f.write(table)
