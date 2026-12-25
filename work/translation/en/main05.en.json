@@ -1,0 +1,958 @@
+{
+ "008867DE": {
+  "en": "{C200}There is no telling when or where\n{C200}yesterday's fiends may attack.",
+  "status": "reviewed"
+ },
+ "018409BF": {
+  "en": "You're worried about Ilkov, aren't\nyou? I hope he's all right...",
+  "status": "reviewed"
+ },
+ "01C91A2F": {
+  "en": "{C200}A man who looks like a dancer\n{C200}appears.",
+  "status": "reviewed"
+ },
+ "03DC72E9": {
+  "en": "{C200}You would have thought a spirit had\n{C200}sharper senses than that...",
+  "status": "reviewed"
+ },
+ "0421889F": {
+  "en": "I lied about being a reporter from\nthe Kingdom of Kanaharta, too.{EB00}\nThat's why Ned got suspicious.",
+  "status": "reviewed"
+ },
+ "0560F56E": {
+  "en": "Oh... yes.{EB00} My name is Nadhica.",
+  "status": "reviewed"
+ },
+ "07388E38": {
+  "en": "If you're going to take it on too, I'll\nexplain it now. What'll it be?",
+  "status": "reviewed"
+ },
+ "0872EC46": {
+  "en": "Hm, it is you...",
+  "status": "reviewed"
+ },
+ "0A183F4F": {
+  "en": "And while I was trying, the fiends\ncaught on to me, and now they're\nafter my life...",
+  "status": "reviewed"
+ },
+ "0A2A9710": {
+  "en": "...it has far fewer forts than any\nother dungeon.",
+  "status": "reviewed"
+ },
+ "0A678480": {
+  "en": "{C200}...Help me...",
+  "status": "reviewed"
+ },
+ "0B26F971": {
+  "en": "{C200}But still...{EB00}\n{C200}Nadhica said it herself.",
+  "status": "reviewed"
+ },
+ "0B5942BE": {
+  "en": "Hrmmm! {D400}'s here too?!{EB00}\nAnd Emile!!",
+  "status": "reviewed"
+ },
+ "0C961097": {
+  "en": "{C200}He is... still breathing.",
+  "status": "reviewed"
+ },
+ "0ECE6BC1": {
+  "en": "Uh... well... I wonder... Maybe so...",
+  "status": "reviewed"
+ },
+ "0F8F1630": {
+  "en": "{C200}CLANG!!",
+  "status": "reviewed"
+ },
+ "1169DD07": {
+  "en": "We just got back to Oberfay, so we\nwere saying hello to Traore.",
+  "status": "reviewed"
+ },
+ "123DC830": {
+  "en": "{C200}There is an entrance to the land of the\n{C200}gods at the foot of the World Tree.",
+  "status": "reviewed"
+ },
+ "124273FF": {
+  "en": "...Oh!",
+  "status": "reviewed"
+ },
+ "13030E0E": {
+  "en": "I pretended to be a reporter to get\ninto the mystery dungeons, but I\ncan't make it on my own...",
+  "status": "reviewed"
+ },
+ "1331A651": {
+  "en": "Very few guilds can go to the 5th\nlabyrinth.{EB00} In other words...",
+  "status": "reviewed"
+ },
+ "137CB5C1": {
+  "en": "{C200}Help me!!",
+  "status": "reviewed"
+ },
+ "158D21D6": {
+  "en": "{C200}It is Ilkov.",
+  "status": "reviewed"
+ },
+ "16942771": {
+  "en": "{C200}You whirl around and knock the\n{C200}man's attack aside!",
+  "status": "reviewed"
+ },
+ "17D55A80": {
+  "en": "Young master... we ought to be\ngoing...",
+  "status": "reviewed"
+ },
+ "189F38FE": {
+  "en": "We have to hurry and save him...",
+  "status": "reviewed"
+ },
+ "18D22B6E": {
+  "en": "Hm! A human...!",
+  "status": "reviewed"
+ },
+ "1993569F": {
+  "en": "{C200}You go out into town.",
+  "status": "reviewed"
+ },
+ "1AC743A8": {
+  "en": "{C200}Nadhica does not seem to sense\n{C200}anything.",
+  "status": "reviewed"
+ },
+ "1C7BC42F": {
+  "en": "You used to show your face around\nhere now and then, right?",
+  "status": "reviewed"
+ },
+ "1D3AB9DE": {
+  "en": "I'm not human.",
+  "status": "reviewed"
+ },
+ "1E23BF79": {
+  "en": "{C200}Take on the 5th labyrinth?",
+  "status": "reviewed"
+ },
+ "200BAAB2": {
+  "en": "{C200}Nadhica is overjoyed.",
+  "status": "reviewed"
+ },
+ "2074117D": {
+  "en": "Y-Yes! Thank you very much!",
+  "status": "reviewed"
+ },
+ "21356C8C": {
+  "en": "They say there's an entrance to the\nland of the gods at the foot of the\nWorld Tree, but...",
+  "status": "reviewed"
+ },
+ "214AD743": {
+  "en": "{C200}He...lp me...",
+  "status": "reviewed"
+ },
+ "24A245F3": {
+  "en": "Ngh... Damn you!!",
+  "status": "reviewed"
+ },
+ "25E33802": {
+  "en": "Bye, {D400}. You seem to\nhave quite an audience, so we'll be\ngoing now.",
+  "status": "reviewed"
+ },
+ "26B72D35": {
+  "en": "That's right! Something like that.",
+  "status": "reviewed"
+ },
+ "27BB4354": {
+  "en": "{C200}Thank goodness. He is still alive. If\n{C200}you hurry, you can save him.",
+  "status": "reviewed"
+ },
+ "2AE449EC": {
+  "en": "{C200}It is Nadhica who comes running into\n{C200}your arms.",
+  "status": "reviewed"
+ },
+ "2BA5341D": {
+  "en": "Good morning, {D400}.",
+  "status": "reviewed"
+ },
+ "2C15DDFB": {
+  "en": "No",
+  "status": "reviewed"
+ },
+ "2C2775A4": {
+  "en": "H-Huh?!",
+  "status": "reviewed"
+ },
+ "2D19B39A": {
+  "en": "Really?! Really and truly?!",
+  "status": "reviewed"
+ },
+ "2E4DA6AD": {
+  "en": "I heard.{EB00} You're following\n{D400} around for a story?",
+  "status": "reviewed"
+ },
+ "2F0CDB5C": {
+  "en": "And those men just now are fiends.",
+  "status": "reviewed"
+ },
+ "32BE055C": {
+  "en": "Good luck today too.",
+  "status": "reviewed"
+ },
+ "33FF78AD": {
+  "en": "I'm sorry! They're after me!",
+  "status": "reviewed"
+ },
+ "340282DB": {
+  "en": "{C200}Perhaps she never expected you to\n{C200}agree.",
+  "status": "reviewed"
+ },
+ "350EECBA": {
+  "en": "Yes",
+  "status": "reviewed"
+ },
+ "353C44E5": {
+  "en": "No",
+  "status": "reviewed"
+ },
+ "3617EA1D": {
+  "en": "They're trying to kill me.",
+  "status": "reviewed"
+ },
+ "375697EC": {
+  "en": "You've got dreams, and you're\nworking hard for them at your age.\nGood for you.",
+  "status": "reviewed"
+ },
+ "382E5DCD": {
+  "en": "I've never been to the World Tree,\nand I don't even know what it's like\nthere...",
+  "status": "reviewed"
+ },
+ "3851E602": {
+  "en": "{C200}You hear a woman's voice...",
+  "status": "reviewed"
+ },
+ "39109BF3": {
+  "en": "Yay! Thank you! Thank you so, so\nmuch!!",
+  "status": "reviewed"
+ },
+ "396F203C": {
+  "en": "Hm?! You're that girl from the other\nday?!",
+  "status": "reviewed"
+ },
+ "3CF80943": {
+  "en": "Yeah, Ned. I know.",
+  "status": "reviewed"
+ },
+ "3DB974B2": {
+  "en": "You are skilled.",
+  "status": "reviewed"
+ },
+ "3EA07215": {
+  "en": "{C200}Just then, Emile and Ned arrive.",
+  "status": "reviewed"
+ },
+ "3FAC1C74": {
+  "en": "Huh?...{EB00} Y-Yeah!",
+  "status": "reviewed"
+ },
+ "40CE80F7": {
+  "en": "{C200}Just then...!",
+  "status": "reviewed"
+ },
+ "418FFD06": {
+  "en": "Maybe the little lady's stories had\nsomething to do with it?",
+  "status": "reviewed"
+ },
+ "439A95C0": {
+  "en": "{C200}One of the men comes straight at\n{C200}you!",
+  "status": "reviewed"
+ },
+ "43CC9B8F": {
+  "en": "{C200}And that night, you have the dream\n{C200}for a third time.",
+  "status": "reviewed"
+ },
+ "43D78650": {
+  "en": "{D400}! Over there!",
+  "status": "reviewed"
+ },
+ "4418D479": {
+  "en": "Hey, Ilkov! We're back♪",
+  "status": "reviewed"
+ },
+ "44676FB6": {
+  "en": "{C200}True, she may well slow you down,\n{C200}but...",
+  "status": "reviewed"
+ },
+ "45261247": {
+  "en": "{C200}You felt as if someone called you.",
+  "status": "reviewed"
+ },
+ "4559A988": {
+  "en": "{C200}And then there is Nadhica, who can\n{C200}speak to people in their dreams...",
+  "status": "reviewed"
+ },
+ "487918FF": {
+  "en": "Well, that just goes to show how big\na wall the 5th labyrinth is...",
+  "status": "reviewed"
+ },
+ "490ACD51": {
+  "en": "Nothing good ever comes of\nhurrying. We'll take our sweet time♪",
+  "status": "reviewed"
+ },
+ "4A2163A9": {
+  "en": "Here's your reward for conquering\nthe 4th labyrinth! Take it!",
+  "status": "reviewed"
+ },
+ "4B601E58": {
+  "en": "{C200}Then neither of them is human...?",
+  "status": "reviewed"
+ },
+ "4E888CE8": {
+  "en": "{C200}There are several more men behind\n{C200}him.",
+  "status": "reviewed"
+ },
+ "4FC9F119": {
+  "en": "Good morning, {D400}!",
+  "status": "reviewed"
+ },
+ "5011FC10": {
+  "en": "I just hope he doesn't rush things\nout there...",
+  "status": "reviewed"
+ },
+ "516229BE": {
+  "en": "Unlike Ilkov, Emile's group does\nthings at their own pace.",
+  "status": "reviewed"
+ },
+ "527B2F19": {
+  "en": "{C200}It is astonishing... but come to think\n{C200}of it, when you fought those men...",
+  "status": "reviewed"
+ },
+ "533A52E8": {
+  "en": "...So is that the little lady I've been\nhearing about?",
+  "status": "reviewed"
+ },
+ "56D2C058": {
+  "en": "Come on, let's go!",
+  "status": "reviewed"
+ },
+ "5793BDA9": {
+  "en": "{C200}One of them shouts at you.",
+  "status": "reviewed"
+ },
+ "5894CC47": {
+  "en": "Amazing, {D400}! You've\nbecome famous in no time at all♪",
+  "status": "reviewed"
+ },
+ "59D5B1B6": {
+  "en": "{C200}You do not know why, but your\n{C200}instincts scream! This is bad...!",
+  "status": "reviewed"
+ },
+ "5A81A481": {
+  "en": "What?! You've got some nerve! You\nbastard!",
+  "status": "reviewed"
+ },
+ "5ACCB711": {
+  "en": "{C200}Nadhica runs toward a shape buried\n{C200}in the sand, and you follow.",
+  "status": "reviewed"
+ },
+ "5AD7AACE": {
+  "en": "{C200}It is even more vivid.",
+  "status": "reviewed"
+ },
+ "5C3D2306": {
+  "en": "{C200}You leap out of bed and rush out\n{C200}into the town at night.",
+  "status": "reviewed"
+ },
+ "5C4298C9": {
+  "en": "{C200}Nadhica goes on.",
+  "status": "reviewed"
+ },
+ "5D03E538": {
+  "en": "How's it been going in the 5th\nlabyrinth?{EB00} Did you conquer it?",
+  "status": "reviewed"
+ },
+ "5D7C5EF7": {
+  "en": "{C200}Nadhica looks as if she cannot\n{C200}believe it.",
+  "status": "reviewed"
+ },
+ "604D4D9B": {
+  "en": "{C200}Nadhica is really a spirit...{EB00} and those\n{C200}men are fiends...?!",
+  "status": "reviewed"
+ },
+ "610C306A": {
+  "en": "You really are something, you know!",
+  "status": "reviewed"
+ },
+ "63544B3C": {
+  "en": "Let's go, Ned.",
+  "status": "reviewed"
+ },
+ "64E4A2DA": {
+  "en": "{C200}For the time being, she will be\n{C200}traveling with you.",
+  "status": "reviewed"
+ },
+ "65A5DF2B": {
+  "en": "{C200}He seems to be demanding Nadhica.",
+  "status": "reviewed"
+ },
+ "66F1CA1C": {
+  "en": "{C200}Before you know it, you have come\n{C200}as far as the lakeside.",
+  "status": "reviewed"
+ },
+ "68FAD593": {
+  "en": "{C200}Is he safe?",
+  "status": "reviewed"
+ },
+ "6AA2AEC5": {
+  "en": "I see♪ I got such a surprise when\nwe reached town!",
+  "status": "reviewed"
+ },
+ "6BE3D334": {
+  "en": "{C200}Something like a white phantom starts\n{C200}to envelop the man's left hand!",
+  "status": "reviewed"
+ },
+ "6D5F54B3": {
+  "en": "But they've been after me for days\nnow, and I didn't know what else to\ndo...",
+  "status": "reviewed"
+ },
+ "6E0B4184": {
+  "en": "{C200}Not in a dream, but for real.",
+  "status": "reviewed"
+ },
+ "6E74FA4B": {
+  "en": "{C200}But to stop her, she says, the fiends\n{C200}are out to take her life.",
+  "status": "reviewed"
+ },
+ "6F3587BA": {
+  "en": "I still can't get through!",
+  "status": "reviewed"
+ },
+ "6F4A3C75": {
+  "en": "{C200}...if you leave her all alone, the\n{C200}fiends may attack her.",
+  "status": "reviewed"
+ },
+ "71E1E4D2": {
+  "en": "{C200}With the sandstorm monster beaten,\n{C200}you start searching for Ilkov.",
+  "status": "reviewed"
+ },
+ "72F8E275": {
+  "en": "{C200}At the sight of it, a chill of terror\n{C200}runs down your spine!",
+  "status": "reviewed"
+ },
+ "73B99F84": {
+  "en": "Everyone's talking about how\n{D400} conquered the 4th\nlabyrinth♪",
+  "status": "reviewed"
+ },
+ "744465F2": {
+  "en": "The truth is, I'm...{EB00} a spirit.",
+  "status": "reviewed"
+ },
+ "762EB6FB": {
+  "en": "Grrrr...{EB00} Not yet!",
+  "status": "reviewed"
+ },
+ "76510D34": {
+  "en": "{C200}You promise her that you will head\n{C200}for the World Tree together.",
+  "status": "reviewed"
+ },
+ "771070C5": {
+  "en": "{C200}You search for the owner of the\n{C200}voice.",
+  "status": "reviewed"
+ },
+ "776FCB0A": {
+  "en": "{C200}As a spirit, her mission is to deliver\n{C200}a certain thing to the gods.",
+  "status": "reviewed"
+ },
+ "7817012B": {
+  "en": "And we were just talking about you\ntoo♪",
+  "status": "reviewed"
+ },
+ "79567CDA": {
+  "en": "{C200}Wh... Whaaaaat?!",
+  "status": "reviewed"
+ },
+ "7A4F7A7D": {
+  "en": "Traore... until next time...",
+  "status": "reviewed"
+ },
+ "7CBEEE6A": {
+  "en": "Hey! You! Hand that one over!",
+  "status": "reviewed"
+ },
+ "7DFF939B": {
+  "en": "{C200}So, as of yesterday, Nadhica is staying\n{C200}at Hot-Spring Komorebi too.",
+  "status": "reviewed"
+ },
+ "7FEAFB5D": {
+  "en": "{C200}You take Nadhica and just keep\n{C200}running through the town.",
+  "status": "reviewed"
+ },
+ "80923AA8": {
+  "en": "{C200}It is quite a sudden request, but...",
+  "status": "reviewed"
+ },
+ "81ACFC96": {
+  "en": "{C200}But if you leave her all alone like\n{C200}this...",
+  "status": "reviewed"
+ },
+ "81D34759": {
+  "en": "Don't let it go to your head just\nbecause you conquered the 4th\nlabyrinth!",
+  "status": "reviewed"
+ },
+ "84446E26": {
+  "en": "What's wrong, {D400}?",
+  "status": "reviewed"
+ },
+ "850513D7": {
+  "en": "D-Damn!",
+  "status": "reviewed"
+ },
+ "861C1570": {
+  "en": "That's all I have to tell you. Good\nluck in the 5th labyrinth.",
+  "status": "reviewed"
+ },
+ "87107B11": {
+  "en": "{C200}You walk through town on your guard,\n{C200}but you sense no sign of them.",
+  "status": "reviewed"
+ },
+ "8A026239": {
+  "en": "Oh? Is that the little lady I see\nthere?",
+  "status": "reviewed"
+ },
+ "8B151187": {
+  "en": "{C200}And so, having conquered the 4th\n{C200}labyrinth, you return to Oberfay...",
+  "status": "reviewed"
+ },
+ "8B431FC8": {
+  "en": "{C200}You hand Nadhica over to the men...",
+  "status": "reviewed"
+ },
+ "8CBEE5BE": {
+  "en": "{C200}The next morning...",
+  "status": "reviewed"
+ },
+ "8D802380": {
+  "en": "So, um...{EB00} if it's all right with you, I\nhave a favor to ask.",
+  "status": "reviewed"
+ },
+ "8DB28BDF": {
+  "en": "Antonica's.",
+  "status": "reviewed"
+ },
+ "8EAB8D78": {
+  "en": "You came after all. Thank you for\nsaving me!",
+  "status": "reviewed"
+ },
+ "8FEAF089": {
+  "en": "Let's do our best, {D400}!",
+  "status": "reviewed"
+ },
+ "920E20C6": {
+  "en": "Heeey! {D400}!",
+  "status": "reviewed"
+ },
+ "92582E89": {
+  "en": "No",
+  "status": "reviewed"
+ },
+ "93195378": {
+  "en": "{C200}They have finished their duties at home\n{C200}and have just returned to Oberfay.",
+  "status": "reviewed"
+ },
+ "949B12C1": {
+  "en": "Could you let me come along with\nyour guild...?",
+  "status": "reviewed"
+ },
+ "94A9BA9E": {
+  "en": "And only two guilds are taking it on\nright now: Ilkov's and Emile's.",
+  "status": "reviewed"
+ },
+ "95A5D4FF": {
+  "en": "{C200}The town legend may be true after\n{C200}all.",
+  "status": "reviewed"
+ },
+ "96F1C1C8": {
+  "en": "{C200}For now, you can go on without\n{C200}worrying about her.",
+  "status": "reviewed"
+ },
+ "97B0BC39": {
+  "en": "Um...{EB00} Thank you...",
+  "status": "reviewed"
+ },
+ "98B7CDD7": {
+  "en": "{C200}...the fiends may attack her, and she\n{C200}may lose her life...",
+  "status": "reviewed"
+ },
+ "98C87618": {
+  "en": "Grrrrr!{EB00} You! {D400}!",
+  "status": "reviewed"
+ },
+ "99890BE9": {
+  "en": "So please! Won't you take me with\nyou to the foot of the World Tree?!",
+  "status": "reviewed"
+ },
+ "9C1E2296": {
+  "en": "{C200}The men are about to give chase\n{C200}when things start to get noisy.",
+  "status": "reviewed"
+ },
+ "9D5F5F67": {
+  "en": "Let's hurry up and go too.",
+  "status": "reviewed"
+ },
+ "9E0B4A50": {
+  "en": "{C200}You cannot let your guard down\n{C200}yet... Then someone calls to you.",
+  "status": "reviewed"
+ },
+ "9F072431": {
+  "en": "Be very, very careful.",
+  "status": "reviewed"
+ },
+ "A0235F9B": {
+  "en": "It's Ilkov and the members of his\nguild.",
+  "status": "reviewed"
+ },
+ "A0384244": {
+  "en": "{C200}However they found out, Antonica\n{C200}and her crew get hold of you...",
+  "status": "reviewed"
+ },
+ "A06E4C0B": {
+  "en": "{C200}...or so you make it seem, then go\n{C200}straight on the attack!",
+  "status": "reviewed"
+ },
+ "A27B24CD": {
+  "en": "Pardon us... *cough, cough*...",
+  "status": "reviewed"
+ },
+ "A4C7A34A": {
+  "en": "{C200}Nadhica will now follow you!",
+  "status": "reviewed"
+ },
+ "A586DEBB": {
+  "en": "{C200}No one seems to be following. Did\n{C200}you manage to shake them off...?",
+  "status": "reviewed"
+ },
+ "A69FD81C": {
+  "en": "First, I think you know this, but only\none guild has conquered the 5th\nlabyrinth...",
+  "status": "reviewed"
+ },
+ "A9D5BA62": {
+  "en": "Mystery dungeons are dangerous,\nall right? Be careful out there.",
+  "status": "reviewed"
+ },
+ "AA81AF55": {
+  "en": "What?! You'll take me with you?!",
+  "status": "reviewed"
+ },
+ "AAFE149A": {
+  "en": "It was a fluke! It must've been!",
+  "status": "reviewed"
+ },
+ "AB8DC134": {
+  "en": "I see. I'm ready anytime, so let me\nknow when you want to take it on.",
+  "status": "reviewed"
+ },
+ "ABBF696B": {
+  "en": "{C200}Head for the World Tree together\n{C200}with Nadhica?",
+  "status": "reviewed"
+ },
+ "AD3146B3": {
+  "en": "The moment it spots its prey, it\nattacks in a flash...",
+  "status": "reviewed"
+ },
+ "AE284014": {
+  "en": "{C200}You seize the opening and flee with\n{C200}Nadhica!",
+  "status": "reviewed"
+ },
+ "AF693DE5": {
+  "en": "{C200}Are they waiting for a chance to\n{C200}attack...?",
+  "status": "reviewed"
+ },
+ "B0CE8B23": {
+  "en": "I'm sure you'll have all kinds of fun if\nyou stick with this bunch, but...",
+  "status": "reviewed"
+ },
+ "B296F075": {
+  "en": "Oh! Want to give the 5th labyrinth a\ntry?",
+  "status": "reviewed"
+ },
+ "B2A4582A": {
+  "en": "Yes",
+  "status": "reviewed"
+ },
+ "B39A9E14": {
+  "en": "{C200}Would it be better...{EB00} to think it\n{C200}over...?",
+  "status": "reviewed"
+ },
+ "B3E525DB": {
+  "en": "And Emile!{EB00} You lot were never\nworth my notice in the first place!",
+  "status": "reviewed"
+ },
+ "B42A77F2": {
+  "en": "...drags them down into the sand,\nand finishes them off.",
+  "status": "reviewed"
+ },
+ "B6720CA4": {
+  "en": "{C200}Is it the fiends?",
+  "status": "reviewed"
+ },
+ "B7337155": {
+  "en": "{C200}Now!!",
+  "status": "reviewed"
+ },
+ "B83400BB": {
+  "en": "How are you? Are you with\n{D400} for a story today?",
+  "status": "reviewed"
+ },
+ "B9237305": {
+  "en": "I heard! You beat the Tyrannical\nPrimate?! That's amazing!",
+  "status": "reviewed"
+ },
+ "B9386EDA": {
+  "en": "Whoa! Wh-What happened here?!",
+  "status": "reviewed"
+ },
+ "B9757D4A": {
+  "en": "{C200}CLANG!!",
+  "status": "reviewed"
+ },
+ "BB60158C": {
+  "en": "{C200}...? Quite...{EB00}\n{C200}an audience...?",
+  "status": "reviewed"
+ },
+ "BC9DEFFA": {
+  "en": "{C200}You are both out of breath. You sink\n{C200}to the ground right where you are.",
+  "status": "reviewed"
+ },
+ "BDDC920B": {
+  "en": "{C200}...That said, it seems she will be\n{C200}following from out of sight...",
+  "status": "reviewed"
+ },
+ "BF84E95D": {
+  "en": "I see! You're taking it on!{EB00}\nThen let me explain!",
+  "status": "reviewed"
+ },
+ "C0AB664E": {
+  "en": "{C200}You decide to go on, though you know\n{C200}you cannot let your guard down.",
+  "status": "reviewed"
+ },
+ "C1EA1BBF": {
+  "en": "{C200}After all...?{EB00} Does she mean...?",
+  "status": "reviewed"
+ },
+ "C2F31D18": {
+  "en": "Yes",
+  "status": "reviewed"
+ },
+ "C402890F": {
+  "en": "You push Nadhica behind you.",
+  "status": "reviewed"
+ },
+ "C4548740": {
+  "en": "{C200}As usual, it is midnight by the time\n{C200}you are back at the inn in bed.",
+  "status": "reviewed"
+ },
+ "C543F4FE": {
+  "en": "I am as unhealthy as ever, but... in\nany case, it has been a while...\n*cough, cough*...",
+  "status": "reviewed"
+ },
+ "C7569C38": {
+  "en": "You fool! You're letting it show!",
+  "status": "reviewed"
+ },
+ "C95D83B7": {
+  "en": "So from now on, you'll have to think\nabout building your own forts to get\nthrough.",
+  "status": "reviewed"
+ },
+ "CA448510": {
+  "en": "{C200}The commotion has begun to wake\n{C200}the neighbors.",
+  "status": "reviewed"
+ },
+ "CB05F8E1": {
+  "en": "{C200}Emile's words bother you. You sharpen\n{C200}your senses and look around.",
+  "status": "reviewed"
+ },
+ "CCF80297": {
+  "en": "{C200}Now that you think about it, it did\n{C200}seem inhuman...",
+  "status": "reviewed"
+ },
+ "CE92D19E": {
+  "en": "Hey! Ilkov!",
+  "status": "reviewed"
+ },
+ "CEED6A51": {
+  "en": "{C200}She would probably slow you down,\n{C200}so it cannot be helped, but...",
+  "status": "reviewed"
+ },
+ "CFD3AC6F": {
+  "en": "I'm sure you could make it all the\nway to the foot of the World Tree!",
+  "status": "reviewed"
+ },
+ "D046B2F6": {
+  "en": "And of course, D.O.E.s appear there\ntoo.",
+  "status": "reviewed"
+ },
+ "D21EC9A0": {
+  "en": "{C200}But there is no one here except\n{C200}you...",
+  "status": "reviewed"
+ },
+ "D35FB451": {
+  "en": "{C200}Chatter, chatter! Clamor, clamor!",
+  "status": "reviewed"
+ },
+ "D5E333D6": {
+  "en": "{C200}You saw something like a white\n{C200}phantom envelop one man's hand...",
+  "status": "reviewed"
+ },
+ "D6C89D2E": {
+  "en": "And if I'm with you, I'll be safe from\nthe fiends too...!",
+  "status": "reviewed"
+ },
+ "D789E0DF": {
+  "en": "Ahh... There he goes...",
+  "status": "reviewed"
+ },
+ "D7F65B10": {
+  "en": "{C200}She looks terribly disappointed.",
+  "status": "reviewed"
+ },
+ "D8F12AFE": {
+  "en": "{C200}...!{EB00}\n{C200}It can't be?! Was it...?!",
+  "status": "reviewed"
+ },
+ "D9B0570F": {
+  "en": "It's time to take on the dungeon at\nlast!",
+  "status": "reviewed"
+ },
+ "DBE82C59": {
+  "en": "{C200}Take on the 5th labyrinth?",
+  "status": "reviewed"
+ },
+ "DC58C5BF": {
+  "en": "{C200}It is Emile and Ned.",
+  "status": "reviewed"
+ },
+ "DD19B84E": {
+  "en": "So you refuse.",
+  "status": "reviewed"
+ },
+ "DD4FB601": {
+  "en": "{C200}...and they all crowd around to\n{C200}congratulate you.",
+  "status": "reviewed"
+ },
+ "DE4DAD79": {
+  "en": "Ah...!",
+  "status": "reviewed"
+ },
+ "E028AB22": {
+  "en": "{C200}Then you feel eyes watching you.\n{C200}Not just one pair, but several.",
+  "status": "reviewed"
+ },
+ "E169D6D3": {
+  "en": "{C200}Amid the uproar, the men seem\n{C200}unsure whether to go after you.",
+  "status": "reviewed"
+ },
+ "E23DC3E4": {
+  "en": "{C200}Hand Nadhica over to the men?",
+  "status": "reviewed"
+ },
+ "E270D074": {
+  "en": "That's where you'll find the\nsandstorm monster, Sappiaorkon.",
+  "status": "reviewed"
+ },
+ "E4FEFFAC": {
+  "en": "You may be newcomers, but I can\ntell you're really strong!",
+  "status": "reviewed"
+ },
+ "E5BF825D": {
+  "en": "The one who'll conquer the 5th\nlabyrinth...{EB00} is MEEEE!!",
+  "status": "reviewed"
+ },
+ "E5C03992": {
+  "en": "You won't...{EB00} take me with you...",
+  "status": "reviewed"
+ },
+ "E8AD9B75": {
+  "en": "I see♪{EB00} That's too bad♪",
+  "status": "reviewed"
+ },
+ "E9935D4B": {
+  "en": "Help me!!",
+  "status": "reviewed"
+ },
+ "E9DE4EDB": {
+  "en": "No",
+  "status": "reviewed"
+ },
+ "EAC7487C": {
+  "en": "Yeah. It was me.{EB00}\nI'm sorry for calling out to you in\nyour dreams all this time.",
+  "status": "reviewed"
+ },
+ "EB86358D": {
+  "en": "Anyway, I'll make sure I'm no trouble,\nso don't worry!",
+  "status": "reviewed"
+ },
+ "EC36DC6B": {
+  "en": "I'll help too. Let's hurry and save\nthem.",
+  "status": "reviewed"
+ },
+ "EE6EA73D": {
+  "en": "Long time no see! How've you\nbeen♪",
+  "status": "reviewed"
+ },
+ "EF2FDACC": {
+  "en": "What?! You messing with us?! You\nbastard!",
+  "status": "reviewed"
+ },
+ "EF79D483": {
+  "en": "Cheeeeeersh!!",
+  "status": "reviewed"
+ },
+ "F0886C0A": {
+  "en": "{C200}And then...!",
+  "status": "reviewed"
+ },
+ "F0C57F9A": {
+  "en": "I see. I'm ready anytime, so let me\nknow when you want to take it on.",
+  "status": "reviewed"
+ },
+ "F1B6AA34": {
+  "en": "{D400} conquered the 4th\nlabyrinth, so now everyone here is\nneck and neck♪",
+  "status": "reviewed"
+ },
+ "F29D04CC": {
+  "en": "In the dungeon, I'll follow along\nbehind you, hidden where no one\ncan see me...",
+  "status": "reviewed"
+ },
+ "F3DC793D": {
+  "en": "{C200}The one in your dream...?!",
+  "status": "reviewed"
+ },
+ "F634EB8D": {
+  "en": "Ngh...!",
+  "status": "reviewed"
+ },
+ "F662E5C2": {
+  "en": "{C200}...Traore and the others join in as if it\n{C200}were only natural...",
+  "status": "reviewed"
+ },
+ "F775967C": {
+  "en": "Hey there! {D400}!",
+  "status": "reviewed"
+ },
+ "F872E792": {
+  "en": "{C200}But you have no time to look back.",
+  "status": "reviewed"
+ },
+ "F9339A63": {
+  "en": "{C200}You felt nothing at all until a moment\n{C200}ago.",
+  "status": "reviewed"
+ },
+ "FB26F2A5": {
+  "en": "Yes",
+  "status": "reviewed"
+ },
+ "FB6BE135": {
+  "en": "Then there's the hardest part of all,\nthe deepest part of the 5th\nlabyrinth...",
+  "status": "reviewed"
+ },
+ "FCA4B31C": {
+  "en": "My only rival is Antonica!",
+  "status": "reviewed"
+ },
+ "FDE5CEED": {
+  "en": "I've been watching you all this time...",
+  "status": "reviewed"
+ }
+}

@@ -1,0 +1,4510 @@
+{
+ "00293D40": {
+  "en": "volt defense",
+  "status": "reviewed"
+ },
+ "004605E6": {
+  "en": "Heh, thanks.",
+  "status": "reviewed"
+ },
+ "004DAF77": {
+  "en": "{F601:0002}'s {F800:0001} {C700}rose!",
+  "status": "reviewed"
+ },
+ "00906384": {
+  "en": "Command All's effect was canceled",
+  "status": "reviewed"
+ },
+ "0090FBFA": {
+  "en": "{F27B:047C}{C60B:000C}{C200}{F601:0002}\n{C200}joined {D400}!",
+  "status": "reviewed"
+ },
+ "00B2E5BB": {
+  "en": "{F600:0001}'s {C700}{F800:0001} rose to Lv{F700:0001}",
+  "status": "reviewed"
+ },
+ "00B7F60B": {
+  "en": "{F601:0002}'s strength did not change!",
+  "status": "reviewed"
+ },
+ "00F1BA94": {
+  "en": "{F601:0002}'s {F800:0001} {C700}cannot rise any more!",
+  "status": "reviewed"
+ },
+ "00FB767D": {
+  "en": "I am afraid I already belong to another\nguild. I am very sorry.",
+  "status": "reviewed"
+ },
+ "00FC86D5": {
+  "en": "Don't ask me anything else.{EB00} Part of\nme does want you to ask, but no,\ndon't.",
+  "status": "reviewed"
+ },
+ "0167EA35": {
+  "en": "It seems to have no effect on this floor",
+  "status": "reviewed"
+ },
+ "01E256F7": {
+  "en": "Joining you should help me grow,\ntoo. Very well. I'll lend you my\nstrength.",
+  "status": "reviewed"
+ },
+ "01FDEB10": {
+  "en": "...?! Wait, what are you say...{EB00} Heh...\nYou're the first to ever invite me.\nIt's a yes!",
+  "status": "reviewed"
+ },
+ "020FB424": {
+  "en": "Strengthening seems to have had {C700}no effect on {F500:0001}",
+  "status": "reviewed"
+ },
+ "0253F616": {
+  "en": "{D114}Spare",
+  "status": "reviewed"
+ },
+ "02D78FB3": {
+  "en": "What will you do?",
+  "status": "reviewed"
+ },
+ "0328DBFF": {
+  "en": "{D114}Spare",
+  "status": "reviewed"
+ },
+ "039E425B": {
+  "en": "{D114}Spare",
+  "status": "reviewed"
+ },
+ "046C54B6": {
+  "en": "{C60B:000C}{C200}Switching to the\n{C200}defense force",
+  "status": "reviewed"
+ },
+ "04DB5351": {
+  "en": "volt attack",
+  "status": "reviewed"
+ },
+ "04DE5FD9": {
+  "en": "{C602:0003}{C200}Take the stairs\n{C200}back to town?",
+  "status": "reviewed"
+ },
+ "04DE9890": {
+  "en": "This must be fate. I'd give you this,\nbut... your bag seems to be full.",
+  "status": "reviewed"
+ },
+ "052310AB": {
+  "en": "It's me! Me! {F601:0002}! Don't tell me\nyou forgot? Get a grip, will ya?!",
+  "status": "reviewed"
+ },
+ "05FCEA96": {
+  "en": "{F600:0001} is frozen with fear!",
+  "status": "reviewed"
+ },
+ "067F2B65": {
+  "en": "...(I am not whispering. It is telepathy.{EB00} I\nmay have seen {F500:0001}\nbelow...)",
+  "status": "reviewed"
+ },
+ "072F261E": {
+  "en": "{D114}Not used",
+  "status": "reviewed"
+ },
+ "082CEC65": {
+  "en": "{D114}Spare",
+  "status": "reviewed"
+ },
+ "084353C0": {
+  "en": "{F500:0001} fell to the floor",
+  "status": "reviewed"
+ },
+ "0872362C": {
+  "en": "...\n(The Dark Merchant cannot seem to talk.)",
+  "status": "reviewed"
+ },
+ "088D2C7B": {
+  "en": "I see. If fate allows, we'll meet again.",
+  "status": "reviewed"
+ },
+ "088E68D0": {
+  "en": "Well, buy something if you feel like it.",
+  "status": "reviewed"
+ },
+ "08AF2A1E": {
+  "en": "I saw {F500:0001} below. I could\nfeel the love.",
+  "status": "reviewed"
+ },
+ "08D94A5B": {
+  "en": "{F601:0002}'s {C700}arms were bound!",
+  "status": "reviewed"
+ },
+ "08F0663F": {
+  "en": "Nothing seems to have happened",
+  "status": "reviewed"
+ },
+ "09146F17": {
+  "en": "Heh, you don't have enough money.",
+  "status": "reviewed"
+ },
+ "092B8FD1": {
+  "en": "{F500:0001} {C700}became {F501:0002}!",
+  "status": "reviewed"
+ },
+ "09D55244": {
+  "en": "I picked this up, but carrying it's a\ndrag, so it's yours.",
+  "status": "reviewed"
+ },
+ "09FF2765": {
+  "en": "{D114}Not used",
+  "status": "reviewed"
+ },
+ "0A000790": {
+  "en": "Dealt {F700:0001} damage in all to {F601:0002}!",
+  "status": "reviewed"
+ },
+ "0B3CDB57": {
+  "en": "{D114}Not used",
+  "status": "reviewed"
+ },
+ "0B6E8D2E": {
+  "en": "{D114}Not used",
+  "status": "reviewed"
+ },
+ "0B7930C1": {
+  "en": "I'd give you this... but your bag is full.{EB00}\nNo, don't ask any more.",
+  "status": "reviewed"
+ },
+ "0BCE44AA": {
+  "en": "{F601:0002}'s {F501:0002} flew {C700}far away! It may not be found for a while...",
+  "status": "reviewed"
+ },
+ "0C283739": {
+  "en": "{F601:0002} took no damage",
+  "status": "reviewed"
+ },
+ "0C37D12B": {
+  "en": "{D114}Spare",
+  "status": "reviewed"
+ },
+ "0C3DACE8": {
+  "en": "Got it. It's a drag, but I'll do it. I'll join\nyou. It's a drag, though.",
+  "status": "reviewed"
+ },
+ "0C42F8F2": {
+  "en": "{D114}Spare",
+  "status": "reviewed"
+ },
+ "0C7CF8B9": {
+  "en": "{F601:0002}'s {C700}arms are already bound!",
+  "status": "reviewed"
+ },
+ "0C9CC312": {
+  "en": "fire defense",
+  "status": "reviewed"
+ },
+ "0CA39AA4": {
+  "en": "Rice to say...{EB00} I mean, sorry to say,{EB00} I'm\ntoo busy: a melon-no...{EB00} I mean, no.",
+  "status": "reviewed"
+ },
+ "0CEB0E75": {
+  "en": "{D208}No",
+  "status": "reviewed"
+ },
+ "0CF42D14": {
+  "en": "{D114}Spare",
+  "status": "reviewed"
+ },
+ "0D1A8764": {
+  "en": "Your bag's full too! You're in the way!\nMove!",
+  "status": "reviewed"
+ },
+ "0DB71F5B": {
+  "en": "{C60B:000C}{C200}{C200}B{B600:0001}F-{B601:0002} was a skull floor!!",
+  "status": "reviewed"
+ },
+ "0DF7191F": {
+  "en": "{D114}Spare",
+  "status": "reviewed"
+ },
+ "0E068932": {
+  "en": "{C60B:000C}{C200}Only the leader\n{C200}can talk to them",
+  "status": "reviewed"
+ },
+ "0E115AB5": {
+  "en": "{F601:0002} is ready to unleash it!",
+  "status": "reviewed"
+ },
+ "0E3B862C": {
+  "en": "Oh, that's a piece of cake...{EB00} I mean,\nsure.{EB00} I'll join you!",
+  "status": "reviewed"
+ },
+ "0E7575ED": {
+  "en": "{D114}Not used",
+  "status": "reviewed"
+ },
+ "0EB73470": {
+  "en": "You want something with me? Hm-hmm.",
+  "status": "reviewed"
+ },
+ "0F016E22": {
+  "en": "All monsters in the room {C700}were added to the Monster Tome!",
+  "status": "reviewed"
+ },
+ "0F47B425": {
+  "en": "I don't mind battles, but I hate\nfistfights. Please, let me off.",
+  "status": "reviewed"
+ },
+ "0FBDDDBB": {
+  "en": "{D114}Not used",
+  "status": "reviewed"
+ },
+ "1013FD4E": {
+  "en": "No, no, no! Joining you is a bit...!{EB00} Wait,\nwhat does \"joining\" even mean...!",
+  "status": "reviewed"
+ },
+ "10520C89": {
+  "en": "{F501:0002}'s plating {C700}could not be stripped off!",
+  "status": "reviewed"
+ },
+ "109741C3": {
+  "en": "So, what do you need? You must\nhave had some reason to speak to\nme.",
+  "status": "reviewed"
+ },
+ "10C48F1F": {
+  "en": "{F600:0001} {C700}seems to have brought out the {C700}true worth of {F500:0001}!!",
+  "status": "reviewed"
+ },
+ "10FDF6CF": {
+  "en": "{D114}Spare",
+  "status": "reviewed"
+ },
+ "11290C6A": {
+  "en": "{F600:0001}'s {C700}skills are sealed!",
+  "status": "reviewed"
+ },
+ "11318392": {
+  "en": "See you, then.{EB00} So, where are we...?",
+  "status": "reviewed"
+ },
+ "11994518": {
+  "en": "Eeek! Sorry, but I don't really like\nrunning with a pack. Hm-hmm.",
+  "status": "reviewed"
+ },
+ "12722D77": {
+  "en": "Completed {C700}{C106}{F800:0001}{C1FF}!",
+  "status": "reviewed"
+ },
+ "12803F4D": {
+  "en": "{D114}Not used",
+  "status": "reviewed"
+ },
+ "12A4BFAA": {
+  "en": "{D114}Spare",
+  "status": "reviewed"
+ },
+ "12B53380": {
+  "en": "{F601:0002} already had 0 TP",
+  "status": "reviewed"
+ },
+ "12E89E01": {
+  "en": "{F600:0001} blended into the surroundings",
+  "status": "reviewed"
+ },
+ "12F1040E": {
+  "en": "There was {F500:0001} below, but\nit was a drag to pick up, so I didn't.",
+  "status": "reviewed"
+ },
+ "13070033": {
+  "en": "The whole floor was revealed!",
+  "status": "reviewed"
+ },
+ "133B00EB": {
+  "en": "Sorry. I can't tell you the reason. (I\ncan't say it's too much bother.)",
+  "status": "reviewed"
+ },
+ "138B7C54": {
+  "en": "I'll give you this gift full of love!",
+  "status": "reviewed"
+ },
+ "13A51DEC": {
+  "en": "Put down {F500:0001}",
+  "status": "reviewed"
+ },
+ "13B16D25": {
+  "en": "I'm {F601:0002}! I'm crazy about money!\nSo, do you want something?",
+  "status": "reviewed"
+ },
+ "13D36D68": {
+  "en": "{D114}Not used",
+  "status": "reviewed"
+ },
+ "1414317C": {
+  "en": "{D114}Quest trap {C106}{F800:0001}{C1FF}, {FD00:0001} to go",
+  "status": "reviewed"
+ },
+ "1425ADCD": {
+  "en": "These cannot be equipped together,\nso the equipment was taken off.",
+  "status": "reviewed"
+ },
+ "14397800": {
+  "en": "{F601:0002}'s {F800:0001} {C700}went down!",
+  "status": "reviewed"
+ },
+ "14AC319B": {
+  "en": "Nothing happened... {C700}This works when you lose to a guardian",
+  "status": "reviewed"
+ },
+ "14D16270": {
+  "en": "{D208}Yes",
+  "status": "reviewed"
+ },
+ "1578C462": {
+  "en": "{C60B:000C}{C200}The skull floor on B{B600:0001}F-{B601:0002}\n{C200}became a normal floor",
+  "status": "reviewed"
+ },
+ "15816AE9": {
+  "en": "{F601:0002}'s {F501:0002} {C700}was knocked away!",
+  "status": "reviewed"
+ },
+ "15B4A7DA": {
+  "en": "Knock-off resistance blocked it!",
+  "status": "reviewed"
+ },
+ "15E818D7": {
+  "en": "That's too bad. Let's meet again.",
+  "status": "reviewed"
+ },
+ "1634FEBD": {
+  "en": "{D114}Not used",
+  "status": "reviewed"
+ },
+ "1766AEB8": {
+  "en": "{D114}Spare",
+  "status": "reviewed"
+ },
+ "17A0E8EB": {
+  "en": "{F600:0001} set off {F800:0001}!",
+  "status": "reviewed"
+ },
+ "17DF6EA8": {
+  "en": "The curse on {F500:0001} {C700}was lifted!",
+  "status": "reviewed"
+ },
+ "17E92A47": {
+  "en": "The equipment's effect blocked it!",
+  "status": "reviewed"
+ },
+ "17F66CE6": {
+  "en": "Returning to the main party",
+  "status": "reviewed"
+ },
+ "1813A894": {
+  "en": "{D114}Not used",
+  "status": "reviewed"
+ },
+ "1839DCD9": {
+  "en": "{F27C:047D}Lucky! All curses were lifted!",
+  "status": "reviewed"
+ },
+ "1855AE58": {
+  "en": "Sorry. If only you'd asked me first...{EB00}\nI-It's not like I wanted to join you!",
+  "status": "reviewed"
+ },
+ "185E4AE9": {
+  "en": "What could the great {D400}\nwant with the likes of me?!?!",
+  "status": "reviewed"
+ },
+ "185F065F": {
+  "en": "Sorry, but I don't really like runnin'\nwith a pack. My bad.",
+  "status": "reviewed"
+ },
+ "18B1B08E": {
+  "en": "{D114}Spare",
+  "status": "reviewed"
+ },
+ "18E6A2B8": {
+  "en": "{D114}Spare",
+  "status": "reviewed"
+ },
+ "18F68795": {
+  "en": "Very well. If I join ye, ye won't regret\nit. Hee hee hee!",
+  "status": "reviewed"
+ },
+ "1941BE4B": {
+  "en": "Your bag seems to be full. If only you\nhad some room...",
+  "status": "reviewed"
+ },
+ "194B2783": {
+  "en": "Took the damage {C700}for {F601:0002}!",
+  "status": "reviewed"
+ },
+ "195A4827": {
+  "en": "Here, I {C102}buy and sell items{C1FF}\nand do {C102}fusion{C1FF}.{EE00}The goods on the floor are mine.{EB00}\nWant one? {C102}Pick it up{C1FF} and\n{C102}talk to me{C1FF}.{EE00}To sell, {C102}put items on the floor{C1FF}.{EB00}\nThen {C102}talk to me{C1FF} for a price.{EE00}I also do fusion.{EB00}\nIt combines {C102}weapons or shields{C1FF}\nand {C102}adds up their plus values{C1FF}.{EE00}That makes them stronger.{EB00}\nBut {C102}forged effects don't carry over{C1FF}.{EE00}Well then... Heh. Take your time.",
+  "status": "reviewed"
+ },
+ "19D465DE": {
+  "en": "{D114}Not used",
+  "status": "reviewed"
+ },
+ "19ED5422": {
+  "en": "{F800:0001} failed!",
+  "status": "reviewed"
+ },
+ "1A874F34": {
+  "en": "...(Very well. I will join you.{EB00} But we will\nalways speak by telepathy.)",
+  "status": "reviewed"
+ },
+ "1AD91FAE": {
+  "en": "{F501:0002}'s {C700}plus value cannot fall any more",
+  "status": "reviewed"
+ },
+ "1AEA25E0": {
+  "en": "{D114}Spare",
+  "status": "reviewed"
+ },
+ "1C0C668E": {
+  "en": "The fog envelops you. You feel faint a moment.\nYou have been on this floor too long.",
+  "status": "reviewed"
+ },
+ "1C10B345": {
+  "en": "{D114}\n{C200}You can now call for a \"{C102}rescue{C1FF}\"!",
+  "status": "reviewed"
+ },
+ "1C2B48D0": {
+  "en": "I am {F601:0002}. I travel to master the\nway of the {F602:0003}.",
+  "status": "reviewed"
+ },
+ "1C6F07AD": {
+  "en": "Yay! I'm joining you! Yay! I can't wait\nto adventure together!",
+  "status": "reviewed"
+ },
+ "1CAAD6BA": {
+  "en": "{D114}A Counter Samba attack!",
+  "status": "reviewed"
+ },
+ "1D07F974": {
+  "en": "{F600:0001} shielded {F601:0002} {C700}from the attack!",
+  "status": "reviewed"
+ },
+ "1D5B7D2F": {
+  "en": "...(I am not whispering. It is telepathy.{EB00}\nIn any case, I will give you this.)",
+  "status": "reviewed"
+ },
+ "1D71080E": {
+  "en": "{D114}Not used",
+  "status": "reviewed"
+ },
+ "1D80224F": {
+  "en": "I see! Bye!",
+  "status": "reviewed"
+ },
+ "1DC07C57": {
+  "en": "...Your bag looks full. I was going to\ngive you something I had left over...",
+  "status": "reviewed"
+ },
+ "1DC8F6CF": {
+  "en": "{C200}Record your adventure so far\n{C200}and return to the title menu?",
+  "status": "reviewed"
+ },
+ "1DCF7963": {
+  "en": "Sorry, but I'll pass.{EB00} If I go with you, I'll\nhave to talk about my past.",
+  "status": "reviewed"
+ },
+ "1DDFDF08": {
+  "en": "{D114}Spare",
+  "status": "reviewed"
+ },
+ "1DECEF44": {
+  "en": "{D114}Spare",
+  "status": "reviewed"
+ },
+ "1E77FF82": {
+  "en": "{F600:0001} grinned!",
+  "status": "reviewed"
+ },
+ "1EB2ECF3": {
+  "en": "{F500:0001} {C700}was not a shield",
+  "status": "reviewed"
+ },
+ "1EDE9EF9": {
+  "en": "{C200}{F601:0002}\n{C200}joined the party!\n{C200}{F602:0003} returns to town",
+  "status": "reviewed"
+ },
+ "1EF11382": {
+  "en": "Ask {F601:0002} to cure {F602:0003}'s {C700}{F800:0001} with {F801:0002}?",
+  "status": "reviewed"
+ },
+ "1F00740C": {
+  "en": "{F600:0001}'s VIT {C700}rose by {F700:0001}",
+  "status": "reviewed"
+ },
+ "1F3B5D7F": {
+  "en": "Ending this defense and moving to the next",
+  "status": "reviewed"
+ },
+ "1FF7115C": {
+  "en": "{F600:0001} chanted {C700}{F800:0001}!",
+  "status": "reviewed"
+ },
+ "202F8E4D": {
+  "en": "{F601:0002} {C700}is building up power!",
+  "status": "reviewed"
+ },
+ "209470AE": {
+  "en": "{F600:0001}'s level did not change",
+  "status": "reviewed"
+ },
+ "20C695A1": {
+  "en": "Head bind: {F500:0001} {C700}could not be used!",
+  "status": "reviewed"
+ },
+ "216F48FF": {
+  "en": "{F601:0002} cannot attack!",
+  "status": "reviewed"
+ },
+ "2213D691": {
+  "en": "\"...\"\n({F601:0002} cannot seem to talk.)",
+  "status": "reviewed"
+ },
+ "2239E454": {
+  "en": "cut attack",
+  "status": "reviewed"
+ },
+ "230CBB0D": {
+  "en": "{F27C:047D}Lucky! {F500:0001} {C700}affected everyone!",
+  "status": "reviewed"
+ },
+ "233DCEB4": {
+  "en": "{D114}Not used",
+  "status": "reviewed"
+ },
+ "233EE197": {
+  "en": "{F601:0002}'s {C700}buffs were all removed",
+  "status": "reviewed"
+ },
+ "2341E3E3": {
+  "en": "{D114}Spare",
+  "status": "reviewed"
+ },
+ "23B203D8": {
+  "en": "{D114}Set off the {F500:0001} you needed! {C700}{FD00:0001} to go",
+  "status": "reviewed"
+ },
+ "23C1FEC4": {
+  "en": "What will you do?",
+  "status": "reviewed"
+ },
+ "2447ECFB": {
+  "en": "{D114}Spare",
+  "status": "reviewed"
+ },
+ "248A3CAF": {
+  "en": "{F601:0002} {C700}is already building up power!",
+  "status": "reviewed"
+ },
+ "24D56C54": {
+  "en": "{D114}{F600:0001} picked up {C700}all the {F500:0001} possible",
+  "status": "reviewed"
+ },
+ "24DCEE3E": {
+  "en": "My, my! There's {F500:0001}\nbelow!{EB00} Will ye go and see? Hee hee\nhee!",
+  "status": "reviewed"
+ },
+ "25038063": {
+  "en": "I'm {F601:0002}. Tell me, do you love\nme?",
+  "status": "reviewed"
+ },
+ "250BE776": {
+  "en": "{C200}!! Oh no !!",
+  "status": "reviewed"
+ },
+ "253C1735": {
+  "en": "I picked this up, so it's yours.{EB00} I'm being\nnice here. You can't say no.",
+  "status": "reviewed"
+ },
+ "25AEA0B1": {
+  "en": "{C200}If you return to town, the\n{C200}rescue will fail. Is that okay?",
+  "status": "reviewed"
+ },
+ "262CB648": {
+  "en": "I may have seen {F500:0001}. Was\nit below...?{EB00} Well, who cares?",
+  "status": "reviewed"
+ },
+ "265A31E8": {
+  "en": "Then I'll go back to town.{EB00} Thanks to\nyou, I think I can try hard again.",
+  "status": "reviewed"
+ },
+ "26CB78E8": {
+  "en": "Then I'll head back to town first! I'll be\nwaitin' for ya to come back!",
+  "status": "reviewed"
+ },
+ "26D7737F": {
+  "en": "Huh? What? Is this about money?",
+  "status": "reviewed"
+ },
+ "26EA7A8C": {
+  "en": "{D114}Not used",
+  "status": "reviewed"
+ },
+ "270B0983": {
+  "en": "The demon eye gleamed and reflected the shot!",
+  "status": "reviewed"
+ },
+ "2714BC56": {
+  "en": "I just found this, so here...{EB00} but your\nbag's full, so you can't take it! Eeek!",
+  "status": "reviewed"
+ },
+ "27944179": {
+  "en": "{D114}Not used",
+  "status": "reviewed"
+ },
+ "285BC9C8": {
+  "en": "cut defense",
+  "status": "reviewed"
+ },
+ "288C5740": {
+  "en": "S-So, do you need something...?{EB00} Eek!\nY-You won't make me empty my\npockets, will you...?",
+  "status": "reviewed"
+ },
+ "28B7D94F": {
+  "en": "almighty attack",
+  "status": "reviewed"
+ },
+ "29A9AF8D": {
+  "en": "{F601:0002}'s {F501:0002} {C700}was ruined",
+  "status": "reviewed"
+ },
+ "29ACBA48": {
+  "en": "{D114}Not used",
+  "status": "reviewed"
+ },
+ "29C7A4C1": {
+  "en": "{C200}If you leave, you lose the\n{C200}{C102}defense battle{C1FF}. Leave?",
+  "status": "reviewed"
+ },
+ "2A3EA79B": {
+  "en": "{D114}Spare",
+  "status": "reviewed"
+ },
+ "2A7316D8": {
+  "en": "The defense failed...",
+  "status": "reviewed"
+ },
+ "2A84D1FA": {
+  "en": "{F600:0001} rolled {F800:0001}!",
+  "status": "reviewed"
+ },
+ "2A982E1B": {
+  "en": "{D114}Spare",
+  "status": "reviewed"
+ },
+ "2AEC4860": {
+  "en": "{D114}Spare",
+  "status": "reviewed"
+ },
+ "2B05F8E9": {
+  "en": "{F601:0002}'s gear {C700}kept its forged effects!",
+  "status": "reviewed"
+ },
+ "2B116B70": {
+  "en": "{D114}Spare",
+  "status": "reviewed"
+ },
+ "2B5CE23E": {
+  "en": "{D114}Not used",
+  "status": "reviewed"
+ },
+ "2B8F7C40": {
+  "en": "I'll give you this. No, it's not fishy at all.\nNot at all.",
+  "status": "reviewed"
+ },
+ "2BCCADA0": {
+  "en": "{D114}Not used",
+  "status": "reviewed"
+ },
+ "2BCF92AC": {
+  "en": "{F601:0002} {C700}ignored the provocation and attacked!",
+  "status": "reviewed"
+ },
+ "2BECA97A": {
+  "en": "Oh? Are you shy? You like women\nwho are fine either way, don't you?",
+  "status": "reviewed"
+ },
+ "2C1624DD": {
+  "en": "I see. A companion, huh?{EB00} All right.{EB00} But\nI don't like talking about my past.",
+  "status": "reviewed"
+ },
+ "2C75F31B": {
+  "en": "{F26B:046C}Provocation does not work {C700}on {F601:0002}!",
+  "status": "reviewed"
+ },
+ "2DC3A81A": {
+  "en": "{D114}Spare",
+  "status": "reviewed"
+ },
+ "2E03F7EF": {
+  "en": "Eeek! I'm so happy, my eyes are\ngetting all misty! Damn it!",
+  "status": "reviewed"
+ },
+ "2E3A040C": {
+  "en": "The fog envelops you. You black out for a while.\nIf it does so again, you will surely collapse.",
+  "status": "reviewed"
+ },
+ "2EF8BEE3": {
+  "en": "{F600:0001} grew more sinister and gained new power!",
+  "status": "reviewed"
+ },
+ "2F511A91": {
+  "en": "{C200}Interrupt prompts can be turned\n{C200}off under Options",
+  "status": "reviewed"
+ },
+ "3044C767": {
+  "en": "Your bag seems to be full. I have an\nitem I don't need, but...",
+  "status": "reviewed"
+ },
+ "307B61A0": {
+  "en": "physical attack",
+  "status": "reviewed"
+ },
+ "30AB2A0A": {
+  "en": "Seems there's {F500:0001}\nbelow...? Wait, what?!",
+  "status": "reviewed"
+ },
+ "30CF67AC": {
+  "en": "{F600:0001} used {C700}{F800:0001}!",
+  "status": "reviewed"
+ },
+ "30DAD126": {
+  "en": "{D114}{C615:0016}{C200}A D.O.E. has invaded!",
+  "status": "reviewed"
+ },
+ "315BC9B9": {
+  "en": "Sorry, but it is my nature to be alone.\nForgive me.",
+  "status": "reviewed"
+ },
+ "31984D7F": {
+  "en": "{D114}Not used",
+  "status": "reviewed"
+ },
+ "31C81E2A": {
+  "en": "{D114}Spare",
+  "status": "reviewed"
+ },
+ "324B8BCF": {
+  "en": "{C60B:000C}{C200}Return to town with this explorer?",
+  "status": "reviewed"
+ },
+ "32A16364": {
+  "en": "{F600:0001} gained {F700:0001} EXP",
+  "status": "reviewed"
+ },
+ "32CF5511": {
+  "en": "{F601:0002} had no {C700}items to knock away",
+  "status": "reviewed"
+ },
+ "331C8EDE": {
+  "en": "{F600:0001} {C700}could not move",
+  "status": "reviewed"
+ },
+ "3349C460": {
+  "en": "{D114}Spare",
+  "status": "reviewed"
+ },
+ "335802C7": {
+  "en": "Talk to me anytime you want to sell.{EB00}\nThe items you picked up cost...",
+  "status": "reviewed"
+ },
+ "339EB6E5": {
+  "en": "{F601:0002} {C700}finished reloading",
+  "status": "reviewed"
+ },
+ "34230D1D": {
+  "en": "{C103}{F601:0002}'s gear {C700}{C103}lost {FD00:0001} forged effects!{C1FF}",
+  "status": "reviewed"
+ },
+ "3472AA50": {
+  "en": "I'm {F601:0002}. A lot happened in my\npast.{EB00} I'd rather not go into it.",
+  "status": "reviewed"
+ },
+ "3496CD09": {
+  "en": "Well, whatever. So what d'ya want? Huuuh?",
+  "status": "reviewed"
+ },
+ "350DB1AF": {
+  "en": "Then don't talk to me!{EB00} Damn it! You'll\nget us killed!",
+  "status": "reviewed"
+ },
+ "35654F32": {
+  "en": "I shall give ye this item!{EB00} ...I would, but\nyer bag's full!{EB00} Ye blockhead!!",
+  "status": "reviewed"
+ },
+ "3593182B": {
+  "en": "{D208}No",
+  "status": "reviewed"
+ },
+ "35936679": {
+  "en": "There was no elemental effect on the attacks",
+  "status": "reviewed"
+ },
+ "35DAF093": {
+  "en": "{F600:0001} used {C700}{F500:0001}",
+  "status": "reviewed"
+ },
+ "35E5D8CF": {
+  "en": "Very well, if you will have me.{EB00} I will\nserve you with all my heart.",
+  "status": "reviewed"
+ },
+ "3650AE5B": {
+  "en": "My gift of love! Take it!{EB00} ...I'd love you\nto, but your bag is full. A pity...",
+  "status": "reviewed"
+ },
+ "365363A1": {
+  "en": "{D114}Not used",
+  "status": "reviewed"
+ },
+ "3687482C": {
+  "en": "It had no effect {C700}on {F500:0001}",
+  "status": "reviewed"
+ },
+ "36F6721C": {
+  "en": "{D114}Not used",
+  "status": "reviewed"
+ },
+ "3721354D": {
+  "en": "The fog envelops you again. You nearly pass out.\nIt is dangerous to stay on this floor.",
+  "status": "reviewed"
+ },
+ "3764B5FC": {
+  "en": "It had no effect on {F601:0002}",
+  "status": "reviewed"
+ },
+ "377CCA4A": {
+  "en": "{D114}Not used",
+  "status": "reviewed"
+ },
+ "37A17E13": {
+  "en": "All right. I'll join you. But don't ask me\nwhy.",
+  "status": "reviewed"
+ },
+ "38029536": {
+  "en": "{D114}Spare",
+  "status": "reviewed"
+ },
+ "3817E660": {
+  "en": "Parried the attack!",
+  "status": "reviewed"
+ },
+ "3823EF0E": {
+  "en": "{D114}Not used",
+  "status": "reviewed"
+ },
+ "3824E4BA": {
+  "en": "I told ya I don't like runnin' with a pack!\nNumbskull!",
+  "status": "reviewed"
+ },
+ "38BB9499": {
+  "en": "Um... I have something I'd like to give\nyou, but your bag's full, isn't it...?",
+  "status": "reviewed"
+ },
+ "38EE1CD5": {
+  "en": "All right, I'll join ye! I'll be yer\ncompanion!",
+  "status": "reviewed"
+ },
+ "39011397": {
+  "en": "You cannot use {F500:0001} {C700}until you pay for it!",
+  "status": "reviewed"
+ },
+ "39334C2A": {
+  "en": "{F26B:046C}Paralysis does not work {C700}on {F601:0002}!",
+  "status": "reviewed"
+ },
+ "3969E424": {
+  "en": "{D114}Spare",
+  "status": "reviewed"
+ },
+ "39A7C6D4": {
+  "en": "So what? Do you want something?",
+  "status": "reviewed"
+ },
+ "3A97ECB6": {
+  "en": "Ailments do not work on the hands!",
+  "status": "reviewed"
+ },
+ "3A9C7D28": {
+  "en": "So, what is it you wish to talk about?",
+  "status": "reviewed"
+ },
+ "3AA04E67": {
+  "en": "{D114}Not used",
+  "status": "reviewed"
+ },
+ "3AB6A112": {
+  "en": "Then I'll head back first! Good luck on\nyour adventure! Go, go!",
+  "status": "reviewed"
+ },
+ "3AEEB847": {
+  "en": "{F601:0002}'s {F800:0001} {C700}fell!",
+  "status": "reviewed"
+ },
+ "3B3228C5": {
+  "en": "{F601:0002} {C700}was stopped from creating monsters",
+  "status": "reviewed"
+ },
+ "3B67574E": {
+  "en": "The Birthing Tree cannot grow now",
+  "status": "reviewed"
+ },
+ "3B886A1D": {
+  "en": "{F500:0001} is no longer cursed",
+  "status": "reviewed"
+ },
+ "3BDA9922": {
+  "en": "I'm so frustrated...! If only it weren't\nfor my friend, all alone in the world...!",
+  "status": "reviewed"
+ },
+ "3C34FF68": {
+  "en": "The plating kept off the rust!",
+  "status": "reviewed"
+ },
+ "3C65E2F8": {
+  "en": "{C200}{C103}It's a treasure house!{C1FF}{F231:0332}",
+  "status": "reviewed"
+ },
+ "3CE8D6C2": {
+  "en": "{D114}Not used",
+  "status": "reviewed"
+ },
+ "3D08E002": {
+  "en": "I'll give you this!{EB00} So don't you go\nasking me to join you, okay?",
+  "status": "reviewed"
+ },
+ "3D4D069F": {
+  "en": "{D114}Spare",
+  "status": "reviewed"
+ },
+ "3D54207B": {
+  "en": "Returning to the main party",
+  "status": "reviewed"
+ },
+ "3D7E7D7A": {
+  "en": "Your bag is full. I wanted to give you\nan item. What a shame.",
+  "status": "reviewed"
+ },
+ "3E18417F": {
+  "en": "I saw {F500:0001} below! Not that\nanyone'd believe me. That's life.",
+  "status": "reviewed"
+ },
+ "3E1A5436": {
+  "en": "{D208}Yes",
+  "status": "reviewed"
+ },
+ "3E1B687A": {
+  "en": "{F601:0002}'s {F800:0001} {C700}fell greatly!",
+  "status": "reviewed"
+ },
+ "3E20F2F6": {
+  "en": "{D114}{F501:0002}'s plus value did not fall!",
+  "status": "reviewed"
+ },
+ "3E48122A": {
+  "en": "{D114}Spare",
+  "status": "reviewed"
+ },
+ "3E682D5F": {
+  "en": "Found a nourishing effect!",
+  "status": "reviewed"
+ },
+ "3E8518BF": {
+  "en": "I'm {F601:0002}. Do I like being a\n{F602:0003}, or hate it? I'm a woman\nwho's fine either way.",
+  "status": "reviewed"
+ },
+ "3E9CB4E1": {
+  "en": "...(I am not whispering. It is telepathy.{EB00}\nSo, what do you want?)",
+  "status": "reviewed"
+ },
+ "3EBB52DA": {
+  "en": "Hmmm, I'm sorry. Too bad, but it's no\ngo-go this time.{EB00} The reason is...",
+  "status": "reviewed"
+ },
+ "3EC47A24": {
+  "en": "{F600:0001} {C700}made {F501:0002} {C700}disappear!",
+  "status": "reviewed"
+ },
+ "3F071B29": {
+  "en": "{D114}Not used",
+  "status": "reviewed"
+ },
+ "3F2B260A": {
+  "en": "{D114}Not used",
+  "status": "reviewed"
+ },
+ "3F30315B": {
+  "en": "{D114}Not used",
+  "status": "reviewed"
+ },
+ "3F3A995C": {
+  "en": "{D114}Not used",
+  "status": "reviewed"
+ },
+ "3F61E2DB": {
+  "en": "{C200}{C103}D.O.E. {F601:0002} became ferocious!{C1FF}",
+  "status": "reviewed"
+ },
+ "3F69D9F0": {
+  "en": "{D114}Spare",
+  "status": "reviewed"
+ },
+ "3FAD0F82": {
+  "en": "{D114}Fan Dance raised accuracy 1 stage",
+  "status": "reviewed"
+ },
+ "3FF8B874": {
+  "en": "I'll give ye this!{EB00} Is it fishy?{EB00} It must be!{EB00}\nHee hee hee!",
+  "status": "reviewed"
+ },
+ "40ADED97": {
+  "en": "Returning to the main party",
+  "status": "reviewed"
+ },
+ "40C7065C": {
+  "en": "{F601:0002}'s {F800:0001} {C700}cannot fall any more!",
+  "status": "reviewed"
+ },
+ "40F143F8": {
+  "en": "{C615:0016}{C200}Used {F500:0001}",
+  "status": "reviewed"
+ },
+ "410F1770": {
+  "en": "I'll head back first, then! I'll do my very\nbest to be useful to you!",
+  "status": "reviewed"
+ },
+ "413CB96D": {
+  "en": "{D208}No",
+  "status": "reviewed"
+ },
+ "415331D9": {
+  "en": "{C60B:000C}{C200}{F500:0001} is cursed,\n{C200}so you cannot use it!",
+  "status": "reviewed"
+ },
+ "4182F0D9": {
+  "en": "I see. I hope we meet again. Bye.",
+  "status": "reviewed"
+ },
+ "4191AF17": {
+  "en": "{D114}Spare",
+  "status": "reviewed"
+ },
+ "41D52500": {
+  "en": "{F600:0001} dug a hole...",
+  "status": "reviewed"
+ },
+ "41E17298": {
+  "en": "{F601:0002} recovered all TP!",
+  "status": "reviewed"
+ },
+ "4250DFD6": {
+  "en": "Not even for bread. I can't now.{EB00}\nBy the way, what do pandas eat?{EB00}\nPan-da bread!",
+  "status": "reviewed"
+ },
+ "427059E6": {
+  "en": "Then I'll head back first and have a nap.",
+  "status": "reviewed"
+ },
+ "428C3F53": {
+  "en": "Hmmm? Your bag's full, huh? And\nhere I was gonna give you somethin'.\nToo bad.",
+  "status": "reviewed"
+ },
+ "429E668C": {
+  "en": "{F601:0002}'s max FP rose by {F700:0001}!",
+  "status": "reviewed"
+ },
+ "42F08826": {
+  "en": "{F600:0001} is in the netherworld state {C700}and drops materials more easily!",
+  "status": "reviewed"
+ },
+ "4326702B": {
+  "en": "{D114}Not used",
+  "status": "reviewed"
+ },
+ "436552C3": {
+  "en": "{D114}Spare",
+  "status": "reviewed"
+ },
+ "437650EA": {
+  "en": "Then I'll head back to town first. Don't\nworry. I won't do anything fishy.",
+  "status": "reviewed"
+ },
+ "43780C1F": {
+  "en": "{D114}Spare",
+  "status": "reviewed"
+ },
+ "43989952": {
+  "en": "{F600:0001}'s {C700}max HP rose by {F700:0001}!",
+  "status": "reviewed"
+ },
+ "43B18F51": {
+  "en": "{D114}Use {F500:0001} {C700}to revive?",
+  "status": "reviewed"
+ },
+ "43EA7300": {
+  "en": "{F601:0002}'s level did not change",
+  "status": "reviewed"
+ },
+ "43FD5737": {
+  "en": "{D114}Spare",
+  "status": "reviewed"
+ },
+ "440D81E6": {
+  "en": "{F500:0001} {C700}was strengthened",
+  "status": "reviewed"
+ },
+ "441A7025": {
+  "en": "Use {F801:0002} {C700}on {C103}{F602:0003}{C100}?",
+  "status": "reviewed"
+ },
+ "44306435": {
+  "en": "The floor was already lit",
+  "status": "reviewed"
+ },
+ "44525D02": {
+  "en": "The Runic Shield blocked the attack!",
+  "status": "reviewed"
+ },
+ "44ABD963": {
+  "en": "It's not money, but I think I saw\n{F500:0001} below... Go look if you\nwant it.",
+  "status": "reviewed"
+ },
+ "44D5AE2F": {
+  "en": "{D114}Spare",
+  "status": "reviewed"
+ },
+ "44FADC48": {
+  "en": "{F600:0001} picked up {C700}{F500:0001}",
+  "status": "reviewed"
+ },
+ "44FC9D76": {
+  "en": "I'm tellin' ye, my back hurts!",
+  "status": "reviewed"
+ },
+ "4527F0D9": {
+  "en": "Then I'll go back first and wait at the\nExplorers Guild. Bye.",
+  "status": "reviewed"
+ },
+ "46546D9B": {
+  "en": "Then I'll go back first. See you in\ntown.",
+  "status": "reviewed"
+ },
+ "46BE9AAF": {
+  "en": "So...{EB00} what do you want?",
+  "status": "reviewed"
+ },
+ "46BFEF5D": {
+  "en": "I can't do business outside my shop.",
+  "status": "reviewed"
+ },
+ "4730FCE6": {
+  "en": "{F500:0001} fell into the water",
+  "status": "reviewed"
+ },
+ "4733E013": {
+  "en": "{D114}The D.O.E. did not change course",
+  "status": "reviewed"
+ },
+ "47ADD0E7": {
+  "en": "{D114}{F501:0002}'s plus value does not fall",
+  "status": "reviewed"
+ },
+ "47C32BD5": {
+  "en": "{D114}Spare",
+  "status": "reviewed"
+ },
+ "47D75776": {
+  "en": "{D114}Spare",
+  "status": "reviewed"
+ },
+ "47F3D791": {
+  "en": "Hey, hey! You're in the way! Move!",
+  "status": "reviewed"
+ },
+ "481166FB": {
+  "en": "Oh! I was just thinking I'd like to join\nyou! This has to be love!",
+  "status": "reviewed"
+ },
+ "4841F610": {
+  "en": "So what? You want something?",
+  "status": "reviewed"
+ },
+ "484327D5": {
+  "en": "{D114}Spare",
+  "status": "reviewed"
+ },
+ "4887BBCB": {
+  "en": "I'll give you this. I can't recall where I\ngot it. Maybe it's got a dark history.",
+  "status": "reviewed"
+ },
+ "48903728": {
+  "en": "Sorry, but I don't put much trust in the\nworld. That goes for you too.",
+  "status": "reviewed"
+ },
+ "48B7BA13": {
+  "en": "Wait, I could've just moved!{EB00} See ya!\nI'm heading back to town! Hey, hey!",
+  "status": "reviewed"
+ },
+ "48C37FB2": {
+  "en": "{D114}Not used",
+  "status": "reviewed"
+ },
+ "48CEA0FC": {
+  "en": "The Birthing Tree cannot grow any more",
+  "status": "reviewed"
+ },
+ "48E03FEB": {
+  "en": "Lifted all curses!",
+  "status": "reviewed"
+ },
+ "48F3D2E5": {
+  "en": "{F601:0002} recovered all HP!",
+  "status": "reviewed"
+ },
+ "4922560B": {
+  "en": "{F601:0002} already has full HP",
+  "status": "reviewed"
+ },
+ "4958A00C": {
+  "en": "{D114}Not used",
+  "status": "reviewed"
+ },
+ "498A945E": {
+  "en": "Yoo-hoo! How are you doing?{EB00} Bye!",
+  "status": "reviewed"
+ },
+ "498E8F3C": {
+  "en": "It seems your bag is full. Talk to me\nagain when you have some room.",
+  "status": "reviewed"
+ },
+ "49F025D5": {
+  "en": "{F500:0001} {C700}was not a weapon",
+  "status": "reviewed"
+ },
+ "49F0F301": {
+  "en": "Heh, thanks.",
+  "status": "reviewed"
+ },
+ "4A7D9849": {
+  "en": "{F500:0001} did not go off",
+  "status": "reviewed"
+ },
+ "4B2BD563": {
+  "en": "{D114}Not used",
+  "status": "reviewed"
+ },
+ "4B57984B": {
+  "en": "Got it. Until we meat again...{EB00} I mean,\nmeet again.",
+  "status": "reviewed"
+ },
+ "4B581C31": {
+  "en": "{F601:0002} was caught in the blast!",
+  "status": "reviewed"
+ },
+ "4B7173FC": {
+  "en": "Heh, thanks.",
+  "status": "reviewed"
+ },
+ "4BCE5325": {
+  "en": "{F601:0002} slowed down!",
+  "status": "reviewed"
+ },
+ "4C753B5A": {
+  "en": "!! Oh no !! It suddenly exploded!",
+  "status": "reviewed"
+ },
+ "4D0300A2": {
+  "en": "{F600:0001} counterattacks!",
+  "status": "reviewed"
+ },
+ "4D179F86": {
+  "en": "{F601:0002}'s max FP did not change",
+  "status": "reviewed"
+ },
+ "4D5C6006": {
+  "en": "{D114}Spare",
+  "status": "reviewed"
+ },
+ "4D850E7C": {
+  "en": "{F601:0002}'s {F800:0001} {C700}rose greatly!",
+  "status": "reviewed"
+ },
+ "4DA16996": {
+  "en": "{D114}Spare",
+  "status": "reviewed"
+ },
+ "4DB1FA6A": {
+  "en": "{C200}The monsters this deep are the\n{C200}strongest of all! Attack and defense\n{C200}beyond compare! Be careful!",
+  "status": "reviewed"
+ },
+ "4DE2D243": {
+  "en": "Sorry, but I won't join somebody who\nwon't move! So move! Hey, hey!",
+  "status": "reviewed"
+ },
+ "4E8D30B7": {
+  "en": "Your bag's full... Could you make\nsome room? Well, I'm fine either way.",
+  "status": "reviewed"
+ },
+ "4E962EF0": {
+  "en": "{D114}Not used",
+  "status": "reviewed"
+ },
+ "4ED2E980": {
+  "en": "{D114}{C200}The party's leader\n{C200}cannot be sent back",
+  "status": "reviewed"
+ },
+ "4ED7757E": {
+  "en": "{F601:0002} cannot get any slower!",
+  "status": "reviewed"
+ },
+ "4F210EC8": {
+  "en": "{D114}Not used",
+  "status": "reviewed"
+ },
+ "5017B1D0": {
+  "en": "Then I'll go back first. I'll do my best to\nbe useful!",
+  "status": "reviewed"
+ },
+ "501F36A4": {
+  "en": "Found a nourishing effect!",
+  "status": "reviewed"
+ },
+ "50330BB0": {
+  "en": "Sorry, but I'm only interested in\nmoney. My apologies.",
+  "status": "reviewed"
+ },
+ "5086B0D0": {
+  "en": "{D114}Spare",
+  "status": "reviewed"
+ },
+ "50D66C6F": {
+  "en": "{D114}Spare",
+  "status": "reviewed"
+ },
+ "51269E28": {
+  "en": "{F601:0002}'s {C700}ailments and debuffs were all removed",
+  "status": "reviewed"
+ },
+ "51480934": {
+  "en": "I see. Then I hope we meet again\nsomewhere. Pardon me.",
+  "status": "reviewed"
+ },
+ "51CD1717": {
+  "en": "{D114}The D.O.E. seems to have turned",
+  "status": "reviewed"
+ },
+ "51EC5530": {
+  "en": "{F601:0002} fell in battle!",
+  "status": "reviewed"
+ },
+ "525533A0": {
+  "en": "{D114}Not used",
+  "status": "reviewed"
+ },
+ "535C6EE1": {
+  "en": "Join you?{EB00} Ohhh, join you.{EB00} All right. I'll\nhelp you out.",
+  "status": "reviewed"
+ },
+ "53616BBD": {
+  "en": "Then I'll be back in town first! Earn\nlots and lots of money!",
+  "status": "reviewed"
+ },
+ "5367719F": {
+  "en": "{D114}Spare",
+  "status": "reviewed"
+ },
+ "537F215F": {
+  "en": "I'm fine either way, but I'll head back.{EB00}\nTry hard or don't, but good luck.",
+  "status": "reviewed"
+ },
+ "53A3ED81": {
+  "en": "I saw {F500:0001} below, but it\nwas a storm of deadly battles. I'd\nrather forget it...",
+  "status": "reviewed"
+ },
+ "53CD4143": {
+  "en": "Adventuring like this is a drag too, so\nI'll head back to town. See ya.",
+  "status": "reviewed"
+ },
+ "53E7EA88": {
+  "en": "{D114}Spare",
+  "status": "reviewed"
+ },
+ "543E91C2": {
+  "en": "{F601:0002} {C700}had no debuffs or buffs",
+  "status": "reviewed"
+ },
+ "54AACB2B": {
+  "en": "{C200}The evil power of monsters\n{C200}grew stronger. It is harder\n{C200}from here. Be careful.",
+  "status": "reviewed"
+ },
+ "5535F55D": {
+  "en": "{D114}Spare",
+  "status": "reviewed"
+ },
+ "554D7D02": {
+  "en": "Strengthening seems to have had {C700}no effect on {F500:0001}",
+  "status": "reviewed"
+ },
+ "555ADF31": {
+  "en": "Join you?{EB00} All right! I'll join you!{EB00} So\nmove already! Hey, hey!",
+  "status": "reviewed"
+ },
+ "556E0A1B": {
+  "en": "!! Oh no !! {C700}A wave that rouses monsters poured out",
+  "status": "reviewed"
+ },
+ "55737AEE": {
+  "en": "You talk to me, and it's nothing?{EB00} Oh,\nwell. I won't talk about my past,\neither.",
+  "status": "reviewed"
+ },
+ "55DA7DD2": {
+  "en": "...(Sorry, I must refuse. I cannot say\nwhy.{EB00} I told you, I'm not whispering. It\nis telepathy.)",
+  "status": "reviewed"
+ },
+ "562AFF14": {
+  "en": "What do you want?! Are you\nharassing me? Move already! Hey,\nhey!",
+  "status": "reviewed"
+ },
+ "56897BA2": {
+  "en": "Too bad! Your bag's full!{EB00} Make some\nroom right now! Hurryyy!!",
+  "status": "reviewed"
+ },
+ "574D6B9A": {
+  "en": "The plating kept off the rust! {C700}The plating came off!",
+  "status": "reviewed"
+ },
+ "575394D3": {
+  "en": "fire attack",
+  "status": "reviewed"
+ },
+ "5781E596": {
+  "en": "{F601:0002}'s legs are bound and cannot move!",
+  "status": "reviewed"
+ },
+ "578E5B59": {
+  "en": "I'm sorry to say, I don't love you.\nGoodbye.",
+  "status": "reviewed"
+ },
+ "578F9BBB": {
+  "en": "{D114}Spare",
+  "status": "reviewed"
+ },
+ "58813161": {
+  "en": "{F600:0001} {C700}could not switch places",
+  "status": "reviewed"
+ },
+ "58A31110": {
+  "en": "I-It's not like I was really, super happy\nthat you asked me or anything!",
+  "status": "reviewed"
+ },
+ "58E651A1": {
+  "en": "I was going to give you an item, but\ntoo bad! Your bag's full!",
+  "status": "reviewed"
+ },
+ "594BF496": {
+  "en": "{C602:0003}{C200}The mystery floor\n{C200}on B{B600:0001}F-{B601:0002} became\n{C200}a normal floor",
+  "status": "reviewed"
+ },
+ "59577175": {
+  "en": "{F600:0001}'s {C700}max TP rose by {F700:0001}!",
+  "status": "reviewed"
+ },
+ "595DAA31": {
+  "en": "{C60B:000C}{C200}A D.O.E. broke into\n{C200}the fort on B{B600:0001}F-{B601:0002}!",
+  "status": "reviewed"
+ },
+ "5987C5C8": {
+  "en": "{D114}Spare",
+  "status": "reviewed"
+ },
+ "59B06906": {
+  "en": "I'll go back to town and get some\nsleep.{EB00} I'm sheet out of energy!",
+  "status": "reviewed"
+ },
+ "5A0027D5": {
+  "en": "The effect of {F500:0001} {C700}was canceled!",
+  "status": "reviewed"
+ },
+ "5A209D2F": {
+  "en": "{D114}It had no effect on {F500:0001}",
+  "status": "reviewed"
+ },
+ "5A26786A": {
+  "en": "{C200}Send {F602:0003} back\n{C200}and add {F601:0002}?",
+  "status": "reviewed"
+ },
+ "5A966320": {
+  "en": "{D114}{C60B:000C}{C200}{F601:0002} gave you\n{C200}{F501:0002}",
+  "status": "reviewed"
+ },
+ "5AB5F95D": {
+  "en": "{D114}Spare",
+  "status": "reviewed"
+ },
+ "5B069D31": {
+  "en": "I be {F601:0002}.{EB00} A {F602:0003}. Hee hee\nhee!",
+  "status": "reviewed"
+ },
+ "5B108830": {
+  "en": "It seems to have had no effect",
+  "status": "reviewed"
+ },
+ "5B58874A": {
+  "en": "So what is it? What do ye want?",
+  "status": "reviewed"
+ },
+ "5B70CB9B": {
+  "en": "{F601:0002}'s gear was destroyed!",
+  "status": "reviewed"
+ },
+ "5B8BD291": {
+  "en": "Then I'll go back first. Good luck on\nyour adventure.",
+  "status": "reviewed"
+ },
+ "5B9659C5": {
+  "en": "{F601:0002} cannot get any faster!",
+  "status": "reviewed"
+ },
+ "5C206ED0": {
+  "en": "Sell for {FD02:0003}en.\nIs that okay?",
+  "status": "reviewed"
+ },
+ "5C23E181": {
+  "en": "{D114}Not used",
+  "status": "reviewed"
+ },
+ "5CAC652D": {
+  "en": "I told you, I'm not whispering!{EB00} Ah...!{EB00}\n...(I will go back first. Goodbye.)",
+  "status": "reviewed"
+ },
+ "5CCC0BD5": {
+  "en": "You sure? I might be tricking you,\nyou know? N-No... I'm not, okay?",
+  "status": "reviewed"
+ },
+ "5D3F7E77": {
+  "en": "I'm more tired than I look, I am. Hee\nhee hee!",
+  "status": "reviewed"
+ },
+ "5DDA831D": {
+  "en": "{F601:0002} {C700}was not blown away",
+  "status": "reviewed"
+ },
+ "5E4F338B": {
+  "en": "Loves me... loves me not... loves me...\nloves me not...",
+  "status": "reviewed"
+ },
+ "5F0CA019": {
+  "en": "Command All's effect was canceled",
+  "status": "reviewed"
+ },
+ "5F6AADE2": {
+  "en": "{D114}The magma is gone.\nHas anything else changed...?",
+  "status": "reviewed"
+ },
+ "5F6DD16D": {
+  "en": "{D114}Not used",
+  "status": "reviewed"
+ },
+ "5F7FBDE2": {
+  "en": "The party members gathered!",
+  "status": "reviewed"
+ },
+ "5F8F8F29": {
+  "en": "Oh, I just picked this up, so it's yours!\nIt's not money, so I don't need it.",
+  "status": "reviewed"
+ },
+ "5FBF28FA": {
+  "en": "{F600:0001} picked up {F700:0001}en",
+  "status": "reviewed"
+ },
+ "60453108": {
+  "en": "{D114}Not used",
+  "status": "reviewed"
+ },
+ "607C9B16": {
+  "en": "{C200}It's a monster house!",
+  "status": "reviewed"
+ },
+ "6101428C": {
+  "en": "{D114}Not used",
+  "status": "reviewed"
+ },
+ "6175B0F0": {
+  "en": "{F600:0001}'s {C700}parameters did not change",
+  "status": "reviewed"
+ },
+ "617B92CB": {
+  "en": "{C200}{F600:0001} and company\n{C200}were taken by the fog\n{C200}and cast out...",
+  "status": "reviewed"
+ },
+ "61C172C8": {
+  "en": "Energy Tango reduced the TP cost!",
+  "status": "reviewed"
+ },
+ "6235F929": {
+  "en": "{F600:0001} read {C700}{F500:0001}",
+  "status": "reviewed"
+ },
+ "6238FB07": {
+  "en": "All right. You seem like a good sort,\nsomehow. Teaming up might not be\nbad.",
+  "status": "reviewed"
+ },
+ "63090AA1": {
+  "en": "You can have this! Use it all you like!\nGo, go!",
+  "status": "reviewed"
+ },
+ "63468132": {
+  "en": "{D114}Cancel",
+  "status": "reviewed"
+ },
+ "637F0A57": {
+  "en": "A party here is calling for rescue. {C700}Move to another floor?",
+  "status": "reviewed"
+ },
+ "6382D25C": {
+  "en": "{D114}Spare",
+  "status": "reviewed"
+ },
+ "6391E03D": {
+  "en": "Completed {C700}{C106}{F800:0001}{C1FF}!",
+  "status": "reviewed"
+ },
+ "639FD23F": {
+  "en": "{D114}{C200}{F602:0003} is now available!\n{C200}You can register this class\n{C200}at the Explorers Guild too",
+  "status": "reviewed"
+ },
+ "63ACFE15": {
+  "en": "{F601:0002} {C700}had no buffs",
+  "status": "reviewed"
+ },
+ "63AF3A9E": {
+  "en": "Then I'll head back to town first. Love\nme lots when you get back...!!",
+  "status": "reviewed"
+ },
+ "63B89000": {
+  "en": "{D114}Not used",
+  "status": "reviewed"
+ },
+ "64294D3A": {
+  "en": "If you don't need anything, don't ask.",
+  "status": "reviewed"
+ },
+ "6449472F": {
+  "en": "I can't right now! My wife and child are\nwaiting!{EB00} I'm sorry!",
+  "status": "reviewed"
+ },
+ "6484A7E4": {
+  "en": "{C60B:000C}{C200}{F601:0002}\n{C200}joined the party!",
+  "status": "reviewed"
+ },
+ "653176E5": {
+  "en": "You'll block my way again and again?!{EB00}\nWhere d'you get that spirit? I don't\nget it, but I'm moved!",
+  "status": "reviewed"
+ },
+ "65477083": {
+  "en": "{D208}Return to town",
+  "status": "reviewed"
+ },
+ "658F5179": {
+  "en": "I see. Were you just teasing me? Oh,\nwell. See you.",
+  "status": "reviewed"
+ },
+ "65EDD99E": {
+  "en": "But I'm fine either way about quitting,\ntoo. What to do...?{EB00} Well, either way\nis fine.",
+  "status": "reviewed"
+ },
+ "662D6AD0": {
+  "en": "{D114}Spare",
+  "status": "reviewed"
+ },
+ "66DBBA28": {
+  "en": "Battle Tango reduced the TP cost!",
+  "status": "reviewed"
+ },
+ "66DCDD94": {
+  "en": "Below, I sea weed...{EB00} no, I mean, I\nseem to have seen {F500:0001}...",
+  "status": "reviewed"
+ },
+ "68476008": {
+  "en": "...But {F601:0002} {C700}held on thanks to the Endurance Tart!",
+  "status": "reviewed"
+ },
+ "684E39CC": {
+  "en": "Um... I'm sorry, but... I'm already in\nanother guild...{EB00} They'd be angry if I\nquit...",
+  "status": "reviewed"
+ },
+ "688602FC": {
+  "en": "Heal {F601:0002} {C700}with {F801:0002}?",
+  "status": "reviewed"
+ },
+ "695CD194": {
+  "en": "{D114}Not used",
+  "status": "reviewed"
+ },
+ "697CCCAA": {
+  "en": "elemental attack",
+  "status": "reviewed"
+ },
+ "69815128": {
+  "en": "{D208}Go on",
+  "status": "reviewed"
+ },
+ "699B3E1E": {
+  "en": "I'm the mystery woman, {F601:0002}.\nAsk no further.",
+  "status": "reviewed"
+ },
+ "69A9EA5B": {
+  "en": "Full Retreat's effect was canceled!",
+  "status": "reviewed"
+ },
+ "69D9664D": {
+  "en": "It had no effect {C700}on {F500:0001}",
+  "status": "reviewed"
+ },
+ "6A437B37": {
+  "en": "evasion",
+  "status": "reviewed"
+ },
+ "6A74F3F5": {
+  "en": "I'm {F601:0002}. Don't act so friendly\nwith me.",
+  "status": "reviewed"
+ },
+ "6A8DE547": {
+  "en": "{D114}Not used",
+  "status": "reviewed"
+ },
+ "6AF5DF26": {
+  "en": "I told you, I'm not whispering!{EB00} Ah...!{EB00}\n...(Sorry, I must refuse. I cannot say\nwhy.)",
+  "status": "reviewed"
+ },
+ "6B5F589E": {
+  "en": "Nothing to buy or sell, it seems.{EB00}\nWant to fuse some weapons or shields?\nI can do sigils too.",
+  "status": "reviewed"
+ },
+ "6B714551": {
+  "en": "{D114}Spare",
+  "status": "reviewed"
+ },
+ "6BF6F063": {
+  "en": "{D114}Not used",
+  "status": "reviewed"
+ },
+ "6C0B2504": {
+  "en": "{D114}Not used",
+  "status": "reviewed"
+ },
+ "6C0C0BDD": {
+  "en": "{F600:0001}'s {C700}VIT rose by {F700:0001}!",
+  "status": "reviewed"
+ },
+ "6C24BFDD": {
+  "en": "{F600:0001}'s {C700}Auto-Revive activated!",
+  "status": "reviewed"
+ },
+ "6C389C00": {
+  "en": "I saw {F500:0001} below.{EB00} If you\nwant it, why don't you go look?",
+  "status": "reviewed"
+ },
+ "6D1973DB": {
+  "en": "The Birthing Tree cannot grow now",
+  "status": "reviewed"
+ },
+ "6D21E970": {
+  "en": "{F601:0002}'s {F500:0001} {C700}was ruined",
+  "status": "reviewed"
+ },
+ "6D5D97F2": {
+  "en": "{F600:0001} equipped {C700}{F500:0001}",
+  "status": "reviewed"
+ },
+ "6D6C22D1": {
+  "en": "{F600:0001}'s {C700}AGI rose by {F700:0001}!",
+  "status": "reviewed"
+ },
+ "6E40A995": {
+  "en": "The Black Mist made the ailment last longer!",
+  "status": "reviewed"
+ },
+ "6E87C4CE": {
+  "en": "It seems to have had no effect",
+  "status": "reviewed"
+ },
+ "6E9191F8": {
+  "en": "{F600:0001}'s {C700}TEC rose by {F700:0001}!",
+  "status": "reviewed"
+ },
+ "6E996584": {
+  "en": "{F601:0002} cannot get any more {C700}{F800:0001}",
+  "status": "reviewed"
+ },
+ "6EA8305D": {
+  "en": "stab defense",
+  "status": "reviewed"
+ },
+ "6F01B531": {
+  "en": "{F600:0001} follows up!",
+  "status": "reviewed"
+ },
+ "6F28FF17": {
+  "en": "Use {F801:0002} {C700}on {C103}{F602:0003}{C100}?",
+  "status": "reviewed"
+ },
+ "6FB334FE": {
+  "en": "The escape effect was canceled!",
+  "status": "reviewed"
+ },
+ "6FFF002C": {
+  "en": "{D114}Not used",
+  "status": "reviewed"
+ },
+ "7055131B": {
+  "en": "{D114}Spare",
+  "status": "reviewed"
+ },
+ "7069E2BA": {
+  "en": "{F601:0002} {C700}is ready to strike first",
+  "status": "reviewed"
+ },
+ "709B6611": {
+  "en": "{D114}{C103}{F501:0002}'s forged effect {C700}was lost{C1FF}",
+  "status": "reviewed"
+ },
+ "70DC7EA7": {
+  "en": "{D114}Spare",
+  "status": "reviewed"
+ },
+ "70E0ACBF": {
+  "en": "{D114}Spare",
+  "status": "reviewed"
+ },
+ "70E16C5D": {
+  "en": "{D114}Not used",
+  "status": "reviewed"
+ },
+ "713DEC35": {
+  "en": "{F601:0002}'s {F800:0001} {C700}cannot go down any more!",
+  "status": "reviewed"
+ },
+ "71408B65": {
+  "en": "Pulled in every item on the floor!",
+  "status": "reviewed"
+ },
+ "71B19AC6": {
+  "en": "I see. Talking any more's a drag too,\nso I'm off. Bye-bye.",
+  "status": "reviewed"
+ },
+ "727BB3E3": {
+  "en": "I'm {F601:0002}. A woman whose love\ngoes one way. Yes, very much one\nway...",
+  "status": "reviewed"
+ },
+ "72AC83CD": {
+  "en": "Defeated your target, {F600:0001}! {C700}{FD00:0001} to go",
+  "status": "reviewed"
+ },
+ "72B54AD6": {
+  "en": "{D114}Not used",
+  "status": "reviewed"
+ },
+ "72BF50BC": {
+  "en": "Wow! Join you?! Sounds fun! (Heart)\nI'm in, I'm in! Go, go!",
+  "status": "reviewed"
+ },
+ "72CFD9AB": {
+  "en": "{D114}Spare",
+  "status": "reviewed"
+ },
+ "736DAAAD": {
+  "en": "{F600:0001} {C700}could not use Ura Atemi",
+  "status": "reviewed"
+ },
+ "73999250": {
+  "en": "I'm {F601:0002}. I'm a {F602:0003}.{EB00} By the\nway, where are we...?",
+  "status": "reviewed"
+ },
+ "73A49BA3": {
+  "en": "{D114}Not used",
+  "status": "reviewed"
+ },
+ "73E83DC7": {
+  "en": "{C60B:000C}{C200}It's a skull floor!\n{C200}Let's be careful!",
+  "status": "reviewed"
+ },
+ "7477AE52": {
+  "en": "If only it had been about money... Too\nbad!",
+  "status": "reviewed"
+ },
+ "7488DD8C": {
+  "en": "{D114}Spare",
+  "status": "reviewed"
+ },
+ "74974857": {
+  "en": "{D114}Spare",
+  "status": "reviewed"
+ },
+ "74B91417": {
+  "en": "Is that so? Is that so? Hee hee hee!",
+  "status": "reviewed"
+ },
+ "74CC5058": {
+  "en": "{F601:0002} {C700}is already ready to strike first!",
+  "status": "reviewed"
+ },
+ "75171ABE": {
+  "en": "You went and asked me, and I can't.\nSorry. It's love!",
+  "status": "reviewed"
+ },
+ "75679092": {
+  "en": "I'm so happy, I got goose bumps!{EB00} I\nwanna thank ya with a gift, {D400},\nbut yer bag's full...!",
+  "status": "reviewed"
+ },
+ "764E2668": {
+  "en": "...(I am {F601:0002}. A {F602:0003}.{EB00}\nSurprised? I am speaking to you by\ntelepathy.)",
+  "status": "reviewed"
+ },
+ "765924F9": {
+  "en": "{C200}{C109}Choose a target to attack\n{C200}{C104}{D0E8}Button{C109}: switch\n{C200}{C106}{D0E5}Button{C109}: confirm",
+  "status": "reviewed"
+ },
+ "766F93C7": {
+  "en": "{F601:0002}'s {F800:0001} {C700}went up!",
+  "status": "reviewed"
+ },
+ "767831D7": {
+  "en": "Got it! I'm dumb, so I don't really get\nit, but I'm in!{EB00} You're buyin' next time,\nright?",
+  "status": "reviewed"
+ },
+ "76AF98BA": {
+  "en": "Escape",
+  "status": "reviewed"
+ },
+ "76D6ACEE": {
+  "en": "...All right! I'll join you! I can smell\nmoney on you!",
+  "status": "reviewed"
+ },
+ "76E0B73C": {
+  "en": "...But {F601:0002} {C700}held on with Aegis!",
+  "status": "reviewed"
+ },
+ "771CCA4A": {
+  "en": "Oh, I know! You can have this! I don't\nneed it anyway!",
+  "status": "reviewed"
+ },
+ "77332F40": {
+  "en": "{F500:0001} broke",
+  "status": "reviewed"
+ },
+ "775C3CB4": {
+  "en": "{D114}Not used",
+  "status": "reviewed"
+ },
+ "77AD50EB": {
+  "en": "{D114}Not used",
+  "status": "reviewed"
+ },
+ "77E987D4": {
+  "en": "{D114}Spare",
+  "status": "reviewed"
+ },
+ "7802E669": {
+  "en": "Sorry, but helping's a drag, so I'll pass.",
+  "status": "reviewed"
+ },
+ "7808708E": {
+  "en": "...On second thought, I'm heading back\nto town! Stay safe! So long!",
+  "status": "reviewed"
+ },
+ "7817369F": {
+  "en": "Slew {F601:0002} in one blow!",
+  "status": "reviewed"
+ },
+ "782D5CEB": {
+  "en": "I think I saw {F500:0001} below...{EB00}\nYou'll know if you go, so go! Go, go!",
+  "status": "reviewed"
+ },
+ "788B8D11": {
+  "en": "Talk to me anytime you want to sell.",
+  "status": "reviewed"
+ },
+ "78B89103": {
+  "en": "It's love! See you, then.",
+  "status": "reviewed"
+ },
+ "78E175BA": {
+  "en": "{C200}Only a rescue party\n{C200}can save them",
+  "status": "reviewed"
+ },
+ "791B1DA3": {
+  "en": "Defeated {F601:0002}!",
+  "status": "reviewed"
+ },
+ "7921B09B": {
+  "en": "{C200}Your party was wiped out.\n{C200}Call for a rescue?",
+  "status": "reviewed"
+ },
+ "79651926": {
+  "en": "{F600:0001} {C700}stole {F501:0002}!",
+  "status": "reviewed"
+ },
+ "79E0CEDA": {
+  "en": "{F601:0002}'s {C700}head is already bound!",
+  "status": "reviewed"
+ },
+ "7A6C7C06": {
+  "en": "{D114}Got an item you need! {C700}{FD00:0001} to go",
+  "status": "reviewed"
+ },
+ "7BB37B35": {
+  "en": "{F601:0002}'s {C700}legs were bound!",
+  "status": "reviewed"
+ },
+ "7BB99959": {
+  "en": "{F600:0001} picked up {C700}{F500:0001}",
+  "status": "reviewed"
+ },
+ "7BD4EA59": {
+  "en": "{F501:0002}'s plating {C700}was stripped off!",
+  "status": "reviewed"
+ },
+ "7BFB8212": {
+  "en": "Then I will go back first. Let us meet in\ntown.",
+  "status": "reviewed"
+ },
+ "7C27A798": {
+  "en": "{C200}Interrupt prompts can be turned off.\n{C200}Turn them off?",
+  "status": "reviewed"
+ },
+ "7C38BE12": {
+  "en": "{D114}Not used",
+  "status": "reviewed"
+ },
+ "7C47C20F": {
+  "en": "Here. Take good care of it... but your\nbag's full.{EB00} Come back when you have\nroom.",
+  "status": "reviewed"
+ },
+ "7CBD0CDB": {
+  "en": "{D114}Spare",
+  "status": "reviewed"
+ },
+ "7CCC39BF": {
+  "en": "{D208}No",
+  "status": "reviewed"
+ },
+ "7CD7A7E0": {
+  "en": "{D114}{C106}{F800:0001}{C1FF} {C700}completed!",
+  "status": "reviewed"
+ },
+ "7CED709A": {
+  "en": "The trap did not work properly",
+  "status": "reviewed"
+ },
+ "7CF327FF": {
+  "en": "{F600:0001} {C700}feels fuller!",
+  "status": "reviewed"
+ },
+ "7D0DB255": {
+  "en": "{C200}Your party is full.\n{C200}Choose a member to send back\n{C200}in place of {F601:0002}",
+  "status": "reviewed"
+ },
+ "7D457C38": {
+  "en": "{F601:0002}'s {C700}head was bound!",
+  "status": "reviewed"
+ },
+ "7D4EEBE4": {
+  "en": "{F600:0001} picked up {C700}{F700:0001}en{E1EE:02EF}",
+  "status": "reviewed"
+ },
+ "7DF88BDE": {
+  "en": "I'll gift-wrap... no, deep-fry...{EB00} I mean,\ngive you this item.",
+  "status": "reviewed"
+ },
+ "7E03503D": {
+  "en": "{D114}Spare",
+  "status": "reviewed"
+ },
+ "7E667808": {
+  "en": "...But the monsters\nwere already gone!",
+  "status": "reviewed"
+ },
+ "7E86250C": {
+  "en": "You cannot use items now!",
+  "status": "reviewed"
+ },
+ "7EF1F923": {
+  "en": "{C602:0003}{C200}The crystal spot\n{C200}on B{B600:0001}F-{B601:0002} became\n{C200}a normal floor",
+  "status": "reviewed"
+ },
+ "7F16C9D7": {
+  "en": "{F601:0002}'s {C700}legs are already bound!",
+  "status": "reviewed"
+ },
+ "7F4D4F47": {
+  "en": "{D114}Spare",
+  "status": "reviewed"
+ },
+ "7F8798E8": {
+  "en": "{C60B:000C}{C200}You feel an evil power. Monsters\n{C200}seem stronger from here on.",
+  "status": "reviewed"
+ },
+ "7F89E0B1": {
+  "en": "{F600:0001} is about to get up",
+  "status": "reviewed"
+ },
+ "7FD51F1B": {
+  "en": "{D114}Spare",
+  "status": "reviewed"
+ },
+ "7FEF05BF": {
+  "en": "{C200}Boss floors are under {C102}Command All{C1FF}.\n{C200}Direct members {C102}one at a time{C1FF}. {C102}Only\n{C200}the leader{C1FF} can use stairs.",
+  "status": "reviewed"
+ },
+ "80144479": {
+  "en": "{C103}Get away, or your gear may be destroyed!{C1FF}",
+  "status": "reviewed"
+ },
+ "802B515E": {
+  "en": "It seems to have had no effect",
+  "status": "reviewed"
+ },
+ "8062AFB8": {
+  "en": "...(I am not whispering. It is telepathy.{EB00}\nYour bag seems full. Make some\nroom.)",
+  "status": "reviewed"
+ },
+ "807C62F2": {
+  "en": "{F500:0001} is cursed {C700}and has no effect!",
+  "status": "reviewed"
+ },
+ "80D6EE4B": {
+  "en": "So, what is it? I hate violence, so\nanything but that.",
+  "status": "reviewed"
+ },
+ "80E9C39F": {
+  "en": "{D114}Not used",
+  "status": "reviewed"
+ },
+ "80F9AEC0": {
+  "en": "I'll give you this. We're both explorers,\nso I want us to help each other.",
+  "status": "reviewed"
+ },
+ "817E8B91": {
+  "en": "{D114}Not used",
+  "status": "reviewed"
+ },
+ "8185D07F": {
+  "en": "{D114}{F600:0001} picked up {C700}all the {F500:0001} possible",
+  "status": "reviewed"
+ },
+ "818DBA20": {
+  "en": "{D208}Yes",
+  "status": "reviewed"
+ },
+ "81AC3CFE": {
+  "en": "Prevention blocked it!",
+  "status": "reviewed"
+ },
+ "81C1C2B5": {
+  "en": "{F600:0001} was resolved {C700}and drew in the enemies!",
+  "status": "reviewed"
+ },
+ "81D29168": {
+  "en": "Nothing seems to have happened",
+  "status": "reviewed"
+ },
+ "8293A206": {
+  "en": "It seems to have had no effect",
+  "status": "reviewed"
+ },
+ "82C31C4D": {
+  "en": "I saw {F500:0001} below. I didn't\nneed it, but go if you do.",
+  "status": "reviewed"
+ },
+ "82E3E8DC": {
+  "en": "{F601:0002} is already {C700}under {F800:0001}",
+  "status": "reviewed"
+ },
+ "82E4B81C": {
+  "en": "{D114}Not used",
+  "status": "reviewed"
+ },
+ "8399EA53": {
+  "en": "{C60B:000C}{C200}You hear a howl\n{C200}from somewhere!",
+  "status": "reviewed"
+ },
+ "83BD448D": {
+  "en": "{F600:0001} fell to level {F700:0001}...",
+  "status": "reviewed"
+ },
+ "83F46FEE": {
+  "en": "{D114}Spare",
+  "status": "reviewed"
+ },
+ "844E72CB": {
+  "en": "{D114}Spare",
+  "status": "reviewed"
+ },
+ "846D4798": {
+  "en": "I be {F601:0002}. I talk like an old-timer,\nbut I'm really quite young.",
+  "status": "reviewed"
+ },
+ "84786CDC": {
+  "en": "I found this along the way. I have no\nneed of it. I hope it helps you.",
+  "status": "reviewed"
+ },
+ "84870FB9": {
+  "en": "{D114}Not used",
+  "status": "reviewed"
+ },
+ "84ACB152": {
+  "en": "There was nothing...",
+  "status": "reviewed"
+ },
+ "84D5478E": {
+  "en": "{D114}Not used",
+  "status": "reviewed"
+ },
+ "853433A6": {
+  "en": "Ending this defense and moving to the next",
+  "status": "reviewed"
+ },
+ "855BC71B": {
+  "en": "Hit {F601:0002}'s weak point {C700}and canceled its next action!",
+  "status": "reviewed"
+ },
+ "8581B0BD": {
+  "en": "{D114}Spare",
+  "status": "reviewed"
+ },
+ "8583C686": {
+  "en": "{D114}Spare",
+  "status": "reviewed"
+ },
+ "85BC8968": {
+  "en": "{C200}{C103}It's a rare breed house!{C1FF}{F294:0495}",
+  "status": "reviewed"
+ },
+ "86465A3E": {
+  "en": "{F601:0002} is under {C700}{F800:0001}",
+  "status": "reviewed"
+ },
+ "8670FB80": {
+  "en": "{F500:0001} is no longer cursed",
+  "status": "reviewed"
+ },
+ "86A6F3F3": {
+  "en": "Don't you run! Stop right there!\nYou're up! Zebratheriums!",
+  "status": "reviewed"
+ },
+ "86A9A378": {
+  "en": "I'm {F601:0002}. I'm in training to master\nthe way of the {F602:0003}.",
+  "status": "reviewed"
+ },
+ "86B09259": {
+  "en": "{F600:0001} got up with a lightning spin!",
+  "status": "reviewed"
+ },
+ "86D9DDD9": {
+  "en": "{F601:0002}'s {F800:0001} {C700}rose a lot!",
+  "status": "reviewed"
+ },
+ "86EAC0B1": {
+  "en": "{F600:0001} follows up!",
+  "status": "reviewed"
+ },
+ "86F99EA1": {
+  "en": "{C60B:000C}{C200}B{B600:0001}F-{B601:0002} was\n{C200}a treasure floor!",
+  "status": "reviewed"
+ },
+ "879B7089": {
+  "en": "{F600:0001} cracked!",
+  "status": "reviewed"
+ },
+ "87CF6A39": {
+  "en": "ice defense",
+  "status": "reviewed"
+ },
+ "87EA843D": {
+  "en": "I see. If it's nothing, I'm relieved.{EB00} Got\nit? Never, ever invite me.",
+  "status": "reviewed"
+ },
+ "887033E5": {
+  "en": "{D114}Not used",
+  "status": "reviewed"
+ },
+ "8902EB89": {
+  "en": "...\n(The shopkeeper cannot seem to talk.)",
+  "status": "reviewed"
+ },
+ "8915E882": {
+  "en": "I know. I'm used to being stared at.\nEverybody's got those dirty eyes.",
+  "status": "reviewed"
+ },
+ "8A0386D9": {
+  "en": "Now then, what brings you deer...{EB00} I\nmean, here?",
+  "status": "reviewed"
+ },
+ "8A03CA86": {
+  "en": "{D114}Spare",
+  "status": "reviewed"
+ },
+ "8A1D2558": {
+  "en": "{F601:0002} {C700}did not fall under {F800:0001}!",
+  "status": "reviewed"
+ },
+ "8A714C72": {
+  "en": "Took poison damage!",
+  "status": "reviewed"
+ },
+ "8A9068BF": {
+  "en": "The people in my guild are super\nscary! I could never quit... I'm sorry...",
+  "status": "reviewed"
+ },
+ "8B0703B9": {
+  "en": "I want you to move, but wait, maybe\nthere was {F500:0001} below...",
+  "status": "reviewed"
+ },
+ "8B166678": {
+  "en": "Traps were set all over the floor!",
+  "status": "reviewed"
+ },
+ "8B26B747": {
+  "en": "{D114}Spare",
+  "status": "reviewed"
+ },
+ "8B531715": {
+  "en": "{D114}Not used",
+  "status": "reviewed"
+ },
+ "8B5B1ACF": {
+  "en": "{F500:0001} {C700}landed badly and was ruined",
+  "status": "reviewed"
+ },
+ "8B78210E": {
+  "en": "{D114}Spare",
+  "status": "reviewed"
+ },
+ "8BCE7ECB": {
+  "en": "{D114}Spare",
+  "status": "reviewed"
+ },
+ "8C02DEED": {
+  "en": "{F601:0002} broke the crystal!",
+  "status": "reviewed"
+ },
+ "8C23C096": {
+  "en": "May I buy the items you put on the\nfloor?",
+  "status": "reviewed"
+ },
+ "8C4212C1": {
+  "en": "{C615:0016}{C200}A D.O.E. is about to break in here!",
+  "status": "reviewed"
+ },
+ "8C6C24BB": {
+  "en": "{F600:0001} follows up!",
+  "status": "reviewed"
+ },
+ "8C90299C": {
+  "en": "{F600:0001} danced {C700}{F800:0001}!",
+  "status": "reviewed"
+ },
+ "8CD769C2": {
+  "en": "S-Sorry! I'd love to join a guild I look\nup to, but a friend all alone in the\nworld asked first...!",
+  "status": "reviewed"
+ },
+ "8CF984CC": {
+  "en": "Ending this defense and moving to the next",
+  "status": "reviewed"
+ },
+ "8D428BD7": {
+  "en": "{F601:0002} already has full TP",
+  "status": "reviewed"
+ },
+ "8D43104D": {
+  "en": "{D114}Not used",
+  "status": "reviewed"
+ },
+ "8D64B41C": {
+  "en": "Below, there's {F500:0001}...{EB00} Ask\nno further.",
+  "status": "reviewed"
+ },
+ "8E97F22F": {
+  "en": "{F601:0002} was spotted {C700}and is no longer hidden!",
+  "status": "reviewed"
+ },
+ "8EA2406B": {
+  "en": "For the items you picked up, the price is...",
+  "status": "reviewed"
+ },
+ "8EB2AEC3": {
+  "en": "Your bag is full. It's love! Talk to me\nagain when you have room.",
+  "status": "reviewed"
+ },
+ "8ECE347B": {
+  "en": "I am {F601:0002}. A {F602:0003}.{EB00} I travel\nalone.",
+  "status": "reviewed"
+ },
+ "8F11C162": {
+  "en": "You cannot use {F500:0001} {C700}now!",
+  "status": "reviewed"
+ },
+ "8FCD991B": {
+  "en": "{D114}Not used",
+  "status": "reviewed"
+ },
+ "9005DA6B": {
+  "en": "{F600:0001} {C105}became weaker{C1FF}",
+  "status": "reviewed"
+ },
+ "901C17A6": {
+  "en": "So, do you need something?",
+  "status": "reviewed"
+ },
+ "9021FD20": {
+  "en": "Heh, thanks.{EB00}\nAnd for the items you picked up, the price is...",
+  "status": "reviewed"
+ },
+ "902355F3": {
+  "en": "I'll give you this! So move already!",
+  "status": "reviewed"
+ },
+ "907ACF68": {
+  "en": "{F600:0001} took the {C700}{F800:0001} stance",
+  "status": "reviewed"
+ },
+ "90CFE886": {
+  "en": "Adventuring's a drag. Sorry.",
+  "status": "reviewed"
+ },
+ "90DC3696": {
+  "en": "{D114}Not used",
+  "status": "reviewed"
+ },
+ "90F07DB7": {
+  "en": "No party members in the room {C700}needed HP recovery",
+  "status": "reviewed"
+ },
+ "9111D9D2": {
+  "en": "{D114}Not used",
+  "status": "reviewed"
+ },
+ "912182C8": {
+  "en": "Blast Save activated!",
+  "status": "reviewed"
+ },
+ "91258E3E": {
+  "en": "{F601:0002} cannot get any more {C700}{F800:0001}",
+  "status": "reviewed"
+ },
+ "91689BFA": {
+  "en": "{F600:0001} drew in the enemies!",
+  "status": "reviewed"
+ },
+ "917B2A65": {
+  "en": "{D114}Spare",
+  "status": "reviewed"
+ },
+ "927BC990": {
+  "en": "I know you really want to rely on me,\nbut I'm super busy right now. See ya.",
+  "status": "reviewed"
+ },
+ "92902ED6": {
+  "en": "{F601:0002} lost {F700:0001} TP!",
+  "status": "reviewed"
+ },
+ "935C8B2D": {
+  "en": "Then I'll be eatin' my fill at the\nalehouse in town while I wait! Hee\nhee hee!",
+  "status": "reviewed"
+ },
+ "939C00C3": {
+  "en": "{F600:0001}'s STR {C700}rose by {F700:0001}",
+  "status": "reviewed"
+ },
+ "93E68C3D": {
+  "en": "I'd like to help, but I've got a long way\nto go as a {F602:0003}. Sorry.",
+  "status": "reviewed"
+ },
+ "9427647C": {
+  "en": "So, do you want something with me?",
+  "status": "reviewed"
+ },
+ "945DF48A": {
+  "en": "{D114}Not used",
+  "status": "reviewed"
+ },
+ "947D43A6": {
+  "en": "{D114}Not used",
+  "status": "reviewed"
+ },
+ "94DFD355": {
+  "en": "I don't wanna join you! I just don't!\nAhaha!{EB00} Sorry! Bye!",
+  "status": "reviewed"
+ },
+ "94E0E2FD": {
+  "en": "{F600:0001} picked up {F700:0001}en. {C700}There seems to have been a bit extra.",
+  "status": "reviewed"
+ },
+ "94EC80D3": {
+  "en": "I found this, but it's a drag to carry,\nso here...{EB00} Oh, your bag's full. Come\nback when you've got room.",
+  "status": "reviewed"
+ },
+ "94F0A6BF": {
+  "en": "{F601:0002}'s {C700}debuffs were all removed",
+  "status": "reviewed"
+ },
+ "9533ACE0": {
+  "en": "{F601:0002} {C700}was not affected at all",
+  "status": "reviewed"
+ },
+ "959D1623": {
+  "en": "{D114}Not used",
+  "status": "reviewed"
+ },
+ "95CD0E18": {
+  "en": "{C60B:000C}{C200}You cannot look\n{C200}around here",
+  "status": "reviewed"
+ },
+ "9640E256": {
+  "en": "I'll give you this. Don't ask where I\nfound it.",
+  "status": "reviewed"
+ },
+ "968842A3": {
+  "en": "{D114}Spare",
+  "status": "reviewed"
+ },
+ "96B9F79F": {
+  "en": "I'll go back to town first, then.{EB00} I-It's\nnot like I want you to hurry back!",
+  "status": "reviewed"
+ },
+ "9755C5CF": {
+  "en": "{D114}Not used",
+  "status": "reviewed"
+ },
+ "977EE186": {
+  "en": "Still blocking my way? I'm {F601:0002}! What do\nyou want? Then move already!",
+  "status": "reviewed"
+ },
+ "978AA664": {
+  "en": "{F601:0002}'s {F800:0001} {C700}cannot go up any more!",
+  "status": "reviewed"
+ },
+ "97D1E644": {
+  "en": "elemental defense",
+  "status": "reviewed"
+ },
+ "97E34987": {
+  "en": "Destroyed the traps in this room!",
+  "status": "reviewed"
+ },
+ "994A6705": {
+  "en": "I'm {F601:0002}. A wandering explorer.",
+  "status": "reviewed"
+ },
+ "9964EEEA": {
+  "en": "I don't like talking about my past.",
+  "status": "reviewed"
+ },
+ "99BA970E": {
+  "en": "{D114}Spare",
+  "status": "reviewed"
+ },
+ "99CE6DB4": {
+  "en": "{D114}Spare",
+  "status": "reviewed"
+ },
+ "99E74A07": {
+  "en": "I'll give you this. I don't need it, but I\nhope it helps you.",
+  "status": "reviewed"
+ },
+ "99EFB9BC": {
+  "en": "{F500:0001} {C700}was {F501:0002}!",
+  "status": "reviewed"
+ },
+ "9A0C99D8": {
+  "en": "I'm stronger than I look, ye know!\nLeave me behind, and ye'll regret it!",
+  "status": "reviewed"
+ },
+ "9AA4BE63": {
+  "en": "I'll head back, then.{EB00} I'll relax in the\nhot spring, have dinner, and... No,\nask no further.",
+  "status": "reviewed"
+ },
+ "9B420815": {
+  "en": "{C60B:000C}{C200}A D.O.E. destroyed B{B600:0001}F-{B601:0002}'s crystal\n{C200}spot and became ferocious!",
+  "status": "reviewed"
+ },
+ "9B6DDD8C": {
+  "en": "There were no traps in the corridor",
+  "status": "reviewed"
+ },
+ "9BDDF88A": {
+  "en": "I saw {F500:0001} below. I'm in\ntraining, so I can't rely on it. Go if you\nwant it.",
+  "status": "reviewed"
+ },
+ "9C3451B4": {
+  "en": "Destroyed the traps nearby!",
+  "status": "reviewed"
+ },
+ "9C4374C2": {
+  "en": "{D114}Not used",
+  "status": "reviewed"
+ },
+ "9C562A9C": {
+  "en": "{D114}Not used",
+  "status": "reviewed"
+ },
+ "9D1E2301": {
+  "en": "{F600:0001} rose to level {F700:0001}!",
+  "status": "reviewed"
+ },
+ "9D4C0307": {
+  "en": "{C60B:000C}{C200}{C103}A D.O.E. appeared{C1FF}\n{C200}near the fort!",
+  "status": "reviewed"
+ },
+ "9D79889C": {
+  "en": "{D208}Yes",
+  "status": "reviewed"
+ },
+ "9DE65497": {
+  "en": "{F601:0002} had 0 TP",
+  "status": "reviewed"
+ },
+ "9E146FEE": {
+  "en": "{C602:0003}{C200}Add them to\n{C200}your party now?",
+  "status": "reviewed"
+ },
+ "9E1A3E53": {
+  "en": "{D114}Spare",
+  "status": "reviewed"
+ },
+ "9E364598": {
+  "en": "{C602:0003}{C200}The treasure floor\n{C200}on B{B600:0001}F-{B601:0002} became\n{C200}a normal floor",
+  "status": "reviewed"
+ },
+ "9EA790CC": {
+  "en": "{D114}Spare",
+  "status": "reviewed"
+ },
+ "9EBB8C29": {
+  "en": "Returning to the main party",
+  "status": "reviewed"
+ },
+ "9EBD9236": {
+  "en": "{D114}Spare",
+  "status": "reviewed"
+ },
+ "9EF76436": {
+  "en": "{F600:0001}'s AGI {C700}rose by {F700:0001}",
+  "status": "reviewed"
+ },
+ "9EFFE0AC": {
+  "en": "{D114}Spare",
+  "status": "reviewed"
+ },
+ "9F5C3A96": {
+  "en": "I saw {F500:0001} below. If it is of\nuse to you, do pay a visit.",
+  "status": "reviewed"
+ },
+ "9F6A2481": {
+  "en": "{D114}Spare",
+  "status": "reviewed"
+ },
+ "9F79322F": {
+  "en": "{F600:0001}'s TEC {C700}rose by {F700:0001}",
+  "status": "reviewed"
+ },
+ "9FABA318": {
+  "en": "{F600:0001} got up with a fiery spin!",
+  "status": "reviewed"
+ },
+ "9FC6E679": {
+  "en": "{D114}Spare",
+  "status": "reviewed"
+ },
+ "9FDCAF0A": {
+  "en": "{C60B:000C}{C200}You won the\n{C200}defense battle!",
+  "status": "reviewed"
+ },
+ "9FE3E48A": {
+  "en": "{C200}You found the party to rescue!\n{C200}Take them back to town?",
+  "status": "reviewed"
+ },
+ "A0313295": {
+  "en": "I was going to give something to the\nfirst person I met, but your bag's full.\nToo bad.",
+  "status": "reviewed"
+ },
+ "A047AFED": {
+  "en": "I'll give you this! I didn't get it through\nviolence, so don't worry.",
+  "status": "reviewed"
+ },
+ "A0D3040D": {
+  "en": "{F601:0002} {C700}had no ailments",
+  "status": "reviewed"
+ },
+ "A1091AC1": {
+  "en": "{D208}Yes",
+  "status": "reviewed"
+ },
+ "A109388B": {
+  "en": "Hey, I've got a feeling there's\n{F500:0001} below! Eeek! Hey!",
+  "status": "reviewed"
+ },
+ "A12D8BAC": {
+  "en": "{D114}Spare",
+  "status": "reviewed"
+ },
+ "A21E9335": {
+  "en": "You will move to another floor. {C700}Is that okay?",
+  "status": "reviewed"
+ },
+ "A281ED4B": {
+  "en": "Swapped {F500:0001} at your feet {C700}for {F501:0002}",
+  "status": "reviewed"
+ },
+ "A2A3238B": {
+  "en": "{F600:0001} {C700}could not use Headstart",
+  "status": "reviewed"
+ },
+ "A2BC08CD": {
+  "en": "{F601:0002}'s max FP did not change",
+  "status": "reviewed"
+ },
+ "A2BEE664": {
+  "en": "{F600:0001} took {F700:0001}en {C700}from {F601:0002}",
+  "status": "reviewed"
+ },
+ "A2C16AE3": {
+  "en": "I'll give ye this!{EB00} ...I would, but yer\nbag's full.{EB00} Come back when ye've got\nroom.",
+  "status": "reviewed"
+ },
+ "A2C44002": {
+  "en": "{F601:0002} is shadow-bound and cannot move!",
+  "status": "reviewed"
+ },
+ "A2D5306B": {
+  "en": "{D114}Not used",
+  "status": "reviewed"
+ },
+ "A2D6CCCE": {
+  "en": "{D114}Spare",
+  "status": "reviewed"
+ },
+ "A2D79D88": {
+  "en": "You cannot put items here",
+  "status": "reviewed"
+ },
+ "A31C8701": {
+  "en": "{F601:0002} cannot attack!",
+  "status": "reviewed"
+ },
+ "A344F28A": {
+  "en": "{D114}Not used",
+  "status": "reviewed"
+ },
+ "A37526A4": {
+  "en": "{F600:0001} {C700}set a trap!",
+  "status": "reviewed"
+ },
+ "A3931BDD": {
+  "en": "Critical hit!!",
+  "status": "reviewed"
+ },
+ "A44F45E2": {
+  "en": "{D114}Spare",
+  "status": "reviewed"
+ },
+ "A44FD1E1": {
+  "en": "...But {F601:0002} was about to fall {C700}and was rallied back!",
+  "status": "reviewed"
+ },
+ "A45E20C7": {
+  "en": "{D114}Spare",
+  "status": "reviewed"
+ },
+ "A4AF08EC": {
+  "en": "{F27C:047D}Lucky!",
+  "status": "reviewed"
+ },
+ "A4DB4FEB": {
+  "en": "So, what do you want?",
+  "status": "reviewed"
+ },
+ "A520716C": {
+  "en": "{F500:0001} {C700}was not cursed",
+  "status": "reviewed"
+ },
+ "A526C07F": {
+  "en": "Full Retreat's effect was canceled!",
+  "status": "reviewed"
+ },
+ "A54692AF": {
+  "en": "Then I'll be back in town.{EB00} As for what\ncomes next...{EB00} I'd rather not say.\nGood luck.",
+  "status": "reviewed"
+ },
+ "A57D53A8": {
+  "en": "So what do you want? No, don't ask.",
+  "status": "reviewed"
+ },
+ "A582460E": {
+  "en": "E-Excuse me. You can have this...\nPlease take it.",
+  "status": "reviewed"
+ },
+ "A60ADA09": {
+  "en": "{F601:0002}'s {C700}ailments were all cured",
+  "status": "reviewed"
+ },
+ "A6CE7F31": {
+  "en": "Wow! Somebody talked to me!\n(Heart){EB00} I'm {F601:0002}! A {F602:0003}! Nice to meet you!\nGo, go!",
+  "status": "reviewed"
+ },
+ "A6DA93CA": {
+  "en": "Completed {C700}{C106}{F800:0001}{C1FF}!",
+  "status": "reviewed"
+ },
+ "A6DFC6E4": {
+  "en": "{D114}Not used",
+  "status": "reviewed"
+ },
+ "A6FEF200": {
+  "en": "Resistance blocked it!",
+  "status": "reviewed"
+ },
+ "A719AF3F": {
+  "en": "About to collapse from hunger!",
+  "status": "reviewed"
+ },
+ "A7924E2E": {
+  "en": "{F600:0001}'s grace shone!",
+  "status": "reviewed"
+ },
+ "A811BA76": {
+  "en": "{C200}You won! Take the stairs\n{C200}to rejoin the main party",
+  "status": "reviewed"
+ },
+ "A85C9DA5": {
+  "en": "I shall give ye this item! Just take it\nalready!",
+  "status": "reviewed"
+ },
+ "A86C4BA0": {
+  "en": "{C200}{C103}It's a material house!{C1FF}{F231:0332}",
+  "status": "reviewed"
+ },
+ "A8BB236F": {
+  "en": "I'll pat you on the head when we're\nback in town. Bye.",
+  "status": "reviewed"
+ },
+ "A8C5E553": {
+  "en": "{C615:0016}{C200}You still sense a D.O.E....",
+  "status": "reviewed"
+ },
+ "A9067F8C": {
+  "en": "I'm {F601:0002}. Is this chair free?\nChairs to you!",
+  "status": "reviewed"
+ },
+ "A91874AB": {
+  "en": "I'm {F601:0002}. A {F602:0003}.{EB00} I don't like\nviolence, by the way. Fistfights solve\nnothing.",
+  "status": "reviewed"
+ },
+ "A96788C9": {
+  "en": "{C103}{F601:0002}'s gear {C700}{C103}lost its forged effects!{C1FF}",
+  "status": "reviewed"
+ },
+ "A98B722F": {
+  "en": "{F600:0001}'s {C700}max FP cannot rise any more!",
+  "status": "reviewed"
+ },
+ "AA43719E": {
+  "en": "...But {F600:0001} {C700}remembered the order and held on!",
+  "status": "reviewed"
+ },
+ "AA4A5380": {
+  "en": "{F600:0001} {C103}became stronger{C1FF}",
+  "status": "reviewed"
+ },
+ "AA7806D0": {
+  "en": "{F601:0002}'s level did not change",
+  "status": "reviewed"
+ },
+ "AABD6415": {
+  "en": "Heh, you don't have enough money.",
+  "status": "reviewed"
+ },
+ "AAC19811": {
+  "en": "You sure don't give up.{EB00} Well, I'm used\nto being followed around.",
+  "status": "reviewed"
+ },
+ "AAC3FBF8": {
+  "en": "{C200}A member of the required class has\n{C200}fallen, so you cannot clear the quest\n{C200}{F801:0002}.",
+  "status": "reviewed"
+ },
+ "AB007A61": {
+  "en": "Defeated your target monster! {C700}{FD00:0001} to go",
+  "status": "reviewed"
+ },
+ "AB697CCC": {
+  "en": "Take it! It's my gift of love!",
+  "status": "reviewed"
+ },
+ "ABB85EC6": {
+  "en": "{D114}Not used",
+  "status": "reviewed"
+ },
+ "ABDE2CC7": {
+  "en": "{D114}Spare",
+  "status": "reviewed"
+ },
+ "AC49A47E": {
+  "en": "I'll be back in town first, so buy me\nsomethin' when you get back! See ya!",
+  "status": "reviewed"
+ },
+ "AD22E6CE": {
+  "en": "{D114}Not used",
+  "status": "reviewed"
+ },
+ "AD63DDA9": {
+  "en": "Hey, long time no see! It's me! Me!",
+  "status": "reviewed"
+ },
+ "AD7D15F0": {
+  "en": "Well, since we got to talk, I'll give you\nthis!",
+  "status": "reviewed"
+ },
+ "AD94B3B7": {
+  "en": "It seems to have had no effect",
+  "status": "reviewed"
+ },
+ "ADA06341": {
+  "en": "It seems there can be no more traps",
+  "status": "reviewed"
+ },
+ "ADAC3E41": {
+  "en": "{C200}{C103}{F601:0002} grew fiercer!{C1FF}",
+  "status": "reviewed"
+ },
+ "AE1B247C": {
+  "en": "You haven't paid for the goods yet.{EB00}\nTalk to me when you want to pay.",
+  "status": "reviewed"
+ },
+ "AE84CD61": {
+  "en": "Nothing happened... {C700}This works when someone falls in battle",
+  "status": "reviewed"
+ },
+ "AE89348B": {
+  "en": "{D114}Not used",
+  "status": "reviewed"
+ },
+ "AEB4518D": {
+  "en": "Recovered through Regen!",
+  "status": "reviewed"
+ },
+ "AF3D67A8": {
+  "en": "Dodged the attack with Flight!",
+  "status": "reviewed"
+ },
+ "AFEADDC5": {
+  "en": "{F600:0001} {C700}learned {F800:0001}",
+  "status": "reviewed"
+ },
+ "B00F8F32": {
+  "en": "{D114}Spare",
+  "status": "reviewed"
+ },
+ "B03AF2CB": {
+  "en": "Sorry, but I'm still in training. I can't\nhelp you.",
+  "status": "reviewed"
+ },
+ "B04D2A86": {
+  "en": "They say my beloved {F500:0001}\nlies below...",
+  "status": "reviewed"
+ },
+ "B0ABDA37": {
+  "en": "{F500:0001} {C700}was cursed!",
+  "status": "reviewed"
+ },
+ "B0E58454": {
+  "en": "So, you want something? Ugh, talking's a drag.",
+  "status": "reviewed"
+ },
+ "B0E8C945": {
+  "en": "{D114}Spare",
+  "status": "reviewed"
+ },
+ "B0FA7A8D": {
+  "en": "{D114}Spare",
+  "status": "reviewed"
+ },
+ "B1005354": {
+  "en": "{D114}Spare",
+  "status": "reviewed"
+ },
+ "B102FAA8": {
+  "en": "Invite to Guild",
+  "status": "reviewed"
+ },
+ "B1261C44": {
+  "en": "{D114}Not used",
+  "status": "reviewed"
+ },
+ "B1597A31": {
+  "en": "{C60B:000C}{C200}Send {F601:0002} back?",
+  "status": "reviewed"
+ },
+ "B166119F": {
+  "en": "What does \"joining\" mean?{EB00} More\nimportantly, where are we?",
+  "status": "reviewed"
+ },
+ "B17C5324": {
+  "en": "{F600:0001}'s {C700}{F800:0001} failed!",
+  "status": "reviewed"
+ },
+ "B1886035": {
+  "en": "{D114}Spare",
+  "status": "reviewed"
+ },
+ "B198CAAC": {
+  "en": "{D208}No",
+  "status": "reviewed"
+ },
+ "B1E1BD65": {
+  "en": "{D114}Not used",
+  "status": "reviewed"
+ },
+ "B1F633EF": {
+  "en": "I still don't get this \"joining\" thing, but\noh, well. I'll go back to town first.",
+  "status": "reviewed"
+ },
+ "B2C328C5": {
+  "en": "{F600:0001}'s LUC {C700}rose by {F700:0001}",
+  "status": "reviewed"
+ },
+ "B2F22127": {
+  "en": "Sorry. I'm already in another guild.{EB00} But\nI'm fine either way, so I could quit it.",
+  "status": "reviewed"
+ },
+ "B302731A": {
+  "en": "{D114}Not used",
+  "status": "reviewed"
+ },
+ "B378CBEF": {
+  "en": "There's {F500:0001} below.{EB00}\nBelieve it or not, that's up to ye.",
+  "status": "reviewed"
+ },
+ "B3AD5E11": {
+  "en": "{D114}Not used",
+  "status": "reviewed"
+ },
+ "B3B0E451": {
+  "en": "{D114}Not used",
+  "status": "reviewed"
+ },
+ "B3CA6B42": {
+  "en": "Interrupted {F601:0002}'s skill!",
+  "status": "reviewed"
+ },
+ "B40D2C8A": {
+  "en": "{F500:0001} danced in the air",
+  "status": "reviewed"
+ },
+ "B44C7623": {
+  "en": "Dealt {F700:0001} damage to {F601:0002}!",
+  "status": "reviewed"
+ },
+ "B45BDBD7": {
+  "en": "{D114}Spare",
+  "status": "reviewed"
+ },
+ "B486F0DB": {
+  "en": "{F600:0001} got up with a fierce spin!",
+  "status": "reviewed"
+ },
+ "B489BB39": {
+  "en": "{D114}Not used",
+  "status": "reviewed"
+ },
+ "B4E3F5A7": {
+  "en": "{D114}Not used",
+  "status": "reviewed"
+ },
+ "B4FE408E": {
+  "en": "...{F800:0001} came up!",
+  "status": "reviewed"
+ },
+ "B5E03851": {
+  "en": "All right! I'll help you! There's no time\nto waste! Let's hurry!",
+  "status": "reviewed"
+ },
+ "B5ED0A85": {
+  "en": "So what d'ye want with me?",
+  "status": "reviewed"
+ },
+ "B6159757": {
+  "en": "The sigil lost its power and vanished",
+  "status": "reviewed"
+ },
+ "B624C223": {
+  "en": "{C60B:000C}{C200}Turned interrupt\n{C200}prompts off",
+  "status": "reviewed"
+ },
+ "B63B49FB": {
+  "en": "{F600:0001} {C700}went off somewhere...",
+  "status": "reviewed"
+ },
+ "B640912D": {
+  "en": "Completed {C700}{C106}{F800:0001}{C1FF}!",
+  "status": "reviewed"
+ },
+ "B6484829": {
+  "en": "{D114}Not used",
+  "status": "reviewed"
+ },
+ "B65943BA": {
+  "en": "Did I see {F500:0001} below?{EB00} ...I\ndon't even know where we are...",
+  "status": "reviewed"
+ },
+ "B6750679": {
+  "en": "{D114}Not used",
+  "status": "reviewed"
+ },
+ "B6B6AED7": {
+  "en": "I'll give you this... I would, but your\nbag's full.{EB00} Come back when you've\ngot room.",
+  "status": "reviewed"
+ },
+ "B73081E8": {
+  "en": "{D114}Spare",
+  "status": "reviewed"
+ },
+ "B73F7985": {
+  "en": "{D114}Not used",
+  "status": "reviewed"
+ },
+ "B7D59AF7": {
+  "en": "{D114}Spare",
+  "status": "reviewed"
+ },
+ "B805C5A2": {
+  "en": "Huh? Your bag's full. Then I can't give\nit to you.",
+  "status": "reviewed"
+ },
+ "B809D4AE": {
+  "en": "{F27C:047D}Lucky! All your belongings were identified!",
+  "status": "reviewed"
+ },
+ "B855A388": {
+  "en": "Destroyed all traps on the floor!",
+  "status": "reviewed"
+ },
+ "B8A9D17D": {
+  "en": "{D114}Spare",
+  "status": "reviewed"
+ },
+ "B8D3AF49": {
+  "en": "{D208}No",
+  "status": "reviewed"
+ },
+ "B8F49794": {
+  "en": "{F601:0002} {C700}escaped from {F800:0001}!",
+  "status": "reviewed"
+ },
+ "B90B2C1D": {
+  "en": "{D114}You feel that something is\ndifferent from before.\nOr is it just your imagination...?",
+  "status": "reviewed"
+ },
+ "B9204467": {
+  "en": "{F601:0002} {C700}cannot pick up items!",
+  "status": "reviewed"
+ },
+ "B95FC06E": {
+  "en": "{C60B:000C}{C200}The rescue was a success!",
+  "status": "reviewed"
+ },
+ "B9D94FBA": {
+  "en": "{D114}Not used",
+  "status": "reviewed"
+ },
+ "B9EC8F91": {
+  "en": "So, what is it? Is it about love,\nmaybe?",
+  "status": "reviewed"
+ },
+ "BA011ED6": {
+  "en": "The plating did not take {C700}on {F500:0001}",
+  "status": "reviewed"
+ },
+ "BA2D6EC1": {
+  "en": "I just picked this up, so I'll give it to\nyou. Hm-hmm.",
+  "status": "reviewed"
+ },
+ "BA4C7D30": {
+  "en": "I'm {F601:0002}. I'm trying to master the\n{F602:0003}, but I've far to go.",
+  "status": "reviewed"
+ },
+ "BA90DD62": {
+  "en": "{D114}Not used",
+  "status": "reviewed"
+ },
+ "BB63F9A7": {
+  "en": "I may have seen {F500:0001}\nbelow...",
+  "status": "reviewed"
+ },
+ "BB7844C1": {
+  "en": "{C615:0016}{C200}A D.O.E. appeared!",
+  "status": "reviewed"
+ },
+ "BB7D54CE": {
+  "en": "I can't go with you now. I'm sorry.",
+  "status": "reviewed"
+ },
+ "BC7F52D5": {
+  "en": "{C60B:000C}{C200}A crystal spot! Break the\n{C200}crystals before the monsters do!",
+  "status": "reviewed"
+ },
+ "BCF8C7EF": {
+  "en": "{D114}Not used",
+  "status": "reviewed"
+ },
+ "BCFE361F": {
+  "en": "ailment",
+  "status": "reviewed"
+ },
+ "BD09D916": {
+  "en": "{D114}Not used",
+  "status": "reviewed"
+ },
+ "BD69C01A": {
+  "en": "There was no target!",
+  "status": "reviewed"
+ },
+ "BDABE724": {
+  "en": "{D114}Spare",
+  "status": "reviewed"
+ },
+ "BDE54A3F": {
+  "en": "Once I've mastered the {F602:0003} a\nlittle more, I'll gladly join you.",
+  "status": "reviewed"
+ },
+ "BE029E7E": {
+  "en": "Must eat something... quickly...",
+  "status": "reviewed"
+ },
+ "BEA15AB0": {
+  "en": "{D114}Spare",
+  "status": "reviewed"
+ },
+ "BEA61044": {
+  "en": "Maybe I saw {F500:0001} below...\nor maybe I didn't...",
+  "status": "reviewed"
+ },
+ "BEF44FDF": {
+  "en": "{D114}Spare",
+  "status": "reviewed"
+ },
+ "BF8060BA": {
+  "en": "{D114}A Trick Samba attack!",
+  "status": "reviewed"
+ },
+ "BFCD2686": {
+  "en": "{D114}Not used",
+  "status": "reviewed"
+ },
+ "BFF21143": {
+  "en": "{F600:0001} malfunctioned",
+  "status": "reviewed"
+ },
+ "BFFB1CD1": {
+  "en": "{D114}Not used",
+  "status": "reviewed"
+ },
+ "C01307E1": {
+  "en": "{D114}Not used",
+  "status": "reviewed"
+ },
+ "C0B80CF8": {
+  "en": "Sorry, but I'm busier than I look. Go\nask somebody else.",
+  "status": "reviewed"
+ },
+ "C0F4DAD5": {
+  "en": "{D114}Not used",
+  "status": "reviewed"
+ },
+ "C0FD9813": {
+  "en": "{D208}No",
+  "status": "reviewed"
+ },
+ "C13A8107": {
+  "en": "{F601:0002} {C700}can no longer strike first!",
+  "status": "reviewed"
+ },
+ "C27F89C6": {
+  "en": "{F601:0002} {C700}was stopped from starting the feast",
+  "status": "reviewed"
+ },
+ "C28E54E0": {
+  "en": "{D114}Spare",
+  "status": "reviewed"
+ },
+ "C2B65DBE": {
+  "en": "Oh, I just found this, but your bag\nseems full. Come back when you've\ngot room.",
+  "status": "reviewed"
+ },
+ "C3684844": {
+  "en": "{C60B:000C}{C200}Only the leader\n{C200}can talk to them",
+  "status": "reviewed"
+ },
+ "C3756A3B": {
+  "en": "{F600:0001} is getting hungry...",
+  "status": "reviewed"
+ },
+ "C37A406C": {
+  "en": "{C200}Come to think of it, some explorer\n{C200}said there's {F500:0001} somewhere\n{C200}on this floor...",
+  "status": "reviewed"
+ },
+ "C37F7AA3": {
+  "en": "{F600:0001} attacks!",
+  "status": "reviewed"
+ },
+ "C3A79C6A": {
+  "en": "The monsters ran away",
+  "status": "reviewed"
+ },
+ "C3CF91D1": {
+  "en": "{D208}Yes",
+  "status": "reviewed"
+ },
+ "C3FBAA7F": {
+  "en": "{D114}Spare",
+  "status": "reviewed"
+ },
+ "C3FE1557": {
+  "en": "{C60B:000C}{C200}Try this labyrinth again?",
+  "status": "reviewed"
+ },
+ "C43D9E83": {
+  "en": "{D208}Yes",
+  "status": "reviewed"
+ },
+ "C462310E": {
+  "en": "I'm {F601:0002}. I hate being invited.\nGot it? Never, ever invite me.",
+  "status": "reviewed"
+ },
+ "C4770E39": {
+  "en": "No! I told you, I'm not fishy! Not at all!\nBelieve me!",
+  "status": "reviewed"
+ },
+ "C48BBB03": {
+  "en": "{F500:0001} {C700}is already cursed",
+  "status": "reviewed"
+ },
+ "C491BB8E": {
+  "en": "Say, I found {F500:0001} below.{EB00} I\ntold you somethin' good, so gimme\nsomethin'.",
+  "status": "reviewed"
+ },
+ "C4C1E8DB": {
+  "en": "{D114}Spare",
+  "status": "reviewed"
+ },
+ "C4CBC6FA": {
+  "en": "I hate violence. I'm sorry. Please ask\nsomeone else.",
+  "status": "reviewed"
+ },
+ "C4D567D1": {
+  "en": "{F600:0001} {C700}is full!",
+  "status": "reviewed"
+ },
+ "C53D6BE3": {
+  "en": "{D114}Ask for Support",
+  "status": "reviewed"
+ },
+ "C559889C": {
+  "en": "physical defense",
+  "status": "reviewed"
+ },
+ "C56418EB": {
+  "en": "{C200}You won the battle!\n{C200}A D.O.E. nears another fort.\n{C200}Go to the next battle?",
+  "status": "reviewed"
+ },
+ "C56C16D5": {
+  "en": "The monsters nearby became more active!",
+  "status": "reviewed"
+ },
+ "C572BDB0": {
+  "en": "Sorry. My back hurts. I'm afraid I can't\nhelp ye.",
+  "status": "reviewed"
+ },
+ "C5DF8336": {
+  "en": "You can have this! Yay! Lucky you!",
+  "status": "reviewed"
+ },
+ "C5FE7542": {
+  "en": "{D114}{F601:0002} {C700}found [material name] too!",
+  "status": "reviewed"
+ },
+ "C615919F": {
+  "en": "It seems to have had no effect",
+  "status": "reviewed"
+ },
+ "C6964026": {
+  "en": "{F601:0002} took {F700:0001} damage in all!",
+  "status": "reviewed"
+ },
+ "C6F33CC9": {
+  "en": "{D208}Yes",
+  "status": "reviewed"
+ },
+ "C6F8E0EE": {
+  "en": "{F600:0001} chanted {C700}{F800:0001}!",
+  "status": "reviewed"
+ },
+ "C710B86A": {
+  "en": "{D114}Not used",
+  "status": "reviewed"
+ },
+ "C730324E": {
+  "en": "{F601:0002}'s max FP fell by {F700:0001}!",
+  "status": "reviewed"
+ },
+ "C749A114": {
+  "en": "{D114}Not used",
+  "status": "reviewed"
+ },
+ "C76E176A": {
+  "en": "Revive",
+  "status": "reviewed"
+ },
+ "C80B3217": {
+  "en": "{F600:0001} is floating",
+  "status": "reviewed"
+ },
+ "C8182A22": {
+  "en": "{D114}Not used",
+  "status": "reviewed"
+ },
+ "C86A0526": {
+  "en": "TP Cut activated!",
+  "status": "reviewed"
+ },
+ "C890B46A": {
+  "en": "There was {F500:0001} below. I'm\nfine either way, so I left it.{EB00} Why not\ngo get it?",
+  "status": "reviewed"
+ },
+ "C891CC39": {
+  "en": "{F601:0002} {C700}had no debuffs",
+  "status": "reviewed"
+ },
+ "C8C2D876": {
+  "en": "The forged effect kept off the rust!",
+  "status": "reviewed"
+ },
+ "C8E8B2AA": {
+  "en": "{F600:0001}'s {C700}STR rose by {F700:0001}!",
+  "status": "reviewed"
+ },
+ "C91D8529": {
+  "en": "The Aegis Shield blocked the attack!",
+  "status": "reviewed"
+ },
+ "C925C240": {
+  "en": "I'm {F601:0002}. A {F602:0003}.{EB00}\nIt's a drag, so I don't take adventuring\nseriously.",
+  "status": "reviewed"
+ },
+ "C9309C1E": {
+  "en": "I'm {F601:0002}. A {F602:0003}. Got a\nproblem with that? Huuuh?",
+  "status": "reviewed"
+ },
+ "C979D4AD": {
+  "en": "{D114}Not used",
+  "status": "reviewed"
+ },
+ "C99D3219": {
+  "en": "{F601:0002} had no {C700}equipment to destroy",
+  "status": "reviewed"
+ },
+ "C9B7A401": {
+  "en": "{D208}Stay here",
+  "status": "reviewed"
+ },
+ "C9BCC2E5": {
+  "en": "{F600:0001} picked up {C700}{F700:0001}en{E1EE:02EF}",
+  "status": "reviewed"
+ },
+ "C9D932E9": {
+  "en": "So, what do you want?",
+  "status": "reviewed"
+ },
+ "CA8D9EBB": {
+  "en": "I can't tell anything if you don't speak.",
+  "status": "reviewed"
+ },
+ "CAC51183": {
+  "en": "{F600:0001} danced {C700}{F800:0001}",
+  "status": "reviewed"
+ },
+ "CB11B78E": {
+  "en": "{D114}Not used",
+  "status": "reviewed"
+ },
+ "CB41E4DB": {
+  "en": "{D114}Spare",
+  "status": "reviewed"
+ },
+ "CB50977C": {
+  "en": "{F601:0002} recovered {F700:0001} HP!",
+  "status": "reviewed"
+ },
+ "CB91F441": {
+  "en": "{C602:0003}{C200}You have no room for\n{C200}explorers and cannot\n{C200}register any more",
+  "status": "reviewed"
+ },
+ "CB97BAA3": {
+  "en": "Sorry, I can't. Don't ask me why.",
+  "status": "reviewed"
+ },
+ "CBB0A935": {
+  "en": "I'm giving you this! Use it when you're\nin a pinch!",
+  "status": "reviewed"
+ },
+ "CC1A436E": {
+  "en": "{D114}Got [material name]!",
+  "status": "reviewed"
+ },
+ "CC21CE18": {
+  "en": "{D114}Not used",
+  "status": "reviewed"
+ },
+ "CC398FD9": {
+  "en": "{D114}Not used",
+  "status": "reviewed"
+ },
+ "CC64E71E": {
+  "en": "{D114}Spare",
+  "status": "reviewed"
+ },
+ "CC6CA842": {
+  "en": "{D114}Not used",
+  "status": "reviewed"
+ },
+ "CD0D96A4": {
+  "en": "{D114}{F800:0001}: attack and accuracy up!",
+  "status": "reviewed"
+ },
+ "CD459CF9": {
+  "en": "There were no items to pull in",
+  "status": "reviewed"
+ },
+ "CD4ECF34": {
+  "en": "{D114}Not used",
+  "status": "reviewed"
+ },
+ "CD5DA46D": {
+  "en": "I'm sorry. I can't stay with you right\nnow. Maybe next time.",
+  "status": "reviewed"
+ },
+ "CD63CFB9": {
+  "en": "{D114}Spare",
+  "status": "reviewed"
+ },
+ "CDA7FA1F": {
+  "en": "{C60B:000C}{C200}You have no key, so you\n{C200}cannot open the door!",
+  "status": "reviewed"
+ },
+ "CDCABC69": {
+  "en": "{D114}{F500:0001} vanished far away",
+  "status": "reviewed"
+ },
+ "CDE64B07": {
+  "en": "{F26B:046C}Instant death does not work {C700}on {F601:0002}!",
+  "status": "reviewed"
+ },
+ "CDEFBEF8": {
+  "en": "{D114}Spare",
+  "status": "reviewed"
+ },
+ "CE260BAF": {
+  "en": "Completed {C700}{C106}{F800:0001}{C1FF}!",
+  "status": "reviewed"
+ },
+ "CE51E585": {
+  "en": "{F800:0001} failed!",
+  "status": "reviewed"
+ },
+ "CE5EA308": {
+  "en": "{D114}Spare",
+  "status": "reviewed"
+ },
+ "CF18B880": {
+  "en": "{F500:0001} {C700}was plated!",
+  "status": "reviewed"
+ },
+ "CF6C223E": {
+  "en": "Very well. I will lend you my strength.{EB00} I\npledge you my loyalty.",
+  "status": "reviewed"
+ },
+ "CF880D48": {
+  "en": "The evil eye gleamed and reflected the shot!",
+  "status": "reviewed"
+ },
+ "CF930BE1": {
+  "en": "I saw {F500:0001} below. Go, if it\ninterests you.",
+  "status": "reviewed"
+ },
+ "CFDB829E": {
+  "en": "{D114}Spare",
+  "status": "reviewed"
+ },
+ "CFE0294F": {
+  "en": "{C200}You found the party!\n{C200}Take them back to town?\n{C200}Note: the defense will fail",
+  "status": "reviewed"
+ },
+ "CFE32AE2": {
+  "en": "Eeek! This is really goodbye? Ngh... It\ncan't be...",
+  "status": "reviewed"
+ },
+ "D043BA28": {
+  "en": "Use {F801:0002} {C700}on {C103}{F602:0003}{C100} and others?",
+  "status": "reviewed"
+ },
+ "D050D394": {
+  "en": "{F600:0001} regained its majesty and true power!",
+  "status": "reviewed"
+ },
+ "D0659D00": {
+  "en": "So, I don't really follow, but what do\nyou need?",
+  "status": "reviewed"
+ },
+ "D065B291": {
+  "en": "{D114}Spare",
+  "status": "reviewed"
+ },
+ "D094FF7F": {
+  "en": "I saw {F500:0001} below!{EB00} It's no\nbomb! Somebody dropped it!",
+  "status": "reviewed"
+ },
+ "D0A71EED": {
+  "en": "{F600:0001}'s max HP {C700}rose by {F700:0001}",
+  "status": "reviewed"
+ },
+ "D0B0C107": {
+  "en": "Failed to pull them in",
+  "status": "reviewed"
+ },
+ "D0EF894B": {
+  "en": "It had no effect on {F601:0002}",
+  "status": "reviewed"
+ },
+ "D10D4691": {
+  "en": "{F600:0001}'s {C700}LUC rose by {F700:0001}!",
+  "status": "reviewed"
+ },
+ "D11EAF44": {
+  "en": "{D114}Not used",
+  "status": "reviewed"
+ },
+ "D15D4095": {
+  "en": "{D114}Not used",
+  "status": "reviewed"
+ },
+ "D17BD97C": {
+  "en": "{D114}Not used",
+  "status": "reviewed"
+ },
+ "D19F7F5B": {
+  "en": "{F601:0002} recovered {F700:0001} TP!",
+  "status": "reviewed"
+ },
+ "D1A6AF52": {
+  "en": "I'm {F601:0002}! A {F602:0003}!",
+  "status": "reviewed"
+ },
+ "D1A9E85D": {
+  "en": "{D114}Spare",
+  "status": "reviewed"
+ },
+ "D1B98C5C": {
+  "en": "{F601:0002}'s equipment was not knocked away",
+  "status": "reviewed"
+ },
+ "D1C35F51": {
+  "en": "Then I was mistaken. Please excuse\nme.",
+  "status": "reviewed"
+ },
+ "D1D90344": {
+  "en": "{F601:0002}'s {F800:0001} {C700}fell a lot!",
+  "status": "reviewed"
+ },
+ "D24083FA": {
+  "en": "{F601:0002} was flipped over!!",
+  "status": "reviewed"
+ },
+ "D2479820": {
+  "en": "{F600:0001} is in no state to talk!",
+  "status": "reviewed"
+ },
+ "D27B61D6": {
+  "en": "{F500:0001} {C700}is cursed and could not be taken off!",
+  "status": "reviewed"
+ },
+ "D2E573B7": {
+  "en": "I see... Oh, well. It doesn't sound like\nit's about money.",
+  "status": "reviewed"
+ },
+ "D2E5D9C1": {
+  "en": "{F601:0002}\njoined you!",
+  "status": "reviewed"
+ },
+ "D2F616D4": {
+  "en": "!! Oh no !!",
+  "status": "reviewed"
+ },
+ "D34F3BC0": {
+  "en": "{F601:0002} moves at double speed!",
+  "status": "reviewed"
+ },
+ "D365A6B9": {
+  "en": "Completed {C700}{C106}{F800:0001}{C1FF}!",
+  "status": "reviewed"
+ },
+ "D3B4E220": {
+  "en": "You can have this. I'm fine either way.",
+  "status": "reviewed"
+ },
+ "D3D11A64": {
+  "en": "It had no effect on {F601:0002}!",
+  "status": "reviewed"
+ },
+ "D3DA4BA4": {
+  "en": "{D114}Not used",
+  "status": "reviewed"
+ },
+ "D42FCEF3": {
+  "en": "Blew {C700}{F601:0002} away!",
+  "status": "reviewed"
+ },
+ "D4334531": {
+  "en": "All right.{EB00} I'm still a poor {F602:0003},\nbut I'll give it my all.",
+  "status": "reviewed"
+ },
+ "D46A5AD3": {
+  "en": "{F500:0001} broke",
+  "status": "reviewed"
+ },
+ "D4B75DAB": {
+  "en": "I will give you this. I have no need of it.",
+  "status": "reviewed"
+ },
+ "D4BC0645": {
+  "en": "What's wrong? Do you want to be spoiled?",
+  "status": "reviewed"
+ },
+ "D51A7F27": {
+  "en": "Completed {C700}{C106}{F800:0001}{C1FF}!",
+  "status": "reviewed"
+ },
+ "D5BE695C": {
+  "en": "Your bag's full. Talk to me again when\nyou've got room.",
+  "status": "reviewed"
+ },
+ "D5CE310B": {
+  "en": "Missed {F601:0002} {C700}with {C700}{F500:0001}!",
+  "status": "reviewed"
+ },
+ "D6569E38": {
+  "en": "{D208}No",
+  "status": "reviewed"
+ },
+ "D6878732": {
+  "en": "{D114}Spare",
+  "status": "reviewed"
+ },
+ "D6CA6808": {
+  "en": "{D114}Spare",
+  "status": "reviewed"
+ },
+ "D6CBE8B2": {
+  "en": "{D114}Spare",
+  "status": "reviewed"
+ },
+ "D6EBE707": {
+  "en": "Then I'll go back to town and wait at\nthe Explorers Guild. It's love!",
+  "status": "reviewed"
+ },
+ "D6EE4AAE": {
+  "en": "{D114}Revive",
+  "status": "reviewed"
+ },
+ "D73CFC4E": {
+  "en": "{D114}Not used",
+  "status": "reviewed"
+ },
+ "D822A7FC": {
+  "en": "{D208}Yes",
+  "status": "reviewed"
+ },
+ "D84C58FE": {
+  "en": "{C200}You won the defense battle!\n{C200}Return to the main party?",
+  "status": "reviewed"
+ },
+ "D90544CD": {
+  "en": "almighty defense",
+  "status": "reviewed"
+ },
+ "D90A547B": {
+  "en": "Whoa! Just gettin' to meet ya makes\nme so happy!!",
+  "status": "reviewed"
+ },
+ "D94BE4B2": {
+  "en": "{D114}Spare",
+  "status": "reviewed"
+ },
+ "D95DF7C0": {
+  "en": "{D114}Spare",
+  "status": "reviewed"
+ },
+ "D97FE817": {
+  "en": "There was no equipment to knock off!",
+  "status": "reviewed"
+ },
+ "D9CB4D7C": {
+  "en": "Well, come back if you feel like it.",
+  "status": "reviewed"
+ },
+ "D9E5AE1C": {
+  "en": "{D114}Spare",
+  "status": "reviewed"
+ },
+ "DA4F54E1": {
+  "en": "{D114}Spare",
+  "status": "reviewed"
+ },
+ "DA53627B": {
+  "en": "{C60B:000C}{C200}{F601:0002} gave you\n{C200}{F501:0002}",
+  "status": "reviewed"
+ },
+ "DA5AE6EC": {
+  "en": "{D114}Spare",
+  "status": "reviewed"
+ },
+ "DA66FDD5": {
+  "en": "stab attack",
+  "status": "reviewed"
+ },
+ "DA8124EC": {
+  "en": "No means no!",
+  "status": "reviewed"
+ },
+ "DA8283C9": {
+  "en": "{D114}Spare",
+  "status": "reviewed"
+ },
+ "DAAF2B6A": {
+  "en": "{F600:0001} could not steal anything!",
+  "status": "reviewed"
+ },
+ "DB389D33": {
+  "en": "I've got a wife and child! I'm sorry!",
+  "status": "reviewed"
+ },
+ "DBBDDCA7": {
+  "en": "{D114}Not used",
+  "status": "reviewed"
+ },
+ "DBEA0DA0": {
+  "en": "{F500:0001} {C700}hit {F601:0002}!",
+  "status": "reviewed"
+ },
+ "DBF19732": {
+  "en": "{D114}Spare",
+  "status": "reviewed"
+ },
+ "DC21DF93": {
+  "en": "{D114}Not used",
+  "status": "reviewed"
+ },
+ "DC5273AA": {
+  "en": "{F500:0001} {C700}was {F501:0002}!",
+  "status": "reviewed"
+ },
+ "DC854256": {
+  "en": "Then I will go back to town first. Good\nluck on your adventure.",
+  "status": "reviewed"
+ },
+ "DCA87D80": {
+  "en": "{D114}Spare",
+  "status": "reviewed"
+ },
+ "DCB8F1D6": {
+  "en": "{D114}Spare",
+  "status": "reviewed"
+ },
+ "DCD43CDD": {
+  "en": "So! What do you want? (So excited!)",
+  "status": "reviewed"
+ },
+ "DE555F9B": {
+  "en": "{D114}Spare",
+  "status": "reviewed"
+ },
+ "DE813138": {
+  "en": "{D114}Spare",
+  "status": "reviewed"
+ },
+ "DE946866": {
+  "en": "{F600:0001} {C700}failed to throw them",
+  "status": "reviewed"
+ },
+ "DE958FA2": {
+  "en": "Eeek! I already turned you down, and\nhere you are again. Hm-hmm.",
+  "status": "reviewed"
+ },
+ "DEFBD57C": {
+  "en": "Hey, there was {F500:0001}\nbelow! Go grab it, go grab it!",
+  "status": "reviewed"
+ },
+ "DF14F37F": {
+  "en": "{D114}Not used",
+  "status": "reviewed"
+ },
+ "DFB5EDC4": {
+  "en": "Take this. I'm more generous than\nI look, right?{EB00} No?{EB00}\nYou pickin' a fight? Huuuh?",
+  "status": "reviewed"
+ },
+ "DFF8C1A9": {
+  "en": "All right, I'll join. It's all the same to\nme.{EB00} I'm a woman who's fine either\nway.",
+  "status": "reviewed"
+ },
+ "E0C07456": {
+  "en": "The area was wrapped in healing light",
+  "status": "reviewed"
+ },
+ "E0C15949": {
+  "en": "I'd give you something, but your bag's\nbust...{EB00} I mean, bursting.{EB00} Come back\nwhen you've got room.",
+  "status": "reviewed"
+ },
+ "E0EA76E7": {
+  "en": "accuracy",
+  "status": "reviewed"
+ },
+ "E1202211": {
+  "en": "{D114}{C200}{F601:0002} will now support\n{C200}your exploration of this floor!",
+  "status": "reviewed"
+ },
+ "E1430BF9": {
+  "en": "{F601:0002} returned to normal speed",
+  "status": "reviewed"
+ },
+ "E1543FBA": {
+  "en": "Whaaat?! Me, join {D400}?!?!{EB00}\nO' course I will! I'm so happyyy!!!",
+  "status": "reviewed"
+ },
+ "E17E1098": {
+  "en": "You can have this. Take good care of it.",
+  "status": "reviewed"
+ },
+ "E1A8979D": {
+  "en": "{F600:0001} picked up {C700}{F500:0001}{E1EE:02EF}",
+  "status": "reviewed"
+ },
+ "E220B4FA": {
+  "en": "{F601:0002}'s {C700}ailments and debuffs could not be removed",
+  "status": "reviewed"
+ },
+ "E22D9CBA": {
+  "en": "{F601:0002} {C700}could not call its companions",
+  "status": "reviewed"
+ },
+ "E24FA7E6": {
+  "en": "{F601:0002}'s {C700}{F800:0001} wore off",
+  "status": "reviewed"
+ },
+ "E255CDBB": {
+  "en": "It had no effect on {F601:0002}",
+  "status": "reviewed"
+ },
+ "E33BA0F5": {
+  "en": "I'm {F601:0002}. A {F602:0003}, more or\nless. What're you staring at? Huh?",
+  "status": "reviewed"
+ },
+ "E3A4F1FE": {
+  "en": "{D114}Not used",
+  "status": "reviewed"
+ },
+ "E42E4C04": {
+  "en": "I'm not being modest. I really do have\na long way to go. I'm sorry.",
+  "status": "reviewed"
+ },
+ "E4579EF1": {
+  "en": "I see... You won't love me... How cold...",
+  "status": "reviewed"
+ },
+ "E460B63F": {
+  "en": "bash defense",
+  "status": "reviewed"
+ },
+ "E473BB88": {
+  "en": "{D114}Spare",
+  "status": "reviewed"
+ },
+ "E49255B9": {
+  "en": "D-Don't tell me yer...! The\n{D400} I've always looked up\nto?!?!",
+  "status": "reviewed"
+ },
+ "E4C3CA40": {
+  "en": "{F601:0002} split in two!",
+  "status": "reviewed"
+ },
+ "E57D5D94": {
+  "en": "You cannot hold that much money, so\n{FD03:0004}en will be lost. Is that okay?",
+  "status": "reviewed"
+ },
+ "E59B2199": {
+  "en": "{D114}Spare",
+  "status": "reviewed"
+ },
+ "E634FBDE": {
+  "en": "{D114}Spare",
+  "status": "reviewed"
+ },
+ "E6DEB6CD": {
+  "en": "I'm {F601:0002}! Yoo-hoo! How are you\ndoing?",
+  "status": "reviewed"
+ },
+ "E6E5A8CC": {
+  "en": "Then I'll head back to town first! Good\nluck on your adventure!!",
+  "status": "reviewed"
+ },
+ "E6F42008": {
+  "en": "{F26B:046C}Sleep does not work {C700}on {F601:0002}!",
+  "status": "reviewed"
+ },
+ "E72C1025": {
+  "en": "Your bag is full, so you {C700}cannot pick up {F500:0001}!",
+  "status": "reviewed"
+ },
+ "E76510D4": {
+  "en": "...But {F601:0002} {C700}held on with gritted teeth!",
+  "status": "reviewed"
+ },
+ "E7845F39": {
+  "en": "{F501:0002}'s plus value {C700}fell by {F700:0001}!",
+  "status": "reviewed"
+ },
+ "E79BEDD1": {
+  "en": "Sorry, but I don't want to use up my\nstrength now. Go ask someone else.",
+  "status": "reviewed"
+ },
+ "E7A55E34": {
+  "en": "{C602:0003}{C200}Invite this explorer\n{C200}to the guild?",
+  "status": "reviewed"
+ },
+ "E7D73BFC": {
+  "en": "{D114}Not used",
+  "status": "reviewed"
+ },
+ "E80E59C2": {
+  "en": "I...{EB00} love you too...!!",
+  "status": "reviewed"
+ },
+ "E84ED7C6": {
+  "en": "{F601:0002} took {F700:0001} damage!",
+  "status": "reviewed"
+ },
+ "E85839F8": {
+  "en": "{F600:0001} is dizzy with hunger",
+  "status": "reviewed"
+ },
+ "E85E4205": {
+  "en": "Here's a thank-you gift! Please take it!",
+  "status": "reviewed"
+ },
+ "E87A31CA": {
+  "en": "My name is {F601:0002}. I work as a\n{F602:0003}. It's love!",
+  "status": "reviewed"
+ },
+ "E8B741E8": {
+  "en": "Then I'll go \"Eeek!\" all the way back to\ntown. See ya there! Hm-hmm.",
+  "status": "reviewed"
+ },
+ "E8D80FF8": {
+  "en": "{D114}Spare",
+  "status": "reviewed"
+ },
+ "E9D849D2": {
+  "en": "It's nothing? You scared me.{EB00} Oh,\nthank goodness. Well, excuse me.",
+  "status": "reviewed"
+ },
+ "EA2518DD": {
+  "en": "I was going to give you an item, but\nyour bag's full.",
+  "status": "reviewed"
+ },
+ "EA329369": {
+  "en": "{D114}Not used",
+  "status": "reviewed"
+ },
+ "EA4575E2": {
+  "en": "{D114}Spare",
+  "status": "reviewed"
+ },
+ "EA4E5A05": {
+  "en": "{F601:0002} had no {C700}equipment to knock away",
+  "status": "reviewed"
+ },
+ "EA999997": {
+  "en": "{F600:0001} stepped on {C700}{F500:0001}",
+  "status": "reviewed"
+ },
+ "EAB8B7E8": {
+  "en": "So? What do you want?{EB00} Do you like\nwomen who are fine either way?",
+  "status": "reviewed"
+ },
+ "EB0BD01A": {
+  "en": "{D114}Spare",
+  "status": "reviewed"
+ },
+ "EB9CE40E": {
+  "en": "The Black Mist had little effect {C700}on {F601:0002}",
+  "status": "reviewed"
+ },
+ "EBCAC195": {
+  "en": "All right. I'll fight alongside you.{EB00} I'll\nteach monsters too that fistfights\nsolve nothing.",
+  "status": "reviewed"
+ },
+ "ECE3DDAC": {
+  "en": "I am sorry. I could have helped you if I\nwere free.",
+  "status": "reviewed"
+ },
+ "ECF88DA7": {
+  "en": "{D114}Not used",
+  "status": "reviewed"
+ },
+ "ED357F8B": {
+  "en": "{F600:0001}'s max TP {C700}rose by {F700:0001}",
+  "status": "reviewed"
+ },
+ "EE07791C": {
+  "en": "Got the {F500:0001} you need! {C700}{FD00:0001} to go",
+  "status": "reviewed"
+ },
+ "EE16E3A9": {
+  "en": "Sorry. I have another guild I love. I\ncan't betray them.",
+  "status": "reviewed"
+ },
+ "EE29ED15": {
+  "en": "{D114}Spare",
+  "status": "reviewed"
+ },
+ "EE326E8C": {
+  "en": "{F600:0001}'s {C700}max FP rose by {F700:0001}!",
+  "status": "reviewed"
+ },
+ "EE587070": {
+  "en": "{D114}Spare",
+  "status": "reviewed"
+ },
+ "EE6D2109": {
+  "en": "{F601:0002}'s {F500:0001} was sent {C700}flying! It may not be found for a while...",
+  "status": "reviewed"
+ },
+ "EEA0AD35": {
+  "en": "{F601:0002} {C700}fired every bullet!",
+  "status": "reviewed"
+ },
+ "EEAFCA7F": {
+  "en": "{F600:0001} could not take anything",
+  "status": "reviewed"
+ },
+ "EECFE1A8": {
+  "en": "{C60B:000C}{C200}A D.O.E. broke into B{B600:0001}F-{B601:0002}'s crystal\n{C200}spot and is destroying it!",
+  "status": "reviewed"
+ },
+ "EEE449EF": {
+  "en": "{F601:0002} is sealed, {C700}so it did not explode!",
+  "status": "reviewed"
+ },
+ "EF01B82D": {
+  "en": "Huh? Whaaat?! Me, join you?! Really?!\nThank you so much!!",
+  "status": "reviewed"
+ },
+ "EF3F95EC": {
+  "en": "{D114}Not used",
+  "status": "reviewed"
+ },
+ "EF4703A0": {
+  "en": "I-It's not like I wanted to join you or\nanything! Don't get the wrong idea!",
+  "status": "reviewed"
+ },
+ "EF6355AF": {
+  "en": "It seems to have had no effect",
+  "status": "reviewed"
+ },
+ "EF941820": {
+  "en": "{F601:0002} {C700}was dragged into {F800:0001}!",
+  "status": "reviewed"
+ },
+ "EFA21252": {
+  "en": "Completed {C700}{C106}{F800:0001}{C1FF}!",
+  "status": "reviewed"
+ },
+ "F05CFCA8": {
+  "en": "{F600:0001} threw {C700}{F500:0001}!",
+  "status": "reviewed"
+ },
+ "F131CBB0": {
+  "en": "{D114}Not used",
+  "status": "reviewed"
+ },
+ "F14308B9": {
+  "en": "It's no good! About to collapse!",
+  "status": "reviewed"
+ },
+ "F151D120": {
+  "en": "A mighty blow!!",
+  "status": "reviewed"
+ },
+ "F1ABC3E2": {
+  "en": "{F500:0001} {C700}is cursed!",
+  "status": "reviewed"
+ },
+ "F1D06AA8": {
+  "en": "{F601:0002} is shocked {C700}and cannot move!",
+  "status": "reviewed"
+ },
+ "F21DDAF2": {
+  "en": "{D114}Spare",
+  "status": "reviewed"
+ },
+ "F22F9874": {
+  "en": "{D114}Not used",
+  "status": "reviewed"
+ },
+ "F260A0BF": {
+  "en": "bash attack",
+  "status": "reviewed"
+ },
+ "F323F6C5": {
+  "en": "{F600:0001} {C700}stepped on {C700}{F500:0001}!",
+  "status": "reviewed"
+ },
+ "F37A144F": {
+  "en": "I think I saw {F500:0001} below...?{EB00}\nWait, this ain't the time for that!",
+  "status": "reviewed"
+ },
+ "F3AC2E38": {
+  "en": "Eeek! I'm {F601:0002}, but who're you?\nEeek!",
+  "status": "reviewed"
+ },
+ "F3BD97ED": {
+  "en": "{D114}Not used",
+  "status": "reviewed"
+ },
+ "F459AF3D": {
+  "en": "So! What do you want?! Spit it out!",
+  "status": "reviewed"
+ },
+ "F45E6370": {
+  "en": "{D114}Spare",
+  "status": "reviewed"
+ },
+ "F48D0547": {
+  "en": "{F600:0001}'s level cannot rise any more",
+  "status": "reviewed"
+ },
+ "F52F2206": {
+  "en": "{F500:0001} crumbled away",
+  "status": "reviewed"
+ },
+ "F5C2D39B": {
+  "en": "Huh? You call me over for nothin'?\nDon't talk to me if ya got no\nbusiness! Moron!",
+  "status": "reviewed"
+ },
+ "F5DA4AD2": {
+  "en": "{D114}Not used",
+  "status": "reviewed"
+ },
+ "F64897C6": {
+  "en": "{D114}Spare",
+  "status": "reviewed"
+ },
+ "F64ABDF0": {
+  "en": "Tell me if you're ever in trouble. I'll\nwrap you in my arms anytime.",
+  "status": "reviewed"
+ },
+ "F67457AC": {
+  "en": "{F500:0001} {C700}was {F501:0002}!",
+  "status": "reviewed"
+ },
+ "F6965D7E": {
+  "en": "{F500:0001} is cursed {C700}and could not be used!",
+  "status": "reviewed"
+ },
+ "F6E28BBB": {
+  "en": "{D114}Spare",
+  "status": "reviewed"
+ },
+ "F7023821": {
+  "en": "{C60B:000C}{C200}{C103}A D.O.E. emerged{C1FF}\n{C200}near the fort!",
+  "status": "reviewed"
+ },
+ "F72F55A6": {
+  "en": "{F601:0002}'s gear {C700}was not destroyed!",
+  "status": "reviewed"
+ },
+ "F8103575": {
+  "en": "{D114}Not used",
+  "status": "reviewed"
+ },
+ "F8510E12": {
+  "en": "U-Um... I'm {F601:0002}... I'm a\n{F602:0003}...",
+  "status": "reviewed"
+ },
+ "F8A3177C": {
+  "en": "I am glad you asked, but... I am sorry.",
+  "status": "reviewed"
+ },
+ "F8A6BC3D": {
+  "en": "{F287:0488}{C60B:000C}{C200}All right! It's a\n{C200}treasure floor!",
+  "status": "reviewed"
+ },
+ "F8DC4C3D": {
+  "en": "{D114}Spare",
+  "status": "reviewed"
+ },
+ "F8F3D846": {
+  "en": "Then don't talk to me.{EB00} I-It's not like I\nwas happy you did or anything.",
+  "status": "reviewed"
+ },
+ "F9229D73": {
+  "en": "{D114}Not used",
+  "status": "reviewed"
+ },
+ "F92E1A82": {
+  "en": "{F601:0002} fled far away...",
+  "status": "reviewed"
+ },
+ "F93609AC": {
+  "en": "{D114}Spare",
+  "status": "reviewed"
+ },
+ "F947C19B": {
+  "en": "{F500:0001} {C700}was greatly strengthened",
+  "status": "reviewed"
+ },
+ "F9568BA4": {
+  "en": "{D114}Spare",
+  "status": "reviewed"
+ },
+ "F96C3713": {
+  "en": "It seems to have had no effect",
+  "status": "reviewed"
+ },
+ "F996E205": {
+  "en": "Never Mind",
+  "status": "reviewed"
+ },
+ "F9DB4517": {
+  "en": "{F600:0001} was wrapped in healing light",
+  "status": "reviewed"
+ },
+ "FA20965D": {
+  "en": "{F26B:046C}Action cancel does not work {C700}on {F601:0002}!",
+  "status": "reviewed"
+ },
+ "FA5A46D2": {
+  "en": "Maybe I saw {F500:0001} below,\nor maybe I didn't...{EB00} Oh, well.",
+  "status": "reviewed"
+ },
+ "FAE8005B": {
+  "en": "{F601:0002} dodged the attack!",
+  "status": "reviewed"
+ },
+ "FB4EE897": {
+  "en": "No! No! Absolutely not! I told you I\nhate being invited, didn't I?!",
+  "status": "reviewed"
+ },
+ "FB72CE9E": {
+  "en": "{F601:0002} could not flee",
+  "status": "reviewed"
+ },
+ "FBA2D62A": {
+  "en": "{C602:0003}{C200}You reached the\n{C200}floor where the\n{C200}party to rescue is!",
+  "status": "reviewed"
+ },
+ "FBC863BA": {
+  "en": "I see. Farewell, then.",
+  "status": "reviewed"
+ },
+ "FC6B9C77": {
+  "en": "{D114}Not used",
+  "status": "reviewed"
+ },
+ "FC759750": {
+  "en": "{D114}Not used",
+  "status": "reviewed"
+ },
+ "FC9EA036": {
+  "en": "{D114}Spare",
+  "status": "reviewed"
+ },
+ "FCDA72D3": {
+  "en": "{F600:0001} took off {C700}{F500:0001} and\nequipped {F501:0002}",
+  "status": "reviewed"
+ },
+ "FCFA184F": {
+  "en": "{D114}Not used",
+  "status": "reviewed"
+ },
+ "FD020F4F": {
+  "en": "{F601:0002} moved somewhere else",
+  "status": "reviewed"
+ },
+ "FD198A06": {
+  "en": "Buy the goods for {FD02:0003}en.\nIs that okay?",
+  "status": "reviewed"
+ },
+ "FD20ACD9": {
+  "en": "Deflected the attack with a shield!",
+  "status": "reviewed"
+ },
+ "FD32D4FD": {
+  "en": "{D208}No",
+  "status": "reviewed"
+ },
+ "FDF1FFC4": {
+  "en": "{D114}Spare",
+  "status": "reviewed"
+ },
+ "FE11EE53": {
+  "en": "ice attack",
+  "status": "reviewed"
+ },
+ "FE1B45C2": {
+  "en": "{F600:0001} took off {C700}{F500:0001}",
+  "status": "reviewed"
+ },
+ "FE30D836": {
+  "en": "Your bag looks full.{EB00} Just throw some\nitems away! Go, go!",
+  "status": "reviewed"
+ },
+ "FE32C0C4": {
+  "en": "{D114}Spare",
+  "status": "reviewed"
+ },
+ "FE341B8E": {
+  "en": "{C615:0016}{C200}This is no time to talk!",
+  "status": "reviewed"
+ },
+ "FE4CE0F2": {
+  "en": "The defense failed...",
+  "status": "reviewed"
+ },
+ "FE90DAB2": {
+  "en": "{D114}A Chase Samba attack!",
+  "status": "reviewed"
+ },
+ "FF63B1A4": {
+  "en": "...\n(The Dark Merchant cannot seem to talk.)",
+  "status": "reviewed"
+ },
+ "FF641A38": {
+  "en": "Heh heh heh. Welcome\nto the Bewitching Labyrinth Shop.",
+  "status": "reviewed"
+ },
+ "FF8B4228": {
+  "en": "{F600:0001}'s level cannot fall any more",
+  "status": "reviewed"
+ },
+ "FFC8AA73": {
+  "en": "...(I see. It is nothing.{EB00} I told you, I'm not\nwhispering. It is telepathy.)",
+  "status": "reviewed"
+ }
+}

@@ -1,0 +1,18 @@
+{
+ "C43EC59A": {
+  "en": "In some labyrinths, the lowest floor\nis a treasure room.",
+  "status": "reviewed"
+ },
+ "DD25F4DB": {
+  "en": "It has a door, and you need a {C102}Key{C1FF} to\nopen it.",
+  "status": "reviewed"
+ },
+ "EF139659": {
+  "en": "The room is packed with treasure,\nso don't forget to bring a {C102}Key{C1FF} to a\nlabyrinth that has one.",
+  "status": "reviewed"
+ },
+ "F608A718": {
+  "en": "You can sometimes find a {C102}Key{C1FF} in a\nlabyrinth, just like other items.",
+  "status": "reviewed"
+ }
+}

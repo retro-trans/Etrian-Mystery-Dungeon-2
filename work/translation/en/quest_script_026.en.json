@@ -1,0 +1,18 @@
+{
+ "CEA55FE4": {
+  "en": "Congratulations on clearing the\nquest!{EB00} The explorer who asked for\nit was happy too!",
+  "status": "reviewed"
+ },
+ "D7BE6EA5": {
+  "en": "So when you take on this quest,\ndon't forget to bring some money\nwith you.",
+  "status": "reviewed"
+ },
+ "E5880C27": {
+  "en": "This is a request from an explorer.{EB00} If\nyou want a fort, build it yourself, I\nsay, but...",
+  "status": "reviewed"
+ },
+ "FC933D66": {
+  "en": "Maybe they're poor. Building a fort\ntakes money.",
+  "status": "reviewed"
+ }
+}

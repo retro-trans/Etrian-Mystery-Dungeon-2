@@ -1,0 +1,3008 @@
+{
+ "_meta": {
+  "source": "https://mysterydungeonwiki.com/wiki/Etrian_2:Rosetta_Stone_(Monster_Skills)",
+  "retrieved": "2026-12-23",
+  "note": "Names only. Not matched against game text. status=tbd: the wiki gives no English."
+ },
+ "entries": [
+  {
+   "jp": "絶対零度",
+   "en": "Absolute Zero",
+   "type": "monster_skill",
+   "group": "Names",
+   "status": "wiki",
+   "basis": "Etrian Mystery Dungeon"
+  },
+  {
+   "jp": "腐食の息",
+   "en": "Acid Breath",
+   "type": "monster_skill",
+   "group": "Names",
+   "status": "wiki",
+   "basis": "Etrian Mystery Dungeon"
+  },
+  {
+   "jp": "硫酸放出",
+   "en": "Acid Spray",
+   "type": "monster_skill",
+   "group": "Names",
+   "status": "wiki",
+   "basis": "Etrian Odyssey 4"
+  },
+  {
+   "jp": "大切断",
+   "en": "Amputate",
+   "type": "monster_skill",
+   "group": "Names",
+   "status": "wiki",
+   "basis": "Etrian Mystery Dungeon"
+  },
+  {
+   "jp": "古の守り",
+   "en": "Ancient Guard",
+   "type": "monster_skill",
+   "group": "Names",
+   "status": "wiki",
+   "basis": "Etrian Odyssey 2 Untold / Is called Guard in Etrian Odyssey 2"
+  },
+  {
+   "jp": "いらつく超音波",
+   "en": "Annoying Waves",
+   "type": "monster_skill",
+   "group": "Names",
+   "status": "wiki",
+   "basis": "Etrian Mystery Dungeon"
+  },
+  {
+   "jp": "アームブレイク",
+   "en": "Arm Breaker",
+   "type": "monster_skill",
+   "group": "Names",
+   "status": "wiki",
+   "basis": "Etrian Mystery Dungeon"
+  },
+  {
+   "jp": "アームハンマー",
+   "en": "Arm Hammer",
+   "type": "monster_skill",
+   "group": "Names",
+   "status": "wiki",
+   "basis": "Etrian Odyssey Untold"
+  },
+  {
+   "jp": "腕絡みの糸",
+   "en": "Arm Tangle",
+   "type": "monster_skill",
+   "group": "Names",
+   "status": "wiki",
+   "basis": "Etrian Mystery Dungeon"
+  },
+  {
+   "jp": "アーマーブレイク",
+   "en": "Armor Break",
+   "type": "monster_skill",
+   "group": "Names",
+   "status": "wiki",
+   "basis": "unofficial (wiki)"
+  },
+  {
+   "jp": "攻撃隊列",
+   "en": "Attack Unit",
+   "type": "monster_skill",
+   "group": "Names",
+   "status": "wiki",
+   "basis": "Etrian Odyssey Untold / Etrian Odyssey 2 Untold"
+  },
+  {
+   "jp": "ラッシュビーク",
+   "en": "Beaked Rush",
+   "type": "monster_skill",
+   "group": "Names",
+   "status": "wiki",
+   "basis": "Etrian Odyssey 2 Untold / Is called Peck Rush in Etrian Odyssey Nexus"
+  },
+  {
+   "jp": "ベアクロー",
+   "en": "Bear Claw",
+   "type": "monster_skill",
+   "group": "Names",
+   "status": "wiki",
+   "basis": "Etrian Mystery Dungeon"
+  },
+  {
+   "jp": "たたきつける豪腕",
+   "en": "Beatdown",
+   "type": "monster_skill",
+   "group": "Names",
+   "status": "wiki",
+   "basis": "Etrian Mystery Dungeon"
+  },
+  {
+   "jp": "獣王乱舞",
+   "en": "Berserker Rage",
+   "type": "monster_skill",
+   "group": "Names",
+   "status": "wiki",
+   "basis": "Etrian Mystery Dungeon"
+  },
+  {
+   "jp": "惑乱の瞳",
+   "en": "Bewildering Eye",
+   "type": "monster_skill",
+   "group": "Names",
+   "status": "wiki",
+   "basis": "Etrian Mystery Dungeon"
+  },
+  {
+   "jp": "惑乱の急襲",
+   "en": "Binding Ambush",
+   "type": "monster_skill",
+   "group": "Names",
+   "status": "wiki",
+   "basis": "Etrian Mystery Dungeon"
+  },
+  {
+   "jp": "絡みつく枝",
+   "en": "Binding Branch",
+   "type": "monster_skill",
+   "group": "Names",
+   "status": "wiki",
+   "basis": "Etrian Mystery Dungeon"
+  },
+  {
+   "jp": "手枷のツタ",
+   "en": "Binding Ivy",
+   "type": "monster_skill",
+   "group": "Names",
+   "status": "wiki",
+   "basis": "Etrian Mystery Dungeon"
+  },
+  {
+   "jp": "バインドボイス",
+   "en": "Binding Voice",
+   "type": "monster_skill",
+   "group": "Names",
+   "status": "wiki",
+   "basis": "Etrian Mystery Dungeon"
+  },
+  {
+   "jp": "喰らいつき",
+   "en": "Bite",
+   "type": "monster_skill",
+   "group": "Names",
+   "status": "wiki",
+   "basis": "Etrian Mystery Dungeon"
+  },
+  {
+   "jp": "食いちぎり",
+   "en": "Bite Off",
+   "type": "monster_skill",
+   "group": "Names",
+   "status": "wiki",
+   "basis": "Etrian Mystery Dungeon"
+  },
+  {
+   "jp": "咬み散らし",
+   "en": "Biting Flurry",
+   "type": "monster_skill",
+   "group": "Names",
+   "status": "wiki",
+   "basis": "Etrian Mystery Dungeon"
+  },
+  {
+   "jp": "黒毒の鋭爪",
+   "en": "Black Poison",
+   "type": "monster_skill",
+   "group": "Names",
+   "status": "wiki",
+   "basis": "Etrian Odyssey 4"
+  },
+  {
+   "jp": "粛清の白刃",
+   "en": "Blade",
+   "type": "monster_skill",
+   "group": "Names",
+   "status": "wiki",
+   "basis": "Etrian Odyssey 2 / Is called Revenge Blade in Etrian Odyssey 2 Untold"
+  },
+  {
+   "jp": "ブリザード",
+   "en": "Blizzard",
+   "type": "monster_skill",
+   "group": "Names",
+   "status": "wiki",
+   "basis": "Etrian Mystery Dungeon"
+  },
+  {
+   "jp": "ブラッドサック",
+   "en": "Bloodsucker",
+   "type": "monster_skill",
+   "group": "Names",
+   "status": "wiki",
+   "basis": "Etrian Mystery Dungeon"
+  },
+  {
+   "jp": "血塗れの刃",
+   "en": "Bloody Blade",
+   "type": "monster_skill",
+   "group": "Names",
+   "status": "wiki",
+   "basis": "Etrian Odyssey 2 Untold / Is called Blade in Etrian Odyssey 2"
+  },
+  {
+   "jp": "ブーメランフック",
+   "en": "Boomerang Hook",
+   "type": "monster_skill",
+   "group": "Names",
+   "status": "wiki",
+   "basis": "Etrian Mystery Dungeon"
+  },
+  {
+   "jp": "猪突猛進",
+   "en": "Bullrush",
+   "type": "monster_skill",
+   "group": "Names",
+   "status": "wiki",
+   "basis": "Etrian Mystery Dungeon"
+  },
+  {
+   "jp": "暴悪の牙",
+   "en": "Calamity Fangs",
+   "type": "monster_skill",
+   "group": "Names",
+   "status": "wiki",
+   "basis": "Etrian Odyssey 2 Untold"
+  },
+  {
+   "jp": "仲間呼び",
+   "en": "Call Allies",
+   "type": "monster_skill",
+   "group": "Names",
+   "status": "wiki",
+   "basis": "Etrian Mystery Dungeon"
+  },
+  {
+   "jp": "正対",
+   "en": "Call to Arms",
+   "type": "monster_skill",
+   "group": "Names",
+   "status": "wiki",
+   "basis": "Etrian Mystery Dungeon"
+  },
+  {
+   "jp": "百年の攻め",
+   "en": "Century Jaws",
+   "type": "monster_skill",
+   "group": "Names",
+   "status": "wiki",
+   "basis": "Etrian Mystery Dungeon"
+  },
+  {
+   "jp": "百年のまもり",
+   "en": "Century Shell",
+   "type": "monster_skill",
+   "group": "Names",
+   "status": "wiki",
+   "basis": "Etrian Mystery Dungeon"
+  },
+  {
+   "jp": "力溜め",
+   "en": "Charge",
+   "type": "monster_skill",
+   "group": "Names",
+   "status": "wiki",
+   "basis": "Etrian Mystery Dungeon"
+  },
+  {
+   "jp": "尾撃",
+   "en": "Chase Down",
+   "type": "monster_skill",
+   "group": "Names",
+   "status": "wiki",
+   "basis": "Etrian Odyssey 2 Untold / Is called Tail Whip in Etrian Odyssey 5"
+  },
+  {
+   "jp": "激突",
+   "en": "Clash",
+   "type": "monster_skill",
+   "group": "Names",
+   "status": "wiki",
+   "basis": "Etrian Odyssey Untold / Etrian Odyssey 2 Untold / Is called Violent Crash in Etrian Odyssey Nexus"
+  },
+  {
+   "jp": "薙ぎ払い",
+   "en": "Cleave",
+   "type": "monster_skill",
+   "group": "Names",
+   "status": "wiki",
+   "basis": "Etrian Mystery Dungeon"
+  },
+  {
+   "jp": "からみつき",
+   "en": "Cling",
+   "type": "monster_skill",
+   "group": "Names",
+   "status": "wiki",
+   "basis": "Etrian Odyssey Untold"
+  },
+  {
+   "jp": "巻きつく糸",
+   "en": "Cocoon",
+   "type": "monster_skill",
+   "group": "Names",
+   "status": "wiki",
+   "basis": "Etrian Mystery Dungeon"
+  },
+  {
+   "jp": "絡め取るツタ",
+   "en": "Coiling Vine",
+   "type": "monster_skill",
+   "group": "Names",
+   "status": "wiki",
+   "basis": "Etrian Mystery Dungeon"
+  },
+  {
+   "jp": "昏睡の叫び",
+   "en": "Coma Scream",
+   "type": "monster_skill",
+   "group": "Names",
+   "status": "wiki",
+   "basis": "Etrian Mystery Dungeon"
+  },
+  {
+   "jp": "困惑の叫び",
+   "en": "Confounding Roar",
+   "type": "monster_skill",
+   "group": "Names",
+   "status": "wiki",
+   "basis": "Etrian Mystery Dungeon"
+  },
+  {
+   "jp": "コークスクリュー",
+   "en": "Corkscrew",
+   "type": "monster_skill",
+   "group": "Names",
+   "status": "wiki",
+   "basis": "Etrian Mystery Dungeon"
+  },
+  {
+   "jp": "コロシッブオーラ",
+   "en": "Corrode",
+   "type": "monster_skill",
+   "group": "Names",
+   "status": "wiki",
+   "basis": "Etrian Mystery Dungeon"
+  },
+  {
+   "jp": "コロシッブアイ",
+   "en": "Corrosive Gaze",
+   "type": "monster_skill",
+   "group": "Names",
+   "status": "wiki",
+   "basis": "Etrian Mystery Dungeon"
+  },
+  {
+   "jp": "呪われし遠吠え",
+   "en": "Corrupt Howl",
+   "type": "monster_skill",
+   "group": "Names",
+   "status": "wiki",
+   "basis": "Etrian Mystery Dungeon"
+  },
+  {
+   "jp": "カウンターブロー",
+   "en": "Counter Blow",
+   "type": "monster_skill",
+   "group": "Names",
+   "status": "wiki",
+   "basis": "Etrian Mystery Dungeon"
+  },
+  {
+   "jp": "クラブウォール",
+   "en": "Crab Shell",
+   "type": "monster_skill",
+   "group": "Names",
+   "status": "wiki",
+   "basis": "Etrian Mystery Dungeon"
+  },
+  {
+   "jp": "狂牙",
+   "en": "Crazed Fang",
+   "type": "monster_skill",
+   "group": "Names",
+   "status": "wiki",
+   "basis": "Etrian Odyssey 2 Untold / Is called Rage Fangs in Etrian Odyssey Nexus"
+  },
+  {
+   "jp": "狂奮の瞳",
+   "en": "Crazed Glare",
+   "type": "monster_skill",
+   "group": "Names",
+   "status": "wiki",
+   "basis": "Etrian Odyssey 2 Untold"
+  },
+  {
+   "jp": "四肢潰し",
+   "en": "Cripple",
+   "type": "monster_skill",
+   "group": "Names",
+   "status": "wiki",
+   "basis": "Etrian Odyssey 2 Untold / Is called Crusher in Etrian Odyssey 2 / Is called Limb Crusher in Etrian Odyssey Nexus"
+  },
+  {
+   "jp": "クロスカウンター",
+   "en": "Cross Counter",
+   "type": "monster_skill",
+   "group": "Names",
+   "status": "wiki",
+   "basis": "Etrian Mystery Dungeon"
+  },
+  {
+   "jp": "クラッシュアーム",
+   "en": "Crushing Arm",
+   "type": "monster_skill",
+   "group": "Names",
+   "status": "wiki",
+   "basis": "Etrian Odyssey Untold / Etrian Odyssey 2 Untold / Etrian Odyssey Nexus"
+  },
+  {
+   "jp": "噛み砕き",
+   "en": "Crushing Bite",
+   "type": "monster_skill",
+   "group": "Names",
+   "status": "wiki",
+   "basis": "Etrian Odyssey 5"
+  },
+  {
+   "jp": "クラッシュキック",
+   "en": "Crushing Kick",
+   "type": "monster_skill",
+   "group": "Names",
+   "status": "wiki",
+   "basis": "Etrian Mystery Dungeon",
+   "note": "wiki qualifier removed or name made distinct for in-game use"
+  },
+  {
+   "jp": "しびれるキック",
+   "en": "Numbing Kick",
+   "type": "monster_skill",
+   "group": "Names",
+   "status": "wiki",
+   "basis": "Etrian Mystery Dungeon",
+   "note": "wiki qualifier removed or name made distinct for in-game use"
+  },
+  {
+   "jp": "水晶の誘い",
+   "en": "Crystal Lure",
+   "type": "monster_skill",
+   "group": "Names",
+   "status": "wiki",
+   "basis": "unofficial (wiki)"
+  },
+  {
+   "jp": "クリスタルシュート",
+   "en": "Crystal Shoot",
+   "type": "monster_skill",
+   "group": "Names",
+   "status": "wiki",
+   "basis": "unofficial (wiki)"
+  },
+  {
+   "jp": "呪炎キック",
+   "en": "Cursed Kick",
+   "type": "monster_skill",
+   "group": "Names",
+   "status": "wiki",
+   "basis": "Etrian Mystery Dungeon"
+  },
+  {
+   "jp": "呪いの胞子",
+   "en": "Cursed Spores",
+   "type": "monster_skill",
+   "group": "Names",
+   "status": "wiki",
+   "basis": "Etrian Mystery Dungeon"
+  },
+  {
+   "jp": "古竜の呪撃",
+   "en": "Cursed Strike",
+   "type": "monster_skill",
+   "group": "Names",
+   "status": "wiki",
+   "basis": "Etrian Mystery Dungeon"
+  },
+  {
+   "jp": "無道の闇刃",
+   "en": "Dark Blade",
+   "type": "monster_skill",
+   "group": "Names",
+   "status": "wiki",
+   "basis": "Etrian Odyssey 2 Untold"
+  },
+  {
+   "jp": "うかつな心",
+   "en": "Daydreaming",
+   "type": "monster_skill",
+   "group": "Names",
+   "status": "wiki",
+   "basis": "Etrian Mystery Dungeon"
+  },
+  {
+   "jp": "恐ろしき竜牙",
+   "en": "Deadly Fangs",
+   "type": "monster_skill",
+   "group": "Names",
+   "status": "wiki",
+   "basis": "Etrian Mystery Dungeon"
+  },
+  {
+   "jp": "必殺の前歯",
+   "en": "Deadly Incisor",
+   "type": "monster_skill",
+   "group": "Names",
+   "status": "wiki",
+   "basis": "Etrian Mystery Dungeon"
+  },
+  {
+   "jp": "死の眼光",
+   "en": "Death Stare",
+   "type": "monster_skill",
+   "group": "Names",
+   "status": "wiki",
+   "basis": "Etrian Odyssey Untold / Etrian Odyssey 2 Untold / Is called Glare in Etrian Odyssey 1 / Is called Death Glare in Etrian Odyssey Nexus"
+  },
+  {
+   "jp": "冥土の土産",
+   "en": "Death Tumble",
+   "type": "monster_skill",
+   "group": "Names",
+   "status": "wiki",
+   "basis": "Etrian Mystery Dungeon"
+  },
+  {
+   "jp": "死の黒刃",
+   "en": "Death's Edge",
+   "type": "monster_skill",
+   "group": "Names",
+   "status": "wiki",
+   "basis": "Etrian Odyssey 2 Untold / Is called Edge in Etrian Odyssey 2"
+  },
+  {
+   "jp": "防御隊列",
+   "en": "Defense Unit",
+   "type": "monster_skill",
+   "group": "Names",
+   "status": "wiki",
+   "basis": "Etrian Odyssey Untold / Etrian Odyssey 2 Untold / Is called Guard Line in Etrian Odyssey Nexus"
+  },
+  {
+   "jp": "悪魔のクチバシ",
+   "en": "Demon Beak",
+   "type": "monster_skill",
+   "group": "Names",
+   "status": "wiki",
+   "basis": "Etrian Mystery Dungeon"
+  },
+  {
+   "jp": "まるかじり",
+   "en": "Devour",
+   "type": "monster_skill",
+   "group": "Names",
+   "status": "wiki",
+   "basis": "Etrian Mystery Dungeon"
+  },
+  {
+   "jp": "仲間食い",
+   "en": "Devour Ally",
+   "type": "monster_skill",
+   "group": "Names",
+   "status": "wiki",
+   "basis": "Etrian Odyssey 4 / Etrian Odyssey Nexus / Is called Cannibalize in Etrian Odyssey 2 Untold / Is called Ally Devour in Etrian Odyssey 5"
+  },
+  {
+   "jp": "ダイブキック",
+   "en": "Dive Kick",
+   "type": "monster_skill",
+   "group": "Names",
+   "status": "wiki",
+   "basis": "Etrian Odyssey 2 Untold"
+  },
+  {
+   "jp": "ダイビングプレス",
+   "en": "Diving Press",
+   "type": "monster_skill",
+   "group": "Names",
+   "status": "wiki",
+   "basis": "Etrian Odyssey 4 / Etrian Odyssey Nexus"
+  },
+  {
+   "jp": "徹底抗戦",
+   "en": "Do or Die",
+   "type": "monster_skill",
+   "group": "Names",
+   "status": "wiki",
+   "basis": "Etrian Odyssey 2 Untold / Is called Absolute Fight in Etrian Odyssey Nexus"
+  },
+  {
+   "jp": "ダブルニードル",
+   "en": "Double Needle",
+   "type": "monster_skill",
+   "group": "Names",
+   "status": "wiki",
+   "basis": "Etrian Odyssey 2 Untold / Is called Needles in Etrian Odyssey 2"
+  },
+  {
+   "jp": "まどろむ視線",
+   "en": "Dozing Gaze",
+   "type": "monster_skill",
+   "group": "Names",
+   "status": "wiki",
+   "basis": "Etrian Odyssey 3 / Etrian Odyssey 4 / Etrian Odyssey Nexus"
+  },
+  {
+   "jp": "ドラゴンクロー",
+   "en": "Dragon Claw",
+   "type": "monster_skill",
+   "group": "Names",
+   "status": "wiki",
+   "basis": "Etrian Mystery Dungeon"
+  },
+  {
+   "jp": "ドラゴンビート",
+   "en": "Dragon Smash",
+   "type": "monster_skill",
+   "group": "Names",
+   "status": "wiki",
+   "basis": "Etrian Mystery Dungeon"
+  },
+  {
+   "jp": "ドラミング",
+   "en": "Drumming",
+   "type": "monster_skill",
+   "group": "Names",
+   "status": "wiki",
+   "basis": "unofficial (wiki)"
+  },
+  {
+   "jp": "電磁波",
+   "en": "EMP",
+   "type": "monster_skill",
+   "group": "Names",
+   "status": "wiki",
+   "basis": "Etrian Odyssey 2 Untold"
+  },
+  {
+   "jp": "とどろく咆哮",
+   "en": "Echoing Howl",
+   "type": "monster_skill",
+   "group": "Names",
+   "status": "wiki",
+   "basis": "Etrian Mystery Dungeon"
+  },
+  {
+   "jp": "帯電ダイブ",
+   "en": "Electric Dive",
+   "type": "monster_skill",
+   "group": "Names",
+   "status": "wiki",
+   "basis": "Etrian Mystery Dungeon"
+  },
+  {
+   "jp": "エレキインパクト",
+   "en": "Electric Impact",
+   "type": "monster_skill",
+   "group": "Names",
+   "status": "wiki",
+   "basis": "Etrian Odyssey 2 Untold"
+  },
+  {
+   "jp": "高圧電流の歩み",
+   "en": "Electric Soles",
+   "type": "monster_skill",
+   "group": "Names",
+   "status": "wiki",
+   "basis": "Etrian Mystery Dungeon"
+  },
+  {
+   "jp": "エレメントブレス",
+   "en": "Element Breath",
+   "type": "monster_skill",
+   "group": "Names",
+   "status": "wiki",
+   "basis": "unofficial (wiki)"
+  },
+  {
+   "jp": "帝王の守り",
+   "en": "Emperor Guard",
+   "type": "monster_skill",
+   "group": "Names",
+   "status": "wiki",
+   "basis": "Etrian Mystery Dungeon"
+  },
+  {
+   "jp": "EN移動",
+   "en": "EN Seeker",
+   "type": "monster_skill",
+   "group": "Names",
+   "status": "wiki",
+   "basis": "unofficial (wiki)"
+  },
+  {
+   "jp": "EN奪取",
+   "en": "EN Steal",
+   "type": "monster_skill",
+   "group": "Names",
+   "status": "wiki",
+   "basis": "unofficial (wiki)"
+  },
+  {
+   "jp": "EN投げ",
+   "en": "EN Throw",
+   "type": "monster_skill",
+   "group": "Names",
+   "status": "wiki",
+   "basis": "unofficial (wiki)"
+  },
+  {
+   "jp": "絡みの糸",
+   "en": "Ensnaring Web",
+   "type": "monster_skill",
+   "group": "Names",
+   "status": "wiki",
+   "basis": "Etrian Odyssey 2 Untold / Is called Web in Etrian Odyssey 2"
+  },
+  {
+   "jp": "陥れる凶罠",
+   "en": "Entrapment",
+   "type": "monster_skill",
+   "group": "Names",
+   "status": "wiki",
+   "basis": "Etrian Mystery Dungeon"
+  },
+  {
+   "jp": "デビルクライ",
+   "en": "Evil Cry",
+   "type": "monster_skill",
+   "group": "Names",
+   "status": "wiki",
+   "basis": "Etrian Mystery Dungeon"
+  },
+  {
+   "jp": "狂気の瞳",
+   "en": "Eye of Madness",
+   "type": "monster_skill",
+   "group": "Names",
+   "status": "wiki",
+   "basis": "Etrian Odyssey 2 Untold"
+  },
+  {
+   "jp": "猛進連牙",
+   "en": "Fang Flurry",
+   "type": "monster_skill",
+   "group": "Names",
+   "status": "wiki",
+   "basis": "Etrian Odyssey Untold / Etrian Odyssey 2 Untold"
+  },
+  {
+   "jp": "すくみあがる声",
+   "en": "Fearful Cry",
+   "type": "monster_skill",
+   "group": "Names",
+   "status": "wiki",
+   "basis": "Etrian Mystery Dungeon"
+  },
+  {
+   "jp": "恐怖の咆哮",
+   "en": "Fearsome Roar",
+   "type": "monster_skill",
+   "group": "Names",
+   "status": "wiki",
+   "basis": "Etrian Odyssey Untold / Etrian Odyssey 2 Untold / Is called Roar in Etrian Odyssey 1 and in Etrian Odyssey 2"
+  },
+  {
+   "jp": "フェザーストーム",
+   "en": "Feather Storm",
+   "type": "monster_skill",
+   "group": "Names",
+   "status": "wiki",
+   "basis": "unofficial (wiki)"
+  },
+  {
+   "jp": "刃のヒレ",
+   "en": "Fin Slash",
+   "type": "monster_skill",
+   "group": "Names",
+   "status": "wiki",
+   "basis": "Etrian Odyssey Untold / Is called Blade Fin in Etrian Odyssey Nexus"
+  },
+  {
+   "jp": "火の息吹",
+   "en": "Fire Breath",
+   "type": "monster_skill",
+   "group": "Names",
+   "status": "wiki",
+   "basis": "Etrian Mystery Dungeon",
+   "note": "wiki qualifier removed or name made distinct for in-game use"
+  },
+  {
+   "jp": "炎の息吹",
+   "en": "Burning Breath",
+   "type": "monster_skill",
+   "group": "Names",
+   "status": "wiki",
+   "basis": "Etrian Mystery Dungeon",
+   "note": "wiki qualifier removed or name made distinct for in-game use"
+  },
+  {
+   "jp": "炎神の憤怒",
+   "en": "Fire God's Fury",
+   "type": "monster_skill",
+   "group": "Names",
+   "status": "wiki",
+   "basis": "Etrian Odyssey 2 Untold / Is called Fury in Etrian Odyssey 2"
+  },
+  {
+   "jp": "火炎弾",
+   "en": "Fireball",
+   "type": "monster_skill",
+   "group": "Names",
+   "status": "wiki",
+   "basis": "Etrian Mystery Dungeon"
+  },
+  {
+   "jp": "火炎の吐息",
+   "en": "Flame Breath",
+   "type": "monster_skill",
+   "group": "Names",
+   "status": "wiki",
+   "basis": "Etrian Odyssey 4 / Etrian Odyssey 2 Untold / Is called Fumes in Etrian Odyssey 2 and Etrian Odyssey 3 / Is called Fire Breath in Etrian Odyssey Nexus"
+  },
+  {
+   "jp": "フレイムスロワー",
+   "en": "Flamethrower",
+   "type": "monster_skill",
+   "group": "Names",
+   "status": "wiki",
+   "basis": "Etrian Odyssey 4 / Etrian Odyssey Untold"
+  },
+  {
+   "jp": "灼熱前歯",
+   "en": "Flaming Fang",
+   "type": "monster_skill",
+   "group": "Names",
+   "status": "wiki",
+   "basis": "Etrian Mystery Dungeon"
+  },
+  {
+   "jp": "フラッシュ",
+   "en": "Flash",
+   "type": "monster_skill",
+   "group": "Names",
+   "status": "wiki",
+   "basis": "Etrian Odyssey 1 / Etrian Odyssey Untold / Etrian Odyssey 2 Untold"
+  },
+  {
+   "jp": "逃走の心",
+   "en": "Flight Instinct",
+   "type": "monster_skill",
+   "group": "Names",
+   "status": "wiki",
+   "basis": "Etrian Mystery Dungeon"
+  },
+  {
+   "jp": "打ち下ろし",
+   "en": "Flying Knuckle",
+   "type": "monster_skill",
+   "group": "Names",
+   "status": "wiki",
+   "basis": "Etrian Mystery Dungeon"
+  },
+  {
+   "jp": "足絡みの糸",
+   "en": "Foot Tangle",
+   "type": "monster_skill",
+   "group": "Names",
+   "status": "wiki",
+   "basis": "Etrian Mystery Dungeon"
+  },
+  {
+   "jp": "氷雪の息吹",
+   "en": "Freezing Breath",
+   "type": "monster_skill",
+   "group": "Names",
+   "status": "wiki",
+   "basis": "Etrian Odyssey 2 Untold / Is called Freezing in Etrian Odyssey 2"
+  },
+  {
+   "jp": "アイスブレス",
+   "en": "Frigid Breath",
+   "type": "monster_skill",
+   "group": "Names",
+   "status": "wiki",
+   "basis": "Etrian Mystery Dungeon"
+  },
+  {
+   "jp": "凍土の大鎌",
+   "en": "Frigid Scythe",
+   "type": "monster_skill",
+   "group": "Names",
+   "status": "wiki",
+   "basis": "Etrian Mystery Dungeon"
+  },
+  {
+   "jp": "冷凍の爪",
+   "en": "Frost Claw",
+   "type": "monster_skill",
+   "group": "Names",
+   "status": "wiki",
+   "basis": "Etrian Odyssey 4"
+  },
+  {
+   "jp": "氷鎌乱舞",
+   "en": "Frozen Fury",
+   "type": "monster_skill",
+   "group": "Names",
+   "status": "wiki",
+   "basis": "Etrian Mystery Dungeon"
+  },
+  {
+   "jp": "氷河の歩み",
+   "en": "Frozen Soles",
+   "type": "monster_skill",
+   "group": "Names",
+   "status": "wiki",
+   "basis": "Etrian Mystery Dungeon"
+  },
+  {
+   "jp": "フリーズアクセル",
+   "en": "Frozen Sphere",
+   "type": "monster_skill",
+   "group": "Names",
+   "status": "wiki",
+   "basis": "Etrian Odyssey 4"
+  },
+  {
+   "jp": "フローズンタン",
+   "en": "Frozen Tongue",
+   "type": "monster_skill",
+   "group": "Names",
+   "status": "wiki",
+   "basis": "Etrian Mystery Dungeon"
+  },
+  {
+   "jp": "憤怒の雷撃",
+   "en": "Fury",
+   "type": "monster_skill",
+   "group": "Names",
+   "status": "wiki",
+   "basis": "Etrian Odyssey 2"
+  },
+  {
+   "jp": "風の瞬き",
+   "en": "Gale",
+   "type": "monster_skill",
+   "group": "Names",
+   "status": "wiki",
+   "basis": "Etrian Odyssey Untold / Is called Wind Flash in Etrian Odyssey Nexus"
+  },
+  {
+   "jp": "ガベルスタンプ",
+   "en": "Gavel Bang",
+   "type": "monster_skill",
+   "group": "Names",
+   "status": "wiki",
+   "basis": "Etrian Odyssey 4"
+  },
+  {
+   "jp": "氷河の再生",
+   "en": "Glacial Regen",
+   "type": "monster_skill",
+   "group": "Names",
+   "status": "wiki",
+   "basis": "Etrian Mystery Dungeon"
+  },
+  {
+   "jp": "あっちいけ",
+   "en": "Go Away!",
+   "type": "monster_skill",
+   "group": "Names",
+   "status": "wiki",
+   "basis": "Etrian Mystery Dungeon"
+  },
+  {
+   "jp": "神嵐",
+   "en": "Godly Storm",
+   "type": "monster_skill",
+   "group": "Names",
+   "status": "wiki",
+   "basis": "Etrian Odyssey 4"
+  },
+  {
+   "jp": "重力波",
+   "en": "Gravity Wave",
+   "type": "monster_skill",
+   "group": "Names",
+   "status": "wiki",
+   "basis": "Etrian Odyssey 4"
+  },
+  {
+   "jp": "グラインダー",
+   "en": "Grinder",
+   "type": "monster_skill",
+   "group": "Names",
+   "status": "wiki",
+   "basis": "Etrian Mystery Dungeon"
+  },
+  {
+   "jp": "ギロチンアーム",
+   "en": "Guillotine Arm",
+   "type": "monster_skill",
+   "group": "Names",
+   "status": "wiki",
+   "basis": "Etrian Odyssey 4"
+  },
+  {
+   "jp": "ハンマーアーム",
+   "en": "Hammer Arm",
+   "type": "monster_skill",
+   "group": "Names",
+   "status": "wiki",
+   "basis": "unofficial (wiki)"
+  },
+  {
+   "jp": "ハンマーヘッド",
+   "en": "Hammerhead",
+   "type": "monster_skill",
+   "group": "Names",
+   "status": "wiki",
+   "basis": "Etrian Odyssey Untold / Etrian Odyssey 2 Untold / Etrian Odyssey Nexus"
+  },
+  {
+   "jp": "堅牢な防御",
+   "en": "Hardened Shell",
+   "type": "monster_skill",
+   "group": "Names",
+   "status": "wiki",
+   "basis": "Etrian Mystery Dungeon"
+  },
+  {
+   "jp": "堅殻",
+   "en": "Hard Shell",
+   "type": "monster_skill",
+   "group": "Names",
+   "status": "wiki",
+   "basis": "Etrian Odyssey 2 Untold / Is called Shell in Etrian Odyssey 2 and Etrian Odyssey 3"
+  },
+  {
+   "jp": "ハードスタンプ",
+   "en": "Hard Stamp",
+   "type": "monster_skill",
+   "group": "Names",
+   "status": "wiki",
+   "basis": "unofficial (wiki)"
+  },
+  {
+   "jp": "頭蓋割り",
+   "en": "Head Splitter",
+   "type": "monster_skill",
+   "group": "Names",
+   "status": "wiki",
+   "basis": "Etrian Odyssey 2 Untold / Is called Skullcrusher in Etrian Odyssey 5 / Is called Crusher in Etrian Odyssey 2"
+  },
+  {
+   "jp": "頭絡みの糸",
+   "en": "Head Tangle",
+   "type": "monster_skill",
+   "group": "Names",
+   "status": "wiki",
+   "basis": "Etrian Mystery Dungeon"
+  },
+  {
+   "jp": "癒しのまじない",
+   "en": "Healing Chant",
+   "type": "monster_skill",
+   "group": "Names",
+   "status": "wiki",
+   "basis": "Etrian Mystery Dungeon"
+  },
+  {
+   "jp": "天雷",
+   "en": "Heavenly Bolt",
+   "type": "monster_skill",
+   "group": "Names",
+   "status": "wiki",
+   "basis": "Etrian Mystery Dungeon"
+  },
+  {
+   "jp": "ヘヴィスタンプ",
+   "en": "Heavy Stamp",
+   "type": "monster_skill",
+   "group": "Names",
+   "status": "wiki",
+   "basis": "Etrian Mystery Dungeon"
+  },
+  {
+   "jp": "強打",
+   "en": "Heavy Strike",
+   "type": "monster_skill",
+   "group": "Names",
+   "status": "wiki",
+   "basis": "Etrian Mystery Dungeon"
+  },
+  {
+   "jp": "鈍重",
+   "en": "Heavy Weight",
+   "type": "monster_skill",
+   "group": "Names",
+   "status": "wiki",
+   "basis": "Etrian Mystery Dungeon"
+  },
+  {
+   "jp": "ヘルズクライ",
+   "en": "Hell Cry",
+   "type": "monster_skill",
+   "group": "Names",
+   "status": "wiki",
+   "basis": "Etrian Mystery Dungeon"
+  },
+  {
+   "jp": "黄泉の糸",
+   "en": "Hell Thread",
+   "type": "monster_skill",
+   "group": "Names",
+   "status": "wiki",
+   "basis": "Etrian Odyssey 2 Untold / Is called Thread in Etrian Odyssey 2"
+  },
+  {
+   "jp": "たすけて魔物さん",
+   "en": "Help Me!",
+   "type": "monster_skill",
+   "group": "Names",
+   "status": "wiki",
+   "basis": "Etrian Mystery Dungeon"
+  },
+  {
+   "jp": "角撃",
+   "en": "Horn Smash",
+   "type": "monster_skill",
+   "group": "Names",
+   "status": "wiki",
+   "basis": "Etrian Odyssey 2 Untold / Is called Horn Strike in Etrian Odyssey Nexus"
+  },
+  {
+   "jp": "悪夢の晩餐",
+   "en": "Horror Banquet",
+   "type": "monster_skill",
+   "group": "Names",
+   "status": "wiki",
+   "basis": "Etrian Odyssey 2 Untold / Is called Banquet in Etrian Odyssey 2"
+  },
+  {
+   "jp": "吹雪の息",
+   "en": "Blizzard Breath",
+   "type": "monster_skill",
+   "group": "Names",
+   "status": "wiki",
+   "basis": "Etrian Mystery Dungeon",
+   "note": "wiki qualifier removed or name made distinct for in-game use"
+  },
+  {
+   "jp": "氷の息吹",
+   "en": "Ice Breath",
+   "type": "monster_skill",
+   "group": "Names",
+   "status": "wiki",
+   "basis": "Etrian Mystery Dungeon",
+   "note": "wiki qualifier removed or name made distinct for in-game use"
+  },
+  {
+   "jp": "アイスクラッシュ",
+   "en": "Ice Crush",
+   "type": "monster_skill",
+   "group": "Names",
+   "status": "wiki",
+   "basis": "Etrian Mystery Dungeon"
+  },
+  {
+   "jp": "氷の境界",
+   "en": "Ice Domain",
+   "type": "monster_skill",
+   "group": "Names",
+   "status": "wiki",
+   "basis": "Etrian Mystery Dungeon"
+  },
+  {
+   "jp": "流氷の尾びれ",
+   "en": "Ice Fin",
+   "type": "monster_skill",
+   "group": "Names",
+   "status": "wiki",
+   "basis": "Etrian Odyssey 2 / Etrian Odyssey 2 Untold"
+  },
+  {
+   "jp": "氷弾",
+   "en": "Ice Shot",
+   "type": "monster_skill",
+   "group": "Names",
+   "status": "wiki",
+   "basis": "Etrian Mystery Dungeon"
+  },
+  {
+   "jp": "アイシクル",
+   "en": "Icicle",
+   "type": "monster_skill",
+   "group": "Names",
+   "status": "wiki",
+   "basis": "Etrian Mystery Dungeon"
+  },
+  {
+   "jp": "凍える霧",
+   "en": "Icy Mist",
+   "type": "monster_skill",
+   "group": "Names",
+   "status": "wiki",
+   "basis": "Etrian Mystery Dungeon"
+  },
+  {
+   "jp": "氷自爆",
+   "en": "Icy Ruin",
+   "type": "monster_skill",
+   "group": "Names",
+   "status": "wiki",
+   "basis": "Etrian Mystery Dungeon"
+  },
+  {
+   "jp": "ぷかぷか",
+   "en": "Idle Float",
+   "type": "monster_skill",
+   "group": "Names",
+   "status": "wiki",
+   "basis": "Etrian Mystery Dungeon"
+  },
+  {
+   "jp": "インパクトキック",
+   "en": "Impact Kick",
+   "type": "monster_skill",
+   "group": "Names",
+   "status": "wiki",
+   "basis": "unofficial (wiki)"
+  },
+  {
+   "jp": "アイテム移動",
+   "en": "Item Seeker",
+   "type": "monster_skill",
+   "group": "Names",
+   "status": "wiki",
+   "basis": "Etrian Mystery Dungeon"
+  },
+  {
+   "jp": "ジェットアッパー",
+   "en": "Jet Uppercut",
+   "type": "monster_skill",
+   "group": "Names",
+   "status": "wiki",
+   "basis": "Etrian Mystery Dungeon"
+  },
+  {
+   "jp": "ジャンプ",
+   "en": "Jump",
+   "type": "monster_skill",
+   "group": "Names",
+   "status": "wiki",
+   "basis": "Etrian Mystery Dungeon"
+  },
+  {
+   "jp": "ジャンピング",
+   "en": "Jumping",
+   "type": "monster_skill",
+   "group": "Names",
+   "status": "wiki",
+   "basis": "Etrian Odyssey Nexus / Is called Jump in Etrian Odyssey 3, Etrian Odyssey 4, / Etrian Odyssey Untold and Etrian Odyssey 2 Untold"
+  },
+  {
+   "jp": "飛び蹴り",
+   "en": "Jump Kick",
+   "type": "monster_skill",
+   "group": "Names",
+   "status": "wiki",
+   "basis": "Etrian Mystery Dungeon"
+  },
+  {
+   "jp": "ついてこれる？",
+   "en": "Keep Up!",
+   "type": "monster_skill",
+   "group": "Names",
+   "status": "wiki",
+   "basis": "Etrian Mystery Dungeon"
+  },
+  {
+   "jp": "王者の爪",
+   "en": "King's Claws",
+   "type": "monster_skill",
+   "group": "Names",
+   "status": "wiki",
+   "basis": "Etrian Mystery Dungeon"
+  },
+  {
+   "jp": "王者の咆哮",
+   "en": "King's Roar",
+   "type": "monster_skill",
+   "group": "Names",
+   "status": "wiki",
+   "basis": "Etrian Mystery Dungeon"
+  },
+  {
+   "jp": "稲妻呼び",
+   "en": "Lightning Call",
+   "type": "monster_skill",
+   "group": "Names",
+   "status": "wiki",
+   "basis": "Etrian Mystery Dungeon"
+  },
+  {
+   "jp": "音速切り",
+   "en": "Mach Slash",
+   "type": "monster_skill",
+   "group": "Names",
+   "status": "wiki",
+   "basis": "Etrian Odyssey Untold"
+  },
+  {
+   "jp": "猛突進",
+   "en": "Mad Charge",
+   "type": "monster_skill",
+   "group": "Names",
+   "status": "wiki",
+   "basis": "Etrian Odyssey 3 / Etrian Odyssey 4 / Is called Violent Rush in Etrian Odyssey Untold / Is called Fierce Rush in Etrian Odyssey Nexus"
+  },
+  {
+   "jp": "狂惑ノイズ",
+   "en": "Maddening Noise",
+   "type": "monster_skill",
+   "group": "Names",
+   "status": "wiki",
+   "basis": "Etrian Mystery Dungeon"
+  },
+  {
+   "jp": "狂気のリンプン",
+   "en": "Madness Dust",
+   "type": "monster_skill",
+   "group": "Names",
+   "status": "wiki",
+   "basis": "Etrian Odyssey 2 Untold / Is called Madness Spores in Etrian Odyssey 4 / Is called Scales in Etrian Odyssey 2 / Is called Insanity Scales in Etrian Odyssey Nexus"
+  },
+  {
+   "jp": "幻覚催眠",
+   "en": "Mesmerize",
+   "type": "monster_skill",
+   "group": "Names",
+   "status": "wiki",
+   "basis": "Etrian Mystery Dungeon"
+  },
+  {
+   "jp": "千年の攻め",
+   "en": "Millennium Jaws",
+   "type": "monster_skill",
+   "group": "Names",
+   "status": "wiki",
+   "basis": "Etrian Mystery Dungeon"
+  },
+  {
+   "jp": "千年のまもり",
+   "en": "Millennium Shell",
+   "type": "monster_skill",
+   "group": "Names",
+   "status": "wiki",
+   "basis": "Etrian Mystery Dungeon"
+  },
+  {
+   "jp": "マグマの歩み",
+   "en": "Molten Soles",
+   "type": "monster_skill",
+   "group": "Names",
+   "status": "wiki",
+   "basis": "Etrian Mystery Dungeon"
+  },
+  {
+   "jp": "癒しの蜜",
+   "en": "Nectar Salve",
+   "type": "monster_skill",
+   "group": "Names",
+   "status": "wiki",
+   "basis": "Etrian Odyssey Untold / Is called Healing Honey in Etrian Odyssey Nexus"
+  },
+  {
+   "jp": "棘の雨",
+   "en": "Needle Rain",
+   "type": "monster_skill",
+   "group": "Names",
+   "status": "wiki",
+   "basis": "Etrian Mystery Dungeon"
+  },
+  {
+   "jp": "針",
+   "en": "Needle",
+   "type": "monster_skill",
+   "group": "Names",
+   "status": "wiki",
+   "basis": "unofficial (wiki)"
+  },
+  {
+   "jp": "痺れ胞子",
+   "en": "Nerve Spore",
+   "type": "monster_skill",
+   "group": "Names",
+   "status": "wiki",
+   "basis": "Etrian Mystery Dungeon"
+  },
+  {
+   "jp": "麻痺のリンプン",
+   "en": "Nerve Spores",
+   "type": "monster_skill",
+   "group": "Names",
+   "status": "wiki",
+   "basis": "Etrian Odyssey 4"
+  },
+  {
+   "jp": "炸裂液",
+   "en": "Nitro",
+   "type": "monster_skill",
+   "group": "Names",
+   "status": "wiki",
+   "basis": "Etrian Odyssey 1 / Etrian Odyssey Untold"
+  },
+  {
+   "jp": "麻痺毒針",
+   "en": "Numbing Sting",
+   "type": "monster_skill",
+   "group": "Names",
+   "status": "wiki",
+   "basis": "Etrian Odyssey Untold / Is called Venom in Etrian Odyssey 1"
+  },
+  {
+   "jp": "オイルスピン",
+   "en": "Oil Spin",
+   "type": "monster_skill",
+   "group": "Names",
+   "status": "wiki",
+   "basis": "Etrian Mystery Dungeon"
+  },
+  {
+   "jp": "オーバースイング",
+   "en": "Overhand Swing",
+   "type": "monster_skill",
+   "group": "Names",
+   "status": "wiki",
+   "basis": "Etrian Mystery Dungeon"
+  },
+  {
+   "jp": "痺れ爆発",
+   "en": "Palsy Destruct",
+   "type": "monster_skill",
+   "group": "Names",
+   "status": "wiki",
+   "basis": "Etrian Mystery Dungeon"
+  },
+  {
+   "jp": "混乱の花粉",
+   "en": "Panic Pollen",
+   "type": "monster_skill",
+   "group": "Names",
+   "status": "wiki",
+   "basis": "Etrian Mystery Dungeon"
+  },
+  {
+   "jp": "混乱の胞子",
+   "en": "Panic Spores",
+   "type": "monster_skill",
+   "group": "Names",
+   "status": "wiki",
+   "basis": "Etrian Mystery Dungeon"
+  },
+  {
+   "jp": "狂おしい異臭",
+   "en": "Panic Stench",
+   "type": "monster_skill",
+   "group": "Names",
+   "status": "wiki",
+   "basis": "Etrian Mystery Dungeon"
+  },
+  {
+   "jp": "甘美な痺れ",
+   "en": "Paralysis",
+   "type": "monster_skill",
+   "group": "Names",
+   "status": "wiki",
+   "basis": "Etrian Odyssey Untold"
+  },
+  {
+   "jp": "麻痺糸",
+   "en": "Paralyze",
+   "type": "monster_skill",
+   "group": "Names",
+   "status": "wiki",
+   "basis": "Etrian Mystery Dungeon"
+  },
+  {
+   "jp": "舞い散る花びら",
+   "en": "Petals",
+   "type": "monster_skill",
+   "group": "Names",
+   "status": "wiki",
+   "basis": "Etrian Odyssey 1 / Etrian Odyssey 2 / Etrian Odyssey 3 / Etrian Odyssey 4 / Is called Dancing Petals in Etrian Odyssey Untold and Etrian Odyssey 2 Untold"
+  },
+  {
+   "jp": "貫く尖爪",
+   "en": "Piercing Claw",
+   "type": "monster_skill",
+   "group": "Names",
+   "status": "wiki",
+   "basis": "Etrian Mystery Dungeon"
+  },
+  {
+   "jp": "毒手拳",
+   "en": "Poison",
+   "type": "monster_skill",
+   "group": "Names",
+   "status": "wiki",
+   "basis": "Etrian Odyssey 2"
+  },
+  {
+   "jp": "貪欲な毒尾",
+   "en": "Poison Barb",
+   "type": "monster_skill",
+   "group": "Names",
+   "status": "wiki",
+   "basis": "Etrian Mystery Dungeon"
+  },
+  {
+   "jp": "毒の粉",
+   "en": "Poison Dust",
+   "type": "monster_skill",
+   "group": "Names",
+   "status": "wiki",
+   "basis": "Etrian Mystery Dungeon"
+  },
+  {
+   "jp": "毒の花粉",
+   "en": "Poison Pollen",
+   "type": "monster_skill",
+   "group": "Names",
+   "status": "wiki",
+   "basis": "Etrian Mystery Dungeon"
+  },
+  {
+   "jp": "毒のリンプン",
+   "en": "Poison Scales",
+   "type": "monster_skill",
+   "group": "Names",
+   "status": "wiki",
+   "basis": "Etrian Mystery Dungeon"
+  },
+  {
+   "jp": "猛毒の胞子",
+   "en": "Poison Spores",
+   "type": "monster_skill",
+   "group": "Names",
+   "status": "wiki",
+   "basis": "Etrian Mystery Dungeon"
+  },
+  {
+   "jp": "毒針",
+   "en": "Poison Sting",
+   "type": "monster_skill",
+   "group": "Names",
+   "status": "wiki",
+   "basis": "Etrian Mystery Dungeon"
+  },
+  {
+   "jp": "毒縛の息",
+   "en": "Poisonous Bind",
+   "type": "monster_skill",
+   "group": "Names",
+   "status": "wiki",
+   "basis": "Etrian Mystery Dungeon"
+  },
+  {
+   "jp": "パワーハンマー",
+   "en": "Power Hammer",
+   "type": "monster_skill",
+   "group": "Names",
+   "status": "wiki",
+   "basis": "unofficial (wiki)"
+  },
+  {
+   "jp": "パワーレイジ",
+   "en": "Powerful Rage",
+   "type": "monster_skill",
+   "group": "Names",
+   "status": "wiki",
+   "basis": "Etrian Odyssey Untold / Etrian Odyssey 2 Untold"
+  },
+  {
+   "jp": "捕食の冷気",
+   "en": "Predatory Ice",
+   "type": "monster_skill",
+   "group": "Names",
+   "status": "wiki",
+   "basis": "Etrian Mystery Dungeon"
+  },
+  {
+   "jp": "濃紫の煙霧",
+   "en": "Purple Mist",
+   "type": "monster_skill",
+   "group": "Names",
+   "status": "wiki",
+   "basis": "Etrian Odyssey 4"
+  },
+  {
+   "jp": "怒涛の牙",
+   "en": "Raging Fangs",
+   "type": "monster_skill",
+   "group": "Names",
+   "status": "wiki",
+   "basis": "Etrian Mystery Dungeon"
+  },
+  {
+   "jp": "火竜の猛攻",
+   "en": "Raging Strike",
+   "type": "monster_skill",
+   "group": "Names",
+   "status": "wiki",
+   "basis": "Etrian Mystery Dungeon"
+  },
+  {
+   "jp": "ぶちかまし",
+   "en": "Ram",
+   "type": "monster_skill",
+   "group": "Names",
+   "status": "wiki",
+   "basis": "Etrian Mystery Dungeon"
+  },
+  {
+   "jp": "大暴れ",
+   "en": "Rampage",
+   "type": "monster_skill",
+   "group": "Names",
+   "status": "wiki",
+   "basis": "Etrian Mystery Dungeon"
+  },
+  {
+   "jp": "死神の爪",
+   "en": "Reaper Claws",
+   "type": "monster_skill",
+   "group": "Names",
+   "status": "wiki",
+   "basis": "Etrian Mystery Dungeon"
+  },
+  {
+   "jp": "火竜の激震",
+   "en": "Red Fang",
+   "type": "monster_skill",
+   "group": "Names",
+   "status": "wiki",
+   "basis": "Etrian Mystery Dungeon"
+  },
+  {
+   "jp": "リジェネ",
+   "en": "Regen",
+   "type": "monster_skill",
+   "group": "Names",
+   "status": "wiki",
+   "basis": "Etrian Odyssey 1 / Etrian Odyssey 2 / Etrian Odyssey 3 / Etrian Odyssey 4 / Etrian Odyssey Untold / Etrian Odyssey 2 Untold / Etrian Odyssey Nexus"
+  },
+  {
+   "jp": "拒絶の針",
+   "en": "Rejection Needle",
+   "type": "monster_skill",
+   "group": "Names",
+   "status": "wiki",
+   "basis": "Etrian Odyssey 2 Untold"
+  },
+  {
+   "jp": "投げ返し",
+   "en": "Return Toss",
+   "type": "monster_skill",
+   "group": "Names",
+   "status": "wiki",
+   "basis": "Etrian Mystery Dungeon"
+  },
+  {
+   "jp": "仇の刃",
+   "en": "Revenge Blade",
+   "type": "monster_skill",
+   "group": "Names",
+   "status": "wiki",
+   "basis": "Etrian Mystery Dungeon"
+  },
+  {
+   "jp": "リベンジニードル",
+   "en": "Revenge Needle",
+   "type": "monster_skill",
+   "group": "Names",
+   "status": "wiki",
+   "basis": "Etrian Odyssey 2 Untold"
+  },
+  {
+   "jp": "リバーサルビート",
+   "en": "Reversal Beat",
+   "type": "monster_skill",
+   "group": "Names",
+   "status": "wiki",
+   "basis": "Etrian Odyssey 2 Untold"
+  },
+  {
+   "jp": "掻き切る爪",
+   "en": "Ripping Claws",
+   "type": "monster_skill",
+   "group": "Names",
+   "status": "wiki",
+   "basis": "Etrian Odyssey 2 Untold"
+  },
+  {
+   "jp": "消化液増加",
+   "en": "Rising Bile",
+   "type": "monster_skill",
+   "group": "Names",
+   "status": "wiki",
+   "basis": "Etrian Mystery Dungeon"
+  },
+  {
+   "jp": "咆哮",
+   "en": "Roar",
+   "type": "monster_skill",
+   "group": "Names",
+   "status": "wiki",
+   "basis": "Etrian Odyssey 3 / Etrian Odyssey 4"
+  },
+  {
+   "jp": "轟雷",
+   "en": "Roaring Thunder",
+   "type": "monster_skill",
+   "group": "Names",
+   "status": "wiki",
+   "basis": "Etrian Mystery Dungeon"
+  },
+  {
+   "jp": "ロックハンマー",
+   "en": "Rock Hammer",
+   "type": "monster_skill",
+   "group": "Names",
+   "status": "wiki",
+   "basis": "Etrian Odyssey Untold / Etrian Odyssey 2 Untold / Etrian Odyssey Nexus / Is called Hammer in Etrian Odyssey 1 and Etrian Odyssey 2"
+  },
+  {
+   "jp": "破壊の一撃",
+   "en": "Ruinous Strike",
+   "type": "monster_skill",
+   "group": "Names",
+   "status": "wiki",
+   "basis": "Etrian Mystery Dungeon"
+  },
+  {
+   "jp": "にげろー",
+   "en": "Run Away!",
+   "type": "monster_skill",
+   "group": "Names",
+   "status": "wiki",
+   "basis": "Etrian Mystery Dungeon"
+  },
+  {
+   "jp": "突撃",
+   "en": "Rush",
+   "type": "monster_skill",
+   "group": "Names",
+   "status": "wiki",
+   "basis": "Etrian Mystery Dungeon"
+  },
+  {
+   "jp": "体当たり",
+   "en": "Rush Attack",
+   "type": "monster_skill",
+   "group": "Names",
+   "status": "wiki",
+   "basis": "Etrian Mystery Dungeon"
+  },
+  {
+   "jp": "砂塵の翼",
+   "en": "Sand Wing",
+   "type": "monster_skill",
+   "group": "Names",
+   "status": "wiki",
+   "basis": "Etrian Odyssey 4"
+  },
+  {
+   "jp": "鋸刃薙ぎ",
+   "en": "Saw Slash",
+   "type": "monster_skill",
+   "group": "Names",
+   "status": "wiki",
+   "basis": "Etrian Odyssey Untold"
+  },
+  {
+   "jp": "激怒のはさみ",
+   "en": "Scissor Wrath",
+   "type": "monster_skill",
+   "group": "Names",
+   "status": "wiki",
+   "basis": "Etrian Mystery Dungeon"
+  },
+  {
+   "jp": "灼熱地獄",
+   "en": "Scorching Hell",
+   "type": "monster_skill",
+   "group": "Names",
+   "status": "wiki",
+   "basis": "Etrian Mystery Dungeon"
+  },
+  {
+   "jp": "灼熱光線",
+   "en": "Scorching Laser",
+   "type": "monster_skill",
+   "group": "Names",
+   "status": "wiki",
+   "basis": "Etrian Odyssey 2 Untold"
+  },
+  {
+   "jp": "大鎌乱舞",
+   "en": "Scythe Dance",
+   "type": "monster_skill",
+   "group": "Names",
+   "status": "wiki",
+   "basis": "Etrian Mystery Dungeon"
+  },
+  {
+   "jp": "ファイアブレス",
+   "en": "Searing Breath",
+   "type": "monster_skill",
+   "group": "Names",
+   "status": "wiki",
+   "basis": "Etrian Mystery Dungeon"
+  },
+  {
+   "jp": "自爆",
+   "en": "Self-Destruct",
+   "type": "monster_skill",
+   "group": "Names",
+   "status": "wiki",
+   "basis": "Etrian Mystery Dungeon"
+  },
+  {
+   "jp": "罠製造",
+   "en": "Set Trap",
+   "type": "monster_skill",
+   "group": "Names",
+   "status": "wiki",
+   "basis": "Etrian Mystery Dungeon"
+  },
+  {
+   "jp": "インザダーク",
+   "en": "Shadowy Stab",
+   "type": "monster_skill",
+   "group": "Names",
+   "status": "wiki",
+   "basis": "Etrian Mystery Dungeon"
+  },
+  {
+   "jp": "鋭利な爪",
+   "en": "Sharp Claw",
+   "type": "monster_skill",
+   "group": "Names",
+   "status": "wiki",
+   "basis": "Etrian Mystery Dungeon"
+  },
+  {
+   "jp": "シェルキャッスル",
+   "en": "Shell Castle",
+   "type": "monster_skill",
+   "group": "Names",
+   "status": "wiki",
+   "basis": "Etrian Mystery Dungeon"
+  },
+  {
+   "jp": "甲殻の防壁",
+   "en": "Shell Wall",
+   "type": "monster_skill",
+   "group": "Names",
+   "status": "wiki",
+   "basis": "Etrian Mystery Dungeon"
+  },
+  {
+   "jp": "シールドシェル",
+   "en": "Shielding Shell",
+   "type": "monster_skill",
+   "group": "Names",
+   "status": "wiki",
+   "basis": "Etrian Odyssey 2 Untold / Is called Shield Shell in Etrian Odyssey Nexus"
+  },
+  {
+   "jp": "ひかる",
+   "en": "Shine",
+   "type": "monster_skill",
+   "group": "Names",
+   "status": "wiki",
+   "basis": "unofficial (wiki)"
+  },
+  {
+   "jp": "戦慄の眼光",
+   "en": "Shivering Glare",
+   "type": "monster_skill",
+   "group": "Names",
+   "status": "wiki",
+   "basis": "Etrian Mystery Dungeon"
+  },
+  {
+   "jp": "金切り声",
+   "en": "Shrill Voice",
+   "type": "monster_skill",
+   "group": "Names",
+   "status": "wiki",
+   "basis": "Etrian Mystery Dungeon"
+  },
+  {
+   "jp": "白銀の炎弾",
+   "en": "Silver Bullet",
+   "type": "monster_skill",
+   "group": "Names",
+   "status": "wiki",
+   "basis": "Etrian Odyssey 2 Untold"
+  },
+  {
+   "jp": "殺戮の光刃",
+   "en": "Slaughter Blade",
+   "type": "monster_skill",
+   "group": "Names",
+   "status": "wiki",
+   "basis": "Etrian Odyssey 2 Untold / Is called Sever in Etrian Odyssey 2"
+  },
+  {
+   "jp": "スリープブレス",
+   "en": "Sleep Breath",
+   "type": "monster_skill",
+   "group": "Names",
+   "status": "wiki",
+   "basis": "Etrian Odyssey Untold / Etrian Odyssey Nexus / Is called Slumber in Etrian Odyssey 1"
+  },
+  {
+   "jp": "昏睡の花粉",
+   "en": "Coma Pollen",
+   "type": "monster_skill",
+   "group": "Names",
+   "status": "wiki",
+   "basis": "Etrian Odyssey Untold / Etrian Odyssey 2 Untold",
+   "note": "wiki qualifier removed or name made distinct for in-game use"
+  },
+  {
+   "jp": "眠りの花粉",
+   "en": "Sleep Pollen",
+   "type": "monster_skill",
+   "group": "Names",
+   "status": "wiki",
+   "basis": "Etrian Mystery Dungeon",
+   "note": "wiki qualifier removed or name made distinct for in-game use"
+  },
+  {
+   "jp": "スリープスタンプ",
+   "en": "Sleep Stomp",
+   "type": "monster_skill",
+   "group": "Names",
+   "status": "wiki",
+   "basis": "Etrian Odyssey 4"
+  },
+  {
+   "jp": "切り刻み",
+   "en": "Slice and Dice",
+   "type": "monster_skill",
+   "group": "Names",
+   "status": "wiki",
+   "basis": "Etrian Odyssey 2 Untold / Etrian Odyssey Nexus / Is called Mince in Etrian Odyssey 4"
+  },
+  {
+   "jp": "ウォーハンマー",
+   "en": "Smash",
+   "type": "monster_skill",
+   "group": "Names",
+   "status": "wiki",
+   "basis": "Etrian Odyssey 1 / Etrian Odyssey 2 / Is called Warhammer in Etrian Odyssey 2 Untold"
+  },
+  {
+   "jp": "スマッシュプレス",
+   "en": "Smashing Press",
+   "type": "monster_skill",
+   "group": "Names",
+   "status": "wiki",
+   "basis": "Etrian Odyssey 4"
+  },
+  {
+   "jp": "マイマイマーチ",
+   "en": "Snail March",
+   "type": "monster_skill",
+   "group": "Names",
+   "status": "wiki",
+   "basis": "Etrian Odyssey 2 Untold"
+  },
+  {
+   "jp": "回り込み",
+   "en": "Sneak Around",
+   "type": "monster_skill",
+   "group": "Names",
+   "status": "wiki",
+   "basis": "Etrian Mystery Dungeon"
+  },
+  {
+   "jp": "劈く叫び",
+   "en": "Sonic Scream",
+   "type": "monster_skill",
+   "group": "Names",
+   "status": "wiki",
+   "basis": "Etrian Mystery Dungeon"
+  },
+  {
+   "jp": "スパーク",
+   "en": "Spark",
+   "type": "monster_skill",
+   "group": "Names",
+   "status": "wiki",
+   "basis": "Etrian Odyssey 4 / Etrian Odyssey Untold / Etrian Odyssey Nexus"
+  },
+  {
+   "jp": "健脚",
+   "en": "Speed Walker",
+   "type": "monster_skill",
+   "group": "Names",
+   "status": "wiki",
+   "basis": "Etrian Mystery Dungeon"
+  },
+  {
+   "jp": "棘つき鉄球",
+   "en": "Spiked Ball",
+   "type": "monster_skill",
+   "group": "Names",
+   "status": "wiki",
+   "basis": "Etrian Mystery Dungeon"
+  },
+  {
+   "jp": "分裂Ⅰ",
+   "en": "Split I",
+   "type": "monster_skill",
+   "group": "Names",
+   "status": "wiki",
+   "basis": "unofficial (wiki)"
+  },
+  {
+   "jp": "分裂Ⅱ",
+   "en": "Split II",
+   "type": "monster_skill",
+   "group": "Names",
+   "status": "wiki",
+   "basis": "unofficial (wiki)"
+  },
+  {
+   "jp": "ねばつく舌",
+   "en": "Sticky Tongue",
+   "type": "monster_skill",
+   "group": "Names",
+   "status": "wiki",
+   "basis": "Etrian Mystery Dungeon"
+  },
+  {
+   "jp": "踏みつけ",
+   "en": "Stomp",
+   "type": "monster_skill",
+   "group": "Names",
+   "status": "wiki",
+   "basis": "Etrian Mystery Dungeon"
+  },
+  {
+   "jp": "怪しいまじない",
+   "en": "Strange Chant",
+   "type": "monster_skill",
+   "group": "Names",
+   "status": "wiki",
+   "basis": "Etrian Mystery Dungeon"
+  },
+  {
+   "jp": "叩きつけ",
+   "en": "Strike Down",
+   "type": "monster_skill",
+   "group": "Names",
+   "status": "wiki",
+   "basis": "Etrian Odyssey 2 Untold / Is called Slam in Etrian Odyssey 5"
+  },
+  {
+   "jp": "突き上げ",
+   "en": "Strike Up",
+   "type": "monster_skill",
+   "group": "Names",
+   "status": "wiki",
+   "basis": "Etrian Odyssey Untold / Etrian Odyssey 2 Untold / Is called Thrust Up in Etrian Odyssey Nexus"
+  },
+  {
+   "jp": "たたきつけ",
+   "en": "Strikedown",
+   "type": "monster_skill",
+   "group": "Names",
+   "status": "wiki",
+   "basis": "Etrian Odyssey Untold"
+  },
+  {
+   "jp": "麻痺針",
+   "en": "Stun Needle",
+   "type": "monster_skill",
+   "group": "Names",
+   "status": "wiki",
+   "basis": "Etrian Mystery Dungeon"
+  },
+  {
+   "jp": "巻きつくツタ",
+   "en": "Tangling Vine",
+   "type": "monster_skill",
+   "group": "Names",
+   "status": "wiki",
+   "basis": "Etrian Mystery Dungeon"
+  },
+  {
+   "jp": "ターゲットサイト",
+   "en": "Target Search",
+   "type": "monster_skill",
+   "group": "Names",
+   "status": "wiki",
+   "basis": "Etrian Mystery Dungeon"
+  },
+  {
+   "jp": "引き裂き",
+   "en": "Tear Apart",
+   "type": "monster_skill",
+   "group": "Names",
+   "status": "wiki",
+   "basis": "Etrian Mystery Dungeon"
+  },
+  {
+   "jp": "引きちぎる大爪",
+   "en": "Tearing Claws",
+   "type": "monster_skill",
+   "group": "Names",
+   "status": "wiki",
+   "basis": "Etrian Odyssey 2 Untold / Is called Ripping Claw in Etrian Odyssey 4 / Is called Rending Claw in Etrian Odyssey Nexus"
+  },
+  {
+   "jp": "恫喝",
+   "en": "Terrifying Roar",
+   "type": "monster_skill",
+   "group": "Names",
+   "status": "wiki",
+   "basis": "Etrian Mystery Dungeon"
+  },
+  {
+   "jp": "恐怖の大針",
+   "en": "Terror Sting",
+   "type": "monster_skill",
+   "group": "Names",
+   "status": "wiki",
+   "basis": "Etrian Odyssey Untold / Etrian Odyssey 2 Untold"
+  },
+  {
+   "jp": "アイテム奪取",
+   "en": "Theft",
+   "type": "monster_skill",
+   "group": "Names",
+   "status": "wiki",
+   "basis": "Etrian Mystery Dungeon"
+  },
+  {
+   "jp": "熱波",
+   "en": "Thermal Wave",
+   "type": "monster_skill",
+   "group": "Names",
+   "status": "wiki",
+   "basis": "Etrian Mystery Dungeon"
+  },
+  {
+   "jp": "投げ飛ばし",
+   "en": "Throw",
+   "type": "monster_skill",
+   "group": "Names",
+   "status": "wiki",
+   "basis": "Etrian Mystery Dungeon"
+  },
+  {
+   "jp": "投げ付け",
+   "en": "Throw Away",
+   "type": "monster_skill",
+   "group": "Names",
+   "status": "wiki",
+   "basis": "Etrian Mystery Dungeon"
+  },
+  {
+   "jp": "投石",
+   "en": "Throw Stone",
+   "type": "monster_skill",
+   "group": "Names",
+   "status": "wiki",
+   "basis": "Etrian Mystery Dungeon"
+  },
+  {
+   "jp": "電撃",
+   "en": "Thunder Strike",
+   "type": "monster_skill",
+   "group": "Names",
+   "status": "wiki",
+   "basis": "Etrian Mystery Dungeon"
+  },
+  {
+   "jp": "稲妻の一閃",
+   "en": "Thunderclap",
+   "type": "monster_skill",
+   "group": "Names",
+   "status": "wiki",
+   "basis": "Etrian Mystery Dungeon"
+  },
+  {
+   "jp": "TP吸い",
+   "en": "TP Absorb",
+   "type": "monster_skill",
+   "group": "Names",
+   "status": "wiki",
+   "basis": "unofficial (wiki)"
+  },
+  {
+   "jp": "よめない動き",
+   "en": "Tricky Move",
+   "type": "monster_skill",
+   "group": "Names",
+   "status": "wiki",
+   "basis": "Etrian Mystery Dungeon"
+  },
+  {
+   "jp": "トライ・デス",
+   "en": "Triple Death",
+   "type": "monster_skill",
+   "group": "Names",
+   "status": "wiki",
+   "basis": "Etrian Odyssey 2 Untold / Is called Trideath in Etrian Odyssey 2 / Is called Tri-Death in Etrian Odyssey Nexus"
+  },
+  {
+   "jp": "トリプルハンマー",
+   "en": "Triple Hammer",
+   "type": "monster_skill",
+   "group": "Names",
+   "status": "wiki",
+   "basis": "Etrian Odyssey 3 / Etrian Odyssey Untold / Etrian Odyssey 2 Untold / Is called 3-Hits in Etrian Odyssey 1"
+  },
+  {
+   "jp": "大放電",
+   "en": "Unload",
+   "type": "monster_skill",
+   "group": "Names",
+   "status": "wiki",
+   "basis": "Etrian Mystery Dungeon"
+  },
+  {
+   "jp": "毒の息",
+   "en": "Venom",
+   "type": "monster_skill",
+   "group": "Names",
+   "status": "wiki",
+   "basis": "Etrian Odyssey 1 / Etrian Odyssey 2 / Etrian Odyssey 3 / Is called Venom Breath in Etrian Odyssey Untold / Is called Poison Breath in Etrian Odyssey Nexus"
+  },
+  {
+   "jp": "古蛇の毒牙",
+   "en": "Venom Fang",
+   "type": "monster_skill",
+   "group": "Names",
+   "status": "wiki",
+   "basis": "Etrian Odyssey 2 Untold / Is called Fang in Etrian Odyssey 2"
+  },
+  {
+   "jp": "荒れ狂うツタ",
+   "en": "Violent Vines",
+   "type": "monster_skill",
+   "group": "Names",
+   "status": "wiki",
+   "basis": "Etrian Mystery Dungeon"
+  },
+  {
+   "jp": "サンダーブレス",
+   "en": "Volt Breath",
+   "type": "monster_skill",
+   "group": "Names",
+   "status": "wiki",
+   "basis": "Etrian Mystery Dungeon"
+  },
+  {
+   "jp": "雷の境界",
+   "en": "Volt Domain",
+   "type": "monster_skill",
+   "group": "Names",
+   "status": "wiki",
+   "basis": "Etrian Mystery Dungeon"
+  },
+  {
+   "jp": "ウォール",
+   "en": "Wall",
+   "type": "monster_skill",
+   "group": "Names",
+   "status": "wiki",
+   "basis": "unofficial (wiki)"
+  },
+  {
+   "jp": "水鉄砲",
+   "en": "Water Gun",
+   "type": "monster_skill",
+   "group": "Names",
+   "status": "wiki",
+   "basis": "Etrian Odyssey Untold"
+  },
+  {
+   "jp": "水乱射",
+   "en": "Water Splash",
+   "type": "monster_skill",
+   "group": "Names",
+   "status": "wiki",
+   "basis": "Etrian Odyssey Untold"
+  },
+  {
+   "jp": "風の護り",
+   "en": "Wind Guard",
+   "type": "monster_skill",
+   "group": "Names",
+   "status": "wiki",
+   "basis": "Etrian Odyssey 2 Untold"
+  },
+  {
+   "jp": "疾風切り",
+   "en": "Wind Slash",
+   "type": "monster_skill",
+   "group": "Names",
+   "status": "wiki",
+   "basis": "Etrian Odyssey Untold"
+  },
+  {
+   "jp": "ねじ切る険牙",
+   "en": "Wrenching Fang",
+   "type": "monster_skill",
+   "group": "Names",
+   "status": "wiki",
+   "basis": "Etrian Odyssey 4"
+  },
+  {
+   "jp": "炎弾",
+   "en": "Fire Shot",
+   "type": "monster_skill",
+   "group": "Names",
+   "status": "draft",
+   "basis": "project draft 2026-12-23"
+  },
+  {
+   "jp": "覇王の咆哮",
+   "en": "Overlord's Roar",
+   "type": "monster_skill",
+   "group": "Names",
+   "status": "draft",
+   "basis": "project draft 2026-12-23"
+  },
+  {
+   "jp": "真雷弾",
+   "en": "True Volt Shot",
+   "type": "monster_skill",
+   "group": "Names",
+   "status": "draft",
+   "basis": "project draft 2026-12-23"
+  },
+  {
+   "jp": "放炎",
+   "en": "Fire Release",
+   "type": "monster_skill",
+   "group": "Names",
+   "status": "draft",
+   "basis": "project draft 2026-12-23"
+  },
+  {
+   "jp": "武具弾き",
+   "en": "Gear Repel",
+   "type": "monster_skill",
+   "group": "Names",
+   "status": "draft",
+   "basis": "project draft 2026-12-23",
+   "note": "effect unknown: may knock equipment off"
+  },
+  {
+   "jp": "鍛冶喰い",
+   "en": "Forge Eater",
+   "type": "monster_skill",
+   "group": "Names",
+   "status": "draft",
+   "basis": "project draft 2026-12-23"
+  },
+  {
+   "jp": "武具破壊",
+   "en": "Gear Break",
+   "type": "monster_skill",
+   "group": "Names",
+   "status": "draft",
+   "basis": "project draft 2026-12-23"
+  },
+  {
+   "jp": "暴撃",
+   "en": "Wild Strike",
+   "type": "monster_skill",
+   "group": "Names",
+   "status": "draft",
+   "basis": "project draft 2026-12-23"
+  },
+  {
+   "jp": "回復の胞子",
+   "en": "Healing Spores",
+   "type": "monster_skill",
+   "group": "Names",
+   "status": "draft",
+   "basis": "project draft 2026-12-23"
+  },
+  {
+   "jp": "なすりつけ",
+   "en": "Smear",
+   "type": "monster_skill",
+   "group": "Names",
+   "status": "draft",
+   "basis": "project draft 2026-12-23",
+   "note": "effect unknown: may pass an ailment on"
+  },
+  {
+   "jp": "反射の邪眼",
+   "en": "Evil Eye of Reflection",
+   "type": "monster_skill",
+   "group": "Names",
+   "status": "draft",
+   "basis": "project draft 2026-12-23"
+  },
+  {
+   "jp": "銃撃",
+   "en": "Gunshot",
+   "type": "monster_skill",
+   "group": "Names",
+   "status": "draft",
+   "basis": "project draft 2026-12-23"
+  },
+  {
+   "jp": "闇の霧",
+   "en": "Mist of Darkness",
+   "type": "monster_skill",
+   "group": "Names",
+   "status": "draft",
+   "basis": "project draft 2026-12-23"
+  },
+  {
+   "jp": "放電",
+   "en": "Discharge",
+   "type": "monster_skill",
+   "group": "Names",
+   "status": "draft",
+   "basis": "project draft 2026-12-23"
+  },
+  {
+   "jp": "大顎振り回し",
+   "en": "Great Jaw Swing",
+   "type": "monster_skill",
+   "group": "Names",
+   "status": "draft",
+   "basis": "project draft 2026-12-23"
+  },
+  {
+   "jp": "水纏い",
+   "en": "Water Cloak",
+   "type": "monster_skill",
+   "group": "Names",
+   "status": "draft",
+   "basis": "project draft 2026-12-23"
+  },
+  {
+   "jp": "まきつき",
+   "en": "Coil",
+   "type": "monster_skill",
+   "group": "Names",
+   "status": "draft",
+   "basis": "project draft 2026-12-23"
+  },
+  {
+   "jp": "花召喚",
+   "en": "Summon Flowers",
+   "type": "monster_skill",
+   "group": "Names",
+   "status": "draft",
+   "basis": "project draft 2026-12-23"
+  },
+  {
+   "jp": "毒の霧",
+   "en": "Poison Mist",
+   "type": "monster_skill",
+   "group": "Names",
+   "status": "draft",
+   "basis": "project draft 2026-12-23"
+  },
+  {
+   "jp": "劣化のツタ",
+   "en": "Weakening Vine",
+   "type": "monster_skill",
+   "group": "Names",
+   "status": "draft",
+   "basis": "project draft 2026-12-23"
+  },
+  {
+   "jp": "皇帝の咆哮",
+   "en": "Emperor's Roar",
+   "type": "monster_skill",
+   "group": "Names",
+   "status": "draft",
+   "basis": "project draft 2026-12-23"
+  },
+  {
+   "jp": "癒しの羽",
+   "en": "Healing Feather",
+   "type": "monster_skill",
+   "group": "Names",
+   "status": "draft",
+   "basis": "project draft 2026-12-23"
+  },
+  {
+   "jp": "魔導放射",
+   "en": "Magic Radiation",
+   "type": "monster_skill",
+   "group": "Names",
+   "status": "draft",
+   "basis": "project draft 2026-12-23"
+  },
+  {
+   "jp": "果実投げ",
+   "en": "Fruit Toss",
+   "type": "monster_skill",
+   "group": "Names",
+   "status": "draft",
+   "basis": "project draft 2026-12-23"
+  },
+  {
+   "jp": "獄の門",
+   "en": "Prison Gate",
+   "type": "monster_skill",
+   "group": "Names",
+   "status": "draft",
+   "basis": "project draft 2026-12-23"
+  },
+  {
+   "jp": "力返し",
+   "en": "Force Return",
+   "type": "monster_skill",
+   "group": "Names",
+   "status": "draft",
+   "basis": "project draft 2026-12-23"
+  },
+  {
+   "jp": "葉の舞",
+   "en": "Leaf Dance",
+   "type": "monster_skill",
+   "group": "Names",
+   "status": "draft",
+   "basis": "project draft 2026-12-23"
+  },
+  {
+   "jp": "鍛冶外し",
+   "en": "Unforge",
+   "type": "monster_skill",
+   "group": "Names",
+   "status": "draft",
+   "basis": "project draft 2026-12-23",
+   "note": "effect unknown: may lower forge level"
+  },
+  {
+   "jp": "大顎投げ",
+   "en": "Great Jaw Throw",
+   "type": "monster_skill",
+   "group": "Names",
+   "status": "draft",
+   "basis": "project draft 2026-12-23"
+  },
+  {
+   "jp": "炎神弾",
+   "en": "Fire God Shot",
+   "type": "monster_skill",
+   "group": "Names",
+   "status": "draft",
+   "basis": "project draft 2026-12-23"
+  },
+  {
+   "jp": "死の霧",
+   "en": "Death Mist",
+   "type": "monster_skill",
+   "group": "Names",
+   "status": "draft",
+   "basis": "project draft 2026-12-23"
+  },
+  {
+   "jp": "業火",
+   "en": "Hellfire",
+   "type": "monster_skill",
+   "group": "Names",
+   "status": "draft",
+   "basis": "project draft 2026-12-23"
+  },
+  {
+   "jp": "雷の大顎",
+   "en": "Volt Jaws",
+   "type": "monster_skill",
+   "group": "Names",
+   "status": "draft",
+   "basis": "project draft 2026-12-23"
+  },
+  {
+   "jp": "烈撃",
+   "en": "Fierce Strike",
+   "type": "monster_skill",
+   "group": "Names",
+   "status": "draft",
+   "basis": "project draft 2026-12-23"
+  },
+  {
+   "jp": "雷弾",
+   "en": "Volt Shot",
+   "type": "monster_skill",
+   "group": "Names",
+   "status": "draft",
+   "basis": "project draft 2026-12-23"
+  },
+  {
+   "jp": "闇霧",
+   "en": "Dark Mist",
+   "type": "monster_skill",
+   "group": "Names",
+   "status": "draft",
+   "basis": "project draft 2026-12-23"
+  },
+  {
+   "jp": "もぐりこみ",
+   "en": "Burrow In",
+   "type": "monster_skill",
+   "group": "Names",
+   "status": "draft",
+   "basis": "project draft 2026-12-23"
+  },
+  {
+   "jp": "水の舞",
+   "en": "Water Dance",
+   "type": "monster_skill",
+   "group": "Names",
+   "status": "draft",
+   "basis": "project draft 2026-12-23"
+  },
+  {
+   "jp": "封じの瞳",
+   "en": "Binding Eye",
+   "type": "monster_skill",
+   "group": "Names",
+   "status": "draft",
+   "basis": "project draft 2026-12-23"
+  },
+  {
+   "jp": "極炎",
+   "en": "Extreme Fire",
+   "type": "monster_skill",
+   "group": "Names",
+   "status": "draft",
+   "basis": "project draft 2026-12-23"
+  },
+  {
+   "jp": "痛恨の尾",
+   "en": "Painful Tail",
+   "type": "monster_skill",
+   "group": "Names",
+   "status": "draft",
+   "basis": "project draft 2026-12-23"
+  },
+  {
+   "jp": "昆虫召喚",
+   "en": "Summon Insects",
+   "type": "monster_skill",
+   "group": "Names",
+   "status": "draft",
+   "basis": "project draft 2026-12-23"
+  },
+  {
+   "jp": "ゆらす",
+   "en": "Shake",
+   "type": "monster_skill",
+   "group": "Names",
+   "status": "draft",
+   "basis": "project draft 2026-12-23"
+  },
+  {
+   "jp": "はきだす",
+   "en": "Spit Out",
+   "type": "monster_skill",
+   "group": "Names",
+   "status": "draft",
+   "basis": "project draft 2026-12-23"
+  },
+  {
+   "jp": "位置取り",
+   "en": "Positioning",
+   "type": "monster_skill",
+   "group": "Names",
+   "status": "draft",
+   "basis": "project draft 2026-12-23"
+  },
+  {
+   "jp": "強靭な体",
+   "en": "Tough Body",
+   "type": "monster_skill",
+   "group": "Names",
+   "status": "draft",
+   "basis": "project draft 2026-12-23"
+  },
+  {
+   "jp": "まどわす",
+   "en": "Bewilder",
+   "type": "monster_skill",
+   "group": "Names",
+   "status": "draft",
+   "basis": "project draft 2026-12-23"
+  },
+  {
+   "jp": "甲羅突進",
+   "en": "Shell Charge",
+   "type": "monster_skill",
+   "group": "Names",
+   "status": "draft",
+   "basis": "project draft 2026-12-23"
+  },
+  {
+   "jp": "雷の羽音",
+   "en": "Volt Wingbeat",
+   "type": "monster_skill",
+   "group": "Names",
+   "status": "draft",
+   "basis": "project draft 2026-12-23"
+  },
+  {
+   "jp": "覇者の腕",
+   "en": "Champion's Arm",
+   "type": "monster_skill",
+   "group": "Names",
+   "status": "draft",
+   "basis": "project draft 2026-12-23"
+  },
+  {
+   "jp": "腐食ブレス",
+   "en": "Corrosive Breath",
+   "type": "monster_skill",
+   "group": "Names",
+   "status": "draft",
+   "basis": "project draft 2026-12-23"
+  },
+  {
+   "jp": "極氷",
+   "en": "Extreme Ice",
+   "type": "monster_skill",
+   "group": "Names",
+   "status": "draft",
+   "basis": "project draft 2026-12-23"
+  },
+  {
+   "jp": "待ち伏せ",
+   "en": "Ambush",
+   "type": "monster_skill",
+   "group": "Names",
+   "status": "draft",
+   "basis": "project draft 2026-12-23"
+  },
+  {
+   "jp": "業火の舞",
+   "en": "Hellfire Dance",
+   "type": "monster_skill",
+   "group": "Names",
+   "status": "draft",
+   "basis": "project draft 2026-12-23"
+  },
+  {
+   "jp": "外しの羽音",
+   "en": "Unequip Wingbeat",
+   "type": "monster_skill",
+   "group": "Names",
+   "status": "draft",
+   "basis": "project draft 2026-12-23",
+   "note": "effect unknown: may remove equipment"
+  },
+  {
+   "jp": "弱化の霧",
+   "en": "Enfeebling Mist",
+   "type": "monster_skill",
+   "group": "Names",
+   "status": "draft",
+   "basis": "project draft 2026-12-23"
+  },
+  {
+   "jp": "竜砲",
+   "en": "Dragon Cannon",
+   "type": "monster_skill",
+   "group": "Names",
+   "status": "draft",
+   "basis": "project draft 2026-12-23"
+  },
+  {
+   "jp": "魔導弱化",
+   "en": "Magic Weakening",
+   "type": "monster_skill",
+   "group": "Names",
+   "status": "draft",
+   "basis": "project draft 2026-12-23"
+  },
+  {
+   "jp": "はなつ",
+   "en": "Unleash",
+   "type": "monster_skill",
+   "group": "Names",
+   "status": "draft",
+   "basis": "project draft 2026-12-23",
+   "note": "verb-only name; object unknown"
+  },
+  {
+   "jp": "たたく",
+   "en": "Slap",
+   "type": "monster_skill",
+   "group": "Names",
+   "status": "draft",
+   "basis": "project draft 2026-12-23"
+  },
+  {
+   "jp": "復讐の針",
+   "en": "Needle of Revenge",
+   "type": "monster_skill",
+   "group": "Names",
+   "status": "draft",
+   "basis": "project draft 2026-12-23"
+  },
+  {
+   "jp": "力纏い",
+   "en": "Force Cloak",
+   "type": "monster_skill",
+   "group": "Names",
+   "status": "draft",
+   "basis": "project draft 2026-12-23"
+  },
+  {
+   "jp": "強撃",
+   "en": "Heavy Blow",
+   "type": "monster_skill",
+   "group": "Names",
+   "status": "draft",
+   "basis": "project draft 2026-12-23"
+  },
+  {
+   "jp": "氷王の鉄鎚",
+   "en": "Ice King's Hammer",
+   "type": "monster_skill",
+   "group": "Names",
+   "status": "draft",
+   "basis": "project draft 2026-12-23"
+  },
+  {
+   "jp": "散水",
+   "en": "Sprinkle",
+   "type": "monster_skill",
+   "group": "Names",
+   "status": "draft",
+   "basis": "project draft 2026-12-23"
+  },
+  {
+   "jp": "重力波:死のついばみ",
+   "en": "Gravity Wave: Death Peck",
+   "type": "monster_skill",
+   "group": "Names",
+   "status": "draft",
+   "basis": "project draft 2026-12-23"
+  },
+  {
+   "jp": "果実叩き",
+   "en": "Fruit Smash",
+   "type": "monster_skill",
+   "group": "Names",
+   "status": "draft",
+   "basis": "project draft 2026-12-23"
+  },
+  {
+   "jp": "復活",
+   "en": "Revival",
+   "type": "monster_skill",
+   "group": "Names",
+   "status": "draft",
+   "basis": "project draft 2026-12-23"
+  },
+  {
+   "jp": "果実落とし",
+   "en": "Fruit Drop",
+   "type": "monster_skill",
+   "group": "Names",
+   "status": "draft",
+   "basis": "project draft 2026-12-23"
+  },
+  {
+   "jp": "蒐集の瞳",
+   "en": "Collector's Eye",
+   "type": "monster_skill",
+   "group": "Names",
+   "status": "draft",
+   "basis": "project draft 2026-12-23"
+  },
+  {
+   "jp": "放氷",
+   "en": "Ice Release",
+   "type": "monster_skill",
+   "group": "Names",
+   "status": "draft",
+   "basis": "project draft 2026-12-23"
+  },
+  {
+   "jp": "反射の魔眼",
+   "en": "Magic Eye of Reflection",
+   "type": "monster_skill",
+   "group": "Names",
+   "status": "draft",
+   "basis": "project draft 2026-12-23"
+  },
+  {
+   "jp": "剣折り",
+   "en": "Sword Breaker",
+   "type": "monster_skill",
+   "group": "Names",
+   "status": "draft",
+   "basis": "project draft 2026-12-23"
+  },
+  {
+   "jp": "死の大顎",
+   "en": "Jaws of Death",
+   "type": "monster_skill",
+   "group": "Names",
+   "status": "draft",
+   "basis": "project draft 2026-12-23"
+  },
+  {
+   "jp": "爆進",
+   "en": "Explosive Charge",
+   "type": "monster_skill",
+   "group": "Names",
+   "status": "draft",
+   "basis": "project draft 2026-12-23"
+  },
+  {
+   "jp": "氷王弾",
+   "en": "Ice King Shot",
+   "type": "monster_skill",
+   "group": "Names",
+   "status": "draft",
+   "basis": "project draft 2026-12-23"
+  },
+  {
+   "jp": "あつめる",
+   "en": "Gather",
+   "type": "monster_skill",
+   "group": "Names",
+   "status": "draft",
+   "basis": "project draft 2026-12-23",
+   "note": "verb-only name; object unknown"
+  },
+  {
+   "jp": "む",
+   "en": "",
+   "type": "monster_skill",
+   "group": "Names",
+   "status": "tbd",
+   "basis": "unofficial (wiki)",
+   "note": "single kana on the wiki, probably a truncated name; left for the game text"
+  },
+  {
+   "jp": "極雷",
+   "en": "Extreme Volt",
+   "type": "monster_skill",
+   "group": "Names",
+   "status": "draft",
+   "basis": "project draft 2026-12-23"
+  }
+ ]
+}

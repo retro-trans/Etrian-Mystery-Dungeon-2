@@ -1,0 +1,46 @@
+{
+ "0D3D3B49": {
+  "en": "{D115}It failed.{EC0A:000B}",
+  "status": "reviewed"
+ },
+ "14260A08": {
+  "en": "{D115}Set some random data\nfor another guild.{EC0A:000B}",
+  "status": "reviewed"
+ },
+ "73277BD3": {
+  "en": "{D115}Data is already here.{EC0A:000B}",
+  "status": "reviewed"
+ },
+ "8AA52786": {
+  "en": "{D115}Reset StreetPass to a\nusable state.{EC0A:000B}",
+  "status": "reviewed"
+ },
+ "93BE16C7": {
+  "en": "{D115}Deleted StreetPass box.{EC0A:000B}",
+  "status": "reviewed"
+ },
+ "A1887445": {
+  "en": "{D115}Applied the message.{EC0A:000B}",
+  "status": "reviewed"
+ },
+ "B8934504": {
+  "en": "{D115}Could not apply it.{EC0A:000B}",
+  "status": "reviewed"
+ },
+ "C5E4B141": {
+  "en": "{D115}Created a StreetPass box.{EC0A:000B}",
+  "status": "reviewed"
+ },
+ "DCFF8000": {
+  "en": "{D115}No StreetPass box created.{EC0A:000B}",
+  "status": "reviewed"
+ },
+ "EEC9E282": {
+  "en": "{D115}Could not set the message.{EC0A:000B}",
+  "status": "reviewed"
+ },
+ "F7D2D3C3": {
+  "en": "{D115}Set the message to send.{EC0A:000B}",
+  "status": "reviewed"
+ }
+}

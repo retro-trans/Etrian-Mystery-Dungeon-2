@@ -1,0 +1,30 @@
+{
+ "0763882F": {
+  "en": "{C200}- A Word of Advice -",
+  "status": "reviewed"
+ },
+ "1E78B96E": {
+  "en": "{C200}Proceed with the utmost caution.",
+  "status": "reviewed"
+ },
+ "2C4EDBEC": {
+  "en": "{C200}Your goal in the 3rd labyrinth is to\n{C200}slay a monster.",
+  "status": "reviewed"
+ },
+ "3555EAAD": {
+  "en": "{C200}The female Gunner says the dragon\n{C200}beast Etaragamura is in the depths.",
+  "status": "reviewed"
+ },
+ "48221EE8": {
+  "en": "{C200}HP recovers slowly as turns pass.{EB00}\n{C200}To speed it up, {C10A}march in place{C1FF}.",
+  "status": "reviewed"
+ },
+ "51392FA9": {
+  "en": "{C200}Hold the {D0E6} {C10A}Button{C1FF} and {D0E5} {C10A}Button{C1FF}\n{C200}to pass turns fast and recover.",
+  "status": "reviewed"
+ },
+ "7A147C6A": {
+  "en": "{C200}But as turns fly by, monsters\n{C200}close in just as fast, so be careful.",
+  "status": "reviewed"
+ }
+}

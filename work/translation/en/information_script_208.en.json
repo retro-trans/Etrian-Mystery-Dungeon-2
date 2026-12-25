@@ -1,0 +1,26 @@
+{
+ "8F5A697D": {
+  "en": "{C102}Cut{C1FF}, {C102}stab{C1FF}, and {C102}bash{C1FF} belong to\nweapons. The weapon itself attacks\nwith that element.",
+  "status": "reviewed"
+ },
+ "9641583C": {
+  "en": "Attacks have seven {C102}elements{C1FF}:{EB00} {C102}cut{C1FF},\n{C102}stab{C1FF}, {C102}bash{C1FF}, {C102}fire{C1FF}, {C102}ice{C1FF}, {C102}volt{C1FF}, and\n{C102}almighty{C1FF}.",
+  "status": "reviewed"
+ },
+ "A4773ABE": {
+  "en": "Swords and katanas {C102}cut{C1FF},{EB00} rapiers and\nguns {C102}stab{C1FF},{EB00} and hammers and staves\n{C102}bash{C1FF}...{EB00} That's how it works.",
+  "status": "reviewed"
+ },
+ "BD6C0BFF": {
+  "en": "{C102}Fire{C1FF}, {C102}ice{C1FF}, {C102}volt{C1FF}, and {C102}almighty{C1FF} usually\ncome with skills, but some weapons\nhave them too.",
+  "status": "reviewed"
+ },
+ "EB36AC79": {
+  "en": "If you look up a monster's\nweaknesses in the {C102}Monster Tome{C1FF},\nyou'll have the edge in battle.",
+  "status": "reviewed"
+ },
+ "F22D9D38": {
+  "en": "Some monsters are strong against\nthese elements, and others are\nweak to them.",
+  "status": "reviewed"
+ }
+}

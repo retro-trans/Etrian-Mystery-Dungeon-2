@@ -1,0 +1,14 @@
+{
+ "966F3C6C": {
+  "en": "And if someone's next to you, press\nthe {C102}{D0E8} Button{C1FF} {C102}briefly{C1FF} to face them.{EB00}\nIt's pretty handy, so remember it.",
+  "status": "reviewed"
+ },
+ "A4595EEE": {
+  "en": "To turn on the spot, hold the {C102}{D0E8}\nButton{C1FF} and press the {C102}{D0EC} Button{C1FF}.",
+  "status": "reviewed"
+ },
+ "BD426FAF": {
+  "en": "You can also hold the {C102}{D0E8} Button{C1FF} and\nuse the {C102}{D0EB} Circle Pad{C1FF}.",
+  "status": "reviewed"
+ }
+}

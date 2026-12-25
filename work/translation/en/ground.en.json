@@ -1,0 +1,2962 @@
+{
+ "000D5EE9": {
+  "en": "{C504:0005}Change members' gear, skills and names\n{C504:0005}You can also rest or remove them",
+  "status": "reviewed"
+ },
+ "00134CDD": {
+  "en": "It's Yobo. Thank you so much for getting the\nGolden-Barley to level MAX. I'm grat... Whoa!\n{D400}! It's me! Mukkoran!\nThanks for putting up with all Boss's annoying\norders. Now the alehouse is a fine place, all\nbecause {D400} worked so hard!\nThank you!!",
+  "status": "reviewed"
+ },
+ "00349859": {
+  "en": "{F27B:047C}{C606:0007}{C200}Others can see this text.\n{C200}Do not include {C102}offensive{C1FF}\n{C200}{C102}content, violations of rights{C1FF}\n{C200}or {C102}personal information{C1FF}.",
+  "status": "reviewed"
+ },
+ "0082F98C": {
+  "en": "Set 5",
+  "status": "reviewed"
+ },
+ "00BD8438": {
+  "en": "{D114}Unused data",
+  "status": "reviewed"
+ },
+ "00C1D9E3": {
+  "en": "{C60B:000C}{C200}Cancel this quest?",
+  "status": "reviewed"
+ },
+ "019EA5EE": {
+  "en": "{D114}Spare 24",
+  "status": "reviewed"
+ },
+ "01C3FB07": {
+  "en": "{D114}{C504:0005}See how the customers are doing",
+  "status": "reviewed"
+ },
+ "01F1AD87": {
+  "en": "tu_Monster_resistances",
+  "status": "reviewed"
+ },
+ "02D8A990": {
+  "en": "{C200}You have too many Guild Cards.\n{C200}Delete the ones you do not need\n{C200}under {C102}View Guild Cards{C1FF}.",
+  "status": "reviewed"
+ },
+ "02F55FD4": {
+  "en": "Great stalks coil in this giant woodland.\nInsect-eating plants and succulents crowd\ntogether to survive.",
+  "status": "reviewed"
+ },
+ "0340A2C9": {
+  "en": "Paths run through this dense\nwoodland like veins. They are the\ntrails of monsters, a trial for explorers.",
+  "status": "reviewed"
+ },
+ "034FA818": {
+  "en": "{D114}Unused data",
+  "status": "reviewed"
+ },
+ "03DB64AB": {
+  "en": "{C200}To stop using StreetPass, turn it off\n{C200}under StreetPass Management\n{C200}in System Settings.",
+  "status": "reviewed"
+ },
+ "04649B32": {
+  "en": "{D114}Discard the extra (money) en?",
+  "status": "reviewed"
+ },
+ "04771B32": {
+  "en": "Extras",
+  "status": "reviewed"
+ },
+ "04AD6AC7": {
+  "en": "{F288:0489}{C615:0016}{C200}No shields or armor stored",
+  "status": "reviewed"
+ },
+ "04D17A5B": {
+  "en": "New dish: Confu-Rump Steak (confusion res.)",
+  "status": "reviewed"
+ },
+ "0503900F": {
+  "en": "Form Party",
+  "status": "reviewed"
+ },
+ "057A11F9": {
+  "en": "{C200}{C102}{F800:0001}{C1FF}\n{C200}was strengthened into\n{C200}{C102}{F801:0002}{C1FF}!",
+  "status": "reviewed"
+ },
+ "060103BF": {
+  "en": "A hellish margherita, ablaze with flames. {C700}Can't eat it because it's on fire? So what? {C700}Effect: large fire resistance boost",
+  "status": "reviewed"
+ },
+ "068B8AF6": {
+  "en": "{D114}Not used",
+  "status": "reviewed"
+ },
+ "06DE1FC7": {
+  "en": "{D114}Unused data",
+  "status": "reviewed"
+ },
+ "071EA514": {
+  "en": "Money",
+  "status": "reviewed"
+ },
+ "075EFD5E": {
+  "en": "Advice",
+  "status": "reviewed"
+ },
+ "07A1DB61": {
+  "en": "{C60B:000C}{C200}This equipment\n{C200}is in your bag",
+  "status": "reviewed"
+ },
+ "08108E57": {
+  "en": "{C615:0016}{C200}Equipped",
+  "status": "reviewed"
+ },
+ "08116D45": {
+  "en": "{C504:0005}Combine weapon or shield plus values",
+  "status": "reviewed"
+ },
+ "086D7811": {
+  "en": "{D400}, it's Konua!\nThanks to {D400}, the Hot-Spring Komorebi\nhas finally reached facility level MAX!\nThe charm, the extension, the new lunches...\nIt's all thanks to {D400}!\nI'm so very grateful! Thank you so much!",
+  "status": "reviewed"
+ },
+ "087AEC24": {
+  "en": "Save",
+  "status": "reviewed"
+ },
+ "08A464BE": {
+  "en": "Fights with rapier and gun,\nnear or far. Makes up for low\ndefense with guts, like any\nveteran who trusts the sea.",
+  "status": "reviewed"
+ },
+ "08CD8070": {
+  "en": "{F286:0487}{C615:0016}{C200}Took out {FD00:0001}en",
+  "status": "reviewed"
+ },
+ "08E136B7": {
+  "en": "{D114}Unused data",
+  "status": "reviewed"
+ },
+ "08F0B79B": {
+  "en": "{C200}{FD00:0001}en\n{D302}{C200}Take out this amount.\n{C200}Okay?",
+  "status": "reviewed"
+ },
+ "08FB99A2": {
+  "en": "{F27B:047C}{C606:0007}{C200}Others can see this text.\n{C200}Do not include {C102}offensive{C1FF}\n{C200}{C102}content, violations of rights{C1FF}\n{C200}or {C102}personal information{C1FF}.",
+  "status": "reviewed"
+ },
+ "090E39D6": {
+  "en": "{C602:0003}{C200}You have no rescue\n{C200}attempts left, so you\n{C200}cannot enter the labyrinth",
+  "status": "reviewed"
+ },
+ "09481C83": {
+  "en": "{C615:0016}{C200}Registered the explorer",
+  "status": "reviewed"
+ },
+ "0988E8CC": {
+  "en": "{C504:0005}Buy items",
+  "status": "reviewed"
+ },
+ "09F1C741": {
+  "en": "{F286:0487}{C60B:000C}{C200}The money you could not\n{C200}carry was sent to storage",
+  "status": "reviewed"
+ },
+ "0A39411A": {
+  "en": "{C615:0016}{C200}Received {FD00:0001}en",
+  "status": "reviewed"
+ },
+ "0A5F3328": {
+  "en": "{D044}Nakamura",
+  "status": "reviewed"
+ },
+ "0A7C3872": {
+  "en": "{F27B:047C}{C60B:000C}{C200}New {C102}consumables{C1FF} have\n{C200}been added to the shop!",
+  "status": "reviewed"
+ },
+ "0A91E429": {
+  "en": "{C60B:000C}{C200}{C10B}{F801:0002}{C1FF} chose\n{C200}{C102}{F800:0001}{C1FF}\n{C200}for {FD00:0001}en. Order it?",
+  "status": "reviewed"
+ },
+ "0A959C93": {
+  "en": "Form",
+  "status": "reviewed"
+ },
+ "0B131A97": {
+  "en": "{D114}Spare {C700}{C700}",
+  "status": "reviewed"
+ },
+ "0B444490": {
+  "en": "{C602:0003}{C102}{F500:0001}{C1FF}\nBuy for {FD02:0003}en.\nOkay?{C606:0007}{C5D4:00D5}{B400}{B900:0001}{0003}{B401}{C5EC:00ED}",
+  "status": "reviewed"
+ },
+ "0B9EADC1": {
+  "en": "{C602:0003}{C200}Take the {C102}money{C1FF} and {C102}items{C1FF}\n{C200}you hid?",
+  "status": "reviewed"
+ },
+ "0BF8F6EF": {
+  "en": "{C504:0005}Remove from your guild",
+  "status": "reviewed"
+ },
+ "0C35AB0F": {
+  "en": "{C60B:000C}{C200}Bought {FD00:0001}\n{C200}{C102}{F500:0001}{C1FF}",
+  "status": "reviewed"
+ },
+ "0C5B1376": {
+  "en": "To Town",
+  "status": "reviewed"
+ },
+ "0C9A22DD": {
+  "en": "{C504:0005}Take on requests from people in town\n{C504:0005}or report the results",
+  "status": "reviewed"
+ },
+ "0D1E3FBB": {
+  "en": "Ch. 3: from the start",
+  "status": "reviewed"
+ },
+ "0D51809D": {
+  "en": "View Card",
+  "status": "reviewed"
+ },
+ "0D708168": {
+  "en": "{D114}Unused data",
+  "status": "reviewed"
+ },
+ "0D952C65": {
+  "en": "{C504:0005}Add forging effects. {D0E7} {C102}Button{C1FF}: forging list\n{C502:0003}{D0E8} {C102}Button{C1FF}: check the gear's effect slots",
+  "status": "reviewed"
+ },
+ "0E5DB130": {
+  "en": "{D114}Unused data",
+  "status": "reviewed"
+ },
+ "0EEF4A21": {
+  "en": "{D115}[Unused] 4th labyrinth (D.O.E. 1)\nFound in a D.O.E. attack a year ago.\nThe D.O.E. that struck Oberfay came\nhere. It is watched and defended.",
+  "status": "reviewed"
+ },
+ "0F3405FF": {
+  "en": "Ch. 9: from the start",
+  "status": "reviewed"
+ },
+ "0F7EC20A": {
+  "en": "{C60B:000C}{C200}This fusion will remove\n{C200}an equipped weapon",
+  "status": "reviewed"
+ },
+ "0F9EB286": {
+  "en": "{C608:0009}{C200}Overwriting game data",
+  "status": "reviewed"
+ },
+ "0FB7A198": {
+  "en": "tu_Leader_change",
+  "status": "reviewed"
+ },
+ "107BE22D": {
+  "en": "{C504:0005}Choose a shield to raise its plus value\n{C502:0003}The limit is {D0AE}",
+  "status": "reviewed"
+ },
+ "10A92B92": {
+  "en": "{C504:0005}Change name",
+  "status": "reviewed"
+ },
+ "10EDCAC1": {
+  "en": "{C504:0005}Take out stored items and money",
+  "status": "reviewed"
+ },
+ "10F23E77": {
+  "en": "{C60B:000C}{C200}Awaiting rescue:\n{C200}cannot be chosen",
+  "status": "reviewed"
+ },
+ "11A44247": {
+  "en": "Wields forbidden curses. Uses\nailments to weaken enemies, so\neven large groups become easy.\nA typical rear supporter.",
+  "status": "reviewed"
+ },
+ "11FA07F6": {
+  "en": "{D114}Unused data",
+  "status": "reviewed"
+ },
+ "12082BD6": {
+  "en": "{D114}Spare {C700}{C700}",
+  "status": "reviewed"
+ },
+ "13440269": {
+  "en": "{D115}Script Test",
+  "status": "reviewed"
+ },
+ "14050EFA": {
+  "en": "{D115}From Chapter 3",
+  "status": "reviewed"
+ },
+ "146BB029": {
+  "en": "{D114}Unused data",
+  "status": "reviewed"
+ },
+ "14D4EE81": {
+  "en": "A small labyrinth near the Congregate\nMountains. Gathered guardians may\ncome down here too.",
+  "status": "reviewed"
+ },
+ "14EFC655": {
+  "en": "{D114}{C60B:000C}{C200}{C102}Kasumiya{C1FF} is under repair,\n{C200}so you cannot use storage",
+  "status": "reviewed"
+ },
+ "15BEE63D": {
+  "en": "{C602:0003}{C200}Put this explorer on the\n{C200}Guild Card of {C10C}{D400}{C1FF}?",
+  "status": "reviewed"
+ },
+ "160AE9A6": {
+  "en": "Beyond the Phantasmal Ivory, white gives\nway to vivid colors. The dream goes on,\nluring explorers into madness.",
+  "status": "reviewed"
+ },
+ "162F34BE": {
+  "en": "{D115}From Chapter 9",
+  "status": "reviewed"
+ },
+ "1635C612": {
+  "en": "{C504:0005}Change members' equipment and skills,\n{C504:0005}manage the guild, and more",
+  "status": "reviewed"
+ },
+ "166B3B61": {
+  "en": "{C60B:000C}{C200}{C10B}{F801:0002}{C1FF} and others chose\n{C200}{C102}{F800:0001}{C1FF}\n{C200}for {FD00:0001}en. Order it?",
+  "status": "reviewed"
+ },
+ "16A09D6F": {
+  "en": "{C60B:000C}{C200}Take on this quest?",
+  "status": "reviewed"
+ },
+ "16AC90D9": {
+  "en": "tu_BLAST_skills",
+  "status": "reviewed"
+ },
+ "16BB76C8": {
+  "en": "{C300}{C104}Melee{C1FF}{D214}",
+  "status": "reviewed"
+ },
+ "16BCE15D": {
+  "en": "Ironclad defense. Draws foes\nand shields allies to keep the\nparty alive. A must if you\ncare about defense.",
+  "status": "reviewed"
+ },
+ "17468071": {
+  "en": "{D114}Unused data",
+  "status": "reviewed"
+ },
+ "1769BCD6": {
+  "en": "{C200}Sell the {C102}{F500:0001}{C1FF} and others\n{C200}({FD00:0001} kinds) for {FD02:0003}en?",
+  "status": "reviewed"
+ },
+ "17AE81E6": {
+  "en": "Facility Lv.",
+  "status": "reviewed"
+ },
+ "17BF14BB": {
+  "en": "How this white forest came to be is\na mystery. Its captivating beauty\nholds both illusion and terror.",
+  "status": "reviewed"
+ },
+ "1861123D": {
+  "en": "{D114}The following does not carry over\n- Story progress and key items\n- Quests tied to the story\n- Missions tied to the story",
+  "status": "reviewed"
+ },
+ "18EA9CC6": {
+  "en": "tu_Double_Nadhica_battle",
+  "status": "reviewed"
+ },
+ "1931BC2B": {
+  "en": "Supports adventures. Not made\nfor battle, but good at finding\nitems. Helps companions with\noriginal skills and seeds.",
+  "status": "reviewed"
+ },
+ "1999C8CD": {
+  "en": "Set 4",
+  "status": "reviewed"
+ },
+ "19A6B579": {
+  "en": "{D114}Unused data",
+  "status": "reviewed"
+ },
+ "19C700FC": {
+  "en": "{C615:0016}{C200}{F800:0001} is now level {FD00:0001}!",
+  "status": "reviewed"
+ },
+ "19D5F2B5": {
+  "en": "{D114}Starting a \"{C102}New Game{C1FF}\" will\noverwrite your current data.\nIs that okay?",
+  "status": "reviewed"
+ },
+ "1A2B5EA6": {
+  "en": "{C602:0003}{C200}Are you sure you want\n{C200}to remove them?",
+  "status": "reviewed"
+ },
+ "1A549959": {
+  "en": "{D114}Unused data",
+  "status": "reviewed"
+ },
+ "1AAD304E": {
+  "en": "{C504:0005}Register an explorer of the class you like\n{C504:0005}as a guild member",
+  "status": "reviewed"
+ },
+ "1AC055EA": {
+  "en": "{C602:0003}{C200}StreetPass works\n{C200}automatically, even\n{C200}after you quit this game",
+  "status": "reviewed"
+ },
+ "1B2A7208": {
+  "en": "{C602:0003}{C200}Go to Data Management,\n{C200}then turn it off under\n{C200}StreetPass Management",
+  "status": "reviewed"
+ },
+ "1B6347A3": {
+  "en": "{C615:0016}{C200}There is no floor here",
+  "status": "reviewed"
+ },
+ "1BCD9062": {
+  "en": "{F27B:047C}{C200}Storage is now full, so not\n{C200}every item could be stored",
+  "status": "reviewed"
+ },
+ "1BE5512B": {
+  "en": "{C200}StreetPass with other users is\n{C200}restricted by Parental Controls,\n{C200}so it cannot be used.",
+  "status": "reviewed"
+ },
+ "1BE71F84": {
+  "en": "{C504:0005}Choose a subclass to learn",
+  "status": "reviewed"
+ },
+ "1C3DAA9A": {
+  "en": "At the next facility level\n{C915}\n{D348}{D20C}Complete quests to raise the facility level.\n{D218}Quests appear as the story goes on.",
+  "status": "reviewed"
+ },
+ "1D14558A": {
+  "en": "{C200}Your purse and storage are full, so\n{C200}{FD03:0004}en will be lost.\n{C200}Okay?",
+  "status": "reviewed"
+ },
+ "1DCA4B1A": {
+  "en": "New dish: Sleepy Champuru (sleep resistance)",
+  "status": "reviewed"
+ },
+ "1E2B0CB5": {
+  "en": "No Rescue",
+  "status": "reviewed"
+ },
+ "1E466974": {
+  "en": "{D114}Unused",
+  "status": "reviewed"
+ },
+ "1EC34C97": {
+  "en": "A classic physical attacker.\nGood at close range, with fine\nbalance. Great for new players\nor if you are unsure.",
+  "status": "reviewed"
+ },
+ "1F1A32FE": {
+  "en": "On a hot day, have it at 50 below zero! {C700}A glass chilled to perfection! Cheeeers! {C700}Effect: large ice resistance boost",
+  "status": "reviewed"
+ },
+ "1F8C1870": {
+  "en": "Supplies",
+  "status": "reviewed"
+ },
+ "1F90BBB7": {
+  "en": "{D114}Not used",
+  "status": "reviewed"
+ },
+ "1F9EC2D4": {
+  "en": "{C60B:000C}{C200}It cannot be made\n{C200}any stronger",
+  "status": "reviewed"
+ },
+ "1FC52E86": {
+  "en": "{D114}Unused data",
+  "status": "reviewed"
+ },
+ "203A03F2": {
+  "en": "{D308}{C200}{F800:0001}en\n\n{C200}Enter the amount to take out",
+  "status": "reviewed"
+ },
+ "20666412": {
+  "en": "{C615:0016}{C200}No explorers are registered",
+  "status": "reviewed"
+ },
+ "206E00A9": {
+  "en": "{C504:0005}Get advice on adventuring from Traore",
+  "status": "reviewed"
+ },
+ "20B3FE02": {
+  "en": "{C60B:000C}{C200}Took all the {C102}money{C1FF}\n{C200}and {C102}items{C1FF} you hid",
+  "status": "reviewed"
+ },
+ "211678C8": {
+  "en": "{C504:0005}Sell items from your bag or storage",
+  "status": "reviewed"
+ },
+ "22A5D1BB": {
+  "en": "Ch. 5: from the start",
+  "status": "reviewed"
+ },
+ "23A94476": {
+  "en": "{D115}EMU cannot process DLC.\nPress the B Button to go back.",
+  "status": "reviewed"
+ },
+ "23A9497E": {
+  "en": "Armor",
+  "status": "reviewed"
+ },
+ "2419563C": {
+  "en": "Ch. 8: from M08_030",
+  "status": "reviewed"
+ },
+ "242AF2AB": {
+  "en": "{C504:0005}Learn a second class,\n{C504:0005}a subclass",
+  "status": "reviewed"
+ },
+ "2455415C": {
+  "en": "{C605:0006}{C200}This explorer has a subclass\n{C200}To learn another, have them {C102}Rest{C1FF}\n{C200}under Manage",
+  "status": "reviewed"
+ },
+ "249AF25B": {
+  "en": "tu_Turn_based",
+  "status": "reviewed"
+ },
+ "24A35AF1": {
+  "en": "Extras",
+  "status": "reviewed"
+ },
+ "24B716B0": {
+  "en": "No Food Effect",
+  "status": "reviewed"
+ },
+ "24D3238D": {
+  "en": "{C615:0016}{C200}Registering StreetPass data",
+  "status": "reviewed"
+ },
+ "2570E2F3": {
+  "en": "{D114}Unused data",
+  "status": "reviewed"
+ },
+ "25B9A612": {
+  "en": "Inspires allies with dance.\nStrengthens or heals those in\nreach. The occasional double\naction is reassuring too.",
+  "status": "reviewed"
+ },
+ "265DD2AB": {
+  "en": "{D114}Unused data",
+  "status": "reviewed"
+ },
+ "26D80322": {
+  "en": "{C602:0003}{C200}This class is not\n{C200}available yet, so they\n{C200}cannot be registered",
+  "status": "reviewed"
+ },
+ "273507A9": {
+  "en": "\n{C200}{D115}Resume, ignoring the power cut",
+  "status": "reviewed"
+ },
+ "27D90F53": {
+  "en": "New hammers: AGI up / LUC up",
+  "status": "reviewed"
+ },
+ "286C27D5": {
+  "en": "{C60B:000C}{C200}Add this effect to the slot?",
+  "status": "reviewed"
+ },
+ "290B4F14": {
+  "en": "Ch. 7: from M07_050",
+  "status": "reviewed"
+ },
+ "293713FC": {
+  "en": "Wanders in search of legends.\nAn expert with skills made for\nmystery dungeons. Good if your\nfront line needs an attacker.",
+  "status": "reviewed"
+ },
+ "297E7779": {
+  "en": "{C200}Registered the explorer\n{D304}{C200}Guild members: {B600:0001}\n{C200}Room left: {B601:0002}",
+  "status": "reviewed"
+ },
+ "29D43417": {
+  "en": "All is crystal, with a lovely rainbow glow.\nBut endless jagged ground bars the way\nfor explorers.",
+  "status": "reviewed"
+ },
+ "29F5FA53": {
+  "en": "{C200}To register a new card, delete\n{C200}the ones you do not need\n{C200}under {C102}View Guild Cards{C1FF}.",
+  "status": "reviewed"
+ },
+ "2A358811": {
+  "en": "{F27B:047C}{C60B:000C}{C200}Put the {C102}{F500:0001}{C1FF}\n{C200}and other items in storage",
+  "status": "reviewed"
+ },
+ "2A524040": {
+  "en": "{C300}{C104}Defender{C1FF}{D214}",
+  "status": "reviewed"
+ },
+ "2A6EF3B9": {
+  "en": "Manage",
+  "status": "reviewed"
+ },
+ "2A7B141A": {
+  "en": "Items",
+  "status": "reviewed"
+ },
+ "2A85593C": {
+  "en": "{C504:0005}Save up to 5 party formations\nUse Load Party to switch to one",
+  "status": "reviewed"
+ },
+ "2ABFCE2D": {
+  "en": "A cave that appeared from nowhere, as\nif to lead something in... You become Lv.\n1, and the stairs to town vanish.",
+  "status": "reviewed"
+ },
+ "2AD41842": {
+  "en": "{C504:0005}Read a Guild Card's QR Code with the\n{C504:0005}outer camera to get the card",
+  "status": "reviewed"
+ },
+ "2ADCFE44": {
+  "en": "hanyou_Inn_next_morning",
+  "status": "reviewed"
+ },
+ "2B0A3330": {
+  "en": "A legendary paradise far beyond the\nMacabre Inselberg. Nadhica's other\nselves now run rampant here.",
+  "status": "reviewed"
+ },
+ "2C700BF6": {
+  "en": "New fort{D20C}: Search Fort\nBlast skill: Calm Breath",
+  "status": "reviewed"
+ },
+ "2C8B8F03": {
+  "en": "Cards: {C601:0002}{B400}{E500:0001}{0003}{D02A}{E501:0002}{0003}{B401}",
+  "status": "reviewed"
+ },
+ "2D2C507C": {
+  "en": "I tried cooking with poison. For other uses. {C700}And wouldn't you know it, it's delicious. {C700}Effect: large poison resistance boost",
+  "status": "reviewed"
+ },
+ "2DA6D935": {
+  "en": "{D114}Not used",
+  "status": "reviewed"
+ },
+ "2DF34C04": {
+  "en": "{D114}Unused data",
+  "status": "reviewed"
+ },
+ "2DFB0D4B": {
+  "en": "{F27B:047C}{C60B:000C}{C200}New {C102}accessories{C1FF} have\n{C200}been added to the shop!",
+  "status": "reviewed"
+ },
+ "2E249D71": {
+  "en": "Finish",
+  "status": "reviewed"
+ },
+ "2E256AB7": {
+  "en": "{D114}{C602:0003}{C200}You cannot carry the\n{C200}reward. Spend some\n{C200}en, then report again",
+  "status": "reviewed"
+ },
+ "2E275D13": {
+  "en": "{D114}{F288:0489}{C615:0016}{C200}No materials in storage",
+  "status": "reviewed"
+ },
+ "2E7BC308": {
+  "en": "{C300}{C104}Hybrid{C1FF}{D214}",
+  "status": "reviewed"
+ },
+ "2E912B9B": {
+  "en": "{D114}Explorers with equipment\ncannot enter this labyrinth",
+  "status": "reviewed"
+ },
+ "2FF24A19": {
+  "en": "m05_Wharf_with_Nadhica",
+  "status": "reviewed"
+ },
+ "2FFC2998": {
+  "en": "New dish: Volt Curry (volt resistance)",
+  "status": "reviewed"
+ },
+ "300721CB": {
+  "en": "{C602:0003}{C200}To stop using StreetPass,\n{C200}first choose System\n{C200}Settings on the HOME Menu",
+  "status": "reviewed"
+ },
+ "30107E55": {
+  "en": "Ch. 7: from M07_030",
+  "status": "reviewed"
+ },
+ "30408867": {
+  "en": "{C200}Your text contains numbers.\n{C200}Numbers cannot be used in explorer\n{C200}or guild names.",
+  "status": "reviewed"
+ },
+ "30654638": {
+  "en": "{C615:0016}{C200}Registered the explorer",
+  "status": "reviewed"
+ },
+ "30F7A5B6": {
+  "en": "{C504:0005}View your own Guild Card and\n{C504:0005}those from StreetPass and so on",
+  "status": "reviewed"
+ },
+ "311E3005": {
+  "en": "{C60B:000C}{C200}Have {C10B}{F800:0001}{C1FF} rest?\n{C200}This resets learned skills",
+  "status": "reviewed"
+ },
+ "3163E5D0": {
+  "en": "Inspires allies with dance.\nStrengthens or heals those\nwithin reach.",
+  "status": "reviewed"
+ },
+ "3179990B": {
+  "en": "{C200}{FD00:0001}en\n{D302}{C200}Put this amount in storage.\n{C200}Okay?",
+  "status": "reviewed"
+ },
+ "3186F10A": {
+  "en": "{C200}Your text contains words\n{C200}that cannot be used.\n{C200}Please change it.",
+  "status": "reviewed"
+ },
+ "31B976C2": {
+  "en": "{C504:0005}Edit the message on your Guild Card",
+  "status": "reviewed"
+ },
+ "31ED0629": {
+  "en": "{C60B:000C}{C200}Registered StreetPass for\n{C200}{C102}{D600}{C1FF}\n{C200}on this 3DS system",
+  "status": "reviewed"
+ },
+ "320A94AD": {
+  "en": "{F286:0487}{C615:0016}{C200}Stored {FD00:0001}en",
+  "status": "reviewed"
+ },
+ "32DEDB0E": {
+  "en": "{C608:0009}{C200}Loading game data",
+  "status": "reviewed"
+ },
+ "32ED9CB9": {
+  "en": "{C504:0005}Set skills",
+  "status": "reviewed"
+ },
+ "32F8A176": {
+  "en": "{D114}Are you sure you want to\nstart a \"{C102}New Game{C1FF}\"?",
+  "status": "reviewed"
+ },
+ "334C41FE": {
+  "en": "{D114}If you start over with\n\"{C102}New Game{C1FF},\" the following data\ncarries over from the record\nof your adventure so far",
+  "status": "reviewed"
+ },
+ "33A839BA": {
+  "en": "{C300}{C104}Healer{C1FF}{D214}",
+  "status": "reviewed"
+ },
+ "3437613D": {
+  "en": "One bite goes straight to your brain! {C700}It's electric! Shockingly good!! {C700}Effect: large volt resistance boost",
+  "status": "reviewed"
+ },
+ "34A8FF81": {
+  "en": "Manage Members",
+  "status": "reviewed"
+ },
+ "34BDE874": {
+  "en": "{D114}Not used",
+  "status": "reviewed"
+ },
+ "34D0CAE6": {
+  "en": "{D114}This labyrinth has\nunidentified items",
+  "status": "reviewed"
+ },
+ "34E87D45": {
+  "en": "{D114}Unused data",
+  "status": "reviewed"
+ },
+ "35120B68": {
+  "en": "{C608:0009}{C200}Loading game data",
+  "status": "reviewed"
+ },
+ "356B3AB7": {
+  "en": "Explorer slots: +5\nBlast skill: Full Retreat",
+  "status": "reviewed"
+ },
+ "35CF712D": {
+  "en": "Load your data?\nThe suspend data will be deleted",
+  "status": "reviewed"
+ },
+ "363B4B0C": {
+  "en": "{C200}Bought the {C102}{F500:0001}{C1FF}\n{C200}Equip it now?",
+  "status": "reviewed"
+ },
+ "36E718D9": {
+  "en": "New dish: Poison Dog (poison resistance)",
+  "status": "reviewed"
+ },
+ "374BD2AD": {
+  "en": "{D114}\"Character name\"\nleveled up",
+  "status": "reviewed"
+ },
+ "375E6977": {
+  "en": "{C504:0005}Put items and money in storage",
+  "status": "reviewed"
+ },
+ "386951AA": {
+  "en": "{D115}Facilities",
+  "status": "reviewed"
+ },
+ "3AB27537": {
+  "en": "{D114}Option processing will run here.\nPress the B Button to go back.",
+  "status": "reviewed"
+ },
+ "3AF83409": {
+  "en": "Explorers: {C601:0002}{B400}{E500:0001}{0003}{D02A}{E501:0002}{0003}{B401}",
+  "status": "reviewed"
+ },
+ "3B2DA058": {
+  "en": "No Money",
+  "status": "reviewed"
+ },
+ "3BBE55C3": {
+  "en": "{C602:0003}{C200}Delete this Guild Card?",
+  "status": "reviewed"
+ },
+ "3BBEE0FA": {
+  "en": "Ch. 5: from M05_030",
+  "status": "reviewed"
+ },
+ "3C054C54": {
+  "en": "{C60B:000C}{C200}You cannot take\n{C200}any more quests",
+  "status": "reviewed"
+ },
+ "3C2610A9": {
+  "en": "Rest",
+  "status": "reviewed"
+ },
+ "3C6BD3B2": {
+  "en": "{D114}Unused data",
+  "status": "reviewed"
+ },
+ "3C9E7F78": {
+  "en": "Waters born of a rift in space-time. You\nstart at Lv. 1, with no stairs to town.\nVery hard, with many unknown items.",
+  "status": "reviewed"
+ },
+ "3CB43FC3": {
+  "en": "{C60B:000C}{C200}You do not have\n{C200}enough money",
+  "status": "reviewed"
+ },
+ "3D02677D": {
+  "en": "Ch. 8: from M08_050",
+  "status": "reviewed"
+ },
+ "3D2B8265": {
+  "en": "Stalactites and emerald lakes make a\nmystical scene. But stay alert: the\nguardian lives deep inside.",
+  "status": "reviewed"
+ },
+ "3D518268": {
+  "en": "{C60B:000C}{C200}StreetPass explorers\n{C200}cannot be chosen",
+  "status": "reviewed"
+ },
+ "3D81C31A": {
+  "en": "tu_Skills",
+  "status": "reviewed"
+ },
+ "3D96A370": {
+  "en": "{D114}Your party seems to have\nmoney, or items that include\nequipment",
+  "status": "reviewed"
+ },
+ "3E40785F": {
+  "en": "{D114}Spare 22",
+  "status": "reviewed"
+ },
+ "3EC23E12": {
+  "en": "New hammers: head bind / arm bind / leg bind",
+  "status": "reviewed"
+ },
+ "3EFC60A5": {
+  "en": "{C200}Buy the {C102}{F500:0001}{C1FF}\n{C200}for {FD02:0003}en?",
+  "status": "reviewed"
+ },
+ "3F2BE032": {
+  "en": "{C60B:000C}{C200}{C10B}{F801:0002}{C1FF} and others chose\n{C200}{C102}{F800:0001}{C1FF}\n{C200}It is free. Order it?",
+  "status": "reviewed"
+ },
+ "3F46E3EA": {
+  "en": "{D114}Unused data",
+  "status": "reviewed"
+ },
+ "3FCADB7C": {
+  "en": "No StreetPass Explorers",
+  "status": "reviewed"
+ },
+ "3FE6C60C": {
+  "en": "{C60B:000C}{C200}All guild members\n{C200}gained {FD00:0001} EXP",
+  "status": "reviewed"
+ },
+ "401B1193": {
+  "en": "{C105}Storage: {C56E:006F}{C601:0002}{B400}{E500:0001}{0004}/{E501:0002}{0004}{B401}{D202}{C1FF}",
+  "status": "reviewed"
+ },
+ "40759338": {
+  "en": "Ch. 7: from M07_070",
+  "status": "reviewed"
+ },
+ "40F6375F": {
+  "en": "tu_Hunger",
+  "status": "reviewed"
+ },
+ "411C27F7": {
+  "en": "{D114}Unused data",
+  "status": "reviewed"
+ },
+ "416477A7": {
+  "en": "Quests",
+  "status": "reviewed"
+ },
+ "423117AF": {
+  "en": "{D114}Unused data",
+  "status": "reviewed"
+ },
+ "42FA7E3F": {
+  "en": "{C300}{C104}Versatile{C1FF}{D214}",
+  "status": "reviewed"
+ },
+ "43B5CA57": {
+  "en": "New hammers: poison / sleep / paralysis effect\n{D260}poison / sleep / paralysis resistance",
+  "status": "reviewed"
+ },
+ "4464F181": {
+  "en": "{C300}{C104}Pure Melee{C1FF}{D214}",
+  "status": "reviewed"
+ },
+ "448D9028": {
+  "en": "{D114}Unused data",
+  "status": "reviewed"
+ },
+ "44DA08E1": {
+  "en": "Weapons",
+  "status": "reviewed"
+ },
+ "451AB29F": {
+  "en": "{C60B:000C}{C200}{C10B}{F800:0001}{C1FF}\n{C200}joined the party",
+  "status": "reviewed"
+ },
+ "46AFDF7F": {
+  "en": "{C50C:000D}Number held: {C601:0002}{B400}{E501:0002}{0004}{B401}{D202}",
+  "status": "reviewed"
+ },
+ "4704E9CE": {
+  "en": "{F27B:047C}{C60B:000C}{C200}{C10B}{F801:0002}{C1FF}'s subclass\n{C200}was reset",
+  "status": "reviewed"
+ },
+ "47678798": {
+  "en": "{C615:0016}{C200}There are no slots to view",
+  "status": "reviewed"
+ },
+ "47C58172": {
+  "en": "{D114}You have cleared the game, so you\ncan carry over your old data.\nThese carry over automatically",
+  "status": "reviewed"
+ },
+ "481CCEF2": {
+  "en": "Explorer slots: +10\nBlast skill: Analyze",
+  "status": "reviewed"
+ },
+ "48B19B97": {
+  "en": "Nice to meet you",
+  "status": "reviewed"
+ },
+ "49409578": {
+  "en": "Pork fried with special crystal ginger! {C700}One bite, and the flavor bursts out! {C700}Effect: large crystal recovery boost",
+  "status": "reviewed"
+ },
+ "499F8900": {
+  "en": "{D114}Unused data",
+  "status": "reviewed"
+ },
+ "49CA1C31": {
+  "en": "{D114}Not used",
+  "status": "reviewed"
+ },
+ "4B11EF2C": {
+  "en": "{C504:0005}Form a rescue party to save a party\n{C504:0005}that fell in a labyrinth",
+  "status": "reviewed"
+ },
+ "4BD24DFF": {
+  "en": "Buy",
+  "status": "reviewed"
+ },
+ "4BE9CC55": {
+  "en": "{C615:0016}{C200}This floor's fort is being built",
+  "status": "reviewed"
+ },
+ "4C216915": {
+  "en": "{C200}Sell {FD00:0001} {C102}{F500:0001}{C1FF}\n{C200}for {FD02:0003}en?",
+  "status": "reviewed"
+ },
+ "4D506002": {
+  "en": "{D114}{C504:0005}Talk with the people at the inn",
+  "status": "reviewed"
+ },
+ "4DB7B8E7": {
+  "en": "Storage slots: +50\nNew{D230}: Last Ultimate Lunch\n{D24A}(restores much hunger and all HP to everyone)",
+  "status": "reviewed"
+ },
+ "4DD2A65B": {
+  "en": "{C504:0005}Leave the inn",
+  "status": "reviewed"
+ },
+ "4DE42E77": {
+  "en": "tu_Equip_weapon",
+  "status": "reviewed"
+ },
+ "4E1C0A2F": {
+  "en": "Armor",
+  "status": "reviewed"
+ },
+ "4EC67BDA": {
+  "en": "{F288:0489}{C615:0016}{C200}No accessories stored",
+  "status": "reviewed"
+ },
+ "4ED93B0A": {
+  "en": "{D114}- All characters\n- Characters' equipment and money\n- Guild name and Guild Cards",
+  "status": "reviewed"
+ },
+ "4F0A1391": {
+  "en": "{C200}Your text contains words\n{C200}that cannot be used.\n{C200}Please change it.",
+  "status": "reviewed"
+ },
+ "4FC36F4B": {
+  "en": "Set 2",
+  "status": "reviewed"
+ },
+ "505BA439": {
+  "en": "I fried a potato so hard, no knife can cut it. {C700}How did I slice it? That's a secret. {C700}Effect: large defense boost",
+  "status": "reviewed"
+ },
+ "5084B841": {
+  "en": "{D114}Unused data",
+  "status": "reviewed"
+ },
+ "5097FE11": {
+  "en": "{C504:0005}Choose a shield to use as material",
+  "status": "reviewed"
+ },
+ "50A22959": {
+  "en": "{C602:0003}{C200}Register this explorer with\n{C200}your guild?",
+  "status": "reviewed"
+ },
+ "50D12D70": {
+  "en": "{D114}Not used",
+  "status": "reviewed"
+ },
+ "50F8C39A": {
+  "en": "{D114}{C615:0016}{C200}Not enough materials",
+  "status": "reviewed"
+ },
+ "50FCCA3D": {
+  "en": "{F27B:047C}{C60B:000C}{C200}Put the {C102}{F500:0001}{C1FF}\n{C200}in storage",
+  "status": "reviewed"
+ },
+ "5107FFB3": {
+  "en": "Explorer slots: +5\nNew forts{D20C}: Fire Fort / Ice Fort / Volt Fort",
+  "status": "reviewed"
+ },
+ "5120D1B6": {
+  "en": "{D114}{C504:0005}Talk to the Explorers Guild staff",
+  "status": "reviewed"
+ },
+ "514B5D7F": {
+  "en": "{C60B:000C}{C200}Checking the data received\n{C200}through StreetPass",
+  "status": "reviewed"
+ },
+ "518142F8": {
+  "en": "Form Party",
+  "status": "reviewed"
+ },
+ "51A217EF": {
+  "en": "{C504:0005}Leave the Explorers Guild",
+  "status": "reviewed"
+ },
+ "51A72825": {
+  "en": "{C300}{C105}Guild Cards: {C1FF}{C601:0002}{B400}{C103}{E500:0001}{0003}{C1FF}{C116}/{E501:0002}{0003}{B401}{D202}{C1FF}",
+  "status": "reviewed"
+ },
+ "52382401": {
+  "en": "{C60B:000C}{C200}This fort has no\n{C200}{C102}Geomagnetic Pole{C1FF}",
+  "status": "reviewed"
+ },
+ "524CE969": {
+  "en": "{C504:0005}Turn your Guild Card into a QR Code\n{C504:0005}and save it to an SD Card",
+  "status": "reviewed"
+ },
+ "525C0DF8": {
+  "en": "Sell",
+  "status": "reviewed"
+ },
+ "528BDDDD": {
+  "en": "{D114}Unused",
+  "status": "reviewed"
+ },
+ "5314B5D1": {
+  "en": "{C504:0005}Choose an explorer to manage",
+  "status": "reviewed"
+ },
+ "53AB9940": {
+  "en": "{C60B:000C}{C200}StreetPass for\n{C200}{C102}{D600}{C1FF}\n{C200}is already registered",
+  "status": "reviewed"
+ },
+ "53BFF782": {
+  "en": "{C60B:000C}{C200}The {C102}{F500:0001}{C1FF} cannot be\n{C200}equipped by this class",
+  "status": "reviewed"
+ },
+ "53EF3DB0": {
+  "en": "{D0B8}Please form a party",
+  "status": "reviewed"
+ },
+ "545D9E1C": {
+  "en": "{F288:0489}{C615:0016}{C200}No name has been entered",
+  "status": "reviewed"
+ },
+ "54AC89A6": {
+  "en": "Item slots: +5",
+  "status": "reviewed"
+ },
+ "54FF1F36": {
+  "en": "tu_Floor_map",
+  "status": "reviewed"
+ },
+ "5504F62A": {
+  "en": "{C60B:000C}{C200}No message has\n{C200}been entered",
+  "status": "reviewed"
+ },
+ "553C0E83": {
+  "en": "{F288:0489}{C615:0016}{C200}No money in storage",
+  "status": "reviewed"
+ },
+ "554B317B": {
+  "en": "{C60B:000C}{C200}Load these members?",
+  "status": "reviewed"
+ },
+ "55EC4F15": {
+  "en": "{F288:0489}{C615:0016}{C200}No money to store",
+  "status": "reviewed"
+ },
+ "56417D35": {
+  "en": "{C602:0003}{C200}Enter\n{C200}{C102}{F800:0001}{C1FF}?",
+  "status": "reviewed"
+ },
+ "56D85E0A": {
+  "en": "Set 3",
+  "status": "reviewed"
+ },
+ "56FE342F": {
+  "en": "{C615:0016}{C200}Took on the quest",
+  "status": "reviewed"
+ },
+ "57151614": {
+  "en": "{C200}Received {FD00:0001}\n{C200}{C102}{F500:0001}{C1FF}\n{C200}Rewards you could not carry\n{C200}were sent to the inn",
+  "status": "reviewed"
+ },
+ "57AB0A01": {
+  "en": "hanyou_Inversion_effect",
+  "status": "reviewed"
+ },
+ "580716B6": {
+  "en": "{D114}Unused data",
+  "status": "reviewed"
+ },
+ "593E75B1": {
+  "en": "A healer, but that is not all.\nHas battle skills and high\ndefense too. Bring one for\nyour wounded companions.",
+  "status": "reviewed"
+ },
+ "595AE584": {
+  "en": "{C504:0005}Take out stored items and money\n{C502:0003}Use {D0EA} or {D0E7} {C102}Button{C1FF} to take several",
+  "status": "reviewed"
+ },
+ "596EA279": {
+  "en": "{D115}From Chapter 8",
+  "status": "reviewed"
+ },
+ "59A4BAEF": {
+  "en": "{C504:0005}Choose explorers for your Guild Card",
+  "status": "reviewed"
+ },
+ "59ED061E": {
+  "en": "tu_Command_all",
+  "status": "reviewed"
+ },
+ "5AAEFB16": {
+  "en": "New hammers: confusion / fear effect\n{D260}confusion / fear resistance",
+  "status": "reviewed"
+ },
+ "5B24EB29": {
+  "en": "{C504:0005}Load a saved party formation\n{C504:0005}Use Save Party to save one",
+  "status": "reviewed"
+ },
+ "5B2A26EE": {
+  "en": "{D114}Unused data",
+  "status": "reviewed"
+ },
+ "5B423761": {
+  "en": "{F288:0489}{C60B:000C}{C200}You cannot store any\n{C200}more money",
+  "status": "reviewed"
+ },
+ "5C47871D": {
+  "en": "Dives into enemy ranks and\nwipes them out at once. But if\nany survive, the Ninja will be\nsurrounded and alone.",
+  "status": "reviewed"
+ },
+ "5CA8F687": {
+  "en": "{C606:0007}{F500:0001}{C5C8:00C9}{B400}{B900:0001}{0003}{B401}{C5E6:00E7}\nPut in storage. Okay?",
+  "status": "reviewed"
+ },
+ "5D4BD505": {
+  "en": "Hm? You want some advice?",
+  "status": "reviewed"
+ },
+ "5D96A169": {
+  "en": "{D114}Unused data",
+  "status": "reviewed"
+ },
+ "5E4997F1": {
+  "en": "{D114}{C504:0005}Talk to the alehouse staff",
+  "status": "reviewed"
+ },
+ "5E7359DB": {
+  "en": "{C615:0016}{C200}Added to the Guild Card",
+  "status": "reviewed"
+ },
+ "5E7542F2": {
+  "en": "{C602:0003}{C200}Go back without saving\n{C200}the members?",
+  "status": "reviewed"
+ },
+ "5ECB51A8": {
+  "en": "{C504:0005}Go outside",
+  "status": "reviewed"
+ },
+ "5EDEB033": {
+  "en": "{D114}Choose a difficulty.",
+  "status": "reviewed"
+ },
+ "5F14FD7B": {
+  "en": "{C504:0005}Take on requests from people in town\n{C504:0005}or report the results",
+  "status": "reviewed"
+ },
+ "5F99EB21": {
+  "en": "{C504:0005}Current facility level: LvMAX!\n{C504:0005}The staff sent a letter of thanks",
+  "status": "reviewed"
+ },
+ "601311FD": {
+  "en": "{C504:0005}Go outside",
+  "status": "reviewed"
+ },
+ "6014D1B2": {
+  "en": "{D0B8}You can report the rescue!",
+  "status": "reviewed"
+ },
+ "606A0C8D": {
+  "en": "Shields",
+  "status": "reviewed"
+ },
+ "6091D7A4": {
+  "en": "{D114}{C504:0005}Talk with the people at the shop",
+  "status": "reviewed"
+ },
+ "60BB5DF4": {
+  "en": "{C504:0005}Add special effects to your gear",
+  "status": "reviewed"
+ },
+ "60BDBF5F": {
+  "en": "New dish: Blazing Margherita (fire resistance)\n{D23C}Frozen Beer (ice resistance)",
+  "status": "reviewed"
+ },
+ "60E32DFE": {
+  "en": "{C504:0005}Choose an explorer to learn a subclass",
+  "status": "reviewed"
+ },
+ "619FEA9B": {
+  "en": "{D114}Unused data",
+  "status": "reviewed"
+ },
+ "61C0B025": {
+  "en": "{C602:0003}{C200}Register this explorer\n{C200}with {C10C}{D400}{C1FF}?",
+  "status": "reviewed"
+ },
+ "62178F3C": {
+  "en": "{D114}Talk",
+  "status": "reviewed"
+ },
+ "6253C20E": {
+  "en": "{C602:0003}{C200}You have no room for\n{C200}explorers and cannot\n{C200}register any more",
+  "status": "reviewed"
+ },
+ "62B2DAC3": {
+  "en": "{D114}Unused data",
+  "status": "reviewed"
+ },
+ "62C710E4": {
+  "en": "{F27B:047C}{C615:0016}{C200}Formed the party",
+  "status": "reviewed"
+ },
+ "62E74FF2": {
+  "en": "{D114}Not used",
+  "status": "reviewed"
+ },
+ "632A9EAF": {
+  "en": "Quests{C564:0065}{D0B8}",
+  "status": "reviewed"
+ },
+ "63319D31": {
+  "en": "Explorer slots: +10\nNew fort{D20C}: Attack Fort\nBlast skill: Detect Items",
+  "status": "reviewed"
+ },
+ "63D8B2A9": {
+  "en": "{C60B:000C}{C200}The explorer's level\n{C200}is too high to register",
+  "status": "reviewed"
+ },
+ "63E5935A": {
+  "en": "{C615:0016}{C200}Registered the explorer",
+  "status": "reviewed"
+ },
+ "64EE3C88": {
+  "en": "Set 1",
+  "status": "reviewed"
+ },
+ "659D6883": {
+  "en": "hanyou_Inn_next_morning_Nadhica",
+  "status": "reviewed"
+ },
+ "663B3A3D": {
+  "en": "{C200}Learn the {C102}{F800:0001}{C1FF}\n{C200}subclass?",
+  "status": "reviewed"
+ },
+ "665BFD7A": {
+  "en": "{C60B:000C}{C200}Put the {C102}{F500:0001}{C1FF}\n{C200}in your bag",
+  "status": "reviewed"
+ },
+ "67901C56": {
+  "en": "{F27B:047C}{C60B:000C}{C200}New {C102}armor{C1FF} has been\n{C200}added to the shop!",
+  "status": "reviewed"
+ },
+ "67BE0C24": {
+  "en": "{C200}Sold {C102}{F500:0001}{C1FF} and others\n{C200}({FD00:0001}) for {FD02:0003}en\n{C200}{FD03:0004}en was lost",
+  "status": "reviewed"
+ },
+ "67D0FA82": {
+  "en": "Item Almanac",
+  "status": "reviewed"
+ },
+ "68791109": {
+  "en": "{C602:0003}{C200}Finish registering\n{C200}explorers?",
+  "status": "reviewed"
+ },
+ "688F71AB": {
+  "en": "tu_Limiting_skills",
+  "status": "reviewed"
+ },
+ "68989994": {
+  "en": "New hammers: physical / elemental attack up\n{D260}critical rate up / volt resistance",
+  "status": "reviewed"
+ },
+ "68D63C66": {
+  "en": "{C602:0003}{C200}Send {C102}money{C1FF} and {C102}items{C1FF} you\n{C200}cannot take to {C102}inn storage{C1FF}?",
+  "status": "reviewed"
+ },
+ "69092A1E": {
+  "en": "{F288:0489}{C60B:000C}{C200}You cannot take out any\n{C200}more money",
+  "status": "reviewed"
+ },
+ "6917E3BD": {
+  "en": "{C300}{C104}Atk&Heal{C1FF}{D214}",
+  "status": "reviewed"
+ },
+ "691C446C": {
+  "en": "{D114}Unused data",
+  "status": "reviewed"
+ },
+ "69C25863": {
+  "en": "Extras",
+  "status": "reviewed"
+ },
+ "6A317434": {
+  "en": "{D114}Unused data",
+  "status": "reviewed"
+ },
+ "6B58C0FB": {
+  "en": "Ch. 8: from M08_010",
+  "status": "reviewed"
+ },
+ "6BDB649C": {
+  "en": "tu_B_dash_and_swapping",
+  "status": "reviewed"
+ },
+ "6C6EF35C": {
+  "en": "{C300}{C104}Explore{C1FF}{D214}",
+  "status": "reviewed"
+ },
+ "6CC7C6F1": {
+  "en": "{C602:0003}{C200}Enter {C102}{F800:0001}{C1FF}\n{C200}on {C102}B{B601:0002}F{C1FF}?\n{C200}(Rescue attempts left:{D208}{C102}{FD00:0001}{C1FF})",
+  "status": "reviewed"
+ },
+ "6CE8D2B1": {
+  "en": "{D114}Loading game data\nPlaceholder",
+  "status": "reviewed"
+ },
+ "6D09059E": {
+  "en": "{C60B:000C}{C200}Enter a message to put\n{C200}on your Guild Card",
+  "status": "reviewed"
+ },
+ "6D308B3C": {
+  "en": "Lounge",
+  "status": "reviewed"
+ },
+ "6E27A334": {
+  "en": "{F288:0489}{C615:0016}{C200}No weapons in storage",
+  "status": "reviewed"
+ },
+ "6EC84BEC": {
+  "en": "Armor",
+  "status": "reviewed"
+ },
+ "6EF523DE": {
+  "en": "{C504:0005}Enter a name",
+  "status": "reviewed"
+ },
+ "6F4CCBC5": {
+  "en": "{C602:0003}{C200}Change the name to\n{C200}{C10B}{F800:0001}{C1FF}?",
+  "status": "reviewed"
+ },
+ "6F52FBD3": {
+  "en": "{C300}{C104}Elemental{C1FF}{D214}",
+  "status": "reviewed"
+ },
+ "6F9E0DA1": {
+  "en": "{C60B:000C}{C200}StreetPass explorers\n{C200}cannot equip items",
+  "status": "reviewed"
+ },
+ "6FBC7567": {
+  "en": "Rename",
+  "status": "reviewed"
+ },
+ "6FBC8D35": {
+  "en": "{C60B:000C}{C200}Could not get\n{C200}the Guild Cards",
+  "status": "reviewed"
+ },
+ "6FD465CE": {
+  "en": "StreetPass",
+  "status": "reviewed"
+ },
+ "6FF268C5": {
+  "en": "{C200}Took some of the {C102}money{C1FF} and {C102}items{C1FF}\n{C200}you hid. The rest was sent to\n{C200}{C102}storage at the inn{C1FF}",
+  "status": "reviewed"
+ },
+ "7007752D": {
+  "en": "{D114}Unused data",
+  "status": "reviewed"
+ },
+ "70D86955": {
+  "en": "{D114}Unused data",
+  "status": "reviewed"
+ },
+ "7183A8D5": {
+  "en": "New hammers: max HP up / max TP up\n{D260}cut / stab / bash resistance",
+  "status": "reviewed"
+ },
+ "719440EA": {
+  "en": "tu_DOE_part_2",
+  "status": "reviewed"
+ },
+ "7243F1BA": {
+  "en": "Ch. 8: from the start",
+  "status": "reviewed"
+ },
+ "72C055DD": {
+  "en": "tu_Amber_and_TP",
+  "status": "reviewed"
+ },
+ "72EB9334": {
+  "en": "Make QR Code",
+  "status": "reviewed"
+ },
+ "7480056D": {
+  "en": "{C200}You have too many Guild Cards.\n{C200}Delete the ones you do not need\n{C200}under {C102}View Guild Cards{C1FF}.",
+  "status": "reviewed"
+ },
+ "748F3B4E": {
+  "en": "{C60B:000C}{C200}You do not have\n{C200}enough money",
+  "status": "reviewed"
+ },
+ "749CF925": {
+  "en": "{C60B:000C}{C200}This slot already has\n{C200}the same effect",
+  "status": "reviewed"
+ },
+ "75669C92": {
+  "en": "Subclass",
+  "status": "reviewed"
+ },
+ "75DCF7B0": {
+  "en": "{C602:0003}{C200}Enter {C102}{F800:0001}{C1FF}\n{C200}on {C102}B{B601:0002}F-{B602:0003}{C1FF}?\n{C200}(Rescue attempts left:{D208}{C102}{FD00:0001}{C1FF})",
+  "status": "reviewed"
+ },
+ "75F3E3F0": {
+  "en": "{D114}Deleting the suspend data\nPlaceholder",
+  "status": "reviewed"
+ },
+ "77035A09": {
+  "en": "Money",
+  "status": "reviewed"
+ },
+ "77324757": {
+  "en": "Weapons",
+  "status": "reviewed"
+ },
+ "7736BF3A": {
+  "en": "{C60B:000C}{C200}Cannot be equipped while\n{C200}wearing fort-only equipment",
+  "status": "reviewed"
+ },
+ "774CF5DE": {
+  "en": "Supplies",
+  "status": "reviewed"
+ },
+ "77F66B1D": {
+  "en": "{D114}Stored your en at the inn",
+  "status": "reviewed"
+ },
+ "78091A48": {
+  "en": "{C60B:000C}{C200}Your bag is full, so they cannot rest\n{C200}Make room for their equipment",
+  "status": "reviewed"
+ },
+ "795EC99A": {
+  "en": "{C60B:000C}{C200}Explorers awaiting rescue\n{C200}cannot learn a subclass",
+  "status": "reviewed"
+ },
+ "79994D20": {
+  "en": "{C602:0003}{C102}{F500:0001}{C1FF}\nSell for {FD02:0003}en.\nOkay?{C606:0007}{C5D4:00D5}{B400}{B900:0001}{0003}{B401}{C5EC:00ED}",
+  "status": "reviewed"
+ },
+ "79997C29": {
+  "en": "{C504:0005}Send to a fort",
+  "status": "reviewed"
+ },
+ "79A68E1E": {
+  "en": "New dish: Crystal Ginger Pork Set (crystals)",
+  "status": "reviewed"
+ },
+ "79E629FE": {
+  "en": "To Fort",
+  "status": "reviewed"
+ },
+ "7A2AAC70": {
+  "en": "Blast skills: Detect Monsters / Holy Gift",
+  "status": "reviewed"
+ },
+ "7B19C67E": {
+  "en": "{C615:0016}{C200}You cannot choose their main class",
+  "status": "reviewed"
+ },
+ "7B1B1847": {
+  "en": "Weapons",
+  "status": "reviewed"
+ },
+ "7B2739B3": {
+  "en": "{C200}You need to turn off StreetPass for\n{C200}other software under StreetPass\n{C200}Management in System Settings.",
+  "status": "reviewed"
+ },
+ "7B76F7FA": {
+  "en": "Made from a feisty fish, the Gongongyo. {C700}Eat up for a big attack boost! {C700}Effect: large attack boost",
+  "status": "reviewed"
+ },
+ "7BA9EB82": {
+  "en": "{D114}Unused data",
+  "status": "reviewed"
+ },
+ "7BFC7EB3": {
+  "en": "{D114}Not used",
+  "status": "reviewed"
+ },
+ "7C7DCAD0": {
+  "en": "{D114}Data reset placeholder",
+  "status": "reviewed"
+ },
+ "7C8659C2": {
+  "en": "hanyou_Wharf_with_Nadhica",
+  "status": "reviewed"
+ },
+ "7CB73ECD": {
+  "en": "Labyrinth{C564:0065}{D0B8}",
+  "status": "reviewed"
+ },
+ "7CFD19AB": {
+  "en": "Home of the Blizzard King, the blue dragon\nof the three legends. They say its lair\nfreezes your very heart.",
+  "status": "reviewed"
+ },
+ "7D22320B": {
+  "en": "{C602:0003}{C200}Form the guild\n{C200}{C10C}{F800:0001}{C1FF}?",
+  "status": "reviewed"
+ },
+ "7D48E4B6": {
+  "en": "A strange space, in the lake and yet not.\nPast walls like water or sky, the path\nleads to the World Tree.",
+  "status": "reviewed"
+ },
+ "7DC837CD": {
+  "en": "{D114}Carry over the Monster Tome\nand Item Almanac\nfrom your old save data?",
+  "status": "reviewed"
+ },
+ "7E231E8C": {
+  "en": "A small labyrinth near the Kagari\nCaves and Memeta Cliffs. Guardians lie\nin wait here, sharpening deadly claws.",
+  "status": "reviewed"
+ },
+ "7E562614": {
+  "en": "{C200}No more StreetPass games can be\n{C200}registered on this\n{C200}Nintendo 3DS system.",
+  "status": "reviewed"
+ },
+ "7E607474": {
+  "en": "There is no advice yet",
+  "status": "reviewed"
+ },
+ "7EA3CDF7": {
+  "en": "{D114}Note that valuables, unequipped\nitems, and items and en stored\nat the inn will all be lost",
+  "status": "reviewed"
+ },
+ "7EE94632": {
+  "en": "{C504:0005}Put items and money in storage\n{C502:0003}Use {D0EA} or {D0E7} {C102}Button{C1FF} to store several",
+  "status": "reviewed"
+ },
+ "7F1630EA": {
+  "en": "{D114}You can choose whether\nto carry over the codexes",
+  "status": "reviewed"
+ },
+ "7FE13A54": {
+  "en": "{C60B:000C}{C200}The original forging effect\n{C200}cannot be overwritten",
+  "status": "reviewed"
+ },
+ "8088DE84": {
+  "en": "Materials",
+  "status": "reviewed"
+ },
+ "808A2026": {
+  "en": "{D114}1. All guild members\n2. All unlocked classes\n3. All items except key items\n4. All Guild Cards",
+  "status": "reviewed"
+ },
+ "818BDB8F": {
+  "en": "{C602:0003}{C200}Update the message?",
+  "status": "reviewed"
+ },
+ "82287C12": {
+  "en": "{C504:0005}Form a rescue party",
+  "status": "reviewed"
+ },
+ "83496694": {
+  "en": "New dish: Endurance Tart (endure a fatal blow)",
+  "status": "reviewed"
+ },
+ "83FA4D55": {
+  "en": "A master of chi. Good at\ncounters, ailment fists, and\nhealing, but heals a narrower\narea than a Medic.",
+  "status": "reviewed"
+ },
+ "845F9826": {
+  "en": "{C602:0003}{C200}For members who\n{C200}have already eaten,\n{C200}the effect is replaced",
+  "status": "reviewed"
+ },
+ "84B28684": {
+  "en": "{C300}{C104}Special{C1FF}{D214}",
+  "status": "reviewed"
+ },
+ "84D7B4D7": {
+  "en": "{D114}Unused data",
+  "status": "reviewed"
+ },
+ "84F7A2AC": {
+  "en": "{D114}Alehouse Customers",
+  "status": "reviewed"
+ },
+ "85BE0018": {
+  "en": "Ch. 6: from M06_090",
+  "status": "reviewed"
+ },
+ "866BD826": {
+  "en": "{C200}Starting a {C102}New Game{C1FF} will {C102}overwrite{C1FF}\n{C200}your current data. Okay?",
+  "status": "reviewed"
+ },
+ "867B377C": {
+  "en": "{C602:0003}{C200}{C102}You all start at level 1{C1FF} here\n{C200}(back to normal afterward).\n{C200}{D304}No {C102}stairs up{C1FF} to town. If you\n{C200}wipe out, you lose it all.",
+  "status": "reviewed"
+ },
+ "86D72D61": {
+  "en": "Price: {B400}{E500:0001}{0009}{B401}",
+  "status": "reviewed"
+ },
+ "872598F7": {
+  "en": "{D114}Unused data",
+  "status": "reviewed"
+ },
+ "87FA848F": {
+  "en": "{D114}Unused data",
+  "status": "reviewed"
+ },
+ "88911A8B": {
+  "en": "{F27B:047C}{C60B:000C}{C200}New {C102}weapons{C1FF} have been\n{C200}added to the shop!",
+  "status": "reviewed"
+ },
+ "88AC1930": {
+  "en": "Ch. 9: from M09_010",
+  "status": "reviewed"
+ },
+ "89BBA7A3": {
+  "en": "Edit Message",
+  "status": "reviewed"
+ },
+ "8A862374": {
+  "en": "Ch. 2: from M02_090",
+  "status": "reviewed"
+ },
+ "8A8A699D": {
+  "en": "{C200}Bag and storage are full.\n{C200}Make room for the reward\n{C200}to complete the quest",
+  "status": "reviewed"
+ },
+ "8B7BA860": {
+  "en": "tu_Crystal_spot",
+  "status": "reviewed"
+ },
+ "8C028FED": {
+  "en": "{C615:0016}{C200}Enter your {C102}guild name{C1FF}",
+  "status": "reviewed"
+ },
+ "8C49D030": {
+  "en": "{D114}Talk",
+  "status": "reviewed"
+ },
+ "8C541A20": {
+  "en": "{D114}Unused data",
+  "status": "reviewed"
+ },
+ "8C8B0658": {
+  "en": "{D114}Spare {C700}{C700}",
+  "status": "reviewed"
+ },
+ "8CCDCD4E": {
+  "en": "{C504:0005}Form the party that explores labyrinths",
+  "status": "reviewed"
+ },
+ "8D87978D": {
+  "en": "{C504:0005}Go to the labyrinths around Oberfay",
+  "status": "reviewed"
+ },
+ "8D8EFC44": {
+  "en": "{C60B:000C}{C200}Sold {FD00:0001} {C102}{F500:0001}{C1FF}\n{C200}for {FD02:0003}en",
+  "status": "reviewed"
+ },
+ "8E109EB7": {
+  "en": "Ch. 4: from M04_050",
+  "status": "reviewed"
+ },
+ "8E279D1B": {
+  "en": "{C504:0005}Choose a weapon to raise its plus value\n{C502:0003}The limit is {D0AA}",
+  "status": "reviewed"
+ },
+ "8E9E6E66": {
+  "en": "{C200}Register StreetPass for\n{C200}{C102}{D600}{C1FF}\n{C200}on this Nintendo 3DS system?",
+  "status": "reviewed"
+ },
+ "8EF97E3F": {
+  "en": "{C504:0005}Effect slots of the chosen gear\n{C504:0005}The forged effects in its slots are shown",
+  "status": "reviewed"
+ },
+ "8F201D2B": {
+  "en": "{D114}{C602:0003}{C200}You may not be able to sort\n{C200}your items after you return.\n{C200}Is that okay?",
+  "status": "reviewed"
+ },
+ "8F640D27": {
+  "en": "{D114}You cannot store any more money",
+  "status": "reviewed"
+ },
+ "8F792A78": {
+  "en": "{D114}Unused data",
+  "status": "reviewed"
+ },
+ "8F943B12": {
+  "en": "{D114}Not used",
+  "status": "reviewed"
+ },
+ "9026280D": {
+  "en": "{C615:0016}{C200}Registered the Guild Card",
+  "status": "reviewed"
+ },
+ "9122BD3C": {
+  "en": "{C60B:000C}{C200}This fusion will remove\n{C200}an equipped shield",
+  "status": "reviewed"
+ },
+ "91A836C0": {
+  "en": "{C60B:000C}{C200}Any plus value over the limit\n{C200}will be lost",
+  "status": "reviewed"
+ },
+ "91B72871": {
+  "en": "Ch. 9: after beating Nadhica (with spirit)",
+  "status": "reviewed"
+ },
+ "9205C5A4": {
+  "en": "{D114}Stored money up to the limit",
+  "status": "reviewed"
+ },
+ "92082A0D": {
+  "en": "{F27B:047C}{C603:0004}{C200}Your bag is full, so not every\n{C200}item could be taken out",
+  "status": "reviewed"
+ },
+ "92609921": {
+  "en": "tu_SP_up_tile",
+  "status": "reviewed"
+ },
+ "92CBDC19": {
+  "en": "Level Reset",
+  "status": "reviewed"
+ },
+ "934E0D77": {
+  "en": "{C60B:000C}{C200}Items with no plus value\n{C200}cannot be used as material",
+  "status": "reviewed"
+ },
+ "93911FF1": {
+  "en": "{C60B:000C}{C200}You do not have\n{C200}enough money",
+  "status": "reviewed"
+ },
+ "939D1235": {
+  "en": "Ch. 2: from M02_110",
+  "status": "reviewed"
+ },
+ "94A0E8A6": {
+  "en": "{C504:0005}Choose guild members to form a party",
+  "status": "reviewed"
+ },
+ "95903719": {
+  "en": "{D114}Spare {C700}{C700}",
+  "status": "reviewed"
+ },
+ "95A10E78": {
+  "en": "{C602:0003}{C200}Got {C102}{F800:0001}{C1FF}'s effect!!\n{C200}It starts when you\n{C200}enter a labyrinth",
+  "status": "reviewed"
+ },
+ "95B58DC7": {
+  "en": "{C60B:000C}{C200}Register this Guild Card?",
+  "status": "reviewed"
+ },
+ "95BE8DEF": {
+  "en": "{C615:0016}{C200}No party has been saved",
+  "status": "reviewed"
+ },
+ "95C0DE62": {
+  "en": "{D114}{C504:0005}See how the customers are doing",
+  "status": "reviewed"
+ },
+ "95C2DB30": {
+  "en": "{C504:0005}Current facility level: Lv{FD00:0001}\n{C504:0005}You can check what the next level brings",
+  "status": "reviewed"
+ },
+ "96467EC8": {
+  "en": "{C60B:000C}{C200}This explorer is\n{C200}already registered",
+  "status": "reviewed"
+ },
+ "964F57D4": {
+  "en": "{D115}Test Dungeon",
+  "status": "reviewed"
+ },
+ "965F6626": {
+  "en": "{C300}{C104}Support{C1FF}{D214}",
+  "status": "reviewed"
+ },
+ "96621B39": {
+  "en": "{D114}Unused data",
+  "status": "reviewed"
+ },
+ "968F0A53": {
+  "en": "{D114}Not used",
+  "status": "reviewed"
+ },
+ "970BAFF6": {
+  "en": "Ch. 4: from M04_090",
+  "status": "reviewed"
+ },
+ "99384FF4": {
+  "en": "{C602:0003}{C200}Forging effects cannot be\n{C200}added to a StreetPass\n{C200}explorer's equipment",
+  "status": "reviewed"
+ },
+ "993EB81B": {
+  "en": "{D114}Spare 29",
+  "status": "reviewed"
+ },
+ "995219D4": {
+  "en": "Leave",
+  "status": "reviewed"
+ },
+ "99ACAC8F": {
+  "en": "{D114}{C200}For members who have already\n{C200}eaten, the effect is replaced.\n{C200}Is that okay?",
+  "status": "reviewed"
+ },
+ "99DDA8B8": {
+  "en": "{C504:0005}Load a saved party formation\n{C504:0005}Use Save Party to save one",
+  "status": "reviewed"
+ },
+ "9A43B086": {
+  "en": "Read QR Code",
+  "status": "reviewed"
+ },
+ "9A5257D5": {
+  "en": "New dish: Fish & Chips (attack and defense up)",
+  "status": "reviewed"
+ },
+ "9A554221": {
+  "en": "The World Tree was no illusion. The\ntrue one was here. Inside it was a truly\nmysterious sight.",
+  "status": "reviewed"
+ },
+ "9A70BB14": {
+  "en": "{C300}{C105}Explorers: {C601:0002}{B400}{E500:0001}{0003}/{E501:0002}{0003}{B401}{D202}{C1FF}",
+  "status": "reviewed"
+ },
+ "9AB2B385": {
+  "en": "Order Food",
+  "status": "reviewed"
+ },
+ "9B1C514B": {
+  "en": "{C615:0016}{C200}Do you really want them to rest?",
+  "status": "reviewed"
+ },
+ "9BB47B92": {
+  "en": "{C514:0015}{C606:0007}Item slots{C520:0021}{C618:0019}{B400}{E500:0001}{0004}{D02A}{E501:0002}{0004}{B401}",
+  "status": "reviewed"
+ },
+ "9BB9F3A5": {
+  "en": "{F27B:047C}{C615:0016}{C200}Removed from the guild",
+  "status": "reviewed"
+ },
+ "9BE0BF3C": {
+  "en": "Rising air brings much lightning. Perhaps\nthat is why the Storm Emperor, the yellow\ndragon of legend, appears here.",
+  "status": "reviewed"
+ },
+ "9C5BE458": {
+  "en": "{C605:0006}{C200}This explorer does not meet\n{C200}the conditions for a subclass\n{C200}{C102}(Level {FD00:0001} or higher){C1FF}",
+  "status": "reviewed"
+ },
+ "9C62CF99": {
+  "en": "{C504:0005}Take a breather in the lounge corner",
+  "status": "reviewed"
+ },
+ "9C7503AE": {
+  "en": "{D114}Unused",
+  "status": "reviewed"
+ },
+ "9C851B22": {
+  "en": "Choose equipment on the lower screen",
+  "status": "reviewed"
+ },
+ "9CA53159": {
+  "en": "Ch. 6: from M06_050",
+  "status": "reviewed"
+ },
+ "9D164641": {
+  "en": "{C60B:000C}{C200}Received {FD00:0001}\n{C200}{C102}{F500:0001}{C1FF}",
+  "status": "reviewed"
+ },
+ "9D206E0C": {
+  "en": "{C60B:000C}{C200}Explorers of level {FD00:0001}\n{C200}or lower cannot rest",
+  "status": "reviewed"
+ },
+ "9D3518F9": {
+  "en": "{C105}Money stored: {C55A:005B}{C601:0002}{B400}{E500:0001}{0009}{B401}{C600:0001}en{C1FF}",
+  "status": "reviewed"
+ },
+ "9D430F69": {
+  "en": "{C60B:000C}{C200}You do not have\n{C200}enough materials",
+  "status": "reviewed"
+ },
+ "9DA4ACFB": {
+  "en": "Facility Lv.",
+  "status": "reviewed"
+ },
+ "9DCC8596": {
+  "en": "{D114}Unused data",
+  "status": "reviewed"
+ },
+ "9E3EA9B6": {
+  "en": "{D114}Unused data",
+  "status": "reviewed"
+ },
+ "9F810E0E": {
+  "en": "{F27B:047C}{C602:0003}{C200}{C10B}{F800:0001}{C1FF} has rested\n{C200}Learned skills were reset\n{C200}Equipment was removed",
+  "status": "reviewed"
+ },
+ "A02C2AFE": {
+  "en": "{C504:0005}Form a party",
+  "status": "reviewed"
+ },
+ "A033488C": {
+  "en": "{C602:0003}{C200}Register this explorer\n{C200}with {C10C}{D400}{C1FF}?",
+  "status": "reviewed"
+ },
+ "A056FBA3": {
+  "en": "tu_Ariadne_disabled",
+  "status": "reviewed"
+ },
+ "A0D55FC4": {
+  "en": "Everything open, use with care",
+  "status": "reviewed"
+ },
+ "A0F32548": {
+  "en": "{C504:0005}Make your own Guild Card\n{C504:0005}Register explorers and edit your message",
+  "status": "reviewed"
+ },
+ "A103D80F": {
+  "en": "{C200}Took some of the {C102}money{C1FF} and {C102}items{C1FF}\n{C200}you left. The rest was\n{C200}{C102}discarded{C1FF}",
+  "status": "reviewed"
+ },
+ "A1AB70B7": {
+  "en": "Ch. 2: from the start",
+  "status": "reviewed"
+ },
+ "A1EE2556": {
+  "en": "{C60B:000C}{C200}You can't register\n{C200}more explorers",
+  "status": "reviewed"
+ },
+ "A2B5008E": {
+  "en": "{C60B:000C}{C200}There are no slots for\n{C200}a forging effect",
+  "status": "reviewed"
+ },
+ "A2C1B548": {
+  "en": "Base Item",
+  "status": "reviewed"
+ },
+ "A2E8FE3C": {
+  "en": "{D114}Unused data",
+  "status": "reviewed"
+ },
+ "A3346372": {
+  "en": "{C200}Sell the {C102}{F500:0001}{C1FF}\n{C200}and others for {FD02:0003}en?",
+  "status": "reviewed"
+ },
+ "A3987F48": {
+  "en": "{D114}Talk",
+  "status": "reviewed"
+ },
+ "A3FEAA66": {
+  "en": "{C60B:000C}{C200}There is no fort\n{C200}on this floor",
+  "status": "reviewed"
+ },
+ "A45479BB": {
+  "en": "{D114}Unused data",
+  "status": "reviewed"
+ },
+ "A4A91CBC": {
+  "en": "{C200}Register for StreetPass to\n{C200}trade Guild Cards with the\n{C200}people you pass by.",
+  "status": "reviewed"
+ },
+ "A4B968D1": {
+  "en": "{D114}Not used",
+  "status": "reviewed"
+ },
+ "A523D31C": {
+  "en": "Materials",
+  "status": "reviewed"
+ },
+ "A53DCD74": {
+  "en": "{D115}From Chapter 5",
+  "status": "reviewed"
+ },
+ "A571F780": {
+  "en": "{D114}{C60B:000C}{C200}Eat the {C102}{F800:0001}{C1FF}?",
+  "status": "reviewed"
+ },
+ "A5EE2847": {
+  "en": "{C504:0005}Finish the rescue",
+  "status": "reviewed"
+ },
+ "A69A1098": {
+  "en": "{C504:0005}Change equipment",
+  "status": "reviewed"
+ },
+ "A6D199F2": {
+  "en": "{C60B:000C}{C200}Give up on the rescue?",
+  "status": "reviewed"
+ },
+ "A6E54C50": {
+  "en": "Remove",
+  "status": "reviewed"
+ },
+ "A77949E3": {
+  "en": "{D114}Unused data",
+  "status": "reviewed"
+ },
+ "A7A6559B": {
+  "en": "{D114}Spare {C700}{C700}",
+  "status": "reviewed"
+ },
+ "A7E73702": {
+  "en": "{D114}You can start exploring from here",
+  "status": "reviewed"
+ },
+ "A8C0905B": {
+  "en": "Start a new game?\nThe suspend data will be deleted",
+  "status": "reviewed"
+ },
+ "A8C2D179": {
+  "en": "{D114}Took out money up to the limit",
+  "status": "reviewed"
+ },
+ "A9AF2E43": {
+  "en": "{C504:0005}Buy items",
+  "status": "reviewed"
+ },
+ "AAB28317": {
+  "en": "Supplies",
+  "status": "reviewed"
+ },
+ "AAB44CB3": {
+  "en": "A special dish of sleepy somen noodles. {C700}One bite, and drowsiness, begone! {C700}Effect: large sleep resistance boost",
+  "status": "reviewed"
+ },
+ "ABA773E5": {
+  "en": "{D114}5. The town's growth\n6. The Monster Tome's contents\n7. The Item Almanac's contents",
+  "status": "reviewed"
+ },
+ "ABF80157": {
+  "en": "{C60B:000C}{C200}Received {FD00:0001}en\n{C200}Money you could not carry\n{C200}was sent to the inn",
+  "status": "reviewed"
+ },
+ "AC08CB34": {
+  "en": "{D114}Unused data",
+  "status": "reviewed"
+ },
+ "AC59A7D3": {
+  "en": "{F288:0489}{C615:0016}{C200}No consumables stored",
+  "status": "reviewed"
+ },
+ "AC6EE01C": {
+  "en": "{C504:0005}Choose a labyrinth\n{C504:0005}You must meet its conditions first",
+  "status": "reviewed"
+ },
+ "ACD8B99C": {
+  "en": "Facility Lv.",
+  "status": "reviewed"
+ },
+ "AD0EFB58": {
+  "en": "{C300}{C104}Debuffer{C1FF}{D214}",
+  "status": "reviewed"
+ },
+ "ADEEA440": {
+  "en": "{D400}! It's me! Razim!\nThanks so much for getting Garaku Studio to\nfacility level MAX! We made new goods and can\nforge all kinds of effects with our hammers now,\nand Dad and my brothers are really happy!\nThey say they're super grateful to {D400}!\nThank you so, so, so much!",
+  "status": "reviewed"
+ },
+ "AE43612C": {
+  "en": "Item slots: +10",
+  "status": "reviewed"
+ },
+ "AE9353DB": {
+  "en": "{D115}From Chapter 7",
+  "status": "reviewed"
+ },
+ "AEF5FDED": {
+  "en": "Forge",
+  "status": "reviewed"
+ },
+ "AF358E68": {
+  "en": "Bag",
+  "status": "reviewed"
+ },
+ "AF72050D": {
+  "en": "{C60B:000C}{C200}No explorers yet,\n{C200}so one is added",
+  "status": "reviewed"
+ },
+ "AFFAE714": {
+  "en": "{D114}Unused data",
+  "status": "reviewed"
+ },
+ "B194828F": {
+  "en": "{C602:0003}{C200}StreetPass explorers\n{C200}cannot be put\n{C200}on the Guild Card",
+  "status": "reviewed"
+ },
+ "B1C5171A": {
+  "en": "{C200}Fuse {C102}{F800:0001}{C1FF}\n{C200}with {C102}{F801:0002}{C1FF}\n{C200}for {FD02:0003}en?",
+  "status": "reviewed"
+ },
+ "B2CF1E95": {
+  "en": "Skills",
+  "status": "reviewed"
+ },
+ "B3AF7DF2": {
+  "en": "This one's good! It's filling, and it's packed {C700}with protein, so it'll get your brain going too! {C700}Effect: large confusion resistance boost",
+  "status": "reviewed"
+ },
+ "B49E01AF": {
+  "en": "{C504:0005}Choose a look and hair color",
+  "status": "reviewed"
+ },
+ "B513FA75": {
+  "en": "{D114}Unused data",
+  "status": "reviewed"
+ },
+ "B533E78D": {
+  "en": "Leave",
+  "status": "reviewed"
+ },
+ "B621E3B0": {
+  "en": "Facility Lv.",
+  "status": "reviewed"
+ },
+ "B6E1D655": {
+  "en": "{D114}Unused data",
+  "status": "reviewed"
+ },
+ "B72DD7B6": {
+  "en": "{C60B:000C}{C200}{C10B}{F801:0002}{C1FF} chose\n{C200}{C102}{F800:0001}{C1FF}\n{C200}It is free. Order it?",
+  "status": "reviewed"
+ },
+ "B758506D": {
+  "en": "Storage slots: +50",
+  "status": "reviewed"
+ },
+ "B7753F02": {
+  "en": "{C300}{C105}Guild Cards: {C601:0002}{B400}{E500:0001}{0003}/{E501:0002}{0003}{B401}{D202}{C1FF}",
+  "status": "reviewed"
+ },
+ "B788629A": {
+  "en": "Ch. 7: from the start",
+  "status": "reviewed"
+ },
+ "B818E94E": {
+  "en": "{C602:0003}{C200}Do you really want\n{C200}to {C102}discard{C1FF} them?",
+  "status": "reviewed"
+ },
+ "B8B041F6": {
+  "en": "{D115}From Chapter 2",
+  "status": "reviewed"
+ },
+ "B90CAF47": {
+  "en": "{F27B:047C}{C615:0016}{C200}Saved the members",
+  "status": "reviewed"
+ },
+ "B94DCAE2": {
+  "en": "tu_Rescue",
+  "status": "reviewed"
+ },
+ "B9CE6E85": {
+  "en": "For level reset tests",
+  "status": "reviewed"
+ },
+ "BA0743D6": {
+  "en": "{D114}You cannot bring en into this\nlabyrinth. Store it at the inn?",
+  "status": "reviewed"
+ },
+ "BA14A639": {
+  "en": "Register",
+  "status": "reviewed"
+ },
+ "BACA5776": {
+  "en": "{F288:0489}{C60B:000C}{C200}The {C102}{F500:0001}{C1FF}\n{C200}cannot go in this slot",
+  "status": "reviewed"
+ },
+ "BB2C8803": {
+  "en": "Choose an effect on the lower screen",
+  "status": "reviewed"
+ },
+ "BBA00977": {
+  "en": "A sniper with a gun. Reliable\ncover from the rear, but watch\nout for close combat. Adds\nweight to your attacks.",
+  "status": "reviewed"
+ },
+ "BBB90ED1": {
+  "en": "{C200}Sold {C102}{F500:0001}{C1FF} and others\n{C200}({FD00:0001} kinds) for {FD02:0003}en\n{C200}{FD03:0004}en was lost",
+  "status": "reviewed"
+ },
+ "BBF3CF7D": {
+  "en": "{D114}Unused data",
+  "status": "reviewed"
+ },
+ "BC26FC35": {
+  "en": "Ch. 4: from M04_160",
+  "status": "reviewed"
+ },
+ "BD0A2CCB": {
+  "en": "{C300}{C104}Elemental{C1FF}{D214}",
+  "status": "reviewed"
+ },
+ "BD4F48FA": {
+  "en": "{D114}Unused data",
+  "status": "reviewed"
+ },
+ "BDA1DB8B": {
+  "en": "{C604:0005}{C200}{C102}StreetPass explorers{C1FF} cannot go\n{C200}to this labyrinth. Use {C102}Form Party{C1FF}\n{C200}at the Explorers Guild.",
+  "status": "reviewed"
+ },
+ "BDA25990": {
+  "en": "{D114}Not used",
+  "status": "reviewed"
+ },
+ "BE6278A2": {
+  "en": "{D114}Unused data",
+  "status": "reviewed"
+ },
+ "BEBD64DA": {
+  "en": "Sweet zenzai. Eat it, and you should be able {C700}to get more materials. Surely. Probably. {C700}Effect: large boost to finding materials",
+  "status": "reviewed"
+ },
+ "BFBFAFFC": {
+  "en": "Labyrinth",
+  "status": "reviewed"
+ },
+ "C038BCBF": {
+  "en": "{D114}Unused data",
+  "status": "reviewed"
+ },
+ "C0B6A3B3": {
+  "en": "{C60B:000C}{C200}No guild name\n{C200}has been entered",
+  "status": "reviewed"
+ },
+ "C0E3C077": {
+  "en": "Fusion",
+  "status": "reviewed"
+ },
+ "C1510870": {
+  "en": "Ch. 4: from the start",
+  "status": "reviewed"
+ },
+ "C1712692": {
+  "en": "Load Party",
+  "status": "reviewed"
+ },
+ "C1795992": {
+  "en": "{D114}You cannot bring items or gear\ninto this labyrinth",
+  "status": "reviewed"
+ },
+ "C25EB41C": {
+  "en": "{D0B8}No rescue attempts left",
+  "status": "reviewed"
+ },
+ "C3158CE7": {
+  "en": "{D114}Unused data",
+  "status": "reviewed"
+ },
+ "C3667A68": {
+  "en": "{D115}[Unused] 1st labyrinth (tutorial)\nFound on the grounds of an old palace.\nThe Explorers Guild teaches those\nnew to mystery dungeons here.",
+  "status": "reviewed"
+ },
+ "C392850C": {
+  "en": "{C615:0016}{C200}Updated the message",
+  "status": "reviewed"
+ },
+ "C3CA909F": {
+  "en": "Everybody loves fish and chips! What? {C700}I just put two old dishes together? Yeah. {C700}Effect: large attack and defense boost",
+  "status": "reviewed"
+ },
+ "C42DD698": {
+  "en": "New goods you can make from materials!\nNew hammers: instant death / skill seal",
+  "status": "reviewed"
+ },
+ "C43A3EA7": {
+  "en": "tu_Geomagnetic_pole",
+  "status": "reviewed"
+ },
+ "C4758533": {
+  "en": "{D114}{C504:0005}Talk to the airship dock staff",
+  "status": "reviewed"
+ },
+ "C49557A6": {
+  "en": "{C60B:000C}{C200}{C102}{F801:0002}{C1FF} received\n{C200}{C102}{FD00:0001}{C1FF} skill points!",
+  "status": "reviewed"
+ },
+ "C4B99AC0": {
+  "en": "Ch. 9: from the ending",
+  "status": "reviewed"
+ },
+ "C4F7436A": {
+  "en": "{C504:0005}Leave the lakeside",
+  "status": "reviewed"
+ },
+ "C5C7B5B3": {
+  "en": "{D115}From Chapter 1",
+  "status": "reviewed"
+ },
+ "C85047E1": {
+  "en": "{F288:0489}{C200}Storage is full, so the item\n{C200}could not be stored",
+  "status": "reviewed"
+ },
+ "C8640E30": {
+  "en": "{D114}Spare {C700}{C700}",
+  "status": "reviewed"
+ },
+ "C877BB14": {
+  "en": "{C60B:000C}{C200}Finish the rescue?",
+  "status": "reviewed"
+ },
+ "C87A47DB": {
+  "en": "{C602:0003}{C200}You can only enter\n{C200}the labyrinth where\n{C200}the rescue is needed",
+  "status": "reviewed"
+ },
+ "C931BCE8": {
+  "en": "{C60B:000C}{C200}You cannot carry\n{C200}any more items",
+  "status": "reviewed"
+ },
+ "CA2FA428": {
+  "en": "Item slots: +5",
+  "status": "reviewed"
+ },
+ "CAFF96DF": {
+  "en": "Ch. 6: from the start",
+  "status": "reviewed"
+ },
+ "CB962210": {
+  "en": "{D114}Unused data",
+  "status": "reviewed"
+ },
+ "CBAF8B50": {
+  "en": "{C504:0005}Enjoy Yobo's superb cooking\n{C504:0005}Its effects help you explore the labyrinths",
+  "status": "reviewed"
+ },
+ "CBBB1CD9": {
+  "en": "{C504:0005}Choose an explorer to add to the guild",
+  "status": "reviewed"
+ },
+ "CBD8E2D4": {
+  "en": "{F288:0489}{C615:0016}{C200}You have no items to store",
+  "status": "reviewed"
+ },
+ "CC1795A7": {
+  "en": "A labyrinth found via the Aqueous\nPassage. Curses are so strong that\nthrowing a cursed item fells an enemy.",
+  "status": "reviewed"
+ },
+ "CC568A78": {
+  "en": "{C504:0005}Reset learned skills",
+  "status": "reviewed"
+ },
+ "CCED32F7": {
+  "en": "{F27B:047C}{C615:0016}{C200}Switched the members",
+  "status": "reviewed"
+ },
+ "CD5DFB8F": {
+  "en": "Monsters",
+  "status": "reviewed"
+ },
+ "CDA268BA": {
+  "en": "A mysterious rival to the Hyperspatial\nBoundary. You become Lv. 1, and the\nstairs to town vanish. Extremely difficult.",
+  "status": "reviewed"
+ },
+ "CDD4E302": {
+  "en": "Leave",
+  "status": "reviewed"
+ },
+ "CDEFD3FC": {
+  "en": "{C615:0016}{C200}You have nothing to sell",
+  "status": "reviewed"
+ },
+ "CEA4DDFB": {
+  "en": "{C60B:000C}{C200}You cannot carry\n{C200}any more items",
+  "status": "reviewed"
+ },
+ "CEC99280": {
+  "en": "Known as hard to conquer. A fourth\ndragon appeared: a white one from\nnear the spirits' village, says Emile...",
+  "status": "reviewed"
+ },
+ "CECB8127": {
+  "en": "{C504:0005}Choose a weapon to use as material",
+  "status": "reviewed"
+ },
+ "CF4AC90E": {
+  "en": "{C504:0005}Order food and have a meal\n{C504:0005}Its effects help you explore the labyrinths",
+  "status": "reviewed"
+ },
+ "CF5ADC6B": {
+  "en": "{C504:0005}View your own Guild Card",
+  "status": "reviewed"
+ },
+ "CF7C6F9D": {
+  "en": "Mangroves cover these crumbling ruins.\nThe tenacity of plants and the cruelty of\ntime cast stark light and shadow.",
+  "status": "reviewed"
+ },
+ "CF84D23D": {
+  "en": "New forts{D20C}: Storage Fort / Luxury Fort\nBlast skill: Blessing",
+  "status": "reviewed"
+ },
+ "D0B9AD56": {
+  "en": "Equipment",
+  "status": "reviewed"
+ },
+ "D0EC6170": {
+  "en": "{C200}Your text contains numbers.\n{C200}Numbers cannot be used in\n{C200}Guild Card messages.",
+  "status": "reviewed"
+ },
+ "D1662981": {
+  "en": "Register",
+  "status": "reviewed"
+ },
+ "D17F3F71": {
+  "en": "{D114}Spare {C700}{C700}",
+  "status": "reviewed"
+ },
+ "D1872EA2": {
+  "en": "Choose a slot for the effect\non the lower screen",
+  "status": "reviewed"
+ },
+ "D2518963": {
+  "en": "View Guild Cards",
+  "status": "reviewed"
+ },
+ "D27801A3": {
+  "en": "{C200}No room for Guild Cards.\n{C200}To get more, delete some\n{C200}at {C102}View Guild Cards{C1FF}.",
+  "status": "reviewed"
+ },
+ "D28D1351": {
+  "en": "{D114}Unused data",
+  "status": "reviewed"
+ },
+ "D2FC7728": {
+  "en": "{C504:0005}Form a party\n{C504:0005}Use the {D0E9} {C102}Button{C1FF} to take a member out",
+  "status": "reviewed"
+ },
+ "D3344FDC": {
+  "en": "{D114}{C60B:000C}{C200}Ate the {C102}{F800:0001}{C1FF}!",
+  "status": "reviewed"
+ },
+ "D3349569": {
+  "en": "Storage slots: +50\nNew{D230}: Explosive Umami Lunch\n{D24A}(restores hunger and BLAST Gauge for all)",
+  "status": "reviewed"
+ },
+ "D3E4A79E": {
+  "en": "Ch. 6: from M06_010",
+  "status": "reviewed"
+ },
+ "D41E6EEF": {
+  "en": "{C602:0003}{C200}Get the new Guild Cards?",
+  "status": "reviewed"
+ },
+ "D472DBCD": {
+  "en": "{C200}Take out the {C102}{F500:0001}{C1FF}?",
+  "status": "reviewed"
+ },
+ "D69FE37C": {
+  "en": "Explorer slots: +10\nBlast skills: Spectral Cage / Black Mist",
+  "status": "reviewed"
+ },
+ "D795041C": {
+  "en": "{C602:0003}{C200}Choose a floor: {C102}B1F{C1FF},\n{C200}or a fort that has a\n{C200}{C102}Geomagnetic Pole{C1FF}",
+  "status": "reviewed"
+ },
+ "D80720A7": {
+  "en": "{C60B:000C}{C200}You no longer\n{C200}have the materials",
+  "status": "reviewed"
+ },
+ "D84A3931": {
+  "en": "{D115}From Chapter 4",
+  "status": "reviewed"
+ },
+ "D9238DFE": {
+  "en": "{D114}Unused data",
+  "status": "reviewed"
+ },
+ "D937DB25": {
+  "en": "{C200}Store the {C102}{F500:0001}{C1FF}\n{C200}and other items?",
+  "status": "reviewed"
+ },
+ "D9397052": {
+  "en": "{F27B:047C}{C60B:000C}{C200}Took the {C102}{F500:0001}{C1FF}\n{C200}out of storage",
+  "status": "reviewed"
+ },
+ "D946ACFC": {
+  "en": "{D114}Start the game on this?\nIs that okay?",
+  "status": "reviewed"
+ },
+ "D95DDEC8": {
+  "en": "{D114}Spare 23",
+  "status": "reviewed"
+ },
+ "D9EB9DE5": {
+  "en": "{C300}{C104}Special{C1FF}{D214}",
+  "status": "reviewed"
+ },
+ "DA0EBDA6": {
+  "en": "{D114}Unused data",
+  "status": "reviewed"
+ },
+ "DA3624F2": {
+  "en": "A clear breeze blows through this\nscenic pass. The long-lost dragon\nbeast Etaragamura seems to be back.",
+  "status": "reviewed"
+ },
+ "DA8677D7": {
+  "en": "Shields",
+  "status": "reviewed"
+ },
+ "DAD1A1DE": {
+  "en": "I put natto in the crust of this tart. {C700}Maybe that's why it makes you tenacious. {C700}Effect: endure one blow that would fell you",
+  "status": "reviewed"
+ },
+ "DB7F7BC7": {
+  "en": "{D114}Talk",
+  "status": "reviewed"
+ },
+ "DB83D9EF": {
+  "en": "A gentle trail past Wyrmwind Pass. Many\nmonsters come from the pass, but\nsome are said to be tougher.",
+  "status": "reviewed"
+ },
+ "DC367C67": {
+  "en": "{C60B:000C}{C200}This is not a QR Code for\n{C200}{C102}{D600}{C1FF}",
+  "status": "reviewed"
+ },
+ "DCDC84F2": {
+  "en": "From all scenarios complete",
+  "status": "reviewed"
+ },
+ "DD210FE6": {
+  "en": "tu_Natural_recovery",
+  "status": "reviewed"
+ },
+ "DD36E7D9": {
+  "en": "New hammers: extra fire / ice damage\n{D260}extra volt damage / instant death resistance",
+  "status": "reviewed"
+ },
+ "DD42B2C9": {
+  "en": "{D114}{C200}Storage is under repair, so you\n{C200}cannot receive the reward. Sort your\n{C200}belongings to complete the quest",
+  "status": "reviewed"
+ },
+ "DD7ADF2D": {
+  "en": "{D308}{C200}{F800:0001}en\n\n{C200}Enter the amount to store",
+  "status": "reviewed"
+ },
+ "DDA2AB81": {
+  "en": "Ch. 9: after beating Nadhica (no spirit)",
+  "status": "reviewed"
+ },
+ "DDCA1192": {
+  "en": "{C60B:000C}{C200}Choose a slot to equip\n{C200}the {C102}{F500:0001}{C1FF}",
+  "status": "reviewed"
+ },
+ "DE39B3C6": {
+  "en": "{C602:0003}{C200}Remove {C10B}{F800:0001}{C1FF}\n{C200}along with their equipment?",
+  "status": "reviewed"
+ },
+ "DE743F45": {
+  "en": "{D0E8}You can receive {FD00:0001} new Guild Cards",
+  "status": "reviewed"
+ },
+ "DEFBFD22": {
+  "en": "Take Out",
+  "status": "reviewed"
+ },
+ "DF036882": {
+  "en": "{C602:0003}{C200}This overwrites an effect\n{C200}Add the effect to the slot?",
+  "status": "reviewed"
+ },
+ "DF06C75C": {
+  "en": "{C606:0007}{C102}{F500:0001}{C1FF}{C5C8:00C9}{B400}{B900:0001}{0003}{B401}{C5E6:00E7}\n{D308}Take out. Okay?",
+  "status": "reviewed"
+ },
+ "E0197637": {
+  "en": "{F288:0489}{C615:0016}{C200}Your guild roster is full",
+  "status": "reviewed"
+ },
+ "E0BB71D3": {
+  "en": "{D114}Unused data",
+  "status": "reviewed"
+ },
+ "E102F7EB": {
+  "en": "Storage slots: +50\nNew{D230}: Crab Crab Lunch\n{D24A}(restores all members' hunger and ailments)",
+  "status": "reviewed"
+ },
+ "E10DE274": {
+  "en": "{C514:0015}{C606:0007}Storage slots{C520:0021}{C618:0019}{B400}{E500:0001}{0004}{D02A}{E501:0002}{0004}{B401}",
+  "status": "reviewed"
+ },
+ "E128FEFF": {
+  "en": "{C602:0003}{C200}Go back without changing\n{C200}the formation?",
+  "status": "reviewed"
+ },
+ "E1475A7B": {
+  "en": "Weapons",
+  "status": "reviewed"
+ },
+ "E1B4E1D8": {
+  "en": "Give Up Rescue",
+  "status": "reviewed"
+ },
+ "E1D2C51C": {
+  "en": "{D115}From Chapter 6",
+  "status": "reviewed"
+ },
+ "E2054C7A": {
+  "en": "Leave",
+  "status": "reviewed"
+ },
+ "E2509F35": {
+  "en": "{C200}Added {C102}{F800:0001}{C1FF}\n{C200}to the {C102}{F500:0001}{C1FF}!",
+  "status": "reviewed"
+ },
+ "E2E679A2": {
+  "en": "{D114}{C60B:000C}{C200}I gave you an\n{C200}extra-large helping!",
+  "status": "reviewed"
+ },
+ "E2EE1C77": {
+  "en": "{F288:0489}{C615:0016}{C200}No name has been entered",
+  "status": "reviewed"
+ },
+ "E308C002": {
+  "en": "{C615:0016}{C200}Sold all of the items",
+  "status": "reviewed"
+ },
+ "E3495DF3": {
+  "en": "Special eggplant stir-fry! Eat it, and even {C700}if you fall, you won't lose a single item! {C700}Keep items if you fall {C102}(not if power is cut){C1FF}",
+  "status": "reviewed"
+ },
+ "E43CE9FF": {
+  "en": "Store",
+  "status": "reviewed"
+ },
+ "E45D045E": {
+  "en": "Plants cling to a dry, rocky mountain. It is\neasy to walk, but monsters lie in wait\nbehind the rocks.",
+  "status": "reviewed"
+ },
+ "E52AC60C": {
+  "en": "{D114}Unused data",
+  "status": "reviewed"
+ },
+ "E5402454": {
+  "en": "{C615:0016}{C200}There are no explorers",
+  "status": "reviewed"
+ },
+ "E5E8F943": {
+  "en": "Giant rocks and endless dunes. A harsh\nplace, but its colors are dreamlike\nenough to make you forget it.",
+  "status": "reviewed"
+ },
+ "E6830379": {
+  "en": "What power is drawing them?\nThe guardians are gathering on\nthis giant mountain ridge.",
+  "status": "reviewed"
+ },
+ "E6C0D57B": {
+  "en": "{C504:0005}Choose a class",
+  "status": "reviewed"
+ },
+ "E760448D": {
+  "en": "{C200}Store the {C102}{F500:0001}{C1FF}?",
+  "status": "reviewed"
+ },
+ "E77F1927": {
+  "en": "{C200}Are you sure you want to\n{C200}start a {C102}New Game{C1FF}?",
+  "status": "reviewed"
+ },
+ "E7FA8DB5": {
+  "en": "{C602:0003}{C200}Not enough materials.\n{C200}Please sell us what\n{C200}the forging needs",
+  "status": "reviewed"
+ },
+ "E838DF24": {
+  "en": "{D114}Unused data",
+  "status": "reviewed"
+ },
+ "E8E7C35C": {
+  "en": "All sorts of things in here. Don't ask what. {C700}Eat it, and you should resist anything. {C700}Effect: resist ailments, debuffs, and more",
+  "status": "reviewed"
+ },
+ "EA2AF3F6": {
+  "en": "{C504:0005}Set up StreetPass\n{C504:0005}This lets you trade Guild Cards",
+  "status": "reviewed"
+ },
+ "EA7C5BB3": {
+  "en": "Ch. 3: from M03_070",
+  "status": "reviewed"
+ },
+ "EB15EF7C": {
+  "en": "{D114}Unused data",
+  "status": "reviewed"
+ },
+ "EC437853": {
+  "en": "tu_Diagonal_move",
+  "status": "reviewed"
+ },
+ "ECF8B560": {
+  "en": "{C615:0016}{C200}Registered the explorer",
+  "status": "reviewed"
+ },
+ "ED0D64CF": {
+  "en": "{C602:0003}{C200}Register this explorer?",
+  "status": "reviewed"
+ },
+ "ED4ED661": {
+  "en": "{C602:0003}{C200}Enter\n{C200}{C102}{F800:0001}{C1FF}?\n{C200}(Rescue attempts left:{D202}{C102}{FD00:0001}{C1FF})",
+  "status": "reviewed"
+ },
+ "ED5B924F": {
+  "en": "{C200}Sold {FD00:0001} {C102}{F500:0001}{C1FF}\n{C200}for {FD02:0003}en\n{C200}{FD03:0004}en was lost",
+  "status": "reviewed"
+ },
+ "EDB1150C": {
+  "en": "{C504:0005}Save up to 5 party formations\nUse Load Party to switch to one",
+  "status": "reviewed"
+ },
+ "EDB3BA61": {
+  "en": "{C504:0005}Choose a forging effect",
+  "status": "reviewed"
+ },
+ "EE8458A3": {
+  "en": "{D114}Unused data",
+  "status": "reviewed"
+ },
+ "EE9CE839": {
+  "en": "{C602:0003}{C200}Enter {C102}{F800:0001}{C1FF}\n{C200}on {C102}B{B601:0002}F{C1FF}?",
+  "status": "reviewed"
+ },
+ "EEEAE670": {
+  "en": "Ch. 1: from the start",
+  "status": "reviewed"
+ },
+ "EEF822D6": {
+  "en": "{D114}Discarded the en",
+  "status": "reviewed"
+ },
+ "EF0A3BEE": {
+  "en": "{C504:0005}Sell items from your bag or storage\n{C504:0005}{C106}Selling materials adds goods to the shop{C1FF}",
+  "status": "reviewed"
+ },
+ "EF176D64": {
+  "en": "tu_Spread_tile",
+  "status": "reviewed"
+ },
+ "EF94C903": {
+  "en": "{D115}From After the Ending",
+  "status": "reviewed"
+ },
+ "F0A2B22C": {
+  "en": "No one has conquered this mountain.\nBelow its crags is a sea of acid, and\ngiant bones lie sunken all over.",
+  "status": "reviewed"
+ },
+ "F1174F31": {
+  "en": "Lair of the Great Dragon, one of the three\nlegends. Long unseen, it is now reported\nto be back.",
+  "status": "reviewed"
+ },
+ "F123EE65": {
+  "en": "{D114}Unused data",
+  "status": "reviewed"
+ },
+ "F12FA738": {
+  "en": "Cards: {C601:0002}{B400}{C103}{E500:0001}{0003}{C1FF}{D02A}{E501:0002}{0003}{B401}",
+  "status": "reviewed"
+ },
+ "F19F1C3C": {
+  "en": "{D114}You cannot bring en into this\nlabyrinth (it will be stored for now)",
+  "status": "reviewed"
+ },
+ "F1CA5F8F": {
+  "en": "{C504:0005}Record your adventure so far\n{C504:0005}You can also quit and return to the title",
+  "status": "reviewed"
+ },
+ "F1FCF21D": {
+  "en": "No Hamburg steak on the menu? That was {C700}a blind spot. So I made some! {C700}Effect: more EXP",
+  "status": "reviewed"
+ },
+ "F20EDE3D": {
+  "en": "{D114}Unused data",
+  "status": "reviewed"
+ },
+ "F2633739": {
+  "en": "{D114}Hid (stored) your items\nand equipment for now",
+  "status": "reviewed"
+ },
+ "F297533C": {
+  "en": "{F288:0489}{C603:0004}{C200}Your bag is full, so the item\n{C200}could not be taken out",
+  "status": "reviewed"
+ },
+ "F319E826": {
+  "en": "It's me, Yobo. My brother should be saying this,\nbut he's bawling, so I'll do it for him.\n\"You finished every quest and got the Guild\nto level MAX! You've grown so much! Waaah!\"\n...So he says. Good for you. I'm happy too.",
+  "status": "reviewed"
+ },
+ "F33B7520": {
+  "en": "{C60B:000C}{C200}Received {FD00:0001}\n{C200}Guild Cards",
+  "status": "reviewed"
+ },
+ "F3676AF2": {
+  "en": "Ch. 3: from M03_110",
+  "status": "reviewed"
+ },
+ "F374F1E8": {
+  "en": "{D114}Only parties of (number) or fewer\ncan explore this labyrinth",
+  "status": "reviewed"
+ },
+ "F3C94816": {
+  "en": "A small labyrinth near the\nCongregate Mountains. Why the\nguardians gathered is a mystery.",
+  "status": "reviewed"
+ },
+ "F3E1620E": {
+  "en": "{C504:0005}Give up on the rescue",
+  "status": "reviewed"
+ },
+ "F51F00D7": {
+  "en": "Rescue",
+  "status": "reviewed"
+ },
+ "F5584912": {
+  "en": "tu_Mining_spot",
+  "status": "reviewed"
+ },
+ "F565E749": {
+  "en": "{D114}{C60B:000C}{C200}{C102}{F500:0001}{C1FF}\n{C200}was added to the goods!",
+  "status": "reviewed"
+ },
+ "F5A25817": {
+  "en": "Thank-you letter for facility level MAX\n{C915}",
+  "status": "reviewed"
+ },
+ "F5B4D8F3": {
+  "en": "{C200}Take out the {C102}{F500:0001}{C1FF}\n{C200}and other items?",
+  "status": "reviewed"
+ },
+ "F5FA9273": {
+  "en": "Low defense, top-class attack.\nElemental runes strike from\nafar with great power. An\nattacker you will surely want.",
+  "status": "reviewed"
+ },
+ "F60C5C25": {
+  "en": "tu_DOE_part_1",
+  "status": "reviewed"
+ },
+ "F68FF842": {
+  "en": "After the ending: from the start",
+  "status": "reviewed"
+ },
+ "F71DE0B0": {
+  "en": "{C60B:000C}{C200}{C102}{F801:0002}{C1FF} learned the\n{C200}{C102}{F800:0001}{C1FF} subclass!",
+  "status": "reviewed"
+ },
+ "F71E859E": {
+  "en": "{D114}Talk",
+  "status": "reviewed"
+ },
+ "F787D978": {
+  "en": "{C602:0003}{C200}Enter {C102}{F800:0001}{C1FF}\n{C200}on {C102}B{B601:0002}F-{B602:0003}{C1FF}?",
+  "status": "reviewed"
+ },
+ "F79F69E2": {
+  "en": "{D114}Unused data",
+  "status": "reviewed"
+ },
+ "F7A69E44": {
+  "en": "Royal blood inspires allies and\ngives them many stat boosts.\nA leader's confidence and\npresence give them courage.",
+  "status": "reviewed"
+ },
+ "F7F1D731": {
+  "en": "Ch. 1: from M01_050",
+  "status": "reviewed"
+ },
+ "F7FB6B74": {
+  "en": "{C200}Leave {C102}money{C1FF} and {C102}items{C1FF}?\n{C200}{C102}Note! You keep materials{C1FF}\n{C200}{C102}but lose them in a wipeout.{C1FF}",
+  "status": "reviewed"
+ },
+ "F819C6AA": {
+  "en": "Item slots: +10",
+  "status": "reviewed"
+ },
+ "F847E82D": {
+  "en": "Save Party",
+  "status": "reviewed"
+ },
+ "F85B7B9D": {
+  "en": "{F27B:047C}{C60B:000C}{C200}Took the {C102}{F500:0001}{C1FF} and other\n{C200}items out of storage",
+  "status": "reviewed"
+ },
+ "F8C9F45D": {
+  "en": "Ch. 5: from M05_060",
+  "status": "reviewed"
+ },
+ "F9A04092": {
+  "en": "{D114}Unused data",
+  "status": "reviewed"
+ },
+ "FA222373": {
+  "en": "[Material A name]\n[held] / [needed]\n[Material B name]\n[held] / [needed]\n[Material C name]\n[held] / [needed]\n",
+  "status": "reviewed"
+ },
+ "FA526CB2": {
+  "en": "{D114}Spare {C700}{C700}",
+  "status": "reviewed"
+ },
+ "FAA84F64": {
+  "en": "{D114}Stored en at the inn up to the limit",
+  "status": "reviewed"
+ },
+ "FC31F74D": {
+  "en": "{D114}Unused data",
+  "status": "reviewed"
+ },
+ "FCB958EE": {
+  "en": "A samurai who lives by the\nsword. Feared with one blade\nor two. But beware of low\ndefense. Attack is their all.",
+  "status": "reviewed"
+ },
+ "FD00400E": {
+  "en": "Make Guild Card",
+  "status": "reviewed"
+ },
+ "FE3673BB": {
+  "en": "Weapons",
+  "status": "reviewed"
+ },
+ "FEAB6660": {
+  "en": "{C300}{C104}Ranged{C1FF}{D214}",
+  "status": "reviewed"
+ },
+ "FF6E2C56": {
+  "en": "No Items",
+  "status": "reviewed"
+ },
+ "FFE68D67": {
+  "en": "Uses formulas for elemental\nattacks. Tricky, but devastating\nif they hit. Some say stronger\nthan a Runemaster's.",
+  "status": "reviewed"
+ }
+}

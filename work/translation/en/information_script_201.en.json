@@ -1,0 +1,38 @@
+{
+ "02E83012": {
+  "en": "There are other classes too, like the\n{C102}Dancer{C1FF}, who aids attacks, and the\n{C102}Hexer{C1FF}, who weakens enemies...",
+  "status": "reviewed"
+ },
+ "1BF30153": {
+  "en": "Those are the basics.",
+  "status": "reviewed"
+ },
+ "29C563D1": {
+  "en": "The fourth depends on how strong\nyou are.{EB00} At low levels, I'd go with a\n{C102}Protector{C1FF} or a {C102}Gunner{C1FF}.",
+  "status": "reviewed"
+ },
+ "30DE5290": {
+  "en": "A {C102}Protector{C1FF} excels at defending\nwith a shield, and a {C102}Gunner{C1FF} gives\ncovering fire from afar.",
+  "status": "reviewed"
+ },
+ "4DA9A6D5": {
+  "en": "At first, it's hard to know who to\nbring along, right?{EB00} So let me teach\nyou the basics.",
+  "status": "reviewed"
+ },
+ "54B29794": {
+  "en": "First, the {C102}Landsknecht{C1FF}, a\nclose-range attacker.{EB00} They can fight\neven with no TP, so they're a must.",
+  "status": "reviewed"
+ },
+ "6684F516": {
+  "en": "Then the {C102}Medic{C1FF}, who heals.{EB00} I'd say\nthose three are your standard\nclasses.",
+  "status": "reviewed"
+ },
+ "7F9FC457": {
+  "en": "Next, the {C102}Runemaster{C1FF}, who uses\nrunes.{EB00} They're magic-type elemental\nattackers who can strike from afar.",
+  "status": "reviewed"
+ },
+ "85702CDD": {
+  "en": "Once you get the hang of fighting,\ntry out some other classes too.",
+  "status": "reviewed"
+ }
+}

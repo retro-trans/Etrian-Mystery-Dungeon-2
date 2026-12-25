@@ -1,0 +1,30 @@
+{
+ "8E6D0E03": {
+  "en": "My cooking is always normal.",
+  "status": "reviewed"
+ },
+ "97763F42": {
+  "en": "Anyway, I need it for a new dish. I'm\ncounting on you.",
+  "status": "reviewed"
+ },
+ "A5405DC0": {
+  "en": "Oh, this time it sounds like a normal\ndish.",
+  "status": "reviewed"
+ },
+ "BC5B6C81": {
+  "en": "You'll take my quest?{EB00} I need\n{FD04:0005} of {F501:0002}.",
+  "status": "reviewed"
+ },
+ "C12C98C4": {
+  "en": "Now I can serve a new dish, and the\nfacility level goes up to 3!",
+  "status": "reviewed"
+ },
+ "D837A985": {
+  "en": "You got it for me! That's a big help!",
+  "status": "reviewed"
+ },
+ "EA01CB07": {
+  "en": "It's all thanks to you, {D400}!\nThanks!",
+  "status": "reviewed"
+ }
+}

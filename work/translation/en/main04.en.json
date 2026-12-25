@@ -1,0 +1,954 @@
+{
+ "0006525F": {
+  "en": "Good morning, {D400}.",
+  "status": "reviewed"
+ },
+ "006A9776": {
+  "en": "I'm alive! I tell you, I'm aliiive!!",
+  "status": "reviewed"
+ },
+ "0232EC20": {
+  "en": "...is the king of the jungle, the\nTyrannical Primate.",
+  "status": "reviewed"
+ },
+ "03B20A95": {
+  "en": "Hey! Antonica! Hold it!",
+  "status": "reviewed"
+ },
+ "058205C6": {
+  "en": "Antonica's and Ilkov's.",
+  "status": "reviewed"
+ },
+ "05FDBE09": {
+  "en": "{C200}It is more vivid than the first.",
+  "status": "reviewed"
+ },
+ "065A9825": {
+  "en": "By the way...{EB00} there's somethin' I\ngotta tell ya.",
+  "status": "reviewed"
+ },
+ "081C943A": {
+  "en": "Hm? What's this...?",
+  "status": "reviewed"
+ },
+ "08EFA721": {
+  "en": "No",
+  "status": "reviewed"
+ },
+ "099C728F": {
+  "en": "She must still be close! After her!",
+  "status": "reviewed"
+ },
+ "0BC409D9": {
+  "en": "Ya gotta have momentum for these\nthings!{EB00} Momentum'sh what countsh!",
+  "status": "reviewed"
+ },
+ "0D8BBD45": {
+  "en": "It was a dangerous job, but you did\nit! Here's your reward! Take it!",
+  "status": "reviewed"
+ },
+ "0DF4068A": {
+  "en": "{C200}He more or less drags you along\n{C200}with him.",
+  "status": "reviewed"
+ },
+ "0E2C9B69": {
+  "en": "But he's so on edge, he's lashing\nout at everyone around him. It\nworries me.",
+  "status": "reviewed"
+ },
+ "108743CE": {
+  "en": "Damn it! She got away!",
+  "status": "reviewed"
+ },
+ "1107A57B": {
+  "en": "Geh heh heh heeeh!{EB00}\nThen don't mind if I...",
+  "status": "reviewed"
+ },
+ "11F49660": {
+  "en": "Yes",
+  "status": "reviewed"
+ },
+ "12DF3898": {
+  "en": "No problem! Absholutely no\nproblem! *hic*...!",
+  "status": "reviewed"
+ },
+ "14908C04": {
+  "en": "You know, everyone in town is\ntalking about {D400}.",
+  "status": "reviewed"
+ },
+ "14EF37CB": {
+  "en": "C'mon, keep me company! Whaddaya\nsay?!",
+  "status": "reviewed"
+ },
+ "1737AA28": {
+  "en": "I even heard he got into an\nargument with a girl the other day.",
+  "status": "reviewed"
+ },
+ "191D631E": {
+  "en": "{C200}The next morning...",
+  "status": "reviewed"
+ },
+ "1971A637": {
+  "en": "Ahhhhh!! That's good!!",
+  "status": "reviewed"
+ },
+ "1AA93BD4": {
+  "en": "You throw a bottle, make a mess of\nthe place, and now you're just going\nto walk out?",
+  "status": "reviewed"
+ },
+ "1B29DD61": {
+  "en": "You can't conquer the 4th labyrinth\nunless you beat the Tyrannical\nPrimate.",
+  "status": "reviewed"
+ },
+ "1C993487": {
+  "en": "See, only two guilds have ever\ntaken on the 5th labyrinth.",
+  "status": "reviewed"
+ },
+ "1CE68F48": {
+  "en": "{C200}A woman... You hear a woman's\n{C200}voice...",
+  "status": "reviewed"
+ },
+ "1F41A964": {
+  "en": "Truth is...{EB00} I got no money.",
+  "status": "reviewed"
+ },
+ "20E95A1A": {
+  "en": "Huh? Isn't it kinda early for\n{D400}? *hic*...!",
+  "status": "reviewed"
+ },
+ "22B1214C": {
+  "en": "{C200}You go near the back alley where\n{C200}you heard the scream.",
+  "status": "reviewed"
+ },
+ "2331C7F9": {
+  "en": "{C200}The man's expression changes\n{C200}completely.",
+  "status": "reviewed"
+ },
+ "2501C8AA": {
+  "en": "{C200}Could that have been Nadhica...?",
+  "status": "reviewed"
+ },
+ "26A6EE86": {
+  "en": "That was amazing! I can't believe\nyou beat Etaragamura!",
+  "status": "reviewed"
+ },
+ "26D95549": {
+  "en": "You're gettin' real famous, ain'tcha?\nGeh heh heh heh...",
+  "status": "reviewed"
+ },
+ "289F5956": {
+  "en": "All right, you lot! Clean up!",
+  "status": "reviewed"
+ },
+ "291FBFE3": {
+  "en": "The 4th labyrinth is a jungle, and\ndeep inside it...",
+  "status": "reviewed"
+ },
+ "2B2B019C": {
+  "en": "I hear you cleared the 3rd labyrinth!\nThey were just talking about it in\ntown!",
+  "status": "reviewed"
+ },
+ "2B47C4B5": {
+  "en": "Cheeeeeers!!",
+  "status": "reviewed"
+ },
+ "2BB4F7AE": {
+  "en": "Good luck today too.",
+  "status": "reviewed"
+ },
+ "2D77CBE6": {
+  "en": "I'm an explorer too, y'know. Let's\nyou and me have a toast.",
+  "status": "reviewed"
+ },
+ "2EAF5605": {
+  "en": "...Huh? You've already met\nAntonica?",
+  "status": "reviewed"
+ },
+ "2ED0EDCA": {
+  "en": "{C200}The next morning...",
+  "status": "reviewed"
+ },
+ "30048EA2": {
+  "en": "And then there's the guardian.",
+  "status": "reviewed"
+ },
+ "31846817": {
+  "en": "Oh...{EB00} Yeah... Right.{EB00}\nSorry, Mukkoran.",
+  "status": "reviewed"
+ },
+ "323030DD": {
+  "en": "Everyone's saying how amazing you\nare for newcomers!",
+  "status": "reviewed"
+ },
+ "325CF5F4": {
+  "en": "Glug! Glug! Glug!",
+  "status": "reviewed"
+ },
+ "32AFC6EF": {
+  "en": "{C200}You go to the Explorers Guild and\n{C200}find Ilkov there.",
+  "status": "reviewed"
+ },
+ "346CFAA7": {
+  "en": "{C200}With a look that says to be careful,\n{C200}Mukkoran goes back inside.",
+  "status": "reviewed"
+ },
+ "37B46744": {
+  "en": "I see. Then you may know this, but\nAntonica's guild is the best there is\nhere.",
+  "status": "reviewed"
+ },
+ "37CBDC8B": {
+  "en": "{C200}She is calling to you for help...{EB00}\n{C200}It was that sort of dream...",
+  "status": "reviewed"
+ },
+ "39F26B5B": {
+  "en": "No problem! Absholutely no\nproblem! *hic*...!",
+  "status": "reviewed"
+ },
+ "3A2AF6B8": {
+  "en": "What the hell?! You little punk!",
+  "status": "reviewed"
+ },
+ "3BAA100D": {
+  "en": "{C200}You find several men there.",
+  "status": "reviewed"
+ },
+ "3C1AF9EB": {
+  "en": "{C200}An argument with a girl...?",
+  "status": "reviewed"
+ },
+ "3FBDDFC7": {
+  "en": "Oh, you're here! I've been waiting\nfor you!",
+  "status": "reviewed"
+ },
+ "3FC26408": {
+  "en": "{C200}His breath reeks of alcohol. He is\n{C200}already good and drunk.",
+  "status": "reviewed"
+ },
+ "406163CF": {
+  "en": "Its weaknesses are hidden, so your\nattacks won't do a thing until you\npile on ailments.",
+  "status": "reviewed"
+ },
+ "416D0DAE": {
+  "en": "Well, never mind Ilkov. It's the 4th\nlabyrinth for you next.",
+  "status": "reviewed"
+ },
+ "42391899": {
+  "en": "{C200}And a few hours later...",
+  "status": "reviewed"
+ },
+ "42B5904D": {
+  "en": "Here you go! Lots of beer!",
+  "status": "reviewed"
+ },
+ "42CA2B82": {
+  "en": "{C200}Those incredible talents are now\n{C200}busy covering for their leader...",
+  "status": "reviewed"
+ },
+ "440917CA": {
+  "en": "{C200}The man did not seem to expect\n{C200}that answer from you at all.",
+  "status": "reviewed"
+ },
+ "44859F1E": {
+  "en": "{D400}! Come to the guild\ntomorrow!",
+  "status": "reviewed"
+ },
+ "46DDE448": {
+  "en": "{C200}With that, the men go stomping off.",
+  "status": "reviewed"
+ },
+ "475D02FD": {
+  "en": "{C200}Just then! Something comes flying\n{C200}from the back of the tavern!",
+  "status": "reviewed"
+ },
+ "491B0EE2": {
+  "en": "So I can't pay for these drinks,\neither.",
+  "status": "reviewed"
+ },
+ "49978636": {
+  "en": "We're gonna do iiit!",
+  "status": "reviewed"
+ },
+ "4ABC28CE": {
+  "en": "{C200}You have a second dream.",
+  "status": "reviewed"
+ },
+ "4AC39301": {
+  "en": "On top of that, his number two spot\nis starting to look shaky.",
+  "status": "reviewed"
+ },
+ "4BCFFD60": {
+  "en": "{C200}Take on the 4th labyrinth?",
+  "status": "reviewed"
+ },
+ "4CF39C52": {
+  "en": "That's Antonica. She may be like\nthat, but her guild is full of incredible\ntalent...",
+  "status": "reviewed"
+ },
+ "4D737AE7": {
+  "en": "But...{EB00} I'm not Antonica, but...",
+  "status": "reviewed"
+ },
+ "4F2B01B1": {
+  "en": "We made a big haul today, so it\ntastes even better! Right?!",
+  "status": "reviewed"
+ },
+ "4F47C498": {
+  "en": "{C200}And: \"No newcomer has ever\n{C200}conquered the 3rd labyrinth!\"",
+  "status": "reviewed"
+ },
+ "50003FA3": {
+  "en": "None. Not a single coin.",
+  "status": "reviewed"
+ },
+ "508CB777": {
+  "en": "You're up next, {D400}. The\n4th labyrinth, right?",
+  "status": "reviewed"
+ },
+ "52D4CC21": {
+  "en": "Oh! Feel like taking on the 4th\nlabyrinth now?",
+  "status": "reviewed"
+ },
+ "53A7198F": {
+  "en": "{C200}And that night...",
+  "status": "reviewed"
+ },
+ "53D8A240": {
+  "en": "That's because Emile's group\nconquered the 4th labyrinth.",
+  "status": "reviewed"
+ },
+ "54684BA6": {
+  "en": "It's strong. Be ready for it.",
+  "status": "reviewed"
+ },
+ "55E8AD13": {
+  "en": "Honestly. It always ends up like this,\nso I always make them clean up\nbefore they go.",
+  "status": "reviewed"
+ },
+ "563030F0": {
+  "en": "{C200}As you celebrate, you learn all sorts\n{C200}of things about Antonica's guild.",
+  "status": "reviewed"
+ },
+ "565CF5D9": {
+  "en": "{C200}Just as Konua said, you seem to be\n{C200}the talk of the town.",
+  "status": "reviewed"
+ },
+ "58763CEF": {
+  "en": "{C200}It is probably nothing to worry\n{C200}about... but it is on your mind a little.",
+  "status": "reviewed"
+ },
+ "597A528E": {
+  "en": "On top of that, they destroy forts.\nEvery explorer has a hard time with\nthem.",
+  "status": "reviewed"
+ },
+ "5B2229D8": {
+  "en": "Cheeeeeers!!",
+  "status": "reviewed"
+ },
+ "5BAEA10C": {
+  "en": "Heh heh heh! Thanks, missy! Geh\nheh heh heh!",
+  "status": "reviewed"
+ },
+ "5BD11AC3": {
+  "en": "{C200}You see...",
+  "status": "reviewed"
+ },
+ "5D12268B": {
+  "en": "{C200}He even forgets to hide his\n{C200}surprise.",
+  "status": "reviewed"
+ },
+ "5D9EAE5F": {
+  "en": "All right! I'm a man too...! *hic*...!",
+  "status": "reviewed"
+ },
+ "5E4633BC": {
+  "en": "{C200}Whoosh! CRAAAAASH!!",
+  "status": "reviewed"
+ },
+ "5FC6D509": {
+  "en": "{C200}Something was clearly wrong, but...{EB00}\n{C200}what was it all about...?",
+  "status": "reviewed"
+ },
+ "61624816": {
+  "en": "Go to hell, right now!!",
+  "status": "reviewed"
+ },
+ "61917B0D": {
+  "en": "{C200}It is terribly late by the time you\n{C200}make it back to the inn...",
+  "status": "reviewed"
+ },
+ "61EEC0C2": {
+  "en": "And Ilkov's number two, but he can't\nseem to get through the 5th\nlabyrinth.",
+  "status": "reviewed"
+ },
+ "62365D21": {
+  "en": "Hate to ask, but would ya treat me?\nGeh heh heh...",
+  "status": "reviewed"
+ },
+ "64065272": {
+  "en": "{C200}They gave up piracy for now and came\n{C200}chasing the World Tree dream.",
+  "status": "reviewed"
+ },
+ "646A975B": {
+  "en": "{C200}Things like: \"You beat Etaragamura!\n{C200}That's amazing!\"",
+  "status": "reviewed"
+ },
+ "665E2924": {
+  "en": "I'm starting to feel like {D400}\njust might be able to do it too.",
+  "status": "reviewed"
+ },
+ "67524745": {
+  "en": "All together now! Cheeeers!!",
+  "status": "reviewed"
+ },
+ "67DECF91": {
+  "en": "{C200}\"Aye!\" the men reply, and they start\n{C200}tidying up.",
+  "status": "reviewed"
+ },
+ "6998C38E": {
+  "en": "{C200}With a sidelong glance at him,\n{C200}Mukkoran whispers in your ear.",
+  "status": "reviewed"
+ },
+ "69E77841": {
+  "en": "{C200}It is a surreal sight, but at least\n{C200}nothing came of it.",
+  "status": "reviewed"
+ },
+ "6A405E6D": {
+  "en": "{C200}Come to think of it...",
+  "status": "reviewed"
+ },
+ "6ACCD6B9": {
+  "en": "{C200}Antonica and her crew are about to\n{C200}leave when...",
+  "status": "reviewed"
+ },
+ "6C70513E": {
+  "en": "Yer senior's in trouble, and ya got\nno manners...",
+  "status": "reviewed"
+ },
+ "6CFCD9EA": {
+  "en": "Ilkov's all fired up.",
+  "status": "reviewed"
+ },
+ "6DF0B78B": {
+  "en": "{C200}You go on your way without\n{C200}stopping by the back alley.",
+  "status": "reviewed"
+ },
+ "6FA8CCDD": {
+  "en": "I'll ex... explain everyth... *hic*...",
+  "status": "reviewed"
+ },
+ "7083F2CF": {
+  "en": "{C200}The man pounces with glee on the\n{C200}mugs that Mukkoran thumps down.",
+  "status": "reviewed"
+ },
+ "70FC4900": {
+  "en": "{C200}You leave the tavern.",
+  "status": "reviewed"
+ },
+ "735B6F2C": {
+  "en": "{C200}You realize that you have not seen\n{C200}Nadhica lately.",
+  "status": "reviewed"
+ },
+ "73D7E7F8": {
+  "en": "{C200}They are all dressed like pirates.\n{C200}Are they Antonica's companions?",
+  "status": "reviewed"
+ },
+ "74EB86CA": {
+  "en": "{C200}It sounded like a scream, but maybe\n{C200}you imagined it.",
+  "status": "reviewed"
+ },
+ "756B607F": {
+  "en": "I'm yer senior explorer! Hey!",
+  "status": "reviewed"
+ },
+ "75E7E8AB": {
+  "en": "I just hope he doesn't rush into it.",
+  "status": "reviewed"
+ },
+ "76B3FD9C": {
+  "en": "Awriiight! Cheeersh!",
+  "status": "reviewed"
+ },
+ "78797957": {
+  "en": "Eek... EEEEEEK!!",
+  "status": "reviewed"
+ },
+ "788A4A4C": {
+  "en": "{C200}The moment you arrive, you crawl\n{C200}straight into bed.",
+  "status": "reviewed"
+ },
+ "78F5F183": {
+  "en": "They got past the 5th labyrinth, and\nthey're the only guild taking on the\n6th right now.",
+  "status": "reviewed"
+ },
+ "7B2D6C60": {
+  "en": "And if ya'd lend me a big pile of\nmoney too, that'd be swell. How\n'bout it?",
+  "status": "reviewed"
+ },
+ "7D1D6333": {
+  "en": "{C200}That they used to be pirates.",
+  "status": "reviewed"
+ },
+ "7D71A61A": {
+  "en": "{C200}When you go out into town,\n{C200}passersby call out to you.",
+  "status": "reviewed"
+ },
+ "7E497604": {
+  "en": "If you're going to drink, it's more fun\nwith a crowd, right?",
+  "status": "reviewed"
+ },
+ "7EC5FED0": {
+  "en": "Are you okay, {D400}?",
+  "status": "reviewed"
+ },
+ "7F451865": {
+  "en": "Good luck. I'll be waiting for good\nnews.",
+  "status": "reviewed"
+ },
+ "814E0C3E": {
+  "en": "So... *hic*...",
+  "status": "reviewed"
+ },
+ "829691DD": {
+  "en": "{C200}The commotion has drawn the eyes\n{C200}of all the other customers.",
+  "status": "reviewed"
+ },
+ "83167768": {
+  "en": "Well, whether you take it on is up to\nyou.",
+  "status": "reviewed"
+ },
+ "84A69E8E": {
+  "en": "{D400}. Fancy meeting you\nhere.",
+  "status": "reviewed"
+ },
+ "8701B8A2": {
+  "en": "{C200}The next morning...",
+  "status": "reviewed"
+ },
+ "88B8E9C7": {
+  "en": "Yes",
+  "status": "reviewed"
+ },
+ "89380F72": {
+  "en": "Watch yourself. There are all kinds\nof people here.",
+  "status": "reviewed"
+ },
+ "8A13A18A": {
+  "en": "...That said, there's no guild work for\nyou today.",
+  "status": "reviewed"
+ },
+ "8AE09291": {
+  "en": "That's what makes it a dream worth\nchasing.",
+  "status": "reviewed"
+ },
+ "8CD09DC2": {
+  "en": "{C200}If you get into a fight with him, it\n{C200}could mean trouble later on.",
+  "status": "reviewed"
+ },
+ "8F080021": {
+  "en": "Never mind that! Traore! Listen!",
+  "status": "reviewed"
+ },
+ "8F77BBEE": {
+  "en": "{C200}You can go and see where the scream\n{C200}came from, or you can stay away.",
+  "status": "reviewed"
+ },
+ "90233E33": {
+  "en": "...{EB00}Heh. But I guess I don't need to tell\nyou that.",
+  "status": "reviewed"
+ },
+ "91A3D886": {
+  "en": "No",
+  "status": "reviewed"
+ },
+ "930890CB": {
+  "en": "I expect big things from you too, of\ncourse! Keep it up!",
+  "status": "reviewed"
+ },
+ "93FBA3D0": {
+  "en": "No one knows... No one's ever been\nthere...",
+  "status": "reviewed"
+ },
+ "95CBAC83": {
+  "en": "{C200}It is all up to you. You can lend him\n{C200}the money, or you can refuse.",
+  "status": "reviewed"
+ },
+ "96133160": {
+  "en": "{C200}He is as hard on you as ever.",
+  "status": "reviewed"
+ },
+ "966C8AAF": {
+  "en": "{C200}Go to where you heard the scream?",
+  "status": "reviewed"
+ },
+ "98553D7F": {
+  "en": "How's the 6th labyrinth goin' since\nthen? *hic*...",
+  "status": "reviewed"
+ },
+ "9A0D4629": {
+  "en": "I promised you yesterday, didn't I?\nThat I'd tell you about the 4th\nlabyrinth.",
+  "status": "reviewed"
+ },
+ "9B8DA09C": {
+  "en": "ANTONICAAA!!",
+  "status": "reviewed"
+ },
+ "9DBDAFCF": {
+  "en": "We're heading back to celebrate.",
+  "status": "reviewed"
+ },
+ "9E1A89E3": {
+  "en": "{C200}As you get ready for your adventure,\n{C200}the dream comes back to you.",
+  "status": "reviewed"
+ },
+ "A1CDC152": {
+  "en": "In this day and age, we're even\nsolving the mysteries of the sea.",
+  "status": "reviewed"
+ },
+ "A2155CB1": {
+  "en": "{C200}The woman called Antonica watches\n{C200}him go, then looks down at you.",
+  "status": "reviewed"
+ },
+ "A395BA04": {
+  "en": "I see! So you're taking on the 4th\nlabyrinth!",
+  "status": "reviewed"
+ },
+ "A42553E2": {
+  "en": "Hmph. It's you.",
+  "status": "reviewed"
+ },
+ "A45AE82D": {
+  "en": "{C200}It bothers you, but what you do\n{C200}about it is up to you.",
+  "status": "reviewed"
+ },
+ "A7FDCE01": {
+  "en": "{C200}Give the man your money?",
+  "status": "reviewed"
+ },
+ "A83B24AB": {
+  "en": "If you're going to, I'll explain it now.\nWhat'll it be?",
+  "status": "reviewed"
+ },
+ "A948F105": {
+  "en": "{C200}You think back on the voice of the\n{C200}woman in your dream...",
+  "status": "reviewed"
+ },
+ "A9BBC21E": {
+  "en": "You leech off newcomers and call\nyourself an explorer?!",
+  "status": "reviewed"
+ },
+ "AA635FFD": {
+  "en": "That plashe!{EB00} It'sh cursed, I tell ya!",
+  "status": "reviewed"
+ },
+ "AC2CEB61": {
+  "en": "Good morning, {D400}.",
+  "status": "reviewed"
+ },
+ "AF8BCD4D": {
+  "en": "{C200}It seems they are on their way back\n{C200}from an adventure as well.",
+  "status": "reviewed"
+ },
+ "B053C044": {
+  "en": "{C200}You feel as though you have heard\n{C200}it before... or perhaps you have not...",
+  "status": "reviewed"
+ },
+ "B0A0F35F": {
+  "en": "Y-You're...{EB00} You're...!",
+  "status": "reviewed"
+ },
+ "B12015EA": {
+  "en": "{C200}Take on the 4th labyrinth?",
+  "status": "reviewed"
+ },
+ "B3786EBC": {
+  "en": "Gaaah! Ya had ta aaask!",
+  "status": "reviewed"
+ },
+ "B537DA20": {
+  "en": "{C200}What was that dream about...?",
+  "status": "reviewed"
+ },
+ "B690FC0C": {
+  "en": "{C200}When you get back from the dungeon,\n{C200}you find Antonica and her crew.",
+  "status": "reviewed"
+ },
+ "B8D6F013": {
+  "en": "But even in a world like that, there's\nstill an unknown land left here.",
+  "status": "reviewed"
+ },
+ "BA8E8B45": {
+  "en": "I'm ready anytime, so let me know\nwhen you want to take it on.",
+  "status": "reviewed"
+ },
+ "BB0E6DF0": {
+  "en": "{C200}The man runs for his life.",
+  "status": "reviewed"
+ },
+ "BD3E62A3": {
+  "en": "You may have made a name for\nyourself, but I don't accept you.",
+  "status": "reviewed"
+ },
+ "BD41D96C": {
+  "en": "{C200}You think it came from the back\n{C200}alley.",
+  "status": "reviewed"
+ },
+ "BEE6FF40": {
+  "en": "C'mon, it's the favor of a lifetime.\nPretty please? Geh heh heh heh...",
+  "status": "reviewed"
+ },
+ "C0362D29": {
+  "en": "Good luck today too.",
+  "status": "reviewed"
+ },
+ "C04996E6": {
+  "en": "I finally got my hands on a new gun!",
+  "status": "reviewed"
+ },
+ "C0C51E32": {
+  "en": "Eek! Eeeeek!!",
+  "status": "reviewed"
+ },
+ "C3910B05": {
+  "en": "You're really givin' it to me?!{EB00}\nReally?! Reeeally?!",
+  "status": "reviewed"
+ },
+ "C5A10456": {
+  "en": "Yes! The treasure too!!",
+  "status": "reviewed"
+ },
+ "C67999B5": {
+  "en": "You've got good eyes. The eyes of\nsomeone who'll strike it big.",
+  "status": "reviewed"
+ },
+ "C6F51161": {
+  "en": "The 4th labyrinth is tough.{EB00} Build up\nyour strength until the day you take\nit on.",
+  "status": "reviewed"
+ },
+ "C7F97F00": {
+  "en": "A D.O.E. is far stronger than any\nother monster.",
+  "status": "reviewed"
+ },
+ "C8402E65": {
+  "en": "{C200}It feels like someone is calling for\n{C200}help... It was that sort of dream...",
+  "status": "reviewed"
+ },
+ "C8DFD857": {
+  "en": "Heeey, are you that {D400}\neveryone's talkin' about?!",
+  "status": "reviewed"
+ },
+ "CB6B809D": {
+  "en": "People even say they're the closest\nto reaching the World Tree.",
+  "status": "reviewed"
+ },
+ "CBE70849": {
+  "en": "I know! {D400}, you come\ntoo! We're drinking together!",
+  "status": "reviewed"
+ },
+ "CC57E1AF": {
+  "en": "I see. Well, it is a tough place.",
+  "status": "reviewed"
+ },
+ "CD5B8FCE": {
+  "en": "So Ilkov's feeling the pressure.{EB00} He\ncan't stand Emile, so he must hate\nlosing to him all the more.",
+  "status": "reviewed"
+ },
+ "CDD7071A": {
+  "en": "{C200}\"It's Antonica!\" \"THE Antonica!\" You\n{C200}hear voices all over the tavern.",
+  "status": "reviewed"
+ },
+ "CE0F9AF9": {
+  "en": "Yeah! We'll get through it one of\nthese days!",
+  "status": "reviewed"
+ },
+ "D15B1F24": {
+  "en": "{C200}And that night, you have a dream.",
+  "status": "reviewed"
+ },
+ "D1C4E916": {
+  "en": "{C200}...And then a man comes up to you.",
+  "status": "reviewed"
+ },
+ "D270B1DC": {
+  "en": "They sure are hot-blooded, though.",
+  "status": "reviewed"
+ },
+ "D2FC3908": {
+  "en": "We hauled in a ton of treasure. Heh\nheh heh.",
+  "status": "reviewed"
+ },
+ "D440BE8F": {
+  "en": "Rumor has it they'll be clearing the\n5th before long too.",
+  "status": "reviewed"
+ },
+ "D4CC365B": {
+  "en": "{C200}She is an incredibly tall woman. She\n{C200}must be well over two meters.",
+  "status": "reviewed"
+ },
+ "D54CD0EE": {
+  "en": "I'm ready anytime, so let me know\nwhen you want to take it on.",
+  "status": "reviewed"
+ },
+ "D714ABB8": {
+  "en": "If anyone can get through there, I\nfigure it's gotta be you, Antonica...",
+  "status": "reviewed"
+ },
+ "D92D1C68": {
+  "en": "Good morning. You were out so late\nlast night. You must be tired.",
+  "status": "reviewed"
+ },
+ "D952A7A7": {
+  "en": "So it's on to the 5th labyrinth at\nlast?",
+  "status": "reviewed"
+ },
+ "D9DE2F73": {
+  "en": "{C200}A bottle shatters right before the\n{C200}man's eyes!",
+  "status": "reviewed"
+ },
+ "DA8A3A44": {
+  "en": "Whoa?!{EB00} Whoa, whoa?!",
+  "status": "reviewed"
+ },
+ "DCBA3517": {
+  "en": "Heaps of it! Loads of it! We'll strike a\nmountain of riches!",
+  "status": "reviewed"
+ },
+ "DEE24E41": {
+  "en": "The D.O.E.s.",
+  "status": "reviewed"
+ },
+ "DF62A8F4": {
+  "en": "So you're {D400}.",
+  "status": "reviewed"
+ },
+ "DFEE2020": {
+  "en": "There's no guild work today, so go\ntake a quest at the tavern or\nsomething.",
+  "status": "reviewed"
+ },
+ "E0CA5B8A": {
+  "en": "{C200}And so, you are dragged off to the\n{C200}tavern.",
+  "status": "reviewed"
+ },
+ "E36D7DA6": {
+  "en": "Go take a quest at the Alehouse\nGolden-Barley, or explore a\nmystery dungeon.",
+  "status": "reviewed"
+ },
+ "E39E4EBD": {
+  "en": "Hey, what do you think is at the foot\nof the World Tree?",
+  "status": "reviewed"
+ },
+ "E522C93A": {
+  "en": "*hic*...!",
+  "status": "reviewed"
+ },
+ "E5AE41EE": {
+  "en": "{C200}You should refuse, but this man\n{C200}seems the type to hold a grudge.",
+  "status": "reviewed"
+ },
+ "E6FA54D9": {
+  "en": "An explorer who's lost their dreams\nand their pride doesn't deserve to\nlive!",
+  "status": "reviewed"
+ },
+ "E77AB26C": {
+  "en": "No",
+  "status": "reviewed"
+ },
+ "E830D012": {
+  "en": "{C200}And so the celebration goes on and\n{C200}on...",
+  "status": "reviewed"
+ },
+ "E8BC58C6": {
+  "en": "Yes",
+  "status": "reviewed"
+ },
+ "EA68AB44": {
+  "en": "Ow, ow... I drank too much last night.\nMy head's still pounding...",
+  "status": "reviewed"
+ },
+ "EB1B7EEA": {
+  "en": "{C200}As you go out into town, you\n{C200}suddenly hear a voice.",
+  "status": "reviewed"
+ },
+ "EB64C525": {
+  "en": "Onward!!",
+  "status": "reviewed"
+ },
+ "ECD42CC3": {
+  "en": "Then I'll go over what to watch out\nfor, so listen carefully.",
+  "status": "reviewed"
+ },
+ "ED54CA76": {
+  "en": "Come on, you lot! We're going!",
+  "status": "reviewed"
+ },
+ "EE00DF41": {
+  "en": "He was in here drinking earlier too.",
+  "status": "reviewed"
+ },
+ "EE8C5795": {
+  "en": "And for the treasure too.",
+  "status": "reviewed"
+ },
+ "F12BE153": {
+  "en": "Cheeeeeersh!!",
+  "status": "reviewed"
+ },
+ "F1A76987": {
+  "en": "No",
+  "status": "reviewed"
+ },
+ "F2004FAB": {
+  "en": "{C200}Was that... a scream? A woman's?",
+  "status": "reviewed"
+ },
+ "F27FF464": {
+  "en": "Aye, and with that Emile away, this\nis my chance to pull ahead!",
+  "status": "reviewed"
+ },
+ "F3739A05": {
+  "en": "Sorry, my memory's a bit hazy, but...",
+  "status": "reviewed"
+ },
+ "F44FFB37": {
+  "en": "{C200}\"Aye!\" comes the reply, and men\n{C200}stand up all over the tavern.",
+  "status": "reviewed"
+ },
+ "F5CF1D82": {
+  "en": "First, there's one crucial difference\nbetween the 4th labyrinth and the\ndungeons so far.",
+  "status": "reviewed"
+ },
+ "F71BEE00": {
+  "en": "He's famous in town for not leaving\npeople alone.",
+  "status": "reviewed"
+ },
+ "F79766D4": {
+  "en": "So I'm going.{EB00}\nTo the foot of the World Tree.",
+  "status": "reviewed"
+ },
+ "F9D16ACB": {
+  "en": "Why'd I get called here too?",
+  "status": "reviewed"
+ },
+ "FA764CE7": {
+  "en": "{C200}Back from your adventure, you\n{C200}soak in the hot spring again today.",
+  "status": "reviewed"
+ },
+ "FA857FFC": {
+  "en": "They say it's an entrance to the land\nof the gods, but who knows?",
+  "status": "reviewed"
+ },
+ "FC39F87B": {
+  "en": "Well, nobody's ever done it before...\n*hic*...",
+  "status": "reviewed"
+ },
+ "FCB570AF": {
+  "en": "{C200}It is a shakedown, plain and simple.",
+  "status": "reviewed"
+ },
+ "FE61832D": {
+  "en": "Yes",
+  "status": "reviewed"
+ },
+ "FFE16598": {
+  "en": "{C200}She towers over the man, looking\n{C200}down at him.",
+  "status": "reviewed"
+ }
+}

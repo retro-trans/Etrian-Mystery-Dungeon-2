@@ -1,0 +1,338 @@
+{
+ "025E16BD": {
+  "en": "{C200}...That voice...{EB00}\n{C200}You have heard it before...",
+  "status": "reviewed"
+ },
+ "07B6840D": {
+  "en": "{C200}The higher your study skills, the more\n{C200}you can gather from one spot.",
+  "status": "reviewed"
+ },
+ "09F08812": {
+  "en": "{C200}You can rearrange members freely.{EB00}\n{C200}When done, press the {D0E5} {C10A}Button{C1FF}.",
+  "status": "reviewed"
+ },
+ "0C181AA2": {
+  "en": "{C200}To change leaders, hold the {D0E9}\n{C200}{C10A}Button{C1FF} and press the {D0EA} {C10A}Button{C1FF}.",
+  "status": "reviewed"
+ },
+ "10EBB953": {
+  "en": "{C200}The benefit of a Spread Tile is that\n{C200}several members can fight at once.",
+  "status": "reviewed"
+ },
+ "15032BE3": {
+  "en": "{C200}...or, if you have no food, change\n{C200}leaders to stave off hunger.",
+  "status": "reviewed"
+ },
+ "1B4527FC": {
+  "en": "{C200}Suddenly, you remember Nadhica's\n{C200}request.",
+  "status": "reviewed"
+ },
+ "1EADB54C": {
+  "en": "{C200}For example, raise the Landsknecht's\n{C200}study skill {C10A}Mineralogy{C1FF}...",
+  "status": "reviewed"
+ },
+ "22DDDBD1": {
+  "en": "{C200}The members in the corridor will\n{C200}then hop into the room in {C10A}1 turn{C1FF}.",
+  "status": "reviewed"
+ },
+ "27354961": {
+  "en": "{C200}- About Crystal Tiles -",
+  "status": "reviewed"
+ },
+ "2973457E": {
+  "en": "{C200}From somewhere, you hear what\n{C200}sounds like laughter.",
+  "status": "reviewed"
+ },
+ "2C9BD7CE": {
+  "en": "{C200}The more materials, the more money\n{C200}from selling at Garaku Studio...",
+  "status": "reviewed"
+ },
+ "3068743F": {
+  "en": "{C200}...{EB00}What is that...?",
+  "status": "reviewed"
+ },
+ "3580E68F": {
+  "en": "{C200}...you can gather more minerals than\n{C200}usual.",
+  "status": "reviewed"
+ },
+ "3BC6EA90": {
+  "en": "{C200}At a room's entrance, normally only\n{C200}the leader can fight the enemy...",
+  "status": "reviewed"
+ },
+ "3E2E7820": {
+  "en": "{C200}You just stepped on a {C10A}blue crystal{C1FF}.\n{C200}That is a Crystal Tile.",
+  "status": "reviewed"
+ },
+ "400D9952": {
+  "en": "{C200}Stepping on one gives everyone in\n{C200}the party {C10A}1{C1FF} more {C10A}skill point{C1FF}.",
+  "status": "reviewed"
+ },
+ "432637AA": {
+  "en": "{C200}It will help you conquer labyrinths, so\n{C200}put it to good use.",
+  "status": "reviewed"
+ },
+ "43598C65": {
+  "en": "{C200}With too little TP you cannot use\n{C200}skills, so step on Crystal Tiles.",
+  "status": "reviewed"
+ },
+ "46B11ED5": {
+  "en": "{C200}But a Spread Tile will not last\n{C200}forever. It breaks after enough use.",
+  "status": "reviewed"
+ },
+ "48F712CA": {
+  "en": "{C200}Form a {C10A}rescue party{C1FF} from members\n{C200}in town and go to that labyrinth.",
+  "status": "reviewed"
+ },
+ "4BA307FD": {
+  "en": "{C200}Each crystal bears a small number,\n{C200}the count until it breaks.",
+  "status": "reviewed"
+ },
+ "4D1F807A": {
+  "en": "{C200}...Nadhica's other selves are running\n{C200}rampant.",
+  "status": "reviewed"
+ },
+ "51EC238B": {
+  "en": "{C200}Someone has to go and help them.",
+  "status": "reviewed"
+ },
+ "52B836BC": {
+  "en": "{C200}Crystals come in 2 types: large and\n{C200}small.",
+  "status": "reviewed"
+ },
+ "5404B13B": {
+  "en": "{C200}Some kind of distortion, perhaps...{EB00}\n{C200}The cause is unknown, but...",
+  "status": "reviewed"
+ },
+ "5916A813": {
+  "en": "{C200}Assign the skill points you earn on\n{C200}the {C10A}skill setup screen{C1FF}.",
+  "status": "reviewed"
+ },
+ "5A3D06EB": {
+  "en": "{C200}This information is recorded once\n{C200}you defeat the monster.",
+  "status": "reviewed"
+ },
+ "5A42BD24": {
+  "en": "{C200}- About Materials -",
+  "status": "reviewed"
+ },
+ "5FAA2F94": {
+  "en": "{C200}Even so, it still does you some good.",
+  "status": "reviewed"
+ },
+ "63DA4109": {
+  "en": "{C200}...and the more new goods. We suggest\n{C200}study skills at {C10A}Lv. 3 or higher{C1FF}.",
+  "status": "reviewed"
+ },
+ "64D158FF": {
+  "en": "{C200}If you get too hungry, you will lose\n{C200}HP and eventually collapse.",
+  "status": "reviewed"
+ },
+ "6632D3B9": {
+  "en": "{C200}Right here in this labyrinth.",
+  "status": "reviewed"
+ },
+ "680B6469": {
+  "en": "{C200}They are listed beside the marks for\n{C200}cut, stab, bash, fire, ice, and volt.",
+  "status": "reviewed"
+ },
+ "6874DFA6": {
+  "en": "{C200}{C10A}TP{C1FF} is spent when you use {C10A}skills{C1FF}.",
+  "status": "reviewed"
+ },
+ "6D9C4D16": {
+  "en": "{C200}What's more, it restores more than\n{C200}an ordinary Crystal Tile does.",
+  "status": "reviewed"
+ },
+ "6EC85821": {
+  "en": "{C200}...then press {D0E9} {C10A}Button{C1FF}, or {C10A}Spread Out{C1FF}\n{C200}under {C10A}Party{C1FF} in the {D0E7} {C10A}Button{C1FF} menu.",
+  "status": "reviewed"
+ },
+ "71105528": {
+  "en": "{C200}{C102}Res.{C1FF}, {C102}Hard{C1FF}, {C102}Iron{C1FF}: attacks do\n{C200}little. {C10C}Weak{C1FF}, {C10C}Vital{C1FF}: they do a lot.",
+  "status": "reviewed"
+ },
+ "716FEEE7": {
+  "en": "{C200}Stepping on a Crystal Tile {C10A}restores\n{C200}a little{C1FF} {C10A}TP{C1FF}.",
+  "status": "reviewed"
+ },
+ "74877C57": {
+  "en": "{C200}It restores TP to {C10A}all members{C1FF}.",
+  "status": "reviewed"
+ },
+ "77D36960": {
+  "en": "{C200}To use one, first step onto the\n{C200}Spread Tile...",
+  "status": "reviewed"
+ },
+ "7AC17048": {
+  "en": "{C200}While calling for rescue, a wiped-out\n{C200}party cannot return to town.",
+  "status": "reviewed"
+ },
+ "7DCA69BE": {
+  "en": "{C200}Eat some food to fill your stomach...",
+  "status": "reviewed"
+ },
+ "7F29E2F8": {
+  "en": "{C200}- About Monster {C102}Resistances{C1FF} and\n{C200}{C10C}Weaknesses{C1FF} -",
+  "status": "reviewed"
+ },
+ "837A8DF5": {
+  "en": "{C200}To dispel the aura, inflict an {C10A}ailment{C1FF}\n{C200}such as {C10A}poison{C1FF}, {C10A}confusion{C1FF}, or {C10A}sleep{C1FF}.",
+  "status": "reviewed"
+ },
+ "87258134": {
+  "en": "{C200}...you can use a blast skill.",
+  "status": "reviewed"
+ },
+ "88D4135A": {
+  "en": "{C200}Attack it that many times to break\n{C200}it, and a treasure box pops out.",
+  "status": "reviewed"
+ },
+ "8D3C81EA": {
+  "en": "{C200}Use it, and your fort will be finished\n{C200}in no time.",
+  "status": "reviewed"
+ },
+ "91CF221B": {
+  "en": "{C200}Large crystals sometimes hold\n{C200}better things.",
+  "status": "reviewed"
+ },
+ "9427B0AB": {
+  "en": "{C200}But using a Geomagnetic Pole\n{C200}{C10A}makes you hungry{C1FF}. Watch your {C10A}FP{C1FF}.",
+  "status": "reviewed"
+ },
+ "9A61BCB4": {
+  "en": "{C200}A D.O.E. is cloaked in a {C10A}special aura{C1FF}, and\n{C200}ordinary attacks do not work on it.",
+  "status": "reviewed"
+ },
+ "9E3EB075": {
+  "en": "{C200}When the {C10A}BLAST Gauge{C1FF} at the\n{C200}top right is charged, as it is now...",
+  "status": "reviewed"
+ },
+ "A3F94099": {
+  "en": "{C200}But beware: monsters attack\n{C200}crystals too.",
+  "status": "reviewed"
+ },
+ "A611D229": {
+  "en": "{C200}That {C10A}Geomagnetic Pole{C1FF} has the\n{C200}power to advance time.",
+  "status": "reviewed"
+ },
+ "A857DE36": {
+  "en": "{C200}With an ailment, its aura vanishes\n{C200}and you can attack the D.O.E.",
+  "status": "reviewed"
+ },
+ "AC08D2F7": {
+  "en": "{C200}Your Blast Gauge has just filled up.{EB00}\n{C200}Let's go over blast skills.",
+  "status": "reviewed"
+ },
+ "B14CEF77": {
+  "en": "{C200}However, ailments sometimes\n{C200}refuse to take hold...",
+  "status": "reviewed"
+ },
+ "B513E3B6": {
+  "en": "{C200}Blast skills ({C10A}BLAST{C1FF}) are special\n{C200}moves shared by the whole party.",
+  "status": "reviewed"
+ },
+ "BAE271D8": {
+  "en": "{C200}This is because they occasionally\n{C200}drop a Gold Box.",
+  "status": "reviewed"
+ },
+ "BF0AE368": {
+  "en": "{C200}- About Advancing Time -",
+  "status": "reviewed"
+ },
+ "C27D172D": {
+  "en": "{C200}The {C10A}red crystal tiles{C1FF} seen at some\n{C200}room entrances are {C10A}Spread Tiles{C1FF}.",
+  "status": "reviewed"
+ },
+ "C4C190AA": {
+  "en": "{C200}In dungeons, you can gather materials\n{C200}such as {C10A}minerals, wood, and herbs{C1FF}.",
+  "status": "reviewed"
+ },
+ "C795859D": {
+  "en": "{C200}You just stepped on {C10A}yellow ground{C1FF}.\n{C200}That is a Skill Point Tile.",
+  "status": "reviewed"
+ },
+ "C86417F3": {
+  "en": "{C200}The BLAST Gauge fills as you defeat\n{C200}monsters or step on crystals.",
+  "status": "reviewed"
+ },
+ "CC3B1B32": {
+  "en": "{C200}Keep that in mind too, and steel\n{C200}yourself before fighting a D.O.E.",
+  "status": "reviewed"
+ },
+ "CF6F0E05": {
+  "en": "{C200}{C10A}Meet up with the fallen party{C1FF}, and\n{C200}the rescue is a success.",
+  "status": "reviewed"
+ },
+ "D17F26B2": {
+  "en": "{C200}To use a blast skill, open the skill\n{C200}screen from the {D0E7} {C10A}Button{C1FF} menu...",
+  "status": "reviewed"
+ },
+ "D5202A73": {
+  "en": "{C200}On rare occasions, a place called\n{C200}a crystal spot forms in a labyrinth.",
+  "status": "reviewed"
+ },
+ "D6743F44": {
+  "en": "{C200}If it succeeds, the fallen party returns\n{C200}with {C10A}money{C1FF} and {C10A}items{C1FF} intact.",
+  "status": "reviewed"
+ },
+ "DB66266C": {
+  "en": "{C200}- About Spread Tiles -",
+  "status": "reviewed"
+ },
+ "DDDAA1EB": {
+  "en": "{C200}The spot you are on... is a place\n{C200}where you can gather materials.",
+  "status": "reviewed"
+ },
+ "DE8EB4DC": {
+  "en": "{C200}- About Skill Point Tiles -",
+  "status": "reviewed"
+ },
+ "E1AACF76": {
+  "en": "{C200}To check them, touch a monster's\n{C200}icon on the bottom screen.",
+  "status": "reviewed"
+ },
+ "E3494430": {
+  "en": "{C200}Watch out when your {C10A}FP{C1FF} runs low!",
+  "status": "reviewed"
+ },
+ "E71648F1": {
+  "en": "{C200}Also, the aura of a larger D.O.E. will\n{C200}not vanish until it has 2 ailments.",
+  "status": "reviewed"
+ },
+ "E95044EE": {
+  "en": "{C200}What makes a Spread Tile special...",
+  "status": "reviewed"
+ },
+ "EA0451D9": {
+  "en": "{C200}So try using Spread Tiles even\n{C200}when you only want to recover TP.",
+  "status": "reviewed"
+ },
+ "ECB8D65E": {
+  "en": "{C200}If a monster breaks one, no box\n{C200}drops, and the monster powers up.",
+  "status": "reviewed"
+ },
+ "F04B75AF": {
+  "en": "{C200}...is that members in the corridor can\n{C200}jump into the room in just {C10A}1 turn{C1FF}.",
+  "status": "reviewed"
+ },
+ "F31F6098": {
+  "en": "{C200}- Inflict an Ailment on a D.O.E.\n{C200}Before You Strike -",
+  "status": "reviewed"
+ },
+ "F5A3E71F": {
+  "en": "{C200}Take great care.",
+  "status": "reviewed"
+ },
+ "F8B1FE37": {
+  "en": "{C200}Monsters have {C102}resistances{C1FF} and\n{C200}{C10C}weaknesses{C1FF} to cut, bash, etc.",
+  "status": "reviewed"
+ },
+ "FA527571": {
+  "en": "{C200}...then press left or right on the {D0F2}\n{C200}{C10A}Button{C1FF} for tabs and pick a blast.",
+  "status": "reviewed"
+ },
+ "FE0D79B0": {
+  "en": "{C200}Even when that happens, do not\n{C200}give up. Keep trying.",
+  "status": "reviewed"
+ }
+}

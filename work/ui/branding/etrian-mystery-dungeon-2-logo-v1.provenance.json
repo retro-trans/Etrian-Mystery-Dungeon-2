@@ -1,0 +1,13 @@
+{
+  "asset": "etrian-mystery-dungeon-2-logo-v1.png",
+  "generator": "built-in image_gen",
+  "reference": "../../../incoming/logo-references/etrian-mystery-dungeon-english-original.png",
+  "referenceSourcePage": "https://gamesdb.launchbox-app.com/games/images/29001-etrian-mystery-dungeon",
+  "referenceSourceImage": "https://images.launchbox-app.com/bcd50b2d-f40b-4bef-bc78-e2a2042007e1.png",
+  "width": 1774,
+  "height": 887,
+  "colorMode": "RGBA",
+  "transparentBackground": true,
+  "promptFile": "etrian-mystery-dungeon-2-logo-v1.prompt.txt",
+  "integration": "Standalone artwork master; not inserted into the game."
+}

@@ -1,0 +1,22 @@
+{
+ "8DA48C6D": {
+  "en": "{C200}\"{C102}Press {D0E6} Button{C1FF} briefly\"\n{C200}Show the item list",
+  "status": "reviewed"
+ },
+ "94BFBD2C": {
+  "en": "Here are some shortcuts that come\nin handy in a labyrinth.",
+  "status": "reviewed"
+ },
+ "A689DFAE": {
+  "en": "{C200}\"{C102}{D0E8} Button{C1FF}{D02C}{C102}{D0EA} Button{C1FF}\"\n{C200}Look around you\n{C200}(Note: not possible in some places)",
+  "status": "reviewed"
+ },
+ "BF92EEEF": {
+  "en": "{C200}\"{C102}{D0E6} Button{C1FF}{D02C}{C102}{D0E8} Button{C1FF}\"\n{C200}Show the message log",
+  "status": "reviewed"
+ },
+ "F0D37828": {
+  "en": "These are really handy, so keep\nthem in mind.",
+  "status": "reviewed"
+ }
+}

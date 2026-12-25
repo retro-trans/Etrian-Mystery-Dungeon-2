@@ -1,0 +1,42 @@
+{
+ "4AA02FCE": {
+  "en": "I'm sorry to ask, but will you go\nhome with me? I've run out of\nAriadne Threads.",
+  "status": "reviewed"
+ },
+ "53BB1E8F": {
+  "en": "I'm sorry to ask, but will you go\nhome with me?",
+  "status": "reviewed"
+ },
+ "8279A5C6": {
+  "en": "Maybe they ran into trouble on a\nstealth mission and got separated...!",
+  "status": "reviewed"
+ },
+ "9B629487": {
+  "en": "They want someone to look for\ntheir sister...{EB00} It seems they're a pair\nof Ninja siblings.",
+  "status": "reviewed"
+ },
+ "A954F605": {
+  "en": "Eek! How dramatic♪",
+  "status": "reviewed"
+ },
+ "B04FC744": {
+  "en": "You found the Ninja's sister. I'm so\nglad.",
+  "status": "reviewed"
+ },
+ "CD383301": {
+  "en": "As expected of my brother. How\nwell he knew that I was lost.",
+  "status": "reviewed"
+ },
+ "D4230240": {
+  "en": "I want to go home at once, but...{EB00}\nunfortunately, I've run out of Ariadne\nThreads...",
+  "status": "reviewed"
+ },
+ "E61560C2": {
+  "en": "What? My brother is looking for me?",
+  "status": "reviewed"
+ },
+ "FF0E5183": {
+  "en": "...Huh? She was just lost?{EB00}\nOh, I see...",
+  "status": "reviewed"
+ }
+}

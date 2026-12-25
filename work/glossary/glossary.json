@@ -1,0 +1,671 @@
+{
+ "_meta": {
+  "game": "Sekaiju to Fushigi no Dungeon 2 (CTR-P-BD5J)",
+  "target": "en",
+  "note": "Built from web research on 2026-12-23, before any game text could be extracted. status=wiki: rendering taken from the source named in the entry, not yet matched against the extracted script. status=tbd: no rendering yet.",
+  "policy": "Official English from the series wins; where the corpus and the wiki disagree, the wiki wins (BASE_RULES.md). Unofficial wiki renderings are the working default until the user says otherwise.",
+  "character_research_todo": "BASE_RULES.md asks for name, nickname, gender, personality and position per character with a source. Only spellings are known so far.",
+  "references": [
+   "https://mysterydungeonwiki.com/wiki/Etrian_2:Rosetta_Stone",
+   "https://mysterydungeonwiki.com/wiki/Etrian_2:Classes",
+   "https://ja.wikipedia.org/wiki/世界樹と不思議のダンジョン",
+   "https://sq-atlus.jp/sfd2/"
+  ],
+  "term_files": [
+   "achievements.json",
+   "class_skills.json",
+   "dishes.json",
+   "items.json",
+   "monster_skills.json",
+   "monsters.json",
+   "quests.json",
+   "special_tiles.json",
+   "traps.json"
+  ],
+  "statuses": "wiki = from the named source; draft = translated by this project, needs review; tbd = no English yet. Nothing is matched against game text.",
+  "source_access": "mysterydungeonwiki.com's robots.txt disallows automated clients (noticed 2026-12-23, after these pages were read). Do not fetch it with scripts or agents again."
+ },
+ "entries": [
+  {
+   "jp": "アルケミスト",
+   "en": "Alchemist",
+   "type": "class",
+   "status": "wiki",
+   "basis": "in-game English per wiki",
+   "source": "https://mysterydungeonwiki.com/wiki/Etrian_2:Rosetta_Stone_(Classes)",
+   "context": "elemental attacker"
+  },
+  {
+   "jp": "ダンサー",
+   "en": "Dancer",
+   "type": "class",
+   "status": "wiki",
+   "basis": "official (reused from Etrian Mystery Dungeon)",
+   "source": "https://mysterydungeonwiki.com/wiki/Etrian_2:Rosetta_Stone_(Classes)",
+   "context": "attack and support"
+  },
+  {
+   "jp": "ファーマー",
+   "en": "Farmer",
+   "type": "class",
+   "status": "wiki",
+   "basis": "in-game English per wiki",
+   "source": "https://mysterydungeonwiki.com/wiki/Etrian_2:Rosetta_Stone_(Classes)",
+   "context": "exploration support"
+  },
+  {
+   "jp": "ガンナー",
+   "en": "Gunner",
+   "type": "class",
+   "status": "wiki",
+   "basis": "official (reused from Etrian Mystery Dungeon)",
+   "source": "https://mysterydungeonwiki.com/wiki/Etrian_2:Rosetta_Stone_(Classes)",
+   "context": "ranged attacker"
+  },
+  {
+   "jp": "カースメーカー",
+   "en": "Hexer",
+   "type": "class",
+   "status": "wiki",
+   "basis": "official (reused from Etrian Mystery Dungeon)",
+   "source": "https://mysterydungeonwiki.com/wiki/Etrian_2:Rosetta_Stone_(Classes)",
+   "context": "debuffer"
+  },
+  {
+   "jp": "ケンカク",
+   "en": "Kenkaku",
+   "type": "class",
+   "status": "wiki",
+   "basis": "in-game English per wiki",
+   "source": "https://mysterydungeonwiki.com/wiki/Etrian_2:Rosetta_Stone_(Classes)",
+   "context": "melee specialist, new class"
+  },
+  {
+   "jp": "ソードマン",
+   "en": "Landsknecht",
+   "type": "class",
+   "status": "wiki",
+   "basis": "official (reused from Etrian Mystery Dungeon)",
+   "source": "https://mysterydungeonwiki.com/wiki/Etrian_2:Rosetta_Stone_(Classes)",
+   "context": "melee attacker"
+  },
+  {
+   "jp": "メディック",
+   "en": "Medic",
+   "type": "class",
+   "status": "wiki",
+   "basis": "official (reused from Etrian Mystery Dungeon)",
+   "source": "https://mysterydungeonwiki.com/wiki/Etrian_2:Rosetta_Stone_(Classes)",
+   "context": "healer"
+  },
+  {
+   "jp": "モンク",
+   "en": "Monk",
+   "type": "class",
+   "status": "wiki",
+   "basis": "in-game English per wiki",
+   "source": "https://mysterydungeonwiki.com/wiki/Etrian_2:Rosetta_Stone_(Classes)",
+   "context": "attack and healing"
+  },
+  {
+   "jp": "シノビ",
+   "en": "Ninja",
+   "type": "class",
+   "status": "wiki",
+   "basis": "official (reused from Etrian Mystery Dungeon)",
+   "source": "https://mysterydungeonwiki.com/wiki/Etrian_2:Rosetta_Stone_(Classes)",
+   "context": "special attacker"
+  },
+  {
+   "jp": "パイレーツ",
+   "en": "Pirate",
+   "type": "class",
+   "status": "wiki",
+   "basis": "in-game English per wiki",
+   "source": "https://mysterydungeonwiki.com/wiki/Etrian_2:Rosetta_Stone_(Classes)",
+   "context": "melee and ranged; shown in English on class select, so not the EO3 name Buccaneer"
+  },
+  {
+   "jp": "パラディン",
+   "en": "Protector",
+   "type": "class",
+   "status": "wiki",
+   "basis": "official (reused from Etrian Mystery Dungeon)",
+   "source": "https://mysterydungeonwiki.com/wiki/Etrian_2:Rosetta_Stone_(Classes)",
+   "context": "defender"
+  },
+  {
+   "jp": "ルーンマスター",
+   "en": "Runemaster",
+   "type": "class",
+   "status": "wiki",
+   "basis": "official (reused from Etrian Mystery Dungeon)",
+   "source": "https://mysterydungeonwiki.com/wiki/Etrian_2:Rosetta_Stone_(Classes)",
+   "context": "elemental attacker"
+  },
+  {
+   "jp": "フーライ",
+   "en": "Wanderer",
+   "type": "class",
+   "status": "wiki",
+   "basis": "official (reused from Etrian Mystery Dungeon)",
+   "source": "https://mysterydungeonwiki.com/wiki/Etrian_2:Rosetta_Stone_(Classes)",
+   "context": "special attacker"
+  },
+  {
+   "jp": "プリンス",
+   "en": "Sovereign",
+   "type": "class",
+   "status": "wiki",
+   "basis": "official (reused from Etrian Mystery Dungeon)",
+   "source": "https://mysterydungeonwiki.com/wiki/Etrian_2:Rosetta_Stone_(Classes)",
+   "context": "supporter; one English name for both Japanese forms",
+   "variants": [
+    "プリンセス"
+   ]
+  },
+  {
+   "jp": "アントニカ",
+   "en": "Antonica",
+   "type": "character",
+   "status": "wiki",
+   "basis": "unofficial (wiki)",
+   "source": "https://mysterydungeonwiki.com/wiki/Etrian_2:Rosetta_Stone_(Characters)",
+   "context": "gender, role and personality not researched yet: do not assume he/she"
+  },
+  {
+   "jp": "闇の女商人",
+   "en": "Dark Merchant",
+   "type": "character",
+   "status": "wiki",
+   "basis": "unofficial (wiki)",
+   "source": "https://mysterydungeonwiki.com/wiki/Etrian_2:Rosetta_Stone_(Characters)",
+   "context": "gender, role and personality not researched yet: do not assume he/she"
+  },
+  {
+   "jp": "エミル",
+   "en": "Emile",
+   "type": "character",
+   "status": "wiki",
+   "basis": "unofficial (wiki)",
+   "source": "https://mysterydungeonwiki.com/wiki/Etrian_2:Rosetta_Stone_(Characters)",
+   "context": "gender, role and personality not researched yet: do not assume he/she"
+  },
+  {
+   "jp": "ギルド長",
+   "en": "Guildmaster",
+   "type": "character",
+   "status": "wiki",
+   "basis": "official (reused from Etrian Mystery Dungeon)",
+   "source": "https://mysterydungeonwiki.com/wiki/Etrian_2:Rosetta_Stone_(Characters)",
+   "context": "gender, role and personality not researched yet: do not assume he/she"
+  },
+  {
+   "jp": "イルコフ",
+   "en": "Ilkov",
+   "type": "character",
+   "status": "wiki",
+   "basis": "unofficial (wiki)",
+   "source": "https://mysterydungeonwiki.com/wiki/Etrian_2:Rosetta_Stone_(Characters)",
+   "context": "gender, role and personality not researched yet: do not assume he/she"
+  },
+  {
+   "jp": "コヌア",
+   "en": "Konua",
+   "type": "character",
+   "status": "wiki",
+   "basis": "unofficial (wiki)",
+   "source": "https://mysterydungeonwiki.com/wiki/Etrian_2:Rosetta_Stone_(Characters)",
+   "context": "keeper of the hot-spring inn; gender, role and personality not researched yet: do not assume he/she"
+  },
+  {
+   "jp": "ムッコラン",
+   "en": "Mukkoran",
+   "type": "character",
+   "status": "wiki",
+   "basis": "unofficial (wiki)",
+   "source": "https://mysterydungeonwiki.com/wiki/Etrian_2:Rosetta_Stone_(Characters)",
+   "context": "gender, role and personality not researched yet: do not assume he/she"
+  },
+  {
+   "jp": "ナディカ",
+   "en": "Nadhica",
+   "type": "character",
+   "status": "wiki",
+   "basis": "unofficial (wiki)",
+   "source": "https://mysterydungeonwiki.com/wiki/Etrian_2:Rosetta_Stone_(Characters)",
+   "context": "gender, role and personality not researched yet: do not assume he/she"
+  },
+  {
+   "jp": "ネッド",
+   "en": "Ned",
+   "type": "character",
+   "status": "wiki",
+   "basis": "unofficial (wiki)",
+   "source": "https://mysterydungeonwiki.com/wiki/Etrian_2:Rosetta_Stone_(Characters)",
+   "context": "gender, role and personality not researched yet: do not assume he/she"
+  },
+  {
+   "jp": "行きずりの男",
+   "en": "Passing Man",
+   "type": "character",
+   "status": "wiki",
+   "basis": "unofficial (wiki)",
+   "source": "https://mysterydungeonwiki.com/wiki/Etrian_2:Rosetta_Stone_(Characters)",
+   "context": "gender, role and personality not researched yet: do not assume he/she"
+  },
+  {
+   "jp": "ラジム",
+   "en": "Razim",
+   "type": "character",
+   "status": "wiki",
+   "basis": "unofficial (wiki)",
+   "source": "https://mysterydungeonwiki.com/wiki/Etrian_2:Rosetta_Stone_(Characters)",
+   "context": "shopkeeper at the workshop; gender, role and personality not researched yet: do not assume he/she"
+  },
+  {
+   "jp": "トラオレ",
+   "en": "Traore",
+   "type": "character",
+   "status": "wiki",
+   "basis": "unofficial (wiki)",
+   "source": "https://mysterydungeonwiki.com/wiki/Etrian_2:Rosetta_Stone_(Characters)",
+   "context": "guildmaster of the Explorers Guild; gender, role and personality not researched yet: do not assume he/she"
+  },
+  {
+   "jp": "ビクトル",
+   "en": "Victor",
+   "type": "character",
+   "status": "wiki",
+   "basis": "unofficial (wiki)",
+   "source": "https://mysterydungeonwiki.com/wiki/Etrian_2:Rosetta_Stone_(Characters)",
+   "context": "gender, role and personality not researched yet: do not assume he/she"
+  },
+  {
+   "jp": "ヨボ",
+   "en": "Yobo",
+   "type": "character",
+   "status": "wiki",
+   "basis": "unofficial (wiki)",
+   "source": "https://mysterydungeonwiki.com/wiki/Etrian_2:Rosetta_Stone_(Characters)",
+   "context": "gender, role and personality not researched yet: do not assume he/she"
+  },
+  {
+   "jp": "マティルダ",
+   "en": "",
+   "type": "character",
+   "status": "tbd",
+   "basis": "unofficial (wiki)",
+   "source": "https://ja.wikipedia.org/wiki/世界樹と不思議のダンジョン",
+   "context": "listed for this game on ja.wikipedia only; no spelling found. gender, role and personality not researched yet: do not assume he/she"
+  },
+  {
+   "jp": "オーベルフェ",
+   "en": "Oberfay",
+   "type": "place",
+   "status": "wiki",
+   "basis": "official soundtrack per wiki",
+   "source": "https://mysterydungeonwiki.com/wiki/Etrian_2:Rosetta_Stone_(Locations)",
+   "context": "lakeside town, the hub"
+  },
+  {
+   "jp": "黄金の麦酒場",
+   "en": "Alehouse Golden-Barley",
+   "type": "place",
+   "status": "wiki",
+   "basis": "in-game English per wiki",
+   "source": "https://mysterydungeonwiki.com/wiki/Etrian_2:Rosetta_Stone_(Locations)",
+   "context": "tavern: quests, food"
+  },
+  {
+   "jp": "魅惑の迷宮ショップ",
+   "en": "Bewitching Dungeon Shop",
+   "type": "place",
+   "status": "wiki",
+   "basis": "unofficial (wiki)",
+   "source": "https://mysterydungeonwiki.com/wiki/Etrian_2:Rosetta_Stone_(Locations)",
+   "context": "shop"
+  },
+  {
+   "jp": "冒険者ギルド",
+   "en": "Explorers Guild",
+   "type": "place",
+   "status": "wiki",
+   "basis": "official (reused from Etrian Mystery Dungeon)",
+   "source": "https://mysterydungeonwiki.com/wiki/Etrian_2:Rosetta_Stone_(Locations)",
+   "context": "registration, party formation"
+  },
+  {
+   "jp": "ガラク工房",
+   "en": "Garaku Studio",
+   "type": "place",
+   "status": "wiki",
+   "basis": "in-game English per wiki",
+   "source": "https://mysterydungeonwiki.com/wiki/Etrian_2:Rosetta_Stone_(Locations)",
+   "context": "buy, sell, forge"
+  },
+  {
+   "jp": "温泉宿こもれび",
+   "en": "Hot-Spring Komorebi",
+   "type": "place",
+   "status": "wiki",
+   "basis": "in-game English per wiki",
+   "source": "https://mysterydungeonwiki.com/wiki/Etrian_2:Rosetta_Stone_(Locations)",
+   "context": "inn: storage, save, codex"
+  },
+  {
+   "jp": "湖畔　船着き場",
+   "en": "Lakeside Wharf",
+   "type": "place",
+   "status": "wiki",
+   "basis": "in-game English per wiki",
+   "source": "https://mysterydungeonwiki.com/wiki/Etrian_2:Rosetta_Stone_(Locations)",
+   "context": "boat dock to nearby dungeons"
+  },
+  {
+   "jp": "第１迷宮　森林の遺跡",
+   "en": "1st Branch Jungle Ruins",
+   "type": "dungeon",
+   "status": "wiki",
+   "basis": "official soundtrack per wiki",
+   "source": "https://mysterydungeonwiki.com/wiki/Etrian_2:Rosetta_Stone_(Locations)"
+  },
+  {
+   "jp": "第２迷宮　翠玉の洞窟",
+   "en": "2nd Branch Emerald Hollow",
+   "type": "dungeon",
+   "status": "wiki",
+   "basis": "unofficial (wiki)",
+   "source": "https://mysterydungeonwiki.com/wiki/Etrian_2:Rosetta_Stone_(Locations)"
+  },
+  {
+   "jp": "第３迷宮　龍風峠",
+   "en": "3rd Branch Wyrmwind Pass",
+   "type": "dungeon",
+   "status": "wiki",
+   "basis": "unofficial (wiki)",
+   "source": "https://mysterydungeonwiki.com/wiki/Etrian_2:Rosetta_Stone_(Locations)"
+  },
+  {
+   "jp": "第４迷宮　巨植の樹海",
+   "en": "4th Branch Viridescent Sea",
+   "type": "dungeon",
+   "status": "wiki",
+   "basis": "unofficial (wiki)",
+   "source": "https://mysterydungeonwiki.com/wiki/Etrian_2:Rosetta_Stone_(Locations)"
+  },
+  {
+   "jp": "第５迷宮　渇きの砂丘",
+   "en": "5th Branch Ravenous Ergs",
+   "type": "dungeon",
+   "status": "wiki",
+   "basis": "unofficial (wiki)",
+   "source": "https://mysterydungeonwiki.com/wiki/Etrian_2:Rosetta_Stone_(Locations)"
+  },
+  {
+   "jp": "第６迷宮　幻想白森",
+   "en": "6th Branch Phantasmal Ivory",
+   "type": "dungeon",
+   "status": "wiki",
+   "basis": "unofficial (wiki)",
+   "source": "https://mysterydungeonwiki.com/wiki/Etrian_2:Rosetta_Stone_(Locations)"
+  },
+  {
+   "jp": "第７迷宮　畏怖の山",
+   "en": "7th Branch Macabre Inselberg",
+   "type": "dungeon",
+   "status": "wiki",
+   "basis": "unofficial (wiki)",
+   "source": "https://mysterydungeonwiki.com/wiki/Etrian_2:Rosetta_Stone_(Locations)"
+  },
+  {
+   "jp": "第８迷宮　湖中の回廊",
+   "en": "8th Branch Aqueous Passage",
+   "type": "dungeon",
+   "status": "wiki",
+   "basis": "unofficial (wiki)",
+   "source": "https://mysterydungeonwiki.com/wiki/Etrian_2:Rosetta_Stone_(Locations)"
+  },
+  {
+   "jp": "第９迷宮　超古代の脈流",
+   "en": "9th Branch Ancient Circuitry",
+   "type": "dungeon",
+   "status": "wiki",
+   "basis": "official soundtrack per wiki",
+   "source": "https://mysterydungeonwiki.com/wiki/Etrian_2:Rosetta_Stone_(Locations)"
+  },
+  {
+   "jp": "第１０迷宮　水晶の崖",
+   "en": "10th Branch Crystal Crag",
+   "type": "dungeon",
+   "status": "wiki",
+   "basis": "unofficial (wiki)",
+   "source": "https://mysterydungeonwiki.com/wiki/Etrian_2:Rosetta_Stone_(Locations)"
+  },
+  {
+   "jp": "第１１迷宮　慟哭の谷",
+   "en": "11th Branch Valley of Lament",
+   "type": "dungeon",
+   "status": "wiki",
+   "basis": "unofficial (wiki)",
+   "source": "https://mysterydungeonwiki.com/wiki/Etrian_2:Rosetta_Stone_(Locations)"
+  },
+  {
+   "jp": "第１２迷宮　超時空間水域",
+   "en": "12th Branch Hyperspatial Boundary",
+   "type": "dungeon",
+   "status": "wiki",
+   "basis": "unofficial (wiki)",
+   "source": "https://mysterydungeonwiki.com/wiki/Etrian_2:Rosetta_Stone_(Locations)"
+  },
+  {
+   "jp": "大集結山脈",
+   "en": "Congregate Mountains",
+   "type": "dungeon",
+   "status": "wiki",
+   "basis": "unofficial (wiki)",
+   "source": "https://mysterydungeonwiki.com/wiki/Etrian_2:Rosetta_Stone_(Locations)"
+  },
+  {
+   "jp": "紅蓮の洞窟",
+   "en": "Crimson Caves",
+   "type": "dungeon",
+   "status": "wiki",
+   "basis": "unofficial (wiki)",
+   "source": "https://mysterydungeonwiki.com/wiki/Etrian_2:Rosetta_Stone_(Locations)"
+  },
+  {
+   "jp": "呪いの洞穴",
+   "en": "Cursed Cavern",
+   "type": "dungeon",
+   "status": "wiki",
+   "basis": "unofficial (wiki)",
+   "source": "https://mysterydungeonwiki.com/wiki/Etrian_2:Rosetta_Stone_(Locations)"
+  },
+  {
+   "jp": "仙境の楽園",
+   "en": "Enchanted Wonderland",
+   "type": "dungeon",
+   "status": "wiki",
+   "basis": "unofficial (wiki)",
+   "source": "https://mysterydungeonwiki.com/wiki/Etrian_2:Rosetta_Stone_(Locations)"
+  },
+  {
+   "jp": "氷雪の洞窟",
+   "en": "Glacial Cave",
+   "type": "dungeon",
+   "status": "wiki",
+   "basis": "unofficial (wiki)",
+   "source": "https://mysterydungeonwiki.com/wiki/Etrian_2:Rosetta_Stone_(Locations)"
+  },
+  {
+   "jp": "変異小洞窟",
+   "en": "Mutation Cave",
+   "type": "dungeon",
+   "status": "wiki",
+   "basis": "unofficial (wiki)",
+   "source": "https://mysterydungeonwiki.com/wiki/Etrian_2:Rosetta_Stone_(Locations)"
+  },
+  {
+   "jp": "空間変異大洞窟",
+   "en": "Spatial Mutation Cave",
+   "type": "dungeon",
+   "status": "wiki",
+   "basis": "unofficial (wiki)",
+   "source": "https://mysterydungeonwiki.com/wiki/Etrian_2:Rosetta_Stone_(Locations)"
+  },
+  {
+   "jp": "小迷宮　アマガの岩場",
+   "en": "Amaga Precipice",
+   "type": "dungeon",
+   "status": "wiki",
+   "basis": "unofficial (wiki)",
+   "source": "https://mysterydungeonwiki.com/wiki/Etrian_2:Rosetta_Stone_(Locations)"
+  },
+  {
+   "jp": "小迷宮　カガリ洞窟",
+   "en": "Kagari Caves",
+   "type": "dungeon",
+   "status": "wiki",
+   "basis": "unofficial (wiki)",
+   "source": "https://mysterydungeonwiki.com/wiki/Etrian_2:Rosetta_Stone_(Locations)"
+  },
+  {
+   "jp": "小迷宮　キリュウ山道",
+   "en": "Kiryu Mountain Trail",
+   "type": "dungeon",
+   "status": "wiki",
+   "basis": "unofficial (wiki)",
+   "source": "https://mysterydungeonwiki.com/wiki/Etrian_2:Rosetta_Stone_(Locations)"
+  },
+  {
+   "jp": "小迷宮　メメタの岩場",
+   "en": "Memeta Cliffs",
+   "type": "dungeon",
+   "status": "wiki",
+   "basis": "unofficial (wiki)",
+   "source": "https://mysterydungeonwiki.com/wiki/Etrian_2:Rosetta_Stone_(Locations)"
+  },
+  {
+   "jp": "小迷宮　ムゲン樹海",
+   "en": "Mugen Woodlands",
+   "type": "dungeon",
+   "status": "wiki",
+   "basis": "unofficial (wiki)",
+   "source": "https://mysterydungeonwiki.com/wiki/Etrian_2:Rosetta_Stone_(Locations)"
+  },
+  {
+   "jp": "小迷宮　オウバの森",
+   "en": "Ouba Forest",
+   "type": "dungeon",
+   "status": "wiki",
+   "basis": "unofficial (wiki)",
+   "source": "https://mysterydungeonwiki.com/wiki/Etrian_2:Rosetta_Stone_(Locations)"
+  },
+  {
+   "jp": "小迷宮　ツヅマ森林",
+   "en": "Tsuzuma Woods",
+   "type": "dungeon",
+   "status": "wiki",
+   "basis": "unofficial (wiki)",
+   "source": "https://mysterydungeonwiki.com/wiki/Etrian_2:Rosetta_Stone_(Locations)"
+  },
+  {
+   "jp": "迅雷の谷",
+   "en": "Thunderous Valley",
+   "type": "dungeon",
+   "status": "wiki",
+   "basis": "unofficial (wiki)",
+   "source": "https://mysterydungeonwiki.com/wiki/Etrian_2:Rosetta_Stone_(Locations)"
+  },
+  {
+   "jp": "攻撃砦",
+   "en": "Attack Fort",
+   "type": "fort",
+   "status": "wiki",
+   "basis": "official (reused from Etrian Mystery Dungeon)",
+   "source": "https://mysterydungeonwiki.com/wiki/Etrian_2:Rosetta_Stone_(Forts)"
+  },
+  {
+   "jp": "基本砦",
+   "en": "Basic Fort",
+   "type": "fort",
+   "status": "wiki",
+   "basis": "official (reused from Etrian Mystery Dungeon)",
+   "source": "https://mysterydungeonwiki.com/wiki/Etrian_2:Rosetta_Stone_(Forts)"
+  },
+  {
+   "jp": "炎属性砦",
+   "en": "Fire Fort",
+   "type": "fort",
+   "status": "wiki",
+   "basis": "official (reused from Etrian Mystery Dungeon)",
+   "source": "https://mysterydungeonwiki.com/wiki/Etrian_2:Rosetta_Stone_(Forts)"
+  },
+  {
+   "jp": "氷属性砦",
+   "en": "Ice Fort",
+   "type": "fort",
+   "status": "wiki",
+   "basis": "official (reused from Etrian Mystery Dungeon)",
+   "source": "https://mysterydungeonwiki.com/wiki/Etrian_2:Rosetta_Stone_(Forts)"
+  },
+  {
+   "jp": "豪華砦",
+   "en": "Luxury Fort",
+   "type": "fort",
+   "status": "wiki",
+   "basis": "official (reused from Etrian Mystery Dungeon)",
+   "source": "https://mysterydungeonwiki.com/wiki/Etrian_2:Rosetta_Stone_(Forts)"
+  },
+  {
+   "jp": "探索砦",
+   "en": "Search Fort",
+   "type": "fort",
+   "status": "wiki",
+   "basis": "official (reused from Etrian Mystery Dungeon)",
+   "source": "https://mysterydungeonwiki.com/wiki/Etrian_2:Rosetta_Stone_(Forts)"
+  },
+  {
+   "jp": "倉庫砦",
+   "en": "Storage Fort",
+   "type": "fort",
+   "status": "wiki",
+   "basis": "official (reused from Etrian Mystery Dungeon)",
+   "source": "https://mysterydungeonwiki.com/wiki/Etrian_2:Rosetta_Stone_(Forts)"
+  },
+  {
+   "jp": "雷属性砦",
+   "en": "Volt Fort",
+   "type": "fort",
+   "status": "wiki",
+   "basis": "official (reused from Etrian Mystery Dungeon)",
+   "source": "https://mysterydungeonwiki.com/wiki/Etrian_2:Rosetta_Stone_(Forts)"
+  },
+  {
+   "jp": "サブクラス",
+   "en": "Subclass",
+   "type": "mechanic",
+   "status": "wiki",
+   "basis": "official EO3 / EO4 localization",
+   "source": "series usage"
+  },
+  {
+   "jp": "ブラストスキル",
+   "en": "Blast Skill",
+   "type": "mechanic",
+   "status": "wiki",
+   "basis": "official (reused from Etrian Mystery Dungeon)",
+   "source": "series usage"
+  },
+  {
+   "jp": "D.O.E",
+   "en": "D.O.E.",
+   "type": "mechanic",
+   "status": "wiki",
+   "basis": "official (reused from Etrian Mystery Dungeon)",
+   "source": "https://en.wikipedia.org/wiki/Etrian_Mystery_Dungeon",
+   "context": "not yet confirmed to appear in this game"
+  }
+ ]
+}

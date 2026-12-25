@@ -1,0 +1,34 @@
+{
+ "8B791C15": {
+  "en": "To gather {FD04:0005} of the Eviloid's\n{F501:0002}, is it...?",
+  "status": "reviewed"
+ },
+ "92622D54": {
+  "en": "It's a quest from the Explorers Guild.",
+  "status": "reviewed"
+ },
+ "A0544FD6": {
+  "en": "Does the Explorers Guild really need\nsomething like {F501:0002}...?",
+  "status": "reviewed"
+ },
+ "B94F7E97": {
+  "en": "Who knows.{EB00} There've always been\ntimes when I couldn't tell what he\nwas thinking. My brother, I mean.",
+  "status": "reviewed"
+ },
+ "C4388AD2": {
+  "en": "I do wonder what the Explorers\nGuild will use the {F501:0002} for, but...",
+  "status": "reviewed"
+ },
+ "DD23BB93": {
+  "en": "Well, there's no use wondering.{EB00}\nAnyway, congratulations on clearing\nthe quest!",
+  "status": "reviewed"
+ },
+ "EF15D911": {
+  "en": "Now the Explorers Guild's facility\nlevel is up to 6!",
+  "status": "reviewed"
+ },
+ "F60EE850": {
+  "en": "Well, anyway, just go get it, I guess.",
+  "status": "reviewed"
+ }
+}

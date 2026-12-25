@@ -1,0 +1,34 @@
+{
+ "01BC89F2": {
+  "en": "If so, go to \"{C102}Manage{C1FF}\" and\nchoose \"{C102}Rest{C1FF}.\"",
+  "status": "reviewed"
+ },
+ "18A7B8B3": {
+  "en": "The combinations open up all kinds\nof possibilities, but you may end up\nwanting to start over.",
+  "status": "reviewed"
+ },
+ "2A91DA31": {
+  "en": "For example, a Gunner could take\nMedic as a subclass and be able to\nheal too...",
+  "status": "reviewed"
+ },
+ "338AEB70": {
+  "en": "Or a Runemaster could take\nLandsknecht and become a\nspellblade. That sort of thing.",
+  "status": "reviewed"
+ },
+ "4EFD1F35": {
+  "en": "A {C102}subclass{C1FF} is a second class,\nseparate from your current one.",
+  "status": "reviewed"
+ },
+ "57E62E74": {
+  "en": "In other words, you can hold down\ntwo jobs at once.",
+  "status": "reviewed"
+ },
+ "65D04CF6": {
+  "en": "And of course, you can use its skills\ntoo.",
+  "status": "reviewed"
+ },
+ "7CCB7DB7": {
+  "en": "With a subclass, you can also equip\nthe weapons and shields that class\ncan use... (Note: not its armor.)",
+  "status": "reviewed"
+ }
+}

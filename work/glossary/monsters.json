@@ -1,0 +1,1761 @@
+{
+ "_meta": {
+  "source": "https://mysterydungeonwiki.com/wiki/Etrian_2:Rosetta_Stone_(Monsters)",
+  "retrieved": "2026-12-23",
+  "note": "Names only. Not matched against game text. status=tbd: the wiki gives no English."
+ },
+ "entries": [
+  {
+   "jp": "古代ヤドカリ",
+   "en": "Ancient Hermit",
+   "type": "monster",
+   "group": "Monsters",
+   "status": "wiki",
+   "basis": "Etrian Odyssey 2 Untold / Is called Oldcrab in Etrian Odyssey 2"
+  },
+  {
+   "jp": "荒くれ狒狒",
+   "en": "Angry Baboon",
+   "type": "monster",
+   "group": "Monsters",
+   "status": "wiki",
+   "basis": "Etrian Mystery Dungeon"
+  },
+  {
+   "jp": "ヨロイリュウ",
+   "en": "Armor Tortoise",
+   "type": "monster",
+   "group": "Monsters",
+   "status": "wiki",
+   "basis": "Etrian Odyssey 2 Untold / Is called Tortmail in Etrian Odyssey 2"
+  },
+  {
+   "jp": "アステリオス",
+   "en": "Asterius",
+   "type": "monster",
+   "group": "Monsters",
+   "status": "wiki",
+   "basis": "Etrian Odyssey 2 Untold / Is called Asterios in Etrian Odyssey 2"
+  },
+  {
+   "jp": "迎え撃つ覇王樹",
+   "en": "Attack Cactus",
+   "type": "monster",
+   "group": "Monsters",
+   "status": "wiki",
+   "basis": "Etrian Odyssey 2 Untold"
+  },
+  {
+   "jp": "バビルサ",
+   "en": "Babirusa",
+   "type": "monster",
+   "group": "Monsters",
+   "status": "wiki",
+   "basis": "Etrian Odyssey Untold"
+  },
+  {
+   "jp": "ビートルロード",
+   "en": "Beetle Lord",
+   "type": "monster",
+   "group": "Monsters",
+   "status": "wiki",
+   "basis": "Etrian Mystery Dungeon"
+  },
+  {
+   "jp": "ブラックボア",
+   "en": "Black Boar",
+   "type": "monster",
+   "group": "Monsters",
+   "status": "wiki",
+   "basis": "Etrian Odyssey Untold / Etrian Odyssey 2 Untold"
+  },
+  {
+   "jp": "ブラックネイル",
+   "en": "Black Claw",
+   "type": "monster",
+   "group": "Monsters",
+   "status": "wiki",
+   "basis": "Etrian Odyssey 4 / Etrian Odyssey 2 Untold / Is called Ebonail in Etrian Odyssey 2"
+  },
+  {
+   "jp": "ブラックウイング",
+   "en": "Black Wing",
+   "type": "monster",
+   "group": "Monsters",
+   "status": "wiki",
+   "basis": "Etrian Odyssey 2 Untold / Is called Ebonwing in Etrian Odyssey 2"
+  },
+  {
+   "jp": "切り裂きトビウオ",
+   "en": "Bladefish",
+   "type": "monster",
+   "group": "Monsters",
+   "status": "wiki",
+   "basis": "Etrian Odyssey Untold / Is called Blader in Etrian Odyssey 1"
+  },
+  {
+   "jp": "ブラッドナックル",
+   "en": "Bloody Knuckle",
+   "type": "monster",
+   "group": "Monsters",
+   "status": "wiki",
+   "basis": "Etrian Mystery Dungeon"
+  },
+  {
+   "jp": "エリマキブラッド",
+   "en": "Bloody Lizard",
+   "type": "monster",
+   "group": "Monsters",
+   "status": "wiki",
+   "basis": "Etrian Odyssey 2 Untold / Is called Gorezard in Etrian Odyssey 2"
+  },
+  {
+   "jp": "鮮血の兵士",
+   "en": "Bloody Soldier",
+   "type": "monster",
+   "group": "Monsters",
+   "status": "wiki",
+   "basis": "Etrian Odyssey 2 Untold / Is called Bloodman in Etrian Odyssey 2"
+  },
+  {
+   "jp": "ブルーワラビー",
+   "en": "Blue Wallaby",
+   "type": "monster",
+   "group": "Monsters",
+   "status": "wiki",
+   "basis": "Etrian Mystery Dungeon"
+  },
+  {
+   "jp": "うろつく跳獣",
+   "en": "Bounding Beast",
+   "type": "monster",
+   "group": "Monsters",
+   "status": "wiki",
+   "basis": "Etrian Mystery Dungeon"
+  },
+  {
+   "jp": "バーストウーズ",
+   "en": "Burst Ooze",
+   "type": "monster",
+   "group": "Monsters",
+   "status": "wiki",
+   "basis": "Etrian Odyssey Untold / Is called Burstgel in Etrian Odyssey 1"
+  },
+  {
+   "jp": "災いの巨神",
+   "en": "Calamity God",
+   "type": "monster",
+   "group": "Monsters",
+   "status": "wiki",
+   "basis": "Etrian Mystery Dungeon"
+  },
+  {
+   "jp": "災厄の木の根",
+   "en": "Calamity Root",
+   "type": "monster",
+   "group": "Monsters",
+   "status": "wiki",
+   "basis": "Etrian Mystery Dungeon"
+  },
+  {
+   "jp": "悠然たる堅王",
+   "en": "Calm King",
+   "type": "monster",
+   "group": "Monsters",
+   "status": "wiki",
+   "basis": "Etrian Mystery Dungeon"
+  },
+  {
+   "jp": "カーマインビーク",
+   "en": "Carmine Beak",
+   "type": "monster",
+   "group": "Monsters",
+   "status": "wiki",
+   "basis": "Etrian Mystery Dungeon"
+  },
+  {
+   "jp": "突き進む犀角",
+   "en": "Charging Rhino",
+   "type": "monster",
+   "group": "Monsters",
+   "status": "wiki",
+   "basis": "Etrian Odyssey 2 Untold"
+  },
+  {
+   "jp": "シユウ",
+   "en": "Chi You",
+   "type": "monster",
+   "group": "Monsters",
+   "status": "wiki",
+   "basis": "Etrian Odyssey 2 Untold"
+  },
+  {
+   "jp": "はさみカブト",
+   "en": "Claw Beetle",
+   "type": "monster",
+   "group": "Monsters",
+   "status": "wiki",
+   "basis": "Etrian Mystery Dungeon"
+  },
+  {
+   "jp": "ひっかきモグラ",
+   "en": "Clawed Mole",
+   "type": "monster",
+   "group": "Monsters",
+   "status": "wiki",
+   "basis": "Etrian Mystery Dungeon"
+  },
+  {
+   "jp": "コールドネイル",
+   "en": "Cold Claw",
+   "type": "monster",
+   "group": "Monsters",
+   "status": "wiki",
+   "basis": "Etrian Odyssey 4"
+  },
+  {
+   "jp": "クローラー",
+   "en": "Crawler",
+   "type": "monster",
+   "group": "Monsters",
+   "status": "wiki",
+   "basis": "Etrian Odyssey 2 / Etrian Odyssey 2 Untold"
+  },
+  {
+   "jp": "慈悲なき排除者",
+   "en": "Cruel Slayer",
+   "type": "monster",
+   "group": "Monsters",
+   "status": "wiki",
+   "basis": "Etrian Odyssey 4"
+  },
+  {
+   "jp": "呪いバッタ",
+   "en": "Curse Locust",
+   "type": "monster",
+   "group": "Monsters",
+   "status": "wiki",
+   "basis": "Etrian Mystery Dungeon"
+  },
+  {
+   "jp": "漆黒の魔騎士",
+   "en": "Cursed Knight",
+   "type": "monster",
+   "group": "Monsters",
+   "status": "wiki",
+   "basis": "Etrian Odyssey 2 Untold / Is called Deathman in Etrian Odyssey 2"
+  },
+  {
+   "jp": "ノロイダケ",
+   "en": "Cursed Shroom",
+   "type": "monster",
+   "group": "Monsters",
+   "status": "wiki",
+   "basis": "Etrian Mystery Dungeon"
+  },
+  {
+   "jp": "デススコーピオン",
+   "en": "Death Scorpion",
+   "type": "monster",
+   "group": "Monsters",
+   "status": "wiki",
+   "basis": "Etrian Odyssey 3 / Etrian Odyssey 2 Untold / Is called Scorpion in Etrian Odyssey 2"
+  },
+  {
+   "jp": "デモンドレイク",
+   "en": "Demon Drake",
+   "type": "monster",
+   "group": "Monsters",
+   "status": "wiki",
+   "basis": "Etrian Mystery Dungeon"
+  },
+  {
+   "jp": "デモンホッパー",
+   "en": "Demon Hopper",
+   "type": "monster",
+   "group": "Monsters",
+   "status": "wiki",
+   "basis": "Etrian Mystery Dungeon"
+  },
+  {
+   "jp": "神蜂",
+   "en": "Divine Bee",
+   "type": "monster",
+   "group": "Monsters",
+   "status": "wiki",
+   "basis": "Etrian Mystery Dungeon"
+  },
+  {
+   "jp": "ドゥームバイソン",
+   "en": "Doom Bison",
+   "type": "monster",
+   "group": "Monsters",
+   "status": "wiki",
+   "basis": "Etrian Mystery Dungeon"
+  },
+  {
+   "jp": "モリヤンマ",
+   "en": "Dragonfly",
+   "type": "monster",
+   "group": "Monsters",
+   "status": "wiki",
+   "basis": "Etrian Mystery Dungeon"
+  },
+  {
+   "jp": "リュウノオトシゴ",
+   "en": "Dragonhorse",
+   "type": "monster",
+   "group": "Monsters",
+   "status": "wiki",
+   "basis": "Etrian Odyssey Untold"
+  },
+  {
+   "jp": "ドレッドヒュドラ",
+   "en": "Dread Hydra",
+   "type": "monster",
+   "group": "Monsters",
+   "status": "wiki",
+   "basis": "Etrian Odyssey 2 Untold"
+  },
+  {
+   "jp": "沈黙の夢食い",
+   "en": "Dream Eater",
+   "type": "monster",
+   "group": "Monsters",
+   "status": "wiki",
+   "basis": "Etrian Odyssey 4 / Is called Somnovore in Etrian Odyssey 3"
+  },
+  {
+   "jp": "悪夢を運ぶ者",
+   "en": "Dreamsmasher",
+   "type": "monster",
+   "group": "Monsters",
+   "status": "wiki",
+   "basis": "Etrian Odyssey 3"
+  },
+  {
+   "jp": "虚空を視る邪眼",
+   "en": "Evil Eye",
+   "type": "monster",
+   "group": "Monsters",
+   "status": "wiki",
+   "basis": "Etrian Odyssey 2 Untold"
+  },
+  {
+   "jp": "邪悪な花びら",
+   "en": "Eviloid",
+   "type": "monster",
+   "group": "Monsters",
+   "status": "wiki",
+   "basis": "Etrian Odyssey 1 / Etrian Odyssey 4 / Etrian Odyssey Untold"
+  },
+  {
+   "jp": "水辺の処刑者",
+   "en": "Executioner",
+   "type": "monster",
+   "group": "Monsters",
+   "status": "wiki",
+   "basis": "Etrian Mystery Dungeon"
+  },
+  {
+   "jp": "噛みつき草",
+   "en": "Fanged Vine",
+   "type": "monster",
+   "group": "Monsters",
+   "status": "wiki",
+   "basis": "Etrian Mystery Dungeon"
+  },
+  {
+   "jp": "爆弾カズラ",
+   "en": "Fire Bulb",
+   "type": "monster",
+   "group": "Monsters",
+   "status": "wiki",
+   "basis": "Etrian Mystery Dungeon"
+  },
+  {
+   "jp": "フレイムドレイク",
+   "en": "Fire Drake",
+   "type": "monster",
+   "group": "Monsters",
+   "status": "wiki",
+   "basis": "unofficial (wiki)"
+  },
+  {
+   "jp": "火喰い鳥",
+   "en": "Firebird",
+   "type": "monster",
+   "group": "Monsters",
+   "status": "wiki",
+   "basis": "Etrian Mystery Dungeon"
+  },
+  {
+   "jp": "フィッシュマン",
+   "en": "Fishman",
+   "type": "monster",
+   "group": "Monsters",
+   "status": "wiki",
+   "basis": "Etrian Odyssey 2 / Etrian Odyssey 2 Untold"
+  },
+  {
+   "jp": "焔トカゲ",
+   "en": "Flame Lizard",
+   "type": "monster",
+   "group": "Monsters",
+   "status": "wiki",
+   "basis": "Etrian Odyssey 2 Untold"
+  },
+  {
+   "jp": "火炎ネズミ",
+   "en": "Flame Rat",
+   "type": "monster",
+   "group": "Monsters",
+   "status": "wiki",
+   "basis": "Etrian Mystery Dungeon"
+  },
+  {
+   "jp": "羽ばたきカブト",
+   "en": "Flying Beetle",
+   "type": "monster",
+   "group": "Monsters",
+   "status": "wiki",
+   "basis": "Etrian Mystery Dungeon"
+  },
+  {
+   "jp": "モモンガトカゲ",
+   "en": "Flying Lizard",
+   "type": "monster",
+   "group": "Monsters",
+   "status": "wiki",
+   "basis": "Etrian Odyssey 2 Untold"
+  },
+  {
+   "jp": "フォレストバット",
+   "en": "Forest Bat",
+   "type": "monster",
+   "group": "Monsters",
+   "status": "wiki",
+   "basis": "Etrian Mystery Dungeon"
+  },
+  {
+   "jp": "森林カエル",
+   "en": "Forest Frog",
+   "type": "monster",
+   "group": "Monsters",
+   "status": "wiki",
+   "basis": "Etrian Mystery Dungeon"
+  },
+  {
+   "jp": "森ウサギ",
+   "en": "Forest Hare",
+   "type": "monster",
+   "group": "Monsters",
+   "status": "wiki",
+   "basis": "Etrian Mystery Dungeon"
+  },
+  {
+   "jp": "森マイマイ",
+   "en": "Forest Snail",
+   "type": "monster",
+   "group": "Monsters",
+   "status": "wiki",
+   "basis": "Etrian Odyssey 2 Untold / Is called Woodmai in Etrian Odyssey 2"
+  },
+  {
+   "jp": "エリマキトカゲ",
+   "en": "Frilled Lizard",
+   "type": "monster",
+   "group": "Monsters",
+   "status": "wiki",
+   "basis": "Etrian Odyssey 2 Untold / Is called Frilzard in Etrian Odyssey 2"
+  },
+  {
+   "jp": "うごめく毒樹",
+   "en": "Gasser Tree",
+   "type": "monster",
+   "group": "Monsters",
+   "status": "wiki",
+   "basis": "Etrian Mystery Dungeon"
+  },
+  {
+   "jp": "お化けフクロウ",
+   "en": "Ghost Owl",
+   "type": "monster",
+   "group": "Monsters",
+   "status": "wiki",
+   "basis": "Etrian Mystery Dungeon"
+  },
+  {
+   "jp": "オオテントウ",
+   "en": "Giant Ladybug",
+   "type": "monster",
+   "group": "Monsters",
+   "status": "wiki",
+   "basis": "Etrian Odyssey 2 Untold / Is called Ladybug in Etrian Odyssey 2"
+  },
+  {
+   "jp": "超ヒョウガジュウ",
+   "en": "Glacier Beast",
+   "type": "monster",
+   "group": "Monsters",
+   "status": "wiki",
+   "basis": "Etrian Mystery Dungeon"
+  },
+  {
+   "jp": "大食い草",
+   "en": "Glutton Vine",
+   "type": "monster",
+   "group": "Monsters",
+   "status": "wiki",
+   "basis": "Etrian Mystery Dungeon"
+  },
+  {
+   "jp": "ゴールドプーカ",
+   "en": "Gold Pooka",
+   "type": "monster",
+   "group": "Monsters",
+   "status": "wiki",
+   "basis": "Etrian Odyssey 4"
+  },
+  {
+   "jp": "グランバインド",
+   "en": "Grand Binder",
+   "type": "monster",
+   "group": "Monsters",
+   "status": "wiki",
+   "basis": "Etrian Mystery Dungeon"
+  },
+  {
+   "jp": "グラスイーター",
+   "en": "Grasseater",
+   "type": "monster",
+   "group": "Monsters",
+   "status": "wiki",
+   "basis": "Etrian Mystery Dungeon"
+  },
+  {
+   "jp": "オオヤドカリ",
+   "en": "Great Hermit",
+   "type": "monster",
+   "group": "Monsters",
+   "status": "wiki",
+   "basis": "Etrian Odyssey 3 / Etrian Odyssey 2 Untold / Is called Hugecrab in Etrian Odyssey 2 / Is called Giant Hermit in Etrian Odyssey Nexus"
+  },
+  {
+   "jp": "オオヤマネコ",
+   "en": "Great Lynx",
+   "type": "monster",
+   "group": "Monsters",
+   "status": "wiki",
+   "basis": "Etrian Mystery Dungeon"
+  },
+  {
+   "jp": "ガードアント",
+   "en": "Guardian Ant",
+   "type": "monster",
+   "group": "Monsters",
+   "status": "wiki",
+   "basis": "Etrian Odyssey 3 / Etrian Odyssey Untold / Is called Guardant in Etrian Odyssey 1"
+  },
+  {
+   "jp": "ヘルアングラー",
+   "en": "Hell Angler",
+   "type": "monster",
+   "group": "Monsters",
+   "status": "wiki",
+   "basis": "Etrian Odyssey Untold"
+  },
+  {
+   "jp": "魔界の邪竜",
+   "en": "Hell Dragon",
+   "type": "monster",
+   "group": "Monsters",
+   "status": "wiki",
+   "basis": "Etrian Odyssey 2 Untold / Is called Helldra in Etrian Odyssey 2 / Is called Revelationer in Etrian Odyssey 3"
+  },
+  {
+   "jp": "ハイクローラー",
+   "en": "High Crawler",
+   "type": "monster",
+   "group": "Monsters",
+   "status": "wiki",
+   "basis": "Etrian Odyssey 2 Untold / Is called Crawlest in Etrian Odyssey 2"
+  },
+  {
+   "jp": "ハニーアント",
+   "en": "Honey Ant",
+   "type": "monster",
+   "group": "Monsters",
+   "status": "wiki",
+   "basis": "Etrian Odyssey Untold"
+  },
+  {
+   "jp": "氷爆カズラ",
+   "en": "Ice Bulb",
+   "type": "monster",
+   "group": "Monsters",
+   "status": "wiki",
+   "basis": "Etrian Mystery Dungeon"
+  },
+  {
+   "jp": "アイスドレイク",
+   "en": "Ice Drake",
+   "type": "monster",
+   "group": "Monsters",
+   "status": "wiki",
+   "basis": "Etrian Odyssey 2 Untold"
+  },
+  {
+   "jp": "アイアンアーマー",
+   "en": "Iron Tortoise",
+   "type": "monster",
+   "group": "Monsters",
+   "status": "wiki",
+   "basis": "Etrian Odyssey 2 Untold / Is called Tortiron in Etrian Odyssey 2"
+  },
+  {
+   "jp": "踊る虹蜥蜴",
+   "en": "Jig Lizard",
+   "type": "monster",
+   "group": "Monsters",
+   "status": "wiki",
+   "basis": "Etrian Mystery Dungeon"
+  },
+  {
+   "jp": "キラーアント",
+   "en": "Killer Ant",
+   "type": "monster",
+   "group": "Monsters",
+   "status": "wiki",
+   "basis": "Etrian Odyssey 3 / Etrian Odyssey Untold / Is called Deathant in Etrian Odyssey 1"
+  },
+  {
+   "jp": "大王ヤンマ",
+   "en": "King Dragonfly",
+   "type": "monster",
+   "group": "Monsters",
+   "status": "wiki",
+   "basis": "Etrian Mystery Dungeon"
+  },
+  {
+   "jp": "マイマイダイオウ",
+   "en": "King Snail",
+   "type": "monster",
+   "group": "Monsters",
+   "status": "wiki",
+   "basis": "Etrian Odyssey 2 Untold / Is called Kingmai in Etrian Odyssey 2"
+  },
+  {
+   "jp": "ビックビル",
+   "en": "Largebill",
+   "type": "monster",
+   "group": "Monsters",
+   "status": "wiki",
+   "basis": "Etrian Odyssey 3 / Etrian Odyssey 4"
+  },
+  {
+   "jp": "サンダードレイク",
+   "en": "Lightning Drake",
+   "type": "monster",
+   "group": "Monsters",
+   "status": "wiki",
+   "basis": "Etrian Odyssey 2 Untold"
+  },
+  {
+   "jp": "ロードサワロ",
+   "en": "Lord Saguaro",
+   "type": "monster",
+   "group": "Monsters",
+   "status": "wiki",
+   "basis": "Etrian Odyssey 2 Untold / Is called Cactlord in Etrian Odyssey 2"
+  },
+  {
+   "jp": "ルシファーホーク",
+   "en": "Lucifer Hawk",
+   "type": "monster",
+   "group": "Monsters",
+   "status": "wiki",
+   "basis": "Etrian Mystery Dungeon"
+  },
+  {
+   "jp": "マッドキャタピラ",
+   "en": "Mad Crawler",
+   "type": "monster",
+   "group": "Monsters",
+   "status": "wiki",
+   "basis": "Etrian Odyssey 2 Untold"
+  },
+  {
+   "jp": "マッドワーム",
+   "en": "Madworm",
+   "type": "monster",
+   "group": "Monsters",
+   "status": "wiki",
+   "basis": "Etrian Odyssey 1 / Etrian Odyssey Untold"
+  },
+  {
+   "jp": "超ヨウガンジュウ",
+   "en": "Magma Beast",
+   "type": "monster",
+   "group": "Monsters",
+   "status": "wiki",
+   "basis": "Etrian Mystery Dungeon"
+  },
+  {
+   "jp": "マンドレイク",
+   "en": "Mandrake",
+   "type": "monster",
+   "group": "Monsters",
+   "status": "wiki",
+   "basis": "Etrian Mystery Dungeon"
+  },
+  {
+   "jp": "かぎづめモグラ",
+   "en": "Mauler Mole",
+   "type": "monster",
+   "group": "Monsters",
+   "status": "wiki",
+   "basis": "Etrian Mystery Dungeon"
+  },
+  {
+   "jp": "変幻フクロウ",
+   "en": "Maya Owl",
+   "type": "monster",
+   "group": "Monsters",
+   "status": "wiki",
+   "basis": "Etrian Mystery Dungeon"
+  },
+  {
+   "jp": "メデューサツリー",
+   "en": "Medusa Tree",
+   "type": "monster",
+   "group": "Monsters",
+   "status": "wiki",
+   "basis": "Etrian Mystery Dungeon"
+  },
+  {
+   "jp": "メルトワーム",
+   "en": "Meltworm",
+   "type": "monster",
+   "group": "Monsters",
+   "status": "wiki",
+   "basis": "Etrian Odyssey 1 / Etrian Odyssey Untold"
+  },
+  {
+   "jp": "メタルシザース",
+   "en": "Metal Claw",
+   "type": "monster",
+   "group": "Monsters",
+   "status": "wiki",
+   "basis": "Etrian Mystery Dungeon"
+  },
+  {
+   "jp": "メタルニードル",
+   "en": "Metal Needle",
+   "type": "monster",
+   "group": "Monsters",
+   "status": "wiki",
+   "basis": "Etrian Odyssey 2 Untold / Is called Steel Barb in Etrian Odyssey 4 and Etrian Odyssey Untold / Is called Metalion in Etrian Odyssey 1"
+  },
+  {
+   "jp": "メタルプーカ",
+   "en": "Metal Pooka",
+   "type": "monster",
+   "group": "Monsters",
+   "status": "wiki",
+   "basis": "Etrian Odyssey 4"
+  },
+  {
+   "jp": "モケーレムベンベ",
+   "en": "Mokele-mbembe",
+   "type": "monster",
+   "group": "Monsters",
+   "status": "wiki",
+   "basis": "Etrian Odyssey 2 Untold / Is called Sauromar in Etrian Odyssey 2"
+  },
+  {
+   "jp": "樹の下の大王",
+   "en": "Monarch Tree",
+   "type": "monster",
+   "group": "Monsters",
+   "status": "wiki",
+   "basis": "Etrian Mystery Dungeon"
+  },
+  {
+   "jp": "破滅の花びら",
+   "en": "Muskoid",
+   "type": "monster",
+   "group": "Monsters",
+   "status": "wiki",
+   "basis": "Etrian Odyssey 1 / Etrian Odyssey 4 / Etrian Odyssey Untold"
+  },
+  {
+   "jp": "彷徨う狒狒",
+   "en": "Nomad Baboon",
+   "type": "monster",
+   "group": "Monsters",
+   "status": "wiki",
+   "basis": "Etrian Mystery Dungeon"
+  },
+  {
+   "jp": "モモイロカラス",
+   "en": "Peach Crow",
+   "type": "monster",
+   "group": "Monsters",
+   "status": "wiki",
+   "basis": "Etrian Odyssey 3 / Etrian Odyssey 4"
+  },
+  {
+   "jp": "危険な花びら",
+   "en": "Petaloid",
+   "type": "monster",
+   "group": "Monsters",
+   "status": "wiki",
+   "basis": "Etrian Odyssey 1 / Etrian Odyssey 2 / Etrian Odyssey 3 / Etrian Odyssey 4 / Etrian Odyssey Untold / Is called Hazardous Petal in Etrian Odyssey 2 Untold"
+  },
+  {
+   "jp": "鎧の追跡者",
+   "en": "Plated Chaser",
+   "type": "monster",
+   "group": "Monsters",
+   "status": "wiki",
+   "basis": "Etrian Mystery Dungeon"
+  },
+  {
+   "jp": "アーマービースト",
+   "en": "Plated Roller",
+   "type": "monster",
+   "group": "Monsters",
+   "status": "wiki",
+   "basis": "Etrian Mystery Dungeon"
+  },
+  {
+   "jp": "七色テントウ",
+   "en": "Prism Ladybug",
+   "type": "monster",
+   "group": "Monsters",
+   "status": "wiki",
+   "basis": "Etrian Odyssey 2 Untold / Is called Rainbug in Etrian Odyssey 2"
+  },
+  {
+   "jp": "プロトボーグ",
+   "en": "Proto-Bot",
+   "type": "monster",
+   "group": "Monsters",
+   "status": "wiki",
+   "basis": "Etrian Mystery Dungeon"
+  },
+  {
+   "jp": "プロトハンター",
+   "en": "Proto-Hunter",
+   "type": "monster",
+   "group": "Monsters",
+   "status": "wiki",
+   "basis": "Etrian Odyssey 4"
+  },
+  {
+   "jp": "パープルアノール",
+   "en": "Purple Anoir",
+   "type": "monster",
+   "group": "Monsters",
+   "status": "wiki",
+   "basis": "Etrian Mystery Dungeon"
+  },
+  {
+   "jp": "大イノシシ",
+   "en": "Raging Boar",
+   "type": "monster",
+   "group": "Monsters",
+   "status": "wiki",
+   "basis": "Etrian Mystery Dungeon"
+  },
+  {
+   "jp": "ニジプーカ",
+   "en": "Rainbow Pooka",
+   "type": "monster",
+   "group": "Monsters",
+   "status": "wiki",
+   "basis": "Etrian Odyssey 4"
+  },
+  {
+   "jp": "赤獅子",
+   "en": "Red Lion",
+   "type": "monster",
+   "group": "Monsters",
+   "status": "wiki",
+   "basis": "Etrian Mystery Dungeon"
+  },
+  {
+   "jp": "アカプーカ",
+   "en": "Red Pooka",
+   "type": "monster",
+   "group": "Monsters",
+   "status": "wiki",
+   "basis": "Etrian Mystery Dungeon"
+  },
+  {
+   "jp": "レッドフィッシュ",
+   "en": "Redfish",
+   "type": "monster",
+   "group": "Monsters",
+   "status": "wiki",
+   "basis": "Etrian Odyssey 2 / Etrian Odyssey 2 Untold"
+  },
+  {
+   "jp": "ボールアニマル",
+   "en": "Roller",
+   "type": "monster",
+   "group": "Monsters",
+   "status": "wiki",
+   "basis": "Etrian Mystery Dungeon"
+  },
+  {
+   "jp": "スナトビデメキン",
+   "en": "Sandfish",
+   "type": "monster",
+   "group": "Monsters",
+   "status": "wiki",
+   "basis": "Etrian Odyssey Untold"
+  },
+  {
+   "jp": "サウロポセイドン",
+   "en": "Sauroposeidon",
+   "type": "monster",
+   "group": "Monsters",
+   "status": "wiki",
+   "basis": "Etrian Odyssey 3 / Etrian Odyssey 2 Untold / Is called Poseidon in Etrian Odyssey 2"
+  },
+  {
+   "jp": "ノコギリ魚",
+   "en": "Sawfish",
+   "type": "monster",
+   "group": "Monsters",
+   "status": "wiki",
+   "basis": "Etrian Odyssey Untold"
+  },
+  {
+   "jp": "煉獄の番獣",
+   "en": "Scorching Beast",
+   "type": "monster",
+   "group": "Monsters",
+   "status": "wiki",
+   "basis": "Etrian Odyssey 4"
+  },
+  {
+   "jp": "シャインバード",
+   "en": "Shining Bird",
+   "type": "monster",
+   "group": "Monsters",
+   "status": "wiki",
+   "basis": "Etrian Mystery Dungeon"
+  },
+  {
+   "jp": "静寂の執行者",
+   "en": "Silent Killer",
+   "type": "monster",
+   "group": "Monsters",
+   "status": "wiki",
+   "basis": "Etrian Odyssey 4"
+  },
+  {
+   "jp": "白銀の銃兵",
+   "en": "Silver Gunman",
+   "type": "monster",
+   "group": "Monsters",
+   "status": "wiki",
+   "basis": "Etrian Odyssey 2 Untold / Is called Steelgun in Etrian Odyssey 2"
+  },
+  {
+   "jp": "銀板の監視者",
+   "en": "Silver Sentinel",
+   "type": "monster",
+   "group": "Monsters",
+   "status": "wiki",
+   "basis": "Etrian Odyssey 2 Untold / Is called Guardian in Etrian Odyssey 2"
+  },
+  {
+   "jp": "緋緋色の剣兵",
+   "en": "Sky Metal Knight",
+   "type": "monster",
+   "group": "Monsters",
+   "status": "wiki",
+   "basis": "Etrian Odyssey 2 Untold / Is called Beamedge in Etrian Odyssey 2"
+  },
+  {
+   "jp": "スリーパーウーズ",
+   "en": "Sleeper Ooze",
+   "type": "monster",
+   "group": "Monsters",
+   "status": "wiki",
+   "basis": "Etrian Odyssey Untold / Is called Sleepgel in Etrian Odyssey 1"
+  },
+  {
+   "jp": "眠れる大獅子",
+   "en": "Sleeping Lion",
+   "type": "monster",
+   "group": "Monsters",
+   "status": "wiki",
+   "basis": "Etrian Mystery Dungeon"
+  },
+  {
+   "jp": "大ナマケモノ",
+   "en": "Sloth",
+   "type": "monster",
+   "group": "Monsters",
+   "status": "wiki",
+   "basis": "Etrian Mystery Dungeon"
+  },
+  {
+   "jp": "雪トカゲ",
+   "en": "Snow Lizard",
+   "type": "monster",
+   "group": "Monsters",
+   "status": "wiki",
+   "basis": "Etrian Odyssey 2 Untold / Is called Snowzard in Etrian Odyssey 2"
+  },
+  {
+   "jp": "軍隊バチ",
+   "en": "Soldier Bee",
+   "type": "monster",
+   "group": "Monsters",
+   "status": "wiki",
+   "basis": "Etrian Mystery Dungeon"
+  },
+  {
+   "jp": "トノサマカエル",
+   "en": "Spotted Frog",
+   "type": "monster",
+   "group": "Monsters",
+   "status": "wiki",
+   "basis": "Etrian Mystery Dungeon"
+  },
+  {
+   "jp": "忍び寄る影",
+   "en": "Stalking Shadow",
+   "type": "monster",
+   "group": "Monsters",
+   "status": "wiki",
+   "basis": "Etrian Mystery Dungeon"
+  },
+  {
+   "jp": "痺れエリンギ",
+   "en": "Stun Eryngii",
+   "type": "monster",
+   "group": "Monsters",
+   "status": "wiki",
+   "basis": "Etrian Mystery Dungeon"
+  },
+  {
+   "jp": "バニースーサイド",
+   "en": "Suicide Hare",
+   "type": "monster",
+   "group": "Monsters",
+   "status": "wiki",
+   "basis": "Etrian Mystery Dungeon"
+  },
+  {
+   "jp": "ソードフィッシュ",
+   "en": "Swordfish",
+   "type": "monster",
+   "group": "Monsters",
+   "status": "wiki",
+   "basis": "Etrian Odyssey 3 / Etrian Odyssey Untold / Is called Sworder in Etrian Odyssey 1"
+  },
+  {
+   "jp": "ラクライウサギ",
+   "en": "Thunder Hare",
+   "type": "monster",
+   "group": "Monsters",
+   "status": "wiki",
+   "basis": "Etrian Mystery Dungeon"
+  },
+  {
+   "jp": "ライデンジュウ",
+   "en": "Thunder Spawn",
+   "type": "monster",
+   "group": "Monsters",
+   "status": "wiki",
+   "basis": "Etrian Mystery Dungeon"
+  },
+  {
+   "jp": "ビッグウーズ",
+   "en": "Towering Ooze",
+   "type": "monster",
+   "group": "Monsters",
+   "status": "wiki",
+   "basis": "Etrian Odyssey Untold"
+  },
+  {
+   "jp": "森ネズミ",
+   "en": "Tree Rat",
+   "type": "monster",
+   "group": "Monsters",
+   "status": "wiki",
+   "basis": "Etrian Mystery Dungeon"
+  },
+  {
+   "jp": "トリプルホーン",
+   "en": "Trihorn",
+   "type": "monster",
+   "group": "Monsters",
+   "status": "wiki",
+   "basis": "Etrian Odyssey 2 / Etrian Odyssey 2 Untold"
+  },
+  {
+   "jp": "トリップマッシュ",
+   "en": "Trip Mushroom",
+   "type": "monster",
+   "group": "Monsters",
+   "status": "wiki",
+   "basis": "Etrian Mystery Dungeon"
+  },
+  {
+   "jp": "死霊の兵士",
+   "en": "Undead Soldier",
+   "type": "monster",
+   "group": "Monsters",
+   "status": "wiki",
+   "basis": "Etrian Odyssey 2 Untold / Is called Armorman in Etrian Odyssey 2"
+  },
+  {
+   "jp": "バンパイアバット",
+   "en": "Vampire Bat",
+   "type": "monster",
+   "group": "Monsters",
+   "status": "wiki",
+   "basis": "Etrian Mystery Dungeon"
+  },
+  {
+   "jp": "ポイズンウーズ",
+   "en": "Venom Ooze",
+   "type": "monster",
+   "group": "Monsters",
+   "status": "wiki",
+   "basis": "Etrian Odyssey Untold / Is called Venomgel in Etrian Odyssey 1"
+  },
+  {
+   "jp": "ベノムスパイダー",
+   "en": "Venom Spider",
+   "type": "monster",
+   "group": "Monsters",
+   "status": "wiki",
+   "basis": "Etrian Mystery Dungeon"
+  },
+  {
+   "jp": "毒吹きアゲハ",
+   "en": "Venomfly",
+   "type": "monster",
+   "group": "Monsters",
+   "status": "wiki",
+   "basis": "Etrian Mystery Dungeon"
+  },
+  {
+   "jp": "毒マツタケ",
+   "en": "Venomshroom",
+   "type": "monster",
+   "group": "Monsters",
+   "status": "wiki",
+   "basis": "Etrian Mystery Dungeon"
+  },
+  {
+   "jp": "ボルトキャット",
+   "en": "Volt Cat",
+   "type": "monster",
+   "group": "Monsters",
+   "status": "wiki",
+   "basis": "Etrian Mystery Dungeon"
+  },
+  {
+   "jp": "さまよう魔眼",
+   "en": "Wandering Eye",
+   "type": "monster",
+   "group": "Monsters",
+   "status": "wiki",
+   "basis": "Etrian Odyssey 2 Untold / Is called Stir Eye in Etrian Odyssey 2"
+  },
+  {
+   "jp": "暴れ野牛",
+   "en": "War Bison",
+   "type": "monster",
+   "group": "Monsters",
+   "status": "wiki",
+   "basis": "Etrian Mystery Dungeon"
+  },
+  {
+   "jp": "シロショウジョウ",
+   "en": "White Orangutan",
+   "type": "monster",
+   "group": "Monsters",
+   "status": "wiki",
+   "basis": "Etrian Odyssey 2 Untold / Is called White Ape in Etrian Odyssey 4"
+  },
+  {
+   "jp": "ワイルドウイング",
+   "en": "Wild Wing",
+   "type": "monster",
+   "group": "Monsters",
+   "status": "wiki",
+   "basis": "Etrian Odyssey 2 Untold"
+  },
+  {
+   "jp": "シンリンチョウ",
+   "en": "Woodfly",
+   "type": "monster",
+   "group": "Monsters",
+   "status": "wiki",
+   "basis": "Etrian Mystery Dungeon"
+  },
+  {
+   "jp": "電気ガエル",
+   "en": "Zapper Frog",
+   "type": "monster",
+   "group": "Monsters",
+   "status": "wiki",
+   "basis": "Etrian Mystery Dungeon"
+  },
+  {
+   "jp": "ゼブラテリウム",
+   "en": "Zebratherium",
+   "type": "monster",
+   "group": "Monsters",
+   "status": "wiki",
+   "basis": "Etrian Odyssey Untold"
+  },
+  {
+   "jp": "太古の門番",
+   "en": "Ancient Keeper",
+   "type": "monster",
+   "group": "DOE",
+   "status": "wiki",
+   "basis": "Etrian Odyssey 4"
+  },
+  {
+   "jp": "獣王ベルゼルケル",
+   "en": "Berserker King",
+   "type": "monster",
+   "group": "DOE",
+   "status": "wiki",
+   "basis": "Etrian Mystery Dungeon"
+  },
+  {
+   "jp": "ビッグモス",
+   "en": "Big Moth",
+   "type": "monster",
+   "group": "DOE",
+   "status": "wiki",
+   "basis": "Etrian Odyssey 2 / Etrian Odyssey 4 / Is called Great Moth in Etrian Odyssey 2 Untold"
+  },
+  {
+   "jp": "血の裂断者",
+   "en": "Bloodbear",
+   "type": "monster",
+   "group": "DOE",
+   "status": "wiki",
+   "basis": "Etrian Mystery Dungeon"
+  },
+  {
+   "jp": "コカトリス",
+   "en": "Cockatrice",
+   "type": "monster",
+   "group": "DOE",
+   "status": "wiki",
+   "basis": "Etrian Odyssey 2 Untold"
+  },
+  {
+   "jp": "冷徹な監視者",
+   "en": "Cold Watchman",
+   "type": "monster",
+   "group": "DOE",
+   "status": "wiki",
+   "basis": "Etrian Mystery Dungeon"
+  },
+  {
+   "jp": "森の破壊者",
+   "en": "Cutter",
+   "type": "monster",
+   "group": "DOE",
+   "status": "wiki",
+   "basis": "Etrian Mystery Dungeon"
+  },
+  {
+   "jp": "ディノゲーター",
+   "en": "Dinogator",
+   "type": "monster",
+   "group": "DOE",
+   "status": "wiki",
+   "basis": "Etrian Mystery Dungeon"
+  },
+  {
+   "jp": "死を呼ぶ骨竜",
+   "en": "Dinolich",
+   "type": "monster",
+   "group": "DOE",
+   "status": "wiki",
+   "basis": "Etrian Mystery Dungeon"
+  },
+  {
+   "jp": "永劫の玄王",
+   "en": "Eternal King",
+   "type": "monster",
+   "group": "DOE",
+   "status": "wiki",
+   "basis": "Etrian Mystery Dungeon"
+  },
+  {
+   "jp": "樹海の炎王",
+   "en": "Fireking",
+   "type": "monster",
+   "group": "DOE",
+   "status": "wiki",
+   "basis": "Etrian Odyssey 2"
+  },
+  {
+   "jp": "幻惑の飛南瓜",
+   "en": "Flygourd",
+   "type": "monster",
+   "group": "DOE",
+   "status": "wiki",
+   "basis": "Etrian Mystery Dungeon"
+  },
+  {
+   "jp": "狂乱の角鹿",
+   "en": "Furyhorn",
+   "type": "monster",
+   "group": "DOE",
+   "status": "wiki",
+   "basis": "Etrian Mystery Dungeon"
+  },
+  {
+   "jp": "ジャイアントモア",
+   "en": "Giant Moa",
+   "type": "monster",
+   "group": "DOE",
+   "status": "wiki",
+   "basis": "Etrian Mystery Dungeon"
+  },
+  {
+   "jp": "ゴールドホーン",
+   "en": "Golden Deer",
+   "type": "monster",
+   "group": "DOE",
+   "status": "wiki",
+   "basis": "Etrian Mystery Dungeon"
+  },
+  {
+   "jp": "ゴーレム",
+   "en": "Golem",
+   "type": "monster",
+   "group": "DOE",
+   "status": "wiki",
+   "basis": "Etrian Odyssey / Etrian Odyssey 2 / Etrian Odyssey 3 / Etrian Odyssey Untold / Etrian Odyssey 2 Untold / Etrian Odyssey Nexus"
+  },
+  {
+   "jp": "貪欲な毒蜥蜴",
+   "en": "Greedy Lizard",
+   "type": "monster",
+   "group": "DOE",
+   "status": "wiki",
+   "basis": "Etrian Mystery Dungeon"
+  },
+  {
+   "jp": "審理の門番",
+   "en": "Guardian Judge",
+   "type": "monster",
+   "group": "DOE",
+   "status": "wiki",
+   "basis": "Etrian Odyssey 4"
+  },
+  {
+   "jp": "呪われし飛南瓜",
+   "en": "Hexgourd",
+   "type": "monster",
+   "group": "DOE",
+   "status": "wiki",
+   "basis": "Etrian Mystery Dungeon"
+  },
+  {
+   "jp": "ヒュージモア",
+   "en": "Huge Moa",
+   "type": "monster",
+   "group": "DOE",
+   "status": "wiki",
+   "basis": "Etrian Mystery Dungeon"
+  },
+  {
+   "jp": "樹海の氷王",
+   "en": "Iceking",
+   "type": "monster",
+   "group": "DOE",
+   "status": "wiki",
+   "basis": "Etrian Odyssey 2"
+  },
+  {
+   "jp": "アイスシザーズ",
+   "en": "Icy Pincer",
+   "type": "monster",
+   "group": "DOE",
+   "status": "wiki",
+   "basis": "Etrian Mystery Dungeon"
+  },
+  {
+   "jp": "モスロード",
+   "en": "Moth Lord",
+   "type": "monster",
+   "group": "DOE",
+   "status": "wiki",
+   "basis": "Etrian Odyssey 4 / Etrian Odyssey 2 Untold / Is called Mothlord in Etrian Odyssey 2"
+  },
+  {
+   "jp": "全てを狩るもの",
+   "en": "Omnihunter",
+   "type": "monster",
+   "group": "DOE",
+   "status": "wiki",
+   "basis": "Etrian Mystery Dungeon"
+  },
+  {
+   "jp": "プーカ",
+   "en": "Pooka",
+   "type": "monster",
+   "group": "DOE",
+   "status": "wiki",
+   "basis": "Etrian Mystery Dungeon"
+  },
+  {
+   "jp": "ラフレシア",
+   "en": "Rafflesia",
+   "type": "monster",
+   "group": "DOE",
+   "status": "wiki",
+   "basis": "Etrian Mystery Dungeon"
+  },
+  {
+   "jp": "荒ぶる駝獣",
+   "en": "Raging Camel",
+   "type": "monster",
+   "group": "DOE",
+   "status": "wiki",
+   "basis": "Etrian Odyssey Untold"
+  },
+  {
+   "jp": "古空の支配者",
+   "en": "Sky Emperor",
+   "type": "monster",
+   "group": "DOE",
+   "status": "wiki",
+   "basis": "Etrian Odyssey 4"
+  },
+  {
+   "jp": "圧倒する巨翼",
+   "en": "Supreme Wing",
+   "type": "monster",
+   "group": "DOE",
+   "status": "wiki",
+   "basis": "Etrian Odyssey 4"
+  },
+  {
+   "jp": "とこしえの魔竜",
+   "en": "Teralich",
+   "type": "monster",
+   "group": "DOE",
+   "status": "wiki",
+   "basis": "Etrian Mystery Dungeon"
+  },
+  {
+   "jp": "三頭飛南瓜",
+   "en": "Trigourd",
+   "type": "monster",
+   "group": "DOE",
+   "status": "wiki",
+   "basis": "Etrian Mystery Dungeon"
+  },
+  {
+   "jp": "粉砕する大牙",
+   "en": "Tusked Crusher",
+   "type": "monster",
+   "group": "DOE",
+   "status": "wiki",
+   "basis": "Etrian Mystery Dungeon"
+  },
+  {
+   "jp": "樹海の雷王",
+   "en": "Voltking",
+   "type": "monster",
+   "group": "DOE",
+   "status": "wiki",
+   "basis": "Etrian Odyssey 2"
+  },
+  {
+   "jp": "魔界の武王",
+   "en": "Warrior King",
+   "type": "monster",
+   "group": "DOE",
+   "status": "wiki",
+   "basis": "Etrian Mystery Dungeon"
+  },
+  {
+   "jp": "巨大な邪花",
+   "en": "Wrath Bloom",
+   "type": "monster",
+   "group": "DOE",
+   "status": "wiki",
+   "basis": "Etrian Mystery Dungeon"
+  },
+  {
+   "jp": "火炎樹ヤテベオ",
+   "en": "Blazing Yateveo",
+   "type": "monster",
+   "group": "Bosses",
+   "status": "wiki",
+   "basis": "unofficial (wiki)"
+  },
+  {
+   "jp": "氷嵐の支配者",
+   "en": "Blizzard King",
+   "type": "monster",
+   "group": "Bosses",
+   "status": "wiki",
+   "basis": "Etrian Mystery Dungeon"
+  },
+  {
+   "jp": "腐敗白竜",
+   "en": "Corrupted Drake",
+   "type": "monster",
+   "group": "Bosses",
+   "status": "wiki",
+   "basis": "unofficial (wiki)"
+  },
+  {
+   "jp": "赤獣ベスマオ",
+   "en": "Crimson Shellbeast",
+   "type": "monster",
+   "group": "Bosses",
+   "status": "wiki",
+   "basis": "unofficial (wiki)"
+  },
+  {
+   "jp": "死ノ顎マントンマ",
+   "en": "Death Mandibles",
+   "type": "monster",
+   "group": "Bosses",
+   "status": "wiki",
+   "basis": "unofficial (wiki)"
+  },
+  {
+   "jp": "龍獣エタラガムラ",
+   "en": "Etaragamura",
+   "type": "monster",
+   "group": "Bosses",
+   "status": "wiki",
+   "basis": "unofficial (wiki)"
+  },
+  {
+   "jp": "妖魔ナディカ",
+   "en": "Fiend Nadhica",
+   "type": "monster",
+   "group": "Bosses",
+   "status": "wiki",
+   "basis": "unofficial (wiki)"
+  },
+  {
+   "jp": "ゲシュペンスト",
+   "en": "Gespenst",
+   "type": "monster",
+   "group": "Bosses",
+   "status": "wiki",
+   "basis": "unofficial (wiki)"
+  },
+  {
+   "jp": "黄獣ベスマオ",
+   "en": "Golden Shellbeast",
+   "type": "monster",
+   "group": "Bosses",
+   "status": "wiki",
+   "basis": "unofficial (wiki)"
+  },
+  {
+   "jp": "偉大なる赤竜",
+   "en": "Great Dragon",
+   "type": "monster",
+   "group": "Bosses",
+   "status": "wiki",
+   "basis": "Etrian Mystery Dungeon"
+  },
+  {
+   "jp": "フェアデルベン翠",
+   "en": "Green Verderben",
+   "type": "monster",
+   "group": "Bosses",
+   "status": "wiki",
+   "basis": "unofficial (wiki)"
+  },
+  {
+   "jp": "猿魔皇帝",
+   "en": "Imperial Primate",
+   "type": "monster",
+   "group": "Bosses",
+   "status": "wiki",
+   "basis": "unofficial (wiki)"
+  },
+  {
+   "jp": "大顎マントンマ",
+   "en": "Mantonma",
+   "type": "monster",
+   "group": "Bosses",
+   "status": "wiki",
+   "basis": "unofficial (wiki)"
+  },
+  {
+   "jp": "魔龍エタラガムラ",
+   "en": "Mystical Etaragamura",
+   "type": "monster",
+   "group": "Bosses",
+   "status": "wiki",
+   "basis": "unofficial (wiki)"
+  },
+  {
+   "jp": "猿魔覇王",
+   "en": "Overlord Primate",
+   "type": "monster",
+   "group": "Bosses",
+   "status": "wiki",
+   "basis": "unofficial (wiki)"
+  },
+  {
+   "jp": "毒養樹ヤテベオ",
+   "en": "Poisonous Yateveo",
+   "type": "monster",
+   "group": "Bosses",
+   "status": "wiki",
+   "basis": "unofficial (wiki)"
+  },
+  {
+   "jp": "力龍エタラガムラ",
+   "en": "Powerful Etaragamura",
+   "type": "monster",
+   "group": "Bosses",
+   "status": "wiki",
+   "basis": "unofficial (wiki)"
+  },
+  {
+   "jp": "サッピアオルコン",
+   "en": "Sappiaorkon",
+   "type": "monster",
+   "group": "Bosses",
+   "status": "wiki",
+   "basis": "unofficial (wiki)"
+  },
+  {
+   "jp": "甲羅獣ベスマオ",
+   "en": "Shellbeast",
+   "type": "monster",
+   "group": "Bosses",
+   "status": "wiki",
+   "basis": "unofficial (wiki)"
+  },
+  {
+   "jp": "雷鳴と共に現る者",
+   "en": "Storm Emperor",
+   "type": "monster",
+   "group": "Bosses",
+   "status": "wiki",
+   "basis": "Etrian Mystery Dungeon"
+  },
+  {
+   "jp": "テッラオルコン",
+   "en": "Terraorkon",
+   "type": "monster",
+   "group": "Bosses",
+   "status": "wiki",
+   "basis": "unofficial (wiki)"
+  },
+  {
+   "jp": "雷ノ顎マントンマ",
+   "en": "Thunder Mandibles",
+   "type": "monster",
+   "group": "Bosses",
+   "status": "wiki",
+   "basis": "unofficial (wiki)"
+  },
+  {
+   "jp": "猿王魔",
+   "en": "Tyrannical Primate",
+   "type": "monster",
+   "group": "Bosses",
+   "status": "wiki",
+   "basis": "unofficial (wiki)"
+  },
+  {
+   "jp": "フェアデルベン",
+   "en": "Verderben",
+   "type": "monster",
+   "group": "Bosses",
+   "status": "wiki",
+   "basis": "unofficial (wiki)"
+  },
+  {
+   "jp": "幻影樹ヤテベオ",
+   "en": "Yateveo",
+   "type": "monster",
+   "group": "Bosses",
+   "status": "wiki",
+   "basis": "unofficial (wiki)"
+  },
+  {
+   "jp": "アニマル",
+   "en": "Animal",
+   "type": "monster",
+   "group": "Monsters Types",
+   "status": "wiki",
+   "basis": "Etrian Mystery Dungeon"
+  },
+  {
+   "jp": "水棲類",
+   "en": "Aquatic",
+   "type": "monster",
+   "group": "Monsters Types",
+   "status": "wiki",
+   "basis": "unofficial (wiki)"
+  },
+  {
+   "jp": "ドラゴン",
+   "en": "Dragon",
+   "type": "monster",
+   "group": "Monsters Types",
+   "status": "wiki",
+   "basis": "Etrian Mystery Dungeon"
+  },
+  {
+   "jp": "インセクト",
+   "en": "Insect",
+   "type": "monster",
+   "group": "Monsters Types",
+   "status": "wiki",
+   "basis": "Etrian Mystery Dungeon"
+  },
+  {
+   "jp": "機械類",
+   "en": "Machine",
+   "type": "monster",
+   "group": "Monsters Types",
+   "status": "wiki",
+   "basis": "unofficial (wiki)"
+  },
+  {
+   "jp": "ノーマル",
+   "en": "Normal",
+   "type": "monster",
+   "group": "Monsters Types",
+   "status": "wiki",
+   "basis": "Etrian Mystery Dungeon"
+  },
+  {
+   "jp": "プラント",
+   "en": "Plant",
+   "type": "monster",
+   "group": "Monsters Types",
+   "status": "wiki",
+   "basis": "Etrian Mystery Dungeon"
+  }
+ ]
+}

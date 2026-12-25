@@ -1,0 +1,81 @@
+{
+ "_meta": {
+  "source": "https://mysterydungeonwiki.com/wiki/Etrian_2:Rosetta_Stone_(Special_Tiles)",
+  "retrieved": "2026-12-23",
+  "note": "Names only. Not matched against game text. status=tbd: the wiki gives no English."
+ },
+ "entries": [
+  {
+   "jp": "結晶床",
+   "en": "Crystal Tile",
+   "type": "tile",
+   "group": "Names",
+   "status": "wiki",
+   "basis": "unofficial (wiki)"
+  },
+  {
+   "jp": "下り階段",
+   "en": "Downstairs",
+   "type": "tile",
+   "group": "Names",
+   "status": "wiki",
+   "basis": "Etrian Mystery Dungeon"
+  },
+  {
+   "jp": "樹海磁軸",
+   "en": "Geomagnetic Pole",
+   "type": "tile",
+   "group": "Names",
+   "status": "wiki",
+   "basis": "Etrian Mystery Dungeon"
+  },
+  {
+   "jp": "あかりスイッチ",
+   "en": "Light Switch",
+   "type": "tile",
+   "group": "Names",
+   "status": "wiki",
+   "basis": "unofficial (wiki)"
+  },
+  {
+   "jp": "マグマ",
+   "en": "Magma",
+   "type": "tile",
+   "group": "Names",
+   "status": "wiki",
+   "basis": "Etrian Mystery Dungeon"
+  },
+  {
+   "jp": "スキルポイント床",
+   "en": "Skill Point Tile",
+   "type": "tile",
+   "group": "Names",
+   "status": "wiki",
+   "basis": "unofficial (wiki)"
+  },
+  {
+   "jp": "展開床",
+   "en": "Spread Tile",
+   "type": "tile",
+   "group": "Names",
+   "status": "wiki",
+   "basis": "Etrian Mystery Dungeon"
+  },
+  {
+   "jp": "上り階段",
+   "en": "Upstairs",
+   "type": "tile",
+   "group": "Names",
+   "status": "wiki",
+   "basis": "Etrian Mystery Dungeon"
+  },
+  {
+   "jp": "水",
+   "en": "Water",
+   "type": "tile",
+   "group": "Names",
+   "status": "wiki",
+   "basis": "Etrian Mystery Dungeon"
+  }
+ ]
+}

@@ -1,0 +1,30 @@
+{
+ "055BAF82": {
+  "en": "A {C102}Guild Card{C1FF} is like a business card\nfor meeting other guilds.",
+  "status": "reviewed"
+ },
+ "1C409EC3": {
+  "en": "You can put your registered\nexplorers, your party, a message,\nand so on, to introduce yourself.",
+  "status": "reviewed"
+ },
+ "2E76FC41": {
+  "en": "If you don't get many StreetPasses,\nyou can output your card as a\n{C102}QR Code{C1FF} image and trade it online.",
+  "status": "reviewed"
+ },
+ "376DCD00": {
+  "en": "To trade Guild Cards, you need to\nregister for {C102}StreetPass{C1FF}.",
+  "status": "reviewed"
+ },
+ "53010804": {
+  "en": "Keep that in mind and have fun\ntrading cards.",
+  "status": "reviewed"
+ },
+ "61376A86": {
+  "en": "When you invite an explorer from\nsomeone else's Guild Card, watch\nthe gap between your guilds' levels.",
+  "status": "reviewed"
+ },
+ "782C5BC7": {
+  "en": "If the explorer's level is higher than\nyour own guild members', you can't\nregister them.",
+  "status": "reviewed"
+ }
+}

@@ -1,0 +1,18 @@
+{
+ "4ED37B65": {
+  "en": "Choose \"{C102}Rest{C1FF}\" under \"Manage\nMembers,\" and you can {C102}reassign{C1FF} all\ntheir {C102}skill points{C1FF} from 1!",
+  "status": "reviewed"
+ },
+ "57C84A24": {
+  "en": "If you don't mind assigning skills all\nover again, give it a try.",
+  "status": "reviewed"
+ },
+ "65FE28A6": {
+  "en": "That's what \"{C102}Rest{C1FF}\" is for!",
+  "status": "reviewed"
+ },
+ "7CE519E7": {
+  "en": "Do you have a member who\nmessed up their skill points and\nwants to start over from scratch?",
+  "status": "reviewed"
+ }
+}

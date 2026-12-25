@@ -1,0 +1,217 @@
+{
+ "_meta": {
+  "source": "https://mysterydungeonwiki.com/wiki/Etrian_2:Rosetta_Stone_(Achievements)",
+  "retrieved": "2026-12-23",
+  "note": "Names only. Not matched against game text. status=tbd: the wiki gives no English."
+ },
+ "entries": [
+  {
+   "jp": "超古代の脈流踏破",
+   "en": "Ancient Circuitry Crossing",
+   "type": "achievement",
+   "group": "Names",
+   "status": "wiki",
+   "basis": "unofficial (wiki)"
+  },
+  {
+   "jp": "酒場施設レベルＭＡＸ",
+   "en": "Bar Facility Level Max",
+   "type": "achievement",
+   "group": "Names",
+   "status": "wiki",
+   "basis": "unofficial (wiki)"
+  },
+  {
+   "jp": "腐敗白竜討伐",
+   "en": "Corrupted Drake Defeated",
+   "type": "achievement",
+   "group": "Names",
+   "status": "wiki",
+   "basis": "unofficial (wiki)"
+  },
+  {
+   "jp": "反転世界へ突入",
+   "en": "Entering an inverted world",
+   "type": "achievement",
+   "group": "Names",
+   "status": "wiki",
+   "basis": "unofficial (wiki)"
+  },
+  {
+   "jp": "龍獣エタラガムラ討伐",
+   "en": "Etaragamura Defeated",
+   "type": "achievement",
+   "group": "Names",
+   "status": "wiki",
+   "basis": "unofficial (wiki)"
+  },
+  {
+   "jp": "物知り収集家",
+   "en": "Expert Collector",
+   "type": "achievement",
+   "group": "Names",
+   "status": "wiki",
+   "basis": "Etrian Mystery Dungeon"
+  },
+  {
+   "jp": "上級狩人",
+   "en": "Expert Hunter",
+   "type": "achievement",
+   "group": "Names",
+   "status": "wiki",
+   "basis": "Etrian Mystery Dungeon"
+  },
+  {
+   "jp": "冒険者ギルド施設レベルＭＡＸ",
+   "en": "Explorers Guild Facility Level Max",
+   "type": "achievement",
+   "group": "Names",
+   "status": "wiki",
+   "basis": "unofficial (wiki)"
+  },
+  {
+   "jp": "温泉宿施設レベルＭＡＸ",
+   "en": "Hot-Spring Facility Level Max",
+   "type": "achievement",
+   "group": "Names",
+   "status": "wiki",
+   "basis": "unofficial (wiki)"
+  },
+  {
+   "jp": "超時空間踏破",
+   "en": "Hyperspatial Travel",
+   "type": "achievement",
+   "group": "Names",
+   "status": "wiki",
+   "basis": "unofficial (wiki)"
+  },
+  {
+   "jp": "迷宮全制覇",
+   "en": "Labyrinth Master",
+   "type": "achievement",
+   "group": "Names",
+   "status": "wiki",
+   "basis": "unofficial (wiki)"
+  },
+  {
+   "jp": "収集家初心者",
+   "en": "Novice Collector",
+   "type": "achievement",
+   "group": "Names",
+   "status": "wiki",
+   "basis": "Etrian Mystery Dungeon"
+  },
+  {
+   "jp": "初級狩人",
+   "en": "Novice Hunter",
+   "type": "achievement",
+   "group": "Names",
+   "status": "wiki",
+   "basis": "Etrian Mystery Dungeon"
+  },
+  {
+   "jp": "オーベルフェの世話役",
+   "en": "Oberfay's Agent",
+   "type": "achievement",
+   "group": "Names",
+   "status": "wiki",
+   "basis": "unofficial (wiki)"
+  },
+  {
+   "jp": "オーベルフェの便利屋",
+   "en": "Oberfay's Handyman",
+   "type": "achievement",
+   "group": "Names",
+   "status": "wiki",
+   "basis": "unofficial (wiki)"
+  },
+  {
+   "jp": "クエストオールコンプリート",
+   "en": "Oberfay's Hero",
+   "type": "achievement",
+   "group": "Names",
+   "status": "wiki",
+   "basis": "unofficial (wiki)"
+  },
+  {
+   "jp": "ラジム救出",
+   "en": "Razim Rescue",
+   "type": "achievement",
+   "group": "Names",
+   "status": "wiki",
+   "basis": "unofficial (wiki)"
+  },
+  {
+   "jp": "砂塵の魔物サッピアオルコン討伐",
+   "en": "Sappiaorkon Defeated",
+   "type": "achievement",
+   "group": "Names",
+   "status": "wiki",
+   "basis": "unofficial (wiki)"
+  },
+  {
+   "jp": "砦建設とヌシ討伐",
+   "en": "Shellbeast Defeated",
+   "type": "achievement",
+   "group": "Names",
+   "status": "wiki",
+   "basis": "unofficial (wiki)"
+  },
+  {
+   "jp": "工房施設レベルＭＡＸ",
+   "en": "Studio Facility Level Max",
+   "type": "achievement",
+   "group": "Names",
+   "status": "wiki",
+   "basis": "unofficial (wiki)"
+  },
+  {
+   "jp": "世界樹の麓を目指して",
+   "en": "Towards the base of Yggdrasil",
+   "type": "achievement",
+   "group": "Names",
+   "status": "wiki",
+   "basis": "unofficial (wiki)"
+  },
+  {
+   "jp": "密林に潜みし猿王魔討伐",
+   "en": "Tyrannical Primate Defeated",
+   "type": "achievement",
+   "group": "Names",
+   "status": "wiki",
+   "basis": "unofficial (wiki)"
+  },
+  {
+   "jp": "水晶の奥にたたずむ亜種",
+   "en": "Variant hidden in crystal",
+   "type": "achievement",
+   "group": "Names",
+   "status": "wiki",
+   "basis": "unofficial (wiki)"
+  },
+  {
+   "jp": "幻影樹ヤテベオ討伐",
+   "en": "Yateveo Defeated",
+   "type": "achievement",
+   "group": "Names",
+   "status": "wiki",
+   "basis": "unofficial (wiki)"
+  },
+  {
+   "jp": "世界樹の収集家",
+   "en": "Yggdrasil's Collector",
+   "type": "achievement",
+   "group": "Names",
+   "status": "wiki",
+   "basis": "Etrian Mystery Dungeon"
+  },
+  {
+   "jp": "世界樹の狩人",
+   "en": "Yggdrasil's Hunter",
+   "type": "achievement",
+   "group": "Names",
+   "status": "wiki",
+   "basis": "Etrian Mystery Dungeon"
+  }
+ ]
+}

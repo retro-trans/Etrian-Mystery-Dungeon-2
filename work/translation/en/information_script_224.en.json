@@ -1,0 +1,22 @@
+{
+ "90B4E35C": {
+  "en": "They're said to be the ultimate\nmystery dungeons.{EB00} If you're sure of\nyour skills, take one on.",
+  "status": "reviewed"
+ },
+ "C6EE44DA": {
+  "en": "Leave the labyrinth, and you {C102}go back\nto your old level{C1FF}.{EB00} It's only temporary.\nYour members keep their levels.",
+  "status": "reviewed"
+ },
+ "DFF5759B": {
+  "en": "You can't bring any items into a level\nreset dungeon, either. So a really\ntough fight awaits you.",
+  "status": "reviewed"
+ },
+ "EDC31719": {
+  "en": "\"Whaaat?! My level's reset to 1?!\"{EB00}\nYou may be shocked, but relax.",
+  "status": "reviewed"
+ },
+ "F4D82658": {
+  "en": "The labyrinths still hold mysteries.\nIn some, you start at level 1.{EB00} Those\nare {C102}level reset dungeons{C1FF}.",
+  "status": "reviewed"
+ }
+}

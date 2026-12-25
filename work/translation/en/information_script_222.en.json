@@ -1,0 +1,18 @@
+{
+ "8EDE51DD": {
+  "en": "Then it's time for a {C102}Disarm Trap{C1FF}.{EB00} It's\nusually a nasty trap, but step on it to\ntake off cursed equipment.",
+  "status": "reviewed"
+ },
+ "97C5609C": {
+  "en": "A {C102}Blessed Scroll{C1FF} will lift a curse in\none go.{EB00} But what if you don't have\none?",
+  "status": "reviewed"
+ },
+ "A5F3021E": {
+  "en": "There are cursed items lying around\nin labyrinths, and your own\nbelongings may get cursed too.",
+  "status": "reviewed"
+ },
+ "BCE8335F": {
+  "en": "You can't take off cursed gear.{EB00} And\nits forged effects don't work, so it's\nan absolute nuisance.",
+  "status": "reviewed"
+ }
+}

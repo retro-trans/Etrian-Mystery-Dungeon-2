@@ -1,0 +1,146 @@
+{
+ "00F2DA59": {
+  "en": "{C200}That is all there is to it. Now, let's\n{C200}build a fort.",
+  "status": "reviewed"
+ },
+ "0B5C44F6": {
+  "en": "{C200}When walking through corridors\n{C200}gets tiresome, try the B-dash.",
+  "status": "reviewed"
+ },
+ "0C789740": {
+  "en": "{C200}You can build on any {C10A}floor you have\n{C200}set foot on{C1FF}.",
+  "status": "reviewed"
+ },
+ "124775B7": {
+  "en": "{C200}Hold the {D0E6} {C10A}Button{C1FF} and use the {D0EC}\n{C200}{C10A}Button{C1FF} to move quickly.",
+  "status": "reviewed"
+ },
+ "1563A601": {
+  "en": "{C200}Once you have picked a floor, buy a\n{C200}fort.",
+  "status": "reviewed"
+ },
+ "19E9EB18": {
+  "en": "{C200}Once it is finished, the labyrinth map\n{C200}will reveal the floors around the fort.",
+  "status": "reviewed"
+ },
+ "20711735": {
+  "en": "{C200}Also, walking into a companion\n{C200}pushes them...",
+  "status": "reviewed"
+ },
+ "2BDF899A": {
+  "en": "{C200}{D0E7} {C10A}Button{C1FF}: opens the \"{C10A}labyrinth map{C1FF}\".\n{C200}From there, choose \"{C10A}Basic Fort{C1FF}\".",
+  "status": "reviewed"
+ },
+ "32C4B8DB": {
+  "en": "{C200}Construction of the fort has begun.\n{C200}It should be finished before long.",
+  "status": "reviewed"
+ },
+ "396A2674": {
+  "en": "{C200}Turns still pass for every step you\n{C200}take, so be careful.",
+  "status": "reviewed"
+ },
+ "441DD231": {
+  "en": "{C200}- About B-Dashing and Passing By -",
+  "status": "reviewed"
+ },
+ "4FB34C9E": {
+  "en": "{C200}It takes a little while to finish.\n{C200}Explore the floor in the meantime.",
+  "status": "reviewed"
+ },
+ "56A87DDF": {
+  "en": "{C200}It should be done by the time you\n{C200}reach the next floor.",
+  "status": "reviewed"
+ },
+ "5D06E370": {
+  "en": "{C200}Press on, and face the guardian of\n{C200}the dungeon.",
+  "status": "reviewed"
+ },
+ "649E1F5D": {
+  "en": "{C200}The labyrinth map will show\n{C200}\"{C10A}Building...{C1FF}\" on that floor.",
+  "status": "reviewed"
+ },
+ "6F3081F2": {
+  "en": "{C200}You sense no guardian yet. It\n{C200}does not seem to be on this floor.",
+  "status": "reviewed"
+ },
+ "762BB0B3": {
+  "en": "{C200}It must be in the deepest part of this\n{C200}dungeon.",
+  "status": "reviewed"
+ },
+ "7D852E1C": {
+  "en": "{C200}Construction starts as soon as you\n{C200}buy it.",
+  "status": "reviewed"
+ },
+ "8BE08B8F": {
+  "en": "{C200}First, use the \"{C10A}labyrinth map{C1FF}\" to pick\n{C200}the floor where you want to build it.",
+  "status": "reviewed"
+ },
+ "92FBBACE": {
+  "en": "{C200}Now, let's go over how to build a\n{C200}fort.",
+  "status": "reviewed"
+ },
+ "A0CDD84C": {
+  "en": "{C200}The ant nest structure of a labyrinth\n{C200}changes every time you enter.",
+  "status": "reviewed"
+ },
+ "A7E90BFA": {
+  "en": "{C200}...but if you hold the {D0E6} {C10A}Button{C1FF} as you\n{C200}move, you can pass by them.",
+  "status": "reviewed"
+ },
+ "AAFB12D2": {
+  "en": "{C200}Will you go on even so...? Make up\n{C200}your mind before you decide.",
+  "status": "reviewed"
+ },
+ "AC479555": {
+  "en": "{C200}You were also asked to calm this\n{C200}labyrinth's rampaging guardian.",
+  "status": "reviewed"
+ },
+ "B3E02393": {
+  "en": "{C200}If you go any further, the {C10A}Ariadne\n{C200}Thread{C1FF} will probably have no effect.",
+  "status": "reviewed"
+ },
+ "B55CA414": {
+  "en": "{C200}Now then...",
+  "status": "reviewed"
+ },
+ "B9D6E90D": {
+  "en": "{C200}But if you build a fort, the structure\n{C200}stops changing and stays fixed.",
+  "status": "reviewed"
+ },
+ "BEF23ABB": {
+  "en": "{C200}Use whichever suits the situation.",
+  "status": "reviewed"
+ },
+ "C4A11D48": {
+  "en": "{C200}If you recall, Traore wanted you to\n{C200}rebuild the fort here on B1F.",
+  "status": "reviewed"
+ },
+ "CE97D7D6": {
+  "en": "{C200}Hold the {D0EA} {C10A}Button{C1FF} while moving to\n{C200}go diagonally without any slips.",
+  "status": "reviewed"
+ },
+ "D78CE697": {
+  "en": "{C200}- Moving Diagonally and Turning in\n{C200}Place -",
+  "status": "reviewed"
+ },
+ "DDBA2C09": {
+  "en": "{C200}You take out the money Traore\n{C200}entrusted to you.",
+  "status": "reviewed"
+ },
+ "E5BA8415": {
+  "en": "{C200}And hold the {D0E8} {C10A}Button{C1FF} and use the\n{C200}{D0EC} {C10A}Button{C1FF} to turn in place.",
+  "status": "reviewed"
+ },
+ "EF8C4E8B": {
+  "en": "{C200}...But first, hold on...!{EB00}\n{C200}Here are some pointers on forts!",
+  "status": "reviewed"
+ },
+ "F6977FCA": {
+  "en": "{C200}Time to build that fort.",
+  "status": "reviewed"
+ },
+ "FCA1B554": {
+  "en": "{C200}You sense something up ahead...",
+  "status": "reviewed"
+ }
+}

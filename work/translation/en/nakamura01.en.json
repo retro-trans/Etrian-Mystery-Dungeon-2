@@ -1,0 +1,142 @@
+{
+ "0705C6EE": {
+  "en": "{D115}Alpha blend test.",
+  "status": "reviewed"
+ },
+ "1E1EF7AF": {
+  "en": "{D115}Alpha blend test 2.",
+  "status": "reviewed"
+ },
+ "27CB0441": {
+  "en": "Turned back",
+  "status": "reviewed"
+ },
+ "2C28952D": {
+  "en": "{D115}Fading the background in.",
+  "status": "reviewed"
+ },
+ "3533A46C": {
+  "en": "{D115}The end.",
+  "status": "reviewed"
+ },
+ "3ED03500": {
+  "en": "Went {EB00}on",
+  "status": "reviewed"
+ },
+ "43A7C145": {
+  "en": "(Wh-Where am I...?)",
+  "status": "reviewed"
+ },
+ "451B46C2": {
+  "en": "That's the name of your explorer\ngroup. You're the leader, so I don't\nmind if you use your own name.",
+  "status": "reviewed"
+ },
+ "48445029": {
+  "en": "{D115}Moving even while waiting for a key.",
+  "status": "reviewed"
+ },
+ "4EB5D86D": {
+  "en": "Yes",
+  "status": "reviewed"
+ },
+ "515F6168": {
+  "en": "{D115}Two people appear in turn.",
+  "status": "reviewed"
+ },
+ "57AEE92C": {
+  "en": "No",
+  "status": "reviewed"
+ },
+ "5C007783": {
+  "en": "If you get that, write your guild's\nname in this ledger.",
+  "status": "reviewed"
+ },
+ "636903EA": {
+  "en": "{D115}Scrolling the background.",
+  "status": "reviewed"
+ },
+ "688A9286": {
+  "en": "(Where am I...?{EC0A:000B})",
+  "status": "reviewed"
+ },
+ "7A7232AB": {
+  "en": "{D115}Scrolling the background\nwhile fading it out.",
+  "status": "reviewed"
+ },
+ "866C5265": {
+  "en": "But if you'd be embarrassed to\nname an outfit after yourself, better\nnot.",
+  "status": "reviewed"
+ },
+ "8DC2CCCA": {
+  "en": "{C200}The lakeside town of Oberfay is\n{C200}bustling like never before.",
+  "status": "reviewed"
+ },
+ "94D9FD8B": {
+  "en": "{D115}Shaking sideways while moving.",
+  "status": "reviewed"
+ },
+ "9F776324": {
+  "en": "Anyway, write your guild's name\nhere.",
+  "status": "reviewed"
+ },
+ "A6EF9F09": {
+  "en": "{C200}There are two reasons for it.",
+  "status": "reviewed"
+ },
+ "AD4101A6": {
+  "en": "(After)",
+  "status": "reviewed"
+ },
+ "B45A30E7": {
+  "en": "(Before)",
+  "status": "reviewed"
+ },
+ "BFF4AE48": {
+  "en": "Hey, explorer. I can tell by looking.\nYou're new here, right?",
+  "status": "reviewed"
+ },
+ "C2835A0D": {
+  "en": "If you head off on your own and\ndrop on your own, we can't even put\nout a search request.",
+  "status": "reviewed"
+ },
+ "C92DC4A2": {
+  "en": "Climb the log and go on ahead?",
+  "status": "reviewed"
+ },
+ "CFDC4CE6": {
+  "en": "{D115}Trying a shake.",
+  "status": "reviewed"
+ },
+ "D6C77DA7": {
+  "en": "{D115}Stopping the shake.",
+  "status": "reviewed"
+ },
+ "DB986B4C": {
+  "en": "That's why every explorer has to\nregister with the guild.",
+  "status": "reviewed"
+ },
+ "E2009761": {
+  "en": "(Wh-Where am I...?)",
+  "status": "reviewed"
+ },
+ "E9AE09CE": {
+  "en": "Let me warn you: taking on the\nWorld Tree is dangerous.",
+  "status": "reviewed"
+ },
+ "EF128E49": {
+  "en": "(Is this inside my own dream...{EB00}?)",
+  "status": "reviewed"
+ },
+ "F0B5388F": {
+  "en": "I'm Traore. I run the guild here.",
+  "status": "reviewed"
+ },
+ "F609BF08": {
+  "en": "(Could this be...{EB00} inside a dream...?)",
+  "status": "reviewed"
+ },
+ "FB1BA620": {
+  "en": "{B202}(Where {B204}am I...?{EC0A:000B})",
+  "status": "reviewed"
+ }
+}

@@ -1,0 +1,38 @@
+{
+ "0599B3D2": {
+  "en": "Once your progress is recorded and\nyou're at the {C102}title menu{C1FF}, you can\nturn the power off.",
+  "status": "reviewed"
+ },
+ "1C828293": {
+  "en": "To stop partway through a labyrinth,\npress the {D0E7} {C102}Button{C1FF}, then choose\n\"{C102}System{C1FF}\" and \"{C102}Suspend{C1FF}.\"",
+  "status": "reviewed"
+ },
+ "2EB4E011": {
+  "en": "If you suspend the proper way, you\ncan pick up right where you left off.",
+  "status": "reviewed"
+ },
+ "37AFD150": {
+  "en": "Never turn the power off without\nchoosing \"{C102}Suspend{C1FF}.\"{EB00} It'll count as\n{C102}giving up the search{C1FF}.",
+  "status": "reviewed"
+ },
+ "4AD82515": {
+  "en": "So when you want to suspend or\nsave your adventure...",
+  "status": "reviewed"
+ },
+ "53C31454": {
+  "en": "In a labyrinth, press the {D0E7} {C102}Button{C1FF}\nand choose \"{C102}System{C1FF},\" then\n\"{C102}Suspend{C1FF}\"...",
+  "status": "reviewed"
+ },
+ "61F576D6": {
+  "en": "You'll be sent back to town, and you\nmay even have lost your belongings!{EB00}\nThat's dangerous!",
+  "status": "reviewed"
+ },
+ "78EE4797": {
+  "en": "And giving up the search...{EB00} is treated\nthe same as having your party\nwiped out!",
+  "status": "reviewed"
+ },
+ "D45B089B": {
+  "en": "In town, choose \"{C102}Save{C1FF}\" from the\nmenu at the inn.",
+  "status": "reviewed"
+ }
+}

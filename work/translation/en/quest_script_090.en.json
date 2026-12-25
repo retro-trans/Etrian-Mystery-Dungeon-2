@@ -1,0 +1,18 @@
+{
+ "8C77F537": {
+  "en": "Congratulations on clearing the\nquest! And you got the big bounty\ntoo!",
+  "status": "reviewed"
+ },
+ "956CC476": {
+  "en": "But it seems you get a lot of money\nif you beat it. It sounds tough, but\ngood luck.",
+  "status": "reviewed"
+ },
+ "A75AA6F4": {
+  "en": "This is a request from the Explorers\nGuild.{EB00} It seems there's a bounty on\nthe {F801:0002}.",
+  "status": "reviewed"
+ },
+ "BE4197B5": {
+  "en": "Rumor has it that it doesn't always\nshow up at the given place, so\nfinding it sounds pretty hard.",
+  "status": "reviewed"
+ }
+}

@@ -1,0 +1,150 @@
+{
+ "02C3B448": {
+  "en": "A subclass is a second class,\nseparate from your current one.",
+  "status": "reviewed"
+ },
+ "1BD88509": {
+  "en": "In other words, you can hold down\ntwo jobs at once.",
+  "status": "reviewed"
+ },
+ "29EEE78B": {
+  "en": "You can put your registered\nexplorers, your party, a message,\nand so on, to introduce yourself.",
+  "status": "reviewed"
+ },
+ "30F5D6CA": {
+  "en": "A {C102}Guild Card{C1FF} is like a business card\nfor meeting other guilds.",
+  "status": "reviewed"
+ },
+ "40903BA7": {
+  "en": "Do you have items you don't want\nto lose?",
+  "status": "reviewed"
+ },
+ "4B3EA508": {
+  "en": "Got it. Knowing when to quit matters\ntoo.{EB00} Let's wait for the fallen\nmembers to come back.",
+  "status": "reviewed"
+ },
+ "4D82228F": {
+  "en": "Or a Runemaster could take\nLandsknecht and become a\nspellblade. That sort of thing.",
+  "status": "reviewed"
+ },
+ "52259449": {
+  "en": "If there's nothing you want to keep,\nwe'll give up on this rescue. Okay?",
+  "status": "reviewed"
+ },
+ "549913CE": {
+  "en": "For example, a Gunner could take\nMedic as a subclass and be able to\nheal too...",
+  "status": "reviewed"
+ },
+ "598B0AE6": {
+  "en": "If you do, go leave them at the inn\nfirst, then choose \"{C102}Finish Rescue{C1FF}\"\nagain.",
+  "status": "reviewed"
+ },
+ "66AF714C": {
+  "en": "The combinations open up all kinds\nof possibilities, so think it over and\npick a subclass.",
+  "status": "reviewed"
+ },
+ "6924033F": {
+  "en": "If you give up on the rescue, you'll\nlose all the rescue party's items\nexcept their equipment.",
+  "status": "reviewed"
+ },
+ "703F327E": {
+  "en": "{C200}You can choose \"{C101}Give Up Rescue{C1FF}\"\n{C200}from \"Rescue Party.\"",
+  "status": "reviewed"
+ },
+ "83E72F00": {
+  "en": "If there's nothing you want to keep,\nI'll disband the rescue party and we'll\ngive up on this rescue. Okay?",
+  "status": "reviewed"
+ },
+ "8849B1AF": {
+  "en": "That's what I thought. Go get 'em.",
+  "status": "reviewed"
+ },
+ "8AD0DAF4": {
+  "en": "Leave any items you want to keep\nat the inn.{EB00} After that, choose \"{C102}Finish\nRescue{C1FF}.\"",
+  "status": "reviewed"
+ },
+ "915280EE": {
+  "en": "If you want to go on a rescue, form\na rescue party first. Choose the\nmembers who'll go.",
+  "status": "reviewed"
+ },
+ "93CBEBB5": {
+  "en": "Your companions have called for a\nrescue.{EB00} Form a {C102}rescue party{C1FF} and get\nto them right away.",
+  "status": "reviewed"
+ },
+ "9AFC1E41": {
+  "en": "Sorry. That's the rule when a\nrescue party disbands.",
+  "status": "reviewed"
+ },
+ "A1FD8937": {
+  "en": "That's it for the rescue party, then.\nLet's sort out the items they aren't\nwearing.",
+  "status": "reviewed"
+ },
+ "A364E26C": {
+  "en": "If you do, go leave them at the inn\nfirst, then choose \"{C102}Give Up Rescue{C1FF}\"\nagain.",
+  "status": "reviewed"
+ },
+ "A8CA7CC3": {
+  "en": "Got it. It must've been hard, trying\nso many times.{EB00} Let's wait for the\nfallen members to come back.",
+  "status": "reviewed"
+ },
+ "B1D14D82": {
+  "en": "Do you have items you don't want\nto lose?",
+  "status": "reviewed"
+ },
+ "B8E6B876": {
+  "en": "Oh! The rescue was a success?!\nThank goodness! You did a really\ngreat job!",
+  "status": "reviewed"
+ },
+ "BA7FD32D": {
+  "en": "Do you have items you don't want\nto lose?",
+  "status": "reviewed"
+ },
+ "C5914C33": {
+  "en": "It's a shame, but we'll have to give\nup on this rescue. The rescue party\nis disbanded.",
+  "status": "reviewed"
+ },
+ "C7082768": {
+  "en": "Got it. Then they'll trade places with\nthe rescued members.{EB00} Good work,\nrescue party! You did great!",
+  "status": "reviewed"
+ },
+ "CCA6B9C7": {
+  "en": "If you give up on the rescue, the\nrescue party will be disbanded too.",
+  "status": "reviewed"
+ },
+ "D5BD8886": {
+  "en": "You'll lose all the rescue party's\nitems except their equipment.{EB00} Sorry,\nbut that's the rule.",
+  "status": "reviewed"
+ },
+ "DC8A7D72": {
+  "en": "So the rescue failed...{EB00} The truth is,\nthe distress signal went dead...{EB00} Your\ncompanions should be back too.",
+  "status": "reviewed"
+ },
+ "DE131629": {
+  "en": "If there's nothing you want to keep,\nwe'll call this rescue finished. Okay?",
+  "status": "reviewed"
+ },
+ "E78BEA04": {
+  "en": "Hm? Are you giving up on the\nrescue?",
+  "status": "reviewed"
+ },
+ "EC2574AB": {
+  "en": "Once the rescue is finished, the\nrescue party disbands too.",
+  "status": "reviewed"
+ },
+ "EEBC1FF0": {
+  "en": "Leave the rescue party's items at\nthe inn, except gear.{EB00} Then choose\n\"{C102}Give Up Rescue{C1FF}.\"",
+  "status": "reviewed"
+ },
+ "F53E45EA": {
+  "en": "You'll lose all the rescue party's\nitems except their equipment.{EB00} Sorry,\nbut that's the rule.",
+  "status": "reviewed"
+ },
+ "F7A72EB1": {
+  "en": "Looks like the rescue failed...{EB00} Try\nagain, or give up on this rescue?\nThink it over carefully.",
+  "status": "reviewed"
+ },
+ "FE90DB45": {
+  "en": "If you do, go leave them at the inn\nfirst, then choose \"{C102}Give Up Rescue{C1FF}\"\nagain.",
+  "status": "reviewed"
+ }
+}

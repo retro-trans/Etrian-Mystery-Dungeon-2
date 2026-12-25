@@ -1,0 +1,26 @@
+{
+ "8A3977AD": {
+  "en": "And with a larger D.O.E., the aura\nmay not disappear unless you inflict\ntwo ailments.",
+  "status": "reviewed"
+ },
+ "932246EC": {
+  "en": "Watch out for that too, and be\nprepared when you fight a D.O.E.",
+  "status": "reviewed"
+ },
+ "C578E16A": {
+  "en": "Sometimes ailments just won't take\nhold, but don't lose heart. Keep\ntrying.",
+  "status": "reviewed"
+ },
+ "DC63D02B": {
+  "en": "Once it has an ailment, the aura\ndisappears, and you can attack the\nD.O.E.",
+  "status": "reviewed"
+ },
+ "EE55B2A9": {
+  "en": "Ordinary attacks don't work on a\nD.O.E. {C102}All damage is cut to 1{C1FF}.{EB00} That's\nbecause of its special aura.",
+  "status": "reviewed"
+ },
+ "F74E83E8": {
+  "en": "So how do you get rid of the aura?{EB00}\nInflict an {C102}ailment{C1FF}, like {C102}poison{C1FF},\n{C102}confusion{C1FF}, or {C102}sleep{C1FF}.",
+  "status": "reviewed"
+ }
+}

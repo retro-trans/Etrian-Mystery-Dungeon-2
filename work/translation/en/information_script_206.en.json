@@ -1,0 +1,30 @@
+{
+ "04F1F372": {
+  "en": "The items you need? First and\nforemost, {C102}weapons{C1FF} and {C102}armor{C1FF}.",
+  "status": "reviewed"
+ },
+ "1DEAC233": {
+  "en": "{C102}Equip{C1FF} everyone with weapons and\narmor that suit their class, and\nthey'll get stronger.",
+  "status": "reviewed"
+ },
+ "2FDCA0B1": {
+  "en": "Next, the {C102}Ariadne Thread{C1FF}.{EB00} If you use\none to escape before you're wiped\nout, {C102}you won't lose your belongings{C1FF}.",
+  "status": "reviewed"
+ },
+ "36C791F0": {
+  "en": "But they're no use unless you\nactually {C102}equip{C1FF} them, so watch out\nfor that.",
+  "status": "reviewed"
+ },
+ "52AB54F4": {
+  "en": "That's about it for the basics.",
+  "status": "reviewed"
+ },
+ "609D3676": {
+  "en": "Last, healing items. That means {C102}HP\nrecovery{C1FF} items like {C102}Medica{C1FF} and {C102}TP\nrecovery{C1FF} items like {C102}Amrita{C1FF}.",
+  "status": "reviewed"
+ },
+ "79860737": {
+  "en": "But if you've got a {C102}Medic{C1FF} in the\nparty, you may only need to bring\n{C102}TP recovery{C1FF} items.",
+  "status": "reviewed"
+ }
+}

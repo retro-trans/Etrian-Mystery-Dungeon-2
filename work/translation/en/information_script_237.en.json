@@ -1,0 +1,14 @@
+{
+ "8E1C4D8D": {
+  "en": "Paralysis lasts a long time, so it's\nhandy to be able to cure it right\naway by swapping.",
+  "status": "reviewed"
+ },
+ "A5311E4E": {
+  "en": "To swap places, move toward them\nwhile holding the {D0E6} {C102}Button{C1FF}.",
+  "status": "reviewed"
+ },
+ "BC2A2F0F": {
+  "en": "You can cure a paralyzed companion\nby {C102}swapping places{C1FF}.",
+  "status": "reviewed"
+ }
+}

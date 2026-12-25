@@ -1,0 +1,22 @@
+{
+ "301C4EC0": {
+  "en": "But watch out: using it {C102}makes you\nhungry{C1FF} too.{EB00} So keep an eye on your\n{C102}FP{C1FF} when you use it.",
+  "status": "reviewed"
+ },
+ "4D6BBA85": {
+  "en": "{C102}Search Forts{C1FF} are great.{EB00} After all,\nyou can travel freely between town\nand the fort.",
+  "status": "reviewed"
+ },
+ "54708BC4": {
+  "en": "When the guild reaches facility level\n3, you can build {C102}Search Forts{C1FF}.",
+  "status": "reviewed"
+ },
+ "6646E946": {
+  "en": "And their other feature is the\n{C102}Geomagnetic Pole{C1FF}.",
+  "status": "reviewed"
+ },
+ "7F5DD807": {
+  "en": "With the {C102}Geomagnetic Pole{C1FF}, a fort is\nfinished in no time, with no waiting.",
+  "status": "reviewed"
+ }
+}

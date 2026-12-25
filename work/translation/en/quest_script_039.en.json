@@ -1,0 +1,54 @@
+{
+ "0F11D828": {
+  "en": "Hello. {D400}, you're taking\non my request, aren't you?",
+  "status": "reviewed"
+ },
+ "160AE969": {
+  "en": "I was just wanting a charm against\nevil for the inn.",
+  "status": "reviewed"
+ },
+ "243C8BEB": {
+  "en": "...And just as I say that... Oh! Konua!",
+  "status": "reviewed"
+ },
+ "3D27BAAA": {
+  "en": "This is a quest from Konua.",
+  "status": "reviewed"
+ },
+ "40504EEF": {
+  "en": "But a charm against evil and the\nfacility level don't have much to do\nwith each other...",
+  "status": "reviewed"
+ },
+ "406441FE": {
+  "en": "Thanks to you, the inn's facility level\nhas gone up to 3.",
+  "status": "reviewed"
+ },
+ "594B7FAE": {
+  "en": "So that's why it's {F501:0002}.",
+  "status": "reviewed"
+ },
+ "597F70BF": {
+  "en": "{D400}, thank you for always\ntaking on my requests.",
+  "status": "reviewed"
+ },
+ "6B49123D": {
+  "en": "You should be able to carry more\nitems in dungeons too, so please\nkeep staying with us.",
+  "status": "reviewed"
+ },
+ "6B7D1D2C": {
+  "en": "With a charm at the entrance, I feel\nas if the inn goes up a grade,\nsomehow.",
+  "status": "reviewed"
+ },
+ "72662C6D": {
+  "en": "So there you have it. {D400},\nplease help me.",
+  "status": "reviewed"
+ },
+ "ECE501E3": {
+  "en": "Hello. I just happened to be passing\nby, and I saw {D400}...",
+  "status": "reviewed"
+ },
+ "F5FE30A2": {
+  "en": "Oh! Konua!",
+  "status": "reviewed"
+ }
+}

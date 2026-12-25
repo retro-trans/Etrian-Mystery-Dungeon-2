@@ -1,0 +1,26 @@
+{
+ "0FCAB9AC": {
+  "en": "{C200}But you cannot carry them all.",
+  "status": "reviewed"
+ },
+ "16D188ED": {
+  "en": "{C200}But your bag and storage are full.\n{C200}You must make room to take them.",
+  "status": "reviewed"
+ },
+ "24E7EA6F": {
+  "en": "{C200}You have come to the grass where\n{C200}you hid your belongings.",
+  "status": "reviewed"
+ },
+ "3DFCDB2E": {
+  "en": "{C200}You hid your belongings in the shore\n{C200}grass.{EB00} You will fetch them later.",
+  "status": "reviewed"
+ },
+ "408B2F6B": {
+  "en": "{C200}Your storage is full too. You must\n{C200}make some room to take them.",
+  "status": "reviewed"
+ },
+ "59901E2A": {
+  "en": "{C200}You leave your belongings hidden\n{C200}and walk away.",
+  "status": "reviewed"
+ }
+}

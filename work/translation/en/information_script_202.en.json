@@ -1,0 +1,26 @@
+{
+ "0150F1F2": {
+  "en": "Maybe because the leader has so\nmuch to do, it shows in their FP.{EB00}\n{C102}Only the leader{C1FF} gets {C102}hungry{C1FF}.",
+  "status": "reviewed"
+ },
+ "184BC0B3": {
+  "en": "So if you're about to collapse from\nhunger and there's no food left,{EB00} get\nby with a change of leader.",
+  "status": "reviewed"
+ },
+ "4E116735": {
+  "en": "The leader should watch the\nmembers' HP and TP, and use blast\nskills or healing items when needed.",
+  "status": "reviewed"
+ },
+ "570A5674": {
+  "en": "Members use skills as they see fit,\nbut blast skills are the leader's call.{EB00}\nSo are items.",
+  "status": "reviewed"
+ },
+ "653C34F6": {
+  "en": "On an adventure, the {C102}leader{C1FF} always\nwalks in front, and the members\nfollow.",
+  "status": "reviewed"
+ },
+ "7C2705B7": {
+  "en": "If you find a monster while exploring,\nthe members will leave the leader's\nside and fight as they see fit.",
+  "status": "reviewed"
+ }
+}

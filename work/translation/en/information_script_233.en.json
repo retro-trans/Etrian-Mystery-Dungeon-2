@@ -1,0 +1,26 @@
+{
+ "A0901CCE": {
+  "en": "He's got all kinds of dishes, so try\nsome when you drop by the\nAlehouse Golden-Barley.",
+  "status": "reviewed"
+ },
+ "B98B2D8F": {
+  "en": "They say the effects of a dish last\nuntil you fall in battle.",
+  "status": "reviewed"
+ },
+ "C4FCD9CA": {
+  "en": "And it's not just tasty.{EB00} It has\nmysterious effects while you're\nexploring a labyrinth.",
+  "status": "reviewed"
+ },
+ "DDE7E88B": {
+  "en": "I know he's family, but...{EB00} my brother\nYobo's cooking is really good.",
+  "status": "reviewed"
+ },
+ "EFD18A09": {
+  "en": "For example, {C102}Attack Fish{C1FF}.{EB00} Eat it, and\nstrength wells up in you. Your attack\ngoes way up.",
+  "status": "reviewed"
+ },
+ "F6CABB48": {
+  "en": "Then there's {C102}Defense Chips{C1FF}.{EB00} Those\nraise your defense.",
+  "status": "reviewed"
+ }
+}

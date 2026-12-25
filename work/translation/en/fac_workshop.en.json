@@ -1,0 +1,66 @@
+{
+ "0B32530C": {
+  "en": "Fusion combines weapons or shields\nthat have plus values. {C102}The values\nadd up{C1FF} for stronger gear!",
+  "status": "reviewed"
+ },
+ "1229624D": {
+  "en": "But forged effects don't carry over,\nso watch out for that.",
+  "status": "reviewed"
+ },
+ "8CAA4FC3": {
+  "en": "Starting today, we can do {C102}fusion{C1FF} on\nweapons and shields!",
+  "status": "reviewed"
+ },
+ "8F764D74": {
+  "en": "Now we can sell the goods we didn't\nhave the materials for, too!",
+  "status": "reviewed"
+ },
+ "95B17E82": {
+  "en": "It's free, but you need {C102}materials{C1FF}.{EB00} So\nsell us some materials first, just like\nwhen you buy things.",
+  "status": "reviewed"
+ },
+ "966D7C35": {
+  "en": "Mukkoran at the Golden-Barley has\nthe bonus items for your quest, so\n{C102}report in{C1FF} to get them!",
+  "status": "reviewed"
+ },
+ "A45B1EB7": {
+  "en": "Thanks for selling to us! We were\nshort of materials for making gear,\nso that's a big help!",
+  "status": "reviewed"
+ },
+ "A7871C00": {
+  "en": "Weapons and shields have holes in\nthem called {C102}effect slots{C1FF}, see...",
+  "status": "reviewed"
+ },
+ "BD402FF6": {
+  "en": "You don't need materials for fusion.\nAll it takes is money, so come and\ntry it!",
+  "status": "reviewed"
+ },
+ "BE9C2D41": {
+  "en": "And with forging, you can add {C102}new\neffects{C1FF} to them.",
+  "status": "reviewed"
+ },
+ "C037DBB3": {
+  "en": "If you sell it by mistake, you won't\nbe able to clear the quest, so be\ncareful.",
+  "status": "reviewed"
+ },
+ "C3EBD904": {
+  "en": "Oh! That's right! {D400}!\nHave you been to the Explorers\nGuild?",
+  "status": "reviewed"
+ },
+ "D92CEAF2": {
+  "en": "Oh! {D400}! You've got an\nitem someone asked for in a quest!",
+  "status": "reviewed"
+ },
+ "DAF0E845": {
+  "en": "If you haven't, you should drop by!",
+  "status": "reviewed"
+ },
+ "E8C68AC7": {
+  "en": "{D400}, you've never tried\nforging before, right?",
+  "status": "reviewed"
+ },
+ "F1DDBB86": {
+  "en": "I bet you can get your reward for\nsaving me!",
+  "status": "reviewed"
+ }
+}

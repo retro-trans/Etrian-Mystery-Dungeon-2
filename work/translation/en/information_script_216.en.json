@@ -1,0 +1,18 @@
+{
+ "4FBB3BC5": {
+  "en": "But again, it's the same as having\nyour party wiped out, so be ready to\nlose {C102}items{C1FF} and {C102}money{C1FF}.",
+  "status": "reviewed"
+ },
+ "56A00A84": {
+  "en": "Under \"{C102}Other{C1FF}\" in the options, you'll\nfind \"{C102}Give Up Exploring{C1FF}.\" Use it to go\nback to town.",
+  "status": "reviewed"
+ },
+ "64966806": {
+  "en": "Giving up the search is the same as\nhaving your party wiped out. You\nmay lose your {C102}items{C1FF} and {C102}money{C1FF}.",
+  "status": "reviewed"
+ },
+ "7D8D5947": {
+  "en": "If you still want to give up, press the\n{D0E7} {C102}Button{C1FF}, choose \"{C102}System{C1FF},\" and\nopen \"{C102}Options{C1FF}.\"",
+  "status": "reviewed"
+ }
+}

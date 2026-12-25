@@ -1,0 +1,562 @@
+{
+ "006EA947": {
+  "en": "{C200}It might be a good idea to pay the\n{C200}Alehouse Golden-Barley a visit.",
+  "status": "reviewed"
+ },
+ "033ABC70": {
+  "en": "You felt that earthquake earlier,\nright?",
+  "status": "reviewed"
+ },
+ "05863BF7": {
+  "en": "This is to thank you for saving my\nbrother. Please, take it!",
+  "status": "reviewed"
+ },
+ "05F98038": {
+  "en": "You don't want to lose it, so keep it\nin a separate purse.",
+  "status": "reviewed"
+ },
+ "0758478E": {
+  "en": "...Huh? You conquered the 2nd\nlabyrinth?!",
+  "status": "reviewed"
+ },
+ "0B17CAC2": {
+  "en": "Did that startle you? We get a lot of\nearthquakes here.{EB00} Especially these\ndays.",
+  "status": "reviewed"
+ },
+ "0BC037E8": {
+  "en": "{C200}Still, whether you take the job is up\n{C200}to you. Do as you please.",
+  "status": "reviewed"
+ },
+ "0CF6D921": {
+  "en": "Is it really... a no...?",
+  "status": "reviewed"
+ },
+ "0E28A558": {
+  "en": "So if you find any materials in the\ndungeons, {D400}, sell us\nloads of them!",
+  "status": "reviewed"
+ },
+ "120CFB83": {
+  "en": "Everyone in town seems used to\nthem by now, but they still make me\njump.",
+  "status": "reviewed"
+ },
+ "12DB06A9": {
+  "en": "{C200}Traore and the Gunner look\n{C200}troubled.",
+  "status": "reviewed"
+ },
+ "15EDE860": {
+  "en": "{C200}You feel a little sorry for her, but\n{C200}you cannot put her in danger.",
+  "status": "reviewed"
+ },
+ "17339419": {
+  "en": "But without materials, we can't make\na thing.{EB00} So we're always buying\nwhat explorers find in dungeons.",
+  "status": "reviewed"
+ },
+ "19759806": {
+  "en": "Hey there! Welcome! Sit at any table\nyou like!",
+  "status": "reviewed"
+ },
+ "1A218D31": {
+  "en": "I think it's because of that, but some\nexplorers out in the field have sent\na report.",
+  "status": "reviewed"
+ },
+ "1C9D0AB6": {
+  "en": "This {C102}Ariadne Thread{C1FF} is an item that\ngets you out of a mystery dungeon\nsafely.",
+  "status": "reviewed"
+ },
+ "1CE2B179": {
+  "en": "I'll give you 1500 en. Take it with\nyou.{EB00} It takes money to build a fort.",
+  "status": "reviewed"
+ },
+ "1E4376CF": {
+  "en": "Wow! Congratulations!!!",
+  "status": "reviewed"
+ },
+ "20ED642B": {
+  "en": "Hm... I see. You don't want to.",
+  "status": "reviewed"
+ },
+ "21670D65": {
+  "en": "{C200}But you are steadily growing stronger.\n{C200}Believe in that, and keep at it.",
+  "status": "reviewed"
+ },
+ "2505F69B": {
+  "en": "Oh, and I made a list of the gear we\ncan make, so have a look.{EB00} If you see\nsomething you like, buy it!",
+  "status": "reviewed"
+ },
+ "2651E3AC": {
+  "en": "Hello! Nice to meet you!{EB00} Tee-hee!",
+  "status": "reviewed"
+ },
+ "27DB8AE2": {
+  "en": "Here, you can have this! Good luck\non your adventure! Let me interview\nyou next time!",
+  "status": "reviewed"
+ },
+ "2AC993CA": {
+  "en": "{C200}Nadhica will now follow you to cover\n{C200}her story!",
+  "status": "reviewed"
+ },
+ "2B43FA84": {
+  "en": "{C200}...about finding other jobs at the\n{C200}Alehouse Golden-Barley.",
+  "status": "reviewed"
+ },
+ "2C75144D": {
+  "en": "Oh! You're back!{EB00}\nHow did it go?",
+  "status": "reviewed"
+ },
+ "2DFF7D03": {
+  "en": "That earthquake wrecked the fort\non B1F of the 2nd labyrinth.",
+  "status": "reviewed"
+ },
+ "2EAB6834": {
+  "en": "We can look after your money as\nwell as your items, so please don't\nhesitate to ask.",
+  "status": "reviewed"
+ },
+ "2ED4D3FB": {
+  "en": "{C200}You received 1500 en from Traore.",
+  "status": "reviewed"
+ },
+ "3258CBC5": {
+  "en": "{C200}Come to think of it, Traore did say\n{C200}something...",
+  "status": "reviewed"
+ },
+ "33D2A28B": {
+  "en": "So I promise I won't be any trouble.\nLet's get along!",
+  "status": "reviewed"
+ },
+ "34E44C42": {
+  "en": "You could say they're like the huts\npeople use when they climb a\nmountain.",
+  "status": "reviewed"
+ },
+ "356E250C": {
+  "en": "{C200}Does this girl mean to follow you all\n{C200}the way to the inn...?",
+  "status": "reviewed"
+ },
+ "37B05975": {
+  "en": "One may be all you need for an\nadventure.{EB00} We can store the rest\nsafely in our storehouse.",
+  "status": "reviewed"
+ },
+ "37CFE2BA": {
+  "en": "{C200}You put it away apart from your\n{C200}own money so as not to lose it.",
+  "status": "reviewed"
+ },
+ "387C3C24": {
+  "en": "{C200}Until the day you set out for the\n{C200}World Tree itself...",
+  "status": "reviewed"
+ },
+ "39F6556A": {
+  "en": "What do we do...? There aren't any\nother explorers who could go... This\nis bad...",
+  "status": "reviewed"
+ },
+ "3C1EC7DA": {
+  "en": "So yeah, I hope you'll be a regular\nhere at Garaku Studio!",
+  "status": "reviewed"
+ },
+ "3EC0BBA3": {
+  "en": "{C200}Nadhica hands you an item and\n{C200}leaves.",
+  "status": "reviewed"
+ },
+ "3F4AD2ED": {
+  "en": "{C200}Was that... a girl?{EB00}\n{C200}...Or was it...?",
+  "status": "reviewed"
+ },
+ "4169339F": {
+  "en": "We make and sell the weapons and\narmor that explorers need.",
+  "status": "reviewed"
+ },
+ "43B74FE6": {
+  "en": "{C200}...That said, it seems she will be\n{C200}following from out of sight...",
+  "status": "reviewed"
+ },
+ "4481A12F": {
+  "en": "I hate to ask, but would you take this\non?",
+  "status": "reviewed"
+ },
+ "4819D149": {
+  "en": "I told you, didn't I? I'd stay hidden\nand be no trouble at all!",
+  "status": "reviewed"
+ },
+ "4AB816FF": {
+  "en": "And maybe it's because of the\nearthquake, but the guardian of the\n2nd labyrinth is on a rampage.",
+  "status": "reviewed"
+ },
+ "4AC7AD30": {
+  "en": "Also...{EB00} I hear that if you fall in a\nmystery dungeon, you lose items\nand money.",
+  "status": "reviewed"
+ },
+ "4F2F3F80": {
+  "en": "{C200}Traore has left, and now there is no\n{C200}one here.",
+  "status": "reviewed"
+ },
+ "5102E008": {
+  "en": "...Huh? You couldn't tell where I\nwas?",
+  "status": "reviewed"
+ },
+ "53A327BE": {
+  "en": "It's only a bit worked up, so I think\nit'll come to its senses and calm\ndown if you beat it.",
+  "status": "reviewed"
+ },
+ "53DC9C71": {
+  "en": "I'm sure Razim will be happy to see\nyou.",
+  "status": "reviewed"
+ },
+ "56340EC1": {
+  "en": "Got it. Take me there.",
+  "status": "reviewed"
+ },
+ "587202DE": {
+  "en": "Dad and my brothers do the\nsmithing in the back.{EB00} And I mind the\nshop.",
+  "status": "reviewed"
+ },
+ "5AAC7EA7": {
+  "en": "{C200}For now, you can go on without\n{C200}worrying about her.",
+  "status": "reviewed"
+ },
+ "5D9A906E": {
+  "en": "{C200}Go to B1F of the 2nd labyrinth and\n{C200}build a fort?",
+  "status": "reviewed"
+ },
+ "6195453C": {
+  "en": "When you get to B1F of the 2nd\nlabyrinth, build the fort, okay?",
+  "status": "reviewed"
+ },
+ "61EAFEF3": {
+  "en": "Anyway, are you heading out now?",
+  "status": "reviewed"
+ },
+ "6334828A": {
+  "en": "Come on, it's almost dark! Let's\nhurry home!",
+  "status": "reviewed"
+ },
+ "64026C43": {
+  "en": "{C200}There is nothing for it. You decide to\n{C200}leave as well.",
+  "status": "reviewed"
+ },
+ "689A1C25": {
+  "en": "I'll try asking some other explorers\nthis time.",
+  "status": "reviewed"
+ },
+ "6A44605C": {
+  "en": "But I got my materials from the\ndungeon, so it's fine.{EB00} We can't make\ngear without them.",
+  "status": "reviewed"
+ },
+ "6C875C14": {
+  "en": "{C200}All of a sudden, you have been\n{C200}asked for a favor.",
+  "status": "reviewed"
+ },
+ "6FACF2EC": {
+  "en": "No",
+  "status": "reviewed"
+ },
+ "71812D64": {
+  "en": "I see... I'd only slow you down, huh...\nOh, well...",
+  "status": "reviewed"
+ },
+ "735F511D": {
+  "en": "Dad really let me have it after that. It\nwas rough.",
+  "status": "reviewed"
+ },
+ "759C6D55": {
+  "en": "{C200}She seems awfully young for a\n{C200}reporter, and a little suspicious, but...",
+  "status": "reviewed"
+ },
+ "76B7C3AD": {
+  "en": "Yes",
+  "status": "reviewed"
+ },
+ "788E747D": {
+  "en": "Thank you. You're a real lifesaver.",
+  "status": "reviewed"
+ },
+ "78F1CFB2": {
+  "en": "If so, why not visit Garaku Studio?\nYou'll find Razim there.",
+  "status": "reviewed"
+ },
+ "7A2FB3CB": {
+  "en": "{C200}With that, Nadhica hurries on ahead.",
+  "status": "reviewed"
+ },
+ "7D195D02": {
+  "en": "{C200}There is no one in the Explorers\n{C200}Guild.",
+  "status": "reviewed"
+ },
+ "80C05B41": {
+  "en": "Come on, it's almost dark! Let's\nhurry home!",
+  "status": "reviewed"
+ },
+ "814A320F": {
+  "en": "Forts are bases that explorers have\nall built together.",
+  "status": "reviewed"
+ },
+ "84A2A0BF": {
+  "en": "Hm? What is it?",
+  "status": "reviewed"
+ },
+ "867CDCC6": {
+  "en": "You'll take me with you?{EB00} Yay! Thank\nyou!!",
+  "status": "reviewed"
+ },
+ "87F6B588": {
+  "en": "Ohh! It's you! I hear you saved\nRazim! Thanks!",
+  "status": "reviewed"
+ },
+ "8AE4ACA0": {
+  "en": "...our customers are always bringing\nin jobs, too. We call them quests.",
+  "status": "reviewed"
+ },
+ "8B6EC5EE": {
+  "en": "Congratulations on conquering the\n2nd labyrinth!!!",
+  "status": "reviewed"
+ },
+ "8C582B27": {
+  "en": "{C200}...Or so you thought, but\n{C200}refusing will get you nowhere.",
+  "status": "reviewed"
+ },
+ "8C8FD60D": {
+  "en": "...{EB00}It seems to have stopped... Thank\ngoodness...",
+  "status": "reviewed"
+ },
+ "8DD24269": {
+  "en": "Welcome back. You must be tired.\nYour bath is ready.",
+  "status": "reviewed"
+ },
+ "8F7385DF": {
+  "en": "I'm Nadhica.{EB00} I came here from\nKanaharta for a story.",
+  "status": "reviewed"
+ },
+ "9275F4AF": {
+  "en": "I got the whole story, you know!",
+  "status": "reviewed"
+ },
+ "93FF9DE1": {
+  "en": "There's all kinds, from finding\nmaterials to slaying monsters.",
+  "status": "reviewed"
+ },
+ "94C97328": {
+  "en": "{C200}You soothe the day's fatigue in the\n{C200}hot spring.",
+  "status": "reviewed"
+ },
+ "95431A66": {
+  "en": "Ohh! You'll do it?! That's a big help!",
+  "status": "reviewed"
+ },
+ "9594E74C": {
+  "en": "{C200}You feel a tremor...{EB00} An earthquake...!",
+  "status": "reviewed"
+ },
+ "9668B49E": {
+  "en": "{C200}She acts awfully familiar with you.",
+  "status": "reviewed"
+ },
+ "9851034E": {
+  "en": "Sorry.{EB00} I'd go myself if I could, but I've\ngot my hands full right now.",
+  "status": "reviewed"
+ },
+ "99DB6A00": {
+  "en": "You turned me down this time, but\nfrom now on, I'm getting the whole\nstory!",
+  "status": "reviewed"
+ },
+ "9DB991FE": {
+  "en": "Traore, are you here?! I need you\nfor a second!",
+  "status": "reviewed"
+ },
+ "9EED84C9": {
+  "en": "...Huh? Traore told you to come?{EB00}\nOh! So you're explorers!",
+  "status": "reviewed"
+ },
+ "9F67ED87": {
+  "en": "No",
+  "status": "reviewed"
+ },
+ "A1C9FF63": {
+  "en": "...Oh!",
+  "status": "reviewed"
+ },
+ "A29DEA54": {
+  "en": "I hear you saved Razim yesterday.\nThanks.",
+  "status": "reviewed"
+ },
+ "A45ED61C": {
+  "en": "Oh! We met at the guild just now!",
+  "status": "reviewed"
+ },
+ "A6FF11AA": {
+  "en": "{C200}You still have a long way to go, and\n{C200}the World Tree is still far off...",
+  "status": "reviewed"
+ },
+ "A7A285CE": {
+  "en": "Hm? {D400}? Is something\nthe matter...?",
+  "status": "reviewed"
+ },
+ "A93374FB": {
+  "en": "We offer to look after items and\nmoney here, so please don't\nhesitate to ask.",
+  "status": "reviewed"
+ },
+ "AA6761CC": {
+  "en": "Mystery dungeons block the way to\nthe World Tree. You can't get there\nin one leap.",
+  "status": "reviewed"
+ },
+ "AD518F05": {
+  "en": "In the dungeon, I'll follow along\nbehind you, hidden where no one\ncan see me...",
+  "status": "reviewed"
+ },
+ "AF8FF37C": {
+  "en": "And if you want smaller jobs, you\ncan find them at the Alehouse\nGolden-Barley.",
+  "status": "reviewed"
+ },
+ "B02845BA": {
+  "en": "Oh! {D400}! You came!\nThanks!",
+  "status": "reviewed"
+ },
+ "B37C508D": {
+  "en": "So we've been building bases in the\ndungeons to get closer to it, little by\nlittle.",
+  "status": "reviewed"
+ },
+ "B44ABE44": {
+  "en": "Um... I've got my reasons. I can't\nstand out.",
+  "status": "reviewed"
+ },
+ "B694C23D": {
+  "en": "It's a tavern where my brother Yobo\ndoes the cooking.{EB00} Why not stop by\nlater?",
+  "status": "reviewed"
+ },
+ "B8D2CE22": {
+  "en": "If you like, {D400}, take on a\nquest or two while you're here for a\nmeal.",
+  "status": "reviewed"
+ },
+ "BB86DB15": {
+  "en": "Oh, it's {D400}.",
+  "status": "reviewed"
+ },
+ "BD45E75D": {
+  "en": "{C200}It is the girl from the Explorers Guild.",
+  "status": "reviewed"
+ },
+ "BEB9B48F": {
+  "en": "...Oh!",
+  "status": "reviewed"
+ },
+ "BFE420EB": {
+  "en": "{C200}This time, you built a fort and even beat\n{C200}the guardian of the 2nd labyrinth.",
+  "status": "reviewed"
+ },
+ "C0321318": {
+  "en": "A story on the explorers who take\non the World Tree.{EB00} I'm a reporter,\nyou see.",
+  "status": "reviewed"
+ },
+ "C293D4AE": {
+  "en": "{C200}What a mysterious girl... Oh, well...",
+  "status": "reviewed"
+ },
+ "C3CE40CA": {
+  "en": "{C200}The next morning...",
+  "status": "reviewed"
+ },
+ "C5A53A67": {
+  "en": "This place is famous for the boss's\ncooking, but...",
+  "status": "reviewed"
+ },
+ "C93D4A01": {
+  "en": "{C200}Take Nadhica into the dungeon with\n{C200}you?",
+  "status": "reviewed"
+ },
+ "CBE33678": {
+  "en": "Here's your reward. Take it.",
+  "status": "reviewed"
+ },
+ "CD200A30": {
+  "en": "{C200}When you reach the lakeside,\n{C200}someone comes up to you.",
+  "status": "reviewed"
+ },
+ "CE0BA4C8": {
+  "en": "Oh, {D400}.{EB00}\nGood. You're still here.",
+  "status": "reviewed"
+ },
+ "D0267B40": {
+  "en": "Yes",
+  "status": "reviewed"
+ },
+ "D2F80739": {
+  "en": "Here at the Explorers Guild, we\ndon't just support explorers...",
+  "status": "reviewed"
+ },
+ "D43B3B71": {
+  "en": "So if you find the guardian, calm it\ndown for us too. Please.",
+  "status": "reviewed"
+ },
+ "D7109589": {
+  "en": "I've got a favor to ask.{EB00} Would you\nrebuild a fort for us?",
+  "status": "reviewed"
+ },
+ "D9292259": {
+  "en": "You're going into a mystery\ndungeon now, right?",
+  "status": "reviewed"
+ },
+ "DAD5718B": {
+  "en": "Good morning, {D400}. Did\nyou sleep well last night?",
+  "status": "reviewed"
+ },
+ "DB88E5EF": {
+  "en": "{C200}...Or so you thought, but Nadhica\n{C200}is suddenly nowhere to be seen.",
+  "status": "reviewed"
+ },
+ "DCBE0B26": {
+  "en": "I see! I'm Mukkoran. Nice to meet\nyou.",
+  "status": "reviewed"
+ },
+ "E0CE65BB": {
+  "en": "So whenever you want work, try\ndropping by.",
+  "status": "reviewed"
+ },
+ "E21019C2": {
+  "en": "{C200}You can take Nadhica along on\n{C200}your adventure, or turn her down.",
+  "status": "reviewed"
+ },
+ "E526F70B": {
+  "en": "{C200}In her place, Traore comes back\n{C200}with a female Gunner.",
+  "status": "reviewed"
+ },
+ "E8E31309": {
+  "en": "{C200}Just then, you notice something\n{C200}slightly off.",
+  "status": "reviewed"
+ },
+ "E9BE876D": {
+  "en": "{C200}With that, Nadhica hurries on ahead.",
+  "status": "reviewed"
+ },
+ "EB1F40DB": {
+  "en": "I won't be any trouble!{EB00} Please!",
+  "status": "reviewed"
+ },
+ "EE8869A4": {
+  "en": "Huh? Boss, do you know them?",
+  "status": "reviewed"
+ },
+ "F0A5B62C": {
+  "en": "{C200}Does this girl mean to follow you all\n{C200}the way to the inn...?",
+  "status": "reviewed"
+ },
+ "F1F82248": {
+  "en": "If there's anything you need, please\ndon't hesitate to...",
+  "status": "reviewed"
+ },
+ "F204719A": {
+  "en": "Would you maybe take me with you?",
+  "status": "reviewed"
+ },
+ "F79358E5": {
+  "en": "Yeah, we met yesterday. This is\n{D400}, the new guild in\ntown.",
+  "status": "reviewed"
+ },
+ "F9D554FA": {
+  "en": "When someone in town has a\nproblem, we pass it along to\nexplorers as a job.",
+  "status": "reviewed"
+ },
+ "FB0B2883": {
+  "en": "{C200}The decision is yours.",
+  "status": "reviewed"
+ },
+ "FC3DC64A": {
+  "en": "{C200}Before you know it, she is gone.",
+  "status": "reviewed"
+ }
+}

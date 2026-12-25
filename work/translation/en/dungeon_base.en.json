@@ -1,0 +1,74 @@
+{
+ "0983EF9D": {
+  "en": "{C200}You should be able to get out of the\n{C200}corridor from here.",
+  "status": "reviewed"
+ },
+ "0E8A6036": {
+  "en": "{C200}\"{D0E7}{C10A}Button{C1FF}, {C10A}3 times{C1FF}.\"{EB00}\n{C200}Remember that.",
+  "status": "reviewed"
+ },
+ "1098DEDC": {
+  "en": "{C200}You seem to have reached the stairs\n{C200}to the bottom floor.",
+  "status": "reviewed"
+ },
+ "17915177": {
+  "en": "{C200}Let's build the fort that Traore asked\n{C200}you for.",
+  "status": "reviewed"
+ },
+ "22AEBC5E": {
+  "en": "{C200}You sense something up ahead...",
+  "status": "reviewed"
+ },
+ "25A733F5": {
+  "en": "{C200}You have reached the stairs to the\n{C200}bottom floor.",
+  "status": "reviewed"
+ },
+ "3BB58D1F": {
+  "en": "{C200}You reach stairs to the bottom floor.{EB00}\n{C200}You see a {C102}Geomagnetic Pole{C1FF} there.{EB00}\n{C200}You could return to town below.",
+  "status": "reviewed"
+ },
+ "3CBC02B4": {
+  "en": "{C200}{D0E7} {C10A}Button{C1FF}: opens the \"{C10A}labyrinth map{C1FF}\".\n{C200}From there, choose \"{C10A}Basic Fort{C1FF}\".",
+  "status": "reviewed"
+ },
+ "41CBF6F1": {
+  "en": "{C200}To open the {C10A}skill setup screen{C1FF}, press\n{C200}the {D0E7}{C10A}Button{C1FF} {C10A}3 times{C1FF}.",
+  "status": "reviewed"
+ },
+ "46C2795A": {
+  "en": "{C200}You sense something up ahead...",
+  "status": "reviewed"
+ },
+ "58D0C7B0": {
+  "en": "{C200}Without skills, the battles ahead will\n{C200}likely be tough.",
+  "status": "reviewed"
+ },
+ "5FD9481B": {
+  "en": "{C200}You sense something up ahead...",
+  "status": "reviewed"
+ },
+ "6AE6A532": {
+  "en": "{C200}You sense something up ahead...",
+  "status": "reviewed"
+ },
+ "6DEF2A99": {
+  "en": "{C200}For now, you should focus on finding\n{C200}the party you must rescue.",
+  "status": "reviewed"
+ },
+ "73FD9473": {
+  "en": "{C200}- Don't forget to assign your skill\n{C200}points! -",
+  "status": "reviewed"
+ },
+ "74F41BD8": {
+  "en": "{C200}You sense something up ahead...",
+  "status": "reviewed"
+ },
+ "A23F2F3A": {
+  "en": "{C200}For now, you should not go to the\n{C200}bottom floor. Focus on finding the\n{C200}party you must rescue.",
+  "status": "reviewed"
+ },
+ "BB241E7B": {
+  "en": "{C200}You sense something up ahead...",
+  "status": "reviewed"
+ }
+}

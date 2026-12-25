@@ -1,0 +1,38 @@
+{
+ "09EA2B5B": {
+  "en": "Will you escort me back to town? Or\nwon't you? Which is it?",
+  "status": "reviewed"
+ },
+ "8E723794": {
+  "en": "Thank you for coming for me. Now,\nplease escort me back to town.",
+  "status": "reviewed"
+ },
+ "976906D5": {
+  "en": "...{EB00}Yes, I can tell by your eyes.\nThere's no doubt that you're of\nroyal blood.",
+  "status": "reviewed"
+ },
+ "A55F6457": {
+  "en": "You're late!{EB00} ...But you came, so I\nsuppose I'll let it go!",
+  "status": "reviewed"
+ },
+ "BC445516": {
+  "en": "Now, is the royal in this party you\nover there?",
+  "status": "reviewed"
+ },
+ "C133A153": {
+  "en": "A certain princess seems to be\ncalling for someone in a dungeon.",
+  "status": "reviewed"
+ },
+ "D8289012": {
+  "en": "She says it's only for royalty, so I\nguess your party needs a\nSovereign.",
+  "status": "reviewed"
+ },
+ "EA1EF290": {
+  "en": "It's called an \"order,\" so you can\ncommand everyone with it, right? I'm\nsure you can.",
+  "status": "reviewed"
+ },
+ "F305C3D1": {
+  "en": "Congratulations! You got the Victory\nOrder manual!",
+  "status": "reviewed"
+ }
+}

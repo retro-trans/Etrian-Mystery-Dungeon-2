@@ -1,0 +1,135 @@
+{
+ "_meta": {
+  "source": "https://mysterydungeonwiki.com/wiki/Etrian_2:Rosetta_Stone_(Dishes)",
+  "retrieved": "2026-12-23",
+  "note": "Names only. Not matched against game text. status=tbd: the wiki gives no English."
+ },
+ "entries": [
+  {
+   "jp": "攻撃フィッシュ",
+   "en": "Attack Fish",
+   "type": "dish",
+   "group": "Names",
+   "status": "draft",
+   "basis": "project draft 2026-12-23"
+  },
+  {
+   "jp": "防御チップス",
+   "en": "Defense Chips",
+   "type": "dish",
+   "group": "Names",
+   "status": "draft",
+   "basis": "project draft 2026-12-23"
+  },
+  {
+   "jp": "けっ生姜焼き定食",
+   "en": "Crystal Ginger Pork Set",
+   "type": "dish",
+   "group": "Names",
+   "status": "draft",
+   "basis": "project draft 2026-12-23",
+   "note": "pun read as kesshou (crystal) + shouga (ginger); confirm with the dish effect"
+  },
+  {
+   "jp": "炎のマルゲリータ",
+   "en": "Blazing Margherita",
+   "type": "dish",
+   "group": "Names",
+   "status": "draft",
+   "basis": "project draft 2026-12-23"
+  },
+  {
+   "jp": "氷結ビアル",
+   "en": "Frozen Beer",
+   "type": "dish",
+   "group": "Names",
+   "status": "draft",
+   "basis": "project draft 2026-12-23"
+  },
+  {
+   "jp": "電撃カレー",
+   "en": "Volt Curry",
+   "type": "dish",
+   "group": "Names",
+   "status": "draft",
+   "basis": "project draft 2026-12-23"
+  },
+  {
+   "jp": "毒どくドッグ",
+   "en": "Poison Dog",
+   "type": "dish",
+   "group": "Names",
+   "status": "draft",
+   "basis": "project draft 2026-12-23"
+  },
+  {
+   "jp": "スィーミンチャンプル",
+   "en": "Sleepy Champuru",
+   "type": "dish",
+   "group": "Names",
+   "status": "draft",
+   "basis": "project draft 2026-12-23",
+   "note": "pun: suimin (sleep) + somen champuru; wards off sleep"
+  },
+  {
+   "jp": "こんランプステーキ",
+   "en": "Confu-Rump Steak",
+   "type": "dish",
+   "group": "Names",
+   "status": "draft",
+   "basis": "project draft 2026-12-23",
+   "note": "pun: konran (confusion) + rump steak"
+  },
+  {
+   "jp": "耐えたえタルト",
+   "en": "Endurance Tart",
+   "type": "dish",
+   "group": "Names",
+   "status": "draft",
+   "basis": "project draft 2026-12-23",
+   "note": "pun: taeru (endure) + tart"
+  },
+  {
+   "jp": "フィッシュ＆チップス",
+   "en": "Fish & Chips",
+   "type": "dish",
+   "group": "Names",
+   "status": "draft",
+   "basis": "project draft 2026-12-23"
+  },
+  {
+   "jp": "オールバリアサンド",
+   "en": "All-Barrier Sandwich",
+   "type": "dish",
+   "group": "Names",
+   "status": "draft",
+   "basis": "project draft 2026-12-23"
+  },
+  {
+   "jp": "ラッキーハンバーグ",
+   "en": "Lucky Hamburg Steak",
+   "type": "dish",
+   "group": "Names",
+   "status": "draft",
+   "basis": "project draft 2026-12-23"
+  },
+  {
+   "jp": "素材ぜんざい",
+   "en": "Material Zenzai",
+   "type": "dish",
+   "group": "Names",
+   "status": "draft",
+   "basis": "project draft 2026-12-23",
+   "note": "pun: sozai (material) + zenzai; raises material drops"
+  },
+  {
+   "jp": "なくならナス炒め",
+   "en": "Keep-It-All Eggplant Stir-Fry",
+   "type": "dish",
+   "group": "Names",
+   "status": "draft",
+   "basis": "project draft 2026-12-23",
+   "note": "pun: nakunaranasu (will not be lost) + nasu (eggplant); items are kept after a defeat"
+  }
+ ]
+}

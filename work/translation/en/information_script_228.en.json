@@ -1,0 +1,18 @@
+{
+ "4F955F95": {
+  "en": "There's still something to watch out\nfor: {C102}boss floors{C1FF}.",
+  "status": "reviewed"
+ },
+ "568E6ED4": {
+  "en": "If you're rescued, you keep your\nitems.{EB00} With a strong rescue party, a\nwipeout is nothing to fear, but...",
+  "status": "reviewed"
+ },
+ "64B80C56": {
+  "en": "On a boss floor, {C102}you can't call for a\nrescue{C1FF}.",
+  "status": "reviewed"
+ },
+ "7DA33D17": {
+  "en": "So no matter how sure you are of a\nrescue, be careful when you enter a\nboss floor.",
+  "status": "reviewed"
+ }
+}

@@ -1,0 +1,446 @@
+{
+ "0374B1F6": {
+  "en": "{C200}It is your guild's very first job.",
+  "status": "reviewed"
+ },
+ "05C83671": {
+  "en": "You can't reach the World Tree\nwithout getting through the mystery\ndungeons.",
+  "status": "reviewed"
+ },
+ "069C2346": {
+  "en": "Huh. {D400}, eh...?",
+  "status": "reviewed"
+ },
+ "08DA2F59": {
+  "en": "Got a guest? Sorry to barge in! But\nlisten...!",
+  "status": "reviewed"
+ },
+ "0B12F491": {
+  "en": "Aw, man. Guess I've got no choice.\nBye!",
+  "status": "reviewed"
+ },
+ "0D32BDE9": {
+  "en": "Oh, an explorer. I can tell at a glance.\nYou're new here, right?",
+  "status": "reviewed"
+ },
+ "0D4D0626": {
+  "en": "Whoa! Thank you! You saved me!",
+  "status": "reviewed"
+ },
+ "0E66A8DE": {
+  "en": "{C200}There are none here, but beware of\n{C200}{C10A}Skull Floors{C1FF}, which bear the {D108} mark.",
+  "status": "reviewed"
+ },
+ "11C11E18": {
+  "en": "Ah, sorry about this, {D400}.\nThis is Yobo, my twin brother...",
+  "status": "reviewed"
+ },
+ "1209C5D0": {
+  "en": "Hee hee. Always in such a rush.",
+  "status": "reviewed"
+ },
+ "14298CA8": {
+  "en": "{C200}You decide to go knock on the\n{C200}guild's door.",
+  "status": "reviewed"
+ },
+ "14563767": {
+  "en": "I'm Razim.{EB00} I came out here to gather\nmaterials for weapons and armor,\nbut...",
+  "status": "reviewed"
+ },
+ "177D999F": {
+  "en": "{C200}The {D107} mark is a {C10A}Treasure\n{C200}Floor{C1FF}, said to hold good things.",
+  "status": "reviewed"
+ },
+ "1A6F80B7": {
+  "en": "{C200}Take heart, and rise to the\n{C200}challenge.",
+  "status": "reviewed"
+ },
+ "1CD30730": {
+  "en": "And those mystery dungeons are a\nreal pain...",
+  "status": "reviewed"
+ },
+ "1F871207": {
+  "en": "Someday that name's going to ring\nout across the world...{EB00} maybe.\nHahaha!",
+  "status": "reviewed"
+ },
+ "203FA752": {
+  "en": "Hurry home and get your scolding.",
+  "status": "reviewed"
+ },
+ "20A369AD": {
+  "en": "Done? That's a party with some real\ncharacter.",
+  "status": "reviewed"
+ },
+ "23F77C9A": {
+  "en": "The kid from Garaku Studio hasn't\ncome back!",
+  "status": "reviewed"
+ },
+ "261FEE2A": {
+  "en": "{C200}You stop some of the busy\n{C200}passersby and ask around...",
+  "status": "reviewed"
+ },
+ "266055E5": {
+  "en": "{C200}Then, from deep in the forest, a lone\n{C200}boy appears.",
+  "status": "reviewed"
+ },
+ "2859E235": {
+  "en": "{C200}You have learned the hard way just\n{C200}how tough a place it is.",
+  "status": "reviewed"
+ },
+ "2DB17085": {
+  "en": "Anyway, write your guild's name\nhere.",
+  "status": "reviewed"
+ },
+ "3142D374": {
+  "en": "{C200}You come to at the lakeside.{EB00} You fell\n{C200}and were cast out of the dungeon.",
+  "status": "reviewed"
+ },
+ "34AA41C4": {
+  "en": "But if you'd be embarrassed to\nname an outfit after yourself, better\nnot.",
+  "status": "reviewed"
+ },
+ "39249613": {
+  "en": "Even if I don't, they'll find out right\naway, won't they? Explorers had to\nrescue you.",
+  "status": "reviewed"
+ },
+ "39B858EC": {
+  "en": "And with that, you're officially\ncleared to go exploring.",
+  "status": "reviewed"
+ },
+ "3AEC4DDB": {
+  "en": "Razim, the youngest?!{EB00}\nDid he go into the mystery dungeon\nfor materials again?!",
+  "status": "reviewed"
+ },
+ "3F04DF6B": {
+  "en": "{C200}It seems explorers must register\n{C200}at the Explorers Guild to work.",
+  "status": "reviewed"
+ },
+ "3F7B64A4": {
+  "en": "{C200}With an indescribable sound, the\n{C200}monster departs.",
+  "status": "reviewed"
+ },
+ "420C90E1": {
+  "en": "...Huh? You came to rescue me?",
+  "status": "reviewed"
+ },
+ "42732B2E": {
+  "en": "{C200}And you, of course, are one of them.",
+  "status": "reviewed"
+ },
+ "44536256": {
+  "en": "I'll get the hot spring ready right\naway, so please have a good rest.",
+  "status": "reviewed"
+ },
+ "479BB99E": {
+  "en": "B-Bro! We've got trouble!!",
+  "status": "reviewed"
+ },
+ "49DDB581": {
+  "en": "That's why every explorer has to\nregister with the guild.",
+  "status": "reviewed"
+ },
+ "4C352731": {
+  "en": "{C200}Your goal here in the 1st labyrinth is\n{C200}to find a boy named Razim.",
+  "status": "reviewed"
+ },
+ "4F1E89C9": {
+  "en": "There are tons of hot-spring inns in\ntown, but this one's the best!{EB00} See\nya!",
+  "status": "reviewed"
+ },
+ "50C684C0": {
+  "en": "If you head off on your own and\ndrop on your own, we can't even put\nout a search request.",
+  "status": "reviewed"
+ },
+ "552E1670": {
+  "en": "{C200}You may be bold and take the\n{C200}chance, or play it safe and avoid it.",
+  "status": "reviewed"
+ },
+ "5605B888": {
+  "en": "Oh yeah! Sis! Don't tell Dad or the\nguys about today!",
+  "status": "reviewed"
+ },
+ "5B17A1A0": {
+  "en": "I wound up somewhere weird, and\nthen I couldn't move an inch...",
+  "status": "reviewed"
+ },
+ "5B681A6F": {
+  "en": "{C200}Pass through the town gate, and a\n{C200}grand adventure awaits!",
+  "status": "reviewed"
+ },
+ "5D485317": {
+  "en": "In any case, thank you for\neverything you've done,\n{D400}.",
+  "status": "reviewed"
+ },
+ "5E8088DF": {
+  "en": "Hm?! Yobo! What's wrong?",
+  "status": "reviewed"
+ },
+ "62F0E642": {
+  "en": "If you get that, write your guild's\nname in this ledger.",
+  "status": "reviewed"
+ },
+ "667E5B28": {
+  "en": "{C200}Dreaming of uncovering it...",
+  "status": "reviewed"
+ },
+ "671874F2": {
+  "en": "{C200}They can be full of monsters, so\n{C200}stay out unless you are confident.",
+  "status": "reviewed"
+ },
+ "6921C322": {
+  "en": "You did?! Thank you!",
+  "status": "reviewed"
+ },
+ "695E78ED": {
+  "en": "{C200}Entering the town, you are amazed\n{C200}by the sheer number of people.",
+  "status": "reviewed"
+ },
+ "6CB6EA5D": {
+  "en": "There are plenty of hot-spring inns\nhere. For today, go find yourself a\nroom and...",
+  "status": "reviewed"
+ },
+ "6F7E3195": {
+  "en": "{C200}Night has fallen, and you wash off\n{C200}the day's sweat in the hot spring.",
+  "status": "reviewed"
+ },
+ "703AF263": {
+  "en": "Ohh! So you haven't been in town\nlong! No wonder I didn't recognize\nyou!",
+  "status": "reviewed"
+ },
+ "704549AC": {
+  "en": "{C200}Come, take your first step toward\n{C200}the World Tree!",
+  "status": "reviewed"
+ },
+ "75ADDB1C": {
+  "en": "But you must be tired after your\nlong journey, right?",
+  "status": "reviewed"
+ },
+ "766500D4": {
+  "en": "{C200}Soaking in the open-air bath, you\n{C200}feel the day's fatigue melt away...",
+  "status": "reviewed"
+ },
+ "7BEBD703": {
+  "en": "That's the name of your explorer\ngroup. You're the leader, so I don't\nmind if you use your own name.",
+  "status": "reviewed"
+ },
+ "7E0345B3": {
+  "en": "{C200}The {D109} mark means it may be either\n{C200}a Treasure Floor or a Skull Floor.",
+  "status": "reviewed"
+ },
+ "7F656A69": {
+  "en": "{C200}...skilled explorers have been\n{C200}gathering here in Oberfay.",
+  "status": "reviewed"
+ },
+ "81043F89": {
+  "en": "You can register yourself too, of\ncourse.",
+  "status": "reviewed"
+ },
+ "8198F176": {
+  "en": "{C200}Rest for today, and give it your all\n{C200}again tomorrow.",
+  "status": "reviewed"
+ },
+ "82502ABE": {
+  "en": "And beyond them is the World Tree.{EB00}\nWhich means...",
+  "status": "reviewed"
+ },
+ "858A82E3": {
+  "en": "{C200}The other is the explorers, out to\n{C200}strike it rich.",
+  "status": "reviewed"
+ },
+ "87C703C1": {
+  "en": "Then I'll show you a good one, to\nthank you for saving me! Follow me!",
+  "status": "reviewed"
+ },
+ "89FEB411": {
+  "en": "{C200}Look at the {C10A}labyrinth map{C1FF}, and you\n{C200}will see two {C10A}B2F{C1FF} floors side by side.",
+  "status": "reviewed"
+ },
+ "8AAAA126": {
+  "en": "I'm Traore. I run the guild here.",
+  "status": "reviewed"
+ },
+ "8C1626A1": {
+  "en": "Some of them must have real\npotential, and they're waiting for you\nto ask.",
+  "status": "reviewed"
+ },
+ "90E58550": {
+  "en": "{C200}The floors of a labyrinth are laid out\n{C200}like this, just like an ant nest.",
+  "status": "reviewed"
+ },
+ "93B19067": {
+  "en": "Let me warn you: taking on the\nWorld Tree is dangerous.",
+  "status": "reviewed"
+ },
+ "950D17E0": {
+  "en": "Talk to whoever you like and gather\nexplorers of all sorts of classes.",
+  "status": "reviewed"
+ },
+ "981F0EC8": {
+  "en": "Next up. Register the explorers\nwho'll belong to {D400}.",
+  "status": "reviewed"
+ },
+ "9B4B1BFF": {
+  "en": "See the mountains across the lake?\nThe mystery dungeons are over\nthere. You take a boat from the pier.",
+  "status": "reviewed"
+ },
+ "9C91B3A2": {
+  "en": "{C200}One is tourists, here for the superb\n{C200}view of the World Tree in the lake.",
+  "status": "reviewed"
+ },
+ "9EDC3280": {
+  "en": "Konua! Sis! I brought you some\nguests!",
+  "status": "reviewed"
+ },
+ "A2D3E7D2": {
+  "en": "{C200}The mystery dungeons in this region\n{C200}are built with an {C10A}ant nest structure{C1FF}.",
+  "status": "reviewed"
+ },
+ "A46F6055": {
+  "en": "This is bad, though.{EB00} There's no guild\nhere right now that could go...",
+  "status": "reviewed"
+ },
+ "A73B7562": {
+  "en": "Next, you need to form a party.",
+  "status": "reviewed"
+ },
+ "A97D797D": {
+  "en": "I see. So you've only just gotten\nhere.",
+  "status": "reviewed"
+ },
+ "ACEA5002": {
+  "en": "{C200}This appears to be a hot-spring inn\n{C200}run by Razim's older sister, Konua.",
+  "status": "reviewed"
+ },
+ "AEA7D120": {
+  "en": "{C200}The lakeside town of Oberfay is\n{C200}bustling like never before.",
+  "status": "reviewed"
+ },
+ "AFC1FEFA": {
+  "en": "{C200}But right now, your mission is to find\n{C200}a boy named Razim.",
+  "status": "reviewed"
+ },
+ "B066483C": {
+  "en": "Well, here we are, rookie. This is the\nlakeside.",
+  "status": "reviewed"
+ },
+ "B5F16143": {
+  "en": "Oh, Razim. What's going on?",
+  "status": "reviewed"
+ },
+ "B6DACFBB": {
+  "en": "{C200}Do not give up. Return to the\n{C200}mystery dungeon.",
+  "status": "reviewed"
+ },
+ "B7BCE061": {
+  "en": "{C200}There are two reasons for it.",
+  "status": "reviewed"
+ },
+ "BBC8D693": {
+  "en": "{C200}You cross the lake by boat.{EB00} Many\n{C200}labyrinths lie on the far shore.",
+  "status": "reviewed"
+ },
+ "BD745114": {
+  "en": "Yeah, probably.{EB00}\nHow many times is he going to put\nus through this?",
+  "status": "reviewed"
+ },
+ "BE204423": {
+  "en": "...All right. Looks like you're done\nregistering.",
+  "status": "reviewed"
+ },
+ "C357B066": {
+  "en": "It's crawling with people who have\nno name yet, but just as much\nambition as you.",
+  "status": "reviewed"
+ },
+ "C6BF22D6": {
+  "en": "Razim went to a dungeon called the\n{C102}Jungle Ruins{C1FF}.",
+  "status": "reviewed"
+ },
+ "C8869506": {
+  "en": "It's only a small inn, but please make\nyourselves at home tonight.",
+  "status": "reviewed"
+ },
+ "CACB1424": {
+  "en": "{C200}Every explorer has the same great\n{C200}goal: to reach the World Tree.",
+  "status": "reviewed"
+ },
+ "CD11BC79": {
+  "en": "I know. You've only just registered,\nso I'm sorry to ask, but would you\ngo?",
+  "status": "reviewed"
+ },
+ "D19DA447": {
+  "en": "Thank you so very much for saving\nRazim.",
+  "status": "reviewed"
+ },
+ "D3D02565": {
+  "en": "{C200}It is unknown territory. No one has\n{C200}ever made it there.",
+  "status": "reviewed"
+ },
+ "D40A8D38": {
+  "en": "We're short-handed. Please.{EB00}\nI'll give you some items. Use them\nwhen you need to.",
+  "status": "reviewed"
+ },
+ "DA4C8127": {
+  "en": "But...{EB00} take a good look around this\nplace.",
+  "status": "reviewed"
+ },
+ "DFA41397": {
+  "en": "The layout changes every time you\ngo, and if you fall, you can lose what\nyou're carrying.",
+  "status": "reviewed"
+ },
+ "E1E647E7": {
+  "en": "{C200}But what is the truth...?",
+  "status": "reviewed"
+ },
+ "E3ABC6C5": {
+  "en": "{C200}When Konua hears what happened,\n{C200}she gives you her thanks.",
+  "status": "reviewed"
+ },
+ "E63CEFBA": {
+  "en": "{C200}Together with Yobo, you head for\n{C200}the lakeside.",
+  "status": "reviewed"
+ },
+ "E87AE3A5": {
+  "en": "As for finding companions... Let's\nsee...{EB00} You only just got here, didn't\nyou?",
+  "status": "reviewed"
+ },
+ "E8E62D5A": {
+  "en": "{C200}You think it might be a good idea to\n{C200}make this inn your base for now.",
+  "status": "reviewed"
+ },
+ "ED927115": {
+  "en": "It's the closest one to here, so it\nshouldn't be all that dangerous, but...",
+  "status": "reviewed"
+ },
+ "EEB9DFED": {
+  "en": "You just got here, so you haven't\npicked an inn yet, right?",
+  "status": "reviewed"
+ },
+ "F161D2E4": {
+  "en": "Then I doubt any big-name\nexplorers will join you...",
+  "status": "reviewed"
+ },
+ "F1FD1C1B": {
+  "en": "{C200}It may be cozy, but it is certainly\n{C200}quiet. It might be a good inn.",
+  "status": "reviewed"
+ },
+ "F4894054": {
+  "en": "Be careful all the same. Sorry to put\nthis on you. We're counting on you.",
+  "status": "reviewed"
+ },
+ "F7A2EEAC": {
+  "en": "...Wait, whoa! The sun's getting really\nlow!{EB00}\nIt'll be dark before we know it!",
+  "status": "reviewed"
+ },
+ "F8FD76A6": {
+  "en": "{C200}Some say it holds the entrance to\n{C200}the land of the gods...",
+  "status": "reviewed"
+ },
+ "FAB0F784": {
+  "en": "My, so that's what happened...!",
+  "status": "reviewed"
+ },
+ "FF27DEFB": {
+  "en": "You can get to the mystery\ndungeon from the lakeside. I'll show\nyou the way.",
+  "status": "reviewed"
+ }
+}

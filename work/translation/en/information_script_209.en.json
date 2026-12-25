@@ -1,0 +1,38 @@
+{
+ "46EBA3D5": {
+  "en": "So use Spread Tiles when you just\nwant to recover TP too.",
+  "status": "reviewed"
+ },
+ "8E3229DD": {
+  "en": "Have you ever seen {C102}red crystal tiles{C1FF}\nat the entrance to a room?{EB00} Those\nare {C102}Spread Tiles{C1FF}.",
+  "status": "reviewed"
+ },
+ "9729189C": {
+  "en": "Let me explain how to use a {C102}Spread\nTile{C1FF}. First...",
+  "status": "reviewed"
+ },
+ "A51F7A1E": {
+  "en": "Then the members in the corridor\nwill pop into the room in just {C102}one\nturn{C1FF}.",
+  "status": "reviewed"
+ },
+ "BC044B5F": {
+  "en": "Stand on it, then press the {D0E9}\n{C102}Button{C1FF}, or press the {D0E7} {C102}Button{C1FF} and\nchoose \"{C102}Party{C1FF},\" then \"{C102}Spread Out{C1FF}.\"",
+  "status": "reviewed"
+ },
+ "C173BF1A": {
+  "en": "It restores TP to {C102}all members{C1FF}, and\nmore of it than an ordinary Crystal\nTile does.",
+  "status": "reviewed"
+ },
+ "D8688E5B": {
+  "en": "But you can't use a Spread Tile over\nand over. It may break as you use it.{EB00}\nEven so, there's an upside.",
+  "status": "reviewed"
+ },
+ "EA5EECD9": {
+  "en": "At the entrance, only the leader can\nfight. With a {C102}Spread Tile{C1FF}, you fight\ntogether.{EB00} That's the advantage.",
+  "status": "reviewed"
+ },
+ "F345DD98": {
+  "en": "You can change the members'\npositions as often as you like.{EB00} Once\nyou've decided, press the {D0E5} {C102}Button{C1FF}.",
+  "status": "reviewed"
+ }
+}

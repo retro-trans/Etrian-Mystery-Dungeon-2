@@ -1,0 +1,26 @@
+{
+ "078B2EC2": {
+  "en": "Everyone can avoid traps in two\nways.{EB00} All use Eye Drops, or take a\n{C102}practice swing{C1FF} at a visible trap.",
+  "status": "reviewed"
+ },
+ "1E901F83": {
+  "en": "The wind from a {C102}practice swing{C1FF}\nblows away the dirt hiding a trap.{EB00}\nThen anyone can avoid it.",
+  "status": "reviewed"
+ },
+ "2CA67D01": {
+  "en": "For example, even if the leader uses\nEye Drops and avoids a trap, the\nother members will still step on it.",
+  "status": "reviewed"
+ },
+ "35BD4C40": {
+  "en": "You can see traps if you use {C102}Eye\nDrops{C1FF}.{EB00} But {C102}only the one who used\nthem{C1FF} can see the traps.",
+  "status": "reviewed"
+ },
+ "48CAB805": {
+  "en": "In places full of traps, like a monster\nhouse, take {C102}practice swings{C1FF} as you\nwalk. You'll be a lot safer.",
+  "status": "reviewed"
+ },
+ "51D18944": {
+  "en": "This technique matters more than\nyou'd think, and it helps you find\ntraps too.",
+  "status": "reviewed"
+ }
+}

@@ -1,0 +1,4991 @@
+{
+ "bar_cl010": {
+  "state": "redrawn",
+  "width": 512,
+  "height": 64
+ },
+ "bar_cl020": {
+  "state": "redrawn",
+  "width": 512,
+  "height": 64
+ },
+ "bar_cl030": {
+  "state": "redrawn",
+  "width": 512,
+  "height": 64
+ },
+ "bar_cl040": {
+  "state": "redrawn",
+  "width": 512,
+  "height": 64
+ },
+ "bar_cl050": {
+  "state": "redrawn",
+  "width": 512,
+  "height": 64
+ },
+ "bar_cl060": {
+  "state": "redrawn",
+  "width": 512,
+  "height": 64
+ },
+ "bar_cl070": {
+  "state": "redrawn",
+  "width": 512,
+  "height": 64
+ },
+ "bar_cl080": {
+  "state": "redrawn",
+  "width": 512,
+  "height": 64
+ },
+ "bar_cl090": {
+  "state": "redrawn",
+  "width": 512,
+  "height": 64
+ },
+ "bar_cl100": {
+  "state": "redrawn",
+  "width": 512,
+  "height": 64
+ },
+ "bar_cl110": {
+  "state": "redrawn",
+  "width": 512,
+  "height": 64
+ },
+ "bar_cl120": {
+  "state": "redrawn",
+  "width": 512,
+  "height": 64
+ },
+ "bar_cl130": {
+  "state": "redrawn",
+  "width": 512,
+  "height": 64
+ },
+ "bar_cl140": {
+  "state": "redrawn",
+  "width": 512,
+  "height": 64
+ },
+ "bar_cl150": {
+  "state": "redrawn",
+  "width": 512,
+  "height": 64
+ },
+ "bt_decision": {
+  "state": "redrawn",
+  "width": 128,
+  "height": 128,
+  "labels": [
+   {
+    "x": 12,
+    "y": 4,
+    "width": 72,
+    "height": 16,
+    "text": "OK"
+   },
+   {
+    "x": 12,
+    "y": 28,
+    "width": 72,
+    "height": 16,
+    "text": "OK"
+   },
+   {
+    "x": 12,
+    "y": 52,
+    "width": 72,
+    "height": 16,
+    "text": "Cancel"
+   },
+   {
+    "x": 12,
+    "y": 76,
+    "width": 72,
+    "height": 16,
+    "text": "Cancel"
+   }
+  ]
+ },
+ "bt_manual": {
+  "state": "redrawn",
+  "width": 512,
+  "height": 128,
+  "labels": [
+   {
+    "x": 10,
+    "y": 4,
+    "width": 76,
+    "height": 16,
+    "text": "Manual"
+   },
+   {
+    "x": 10,
+    "y": 28,
+    "width": 76,
+    "height": 16,
+    "text": "Manual"
+   },
+   {
+    "x": 10,
+    "y": 52,
+    "width": 76,
+    "height": 16,
+    "text": "Manual"
+   },
+   {
+    "x": 10,
+    "y": 76,
+    "width": 76,
+    "height": 16,
+    "text": "Manual"
+   },
+   {
+    "x": 106,
+    "y": 4,
+    "width": 76,
+    "height": 16,
+    "text": "View Skill"
+   },
+   {
+    "x": 106,
+    "y": 28,
+    "width": 76,
+    "height": 16,
+    "text": "View Skill"
+   },
+   {
+    "x": 106,
+    "y": 52,
+    "width": 76,
+    "height": 16,
+    "text": "View Skill"
+   },
+   {
+    "x": 106,
+    "y": 76,
+    "width": 76,
+    "height": 16,
+    "text": "View Skill"
+   },
+   {
+    "x": 202,
+    "y": 4,
+    "width": 76,
+    "height": 16,
+    "text": "Semi-Auto"
+   },
+   {
+    "x": 202,
+    "y": 28,
+    "width": 76,
+    "height": 16,
+    "text": "Semi-Auto"
+   },
+   {
+    "x": 202,
+    "y": 52,
+    "width": 76,
+    "height": 16,
+    "text": "Semi-Auto"
+   },
+   {
+    "x": 202,
+    "y": 76,
+    "width": 76,
+    "height": 16,
+    "text": "Semi-Auto"
+   },
+   {
+    "x": 298,
+    "y": 4,
+    "width": 39,
+    "height": 16,
+    "text": "Auto"
+   },
+   {
+    "x": 298,
+    "y": 28,
+    "width": 39,
+    "height": 16,
+    "text": "Auto"
+   },
+   {
+    "x": 298,
+    "y": 52,
+    "width": 76,
+    "height": 16,
+    "text": "Register"
+   },
+   {
+    "x": 298,
+    "y": 76,
+    "width": 76,
+    "height": 16,
+    "text": "Register"
+   },
+   {
+    "x": 298,
+    "y": 100,
+    "width": 76,
+    "height": 16,
+    "text": "Register"
+   },
+   {
+    "x": 394,
+    "y": 4,
+    "width": 39,
+    "height": 16,
+    "text": "Auto"
+   },
+   {
+    "x": 394,
+    "y": 28,
+    "width": 39,
+    "height": 16,
+    "text": "Auto"
+   },
+   {
+    "x": 394,
+    "y": 52,
+    "width": 76,
+    "height": 16,
+    "text": "Finish"
+   },
+   {
+    "x": 394,
+    "y": 76,
+    "width": 76,
+    "height": 16,
+    "text": "Finish"
+   }
+  ]
+ },
+ "bt_reward": {
+  "state": "redrawn",
+  "width": 128,
+  "height": 128,
+  "labels": [
+   {
+    "x": 12,
+    "y": 4,
+    "width": 72,
+    "height": 16,
+    "text": "Receive"
+   },
+   {
+    "x": 12,
+    "y": 28,
+    "width": 72,
+    "height": 16,
+    "text": "Receive"
+   },
+   {
+    "x": 12,
+    "y": 52,
+    "width": 72,
+    "height": 16,
+    "text": "Sell"
+   },
+   {
+    "x": 12,
+    "y": 76,
+    "width": 72,
+    "height": 16,
+    "text": "Sell"
+   }
+  ]
+ },
+ "bt_status": {
+  "state": "redrawn",
+  "width": 128,
+  "height": 128,
+  "labels": [
+   {
+    "x": 5,
+    "y": 20,
+    "width": 54,
+    "height": 15,
+    "text": "Status"
+   },
+   {
+    "x": 5,
+    "y": 60,
+    "width": 54,
+    "height": 15,
+    "text": "Back"
+   },
+   {
+    "x": 69,
+    "y": 20,
+    "width": 54,
+    "height": 15,
+    "text": "Status"
+   },
+   {
+    "x": 69,
+    "y": 60,
+    "width": 54,
+    "height": 15,
+    "text": "Back"
+   }
+  ]
+ },
+ "cit_capa": {
+  "state": "redrawn",
+  "width": 64,
+  "height": 64,
+  "labels": [
+   {
+    "x": 6,
+    "y": 3,
+    "width": 52,
+    "height": 15,
+    "text": "Forts"
+   },
+   {
+    "x": 6,
+    "y": 31,
+    "width": 52,
+    "height": 16,
+    "text": "Sent"
+   }
+  ]
+ },
+ "cit_floor": {
+  "state": "redrawn",
+  "width": 256,
+  "height": 128,
+  "labels": [
+   {
+    "x": 31,
+    "y": 15,
+    "width": 32,
+    "height": 17,
+    "text": "Switch"
+   }
+  ]
+ },
+ "cit_select": {
+  "state": "no-japanese",
+  "width": 256,
+  "height": 128
+ },
+ "cit_status": {
+  "state": "redrawn",
+  "width": 256,
+  "height": 256,
+  "labels": [
+   {
+    "x": 113,
+    "y": 8,
+    "width": 21,
+    "height": 14,
+    "text": "Send"
+   },
+   {
+    "x": 119,
+    "y": 22,
+    "width": 15,
+    "height": 16,
+    "text": ""
+   },
+   {
+    "x": 145,
+    "y": 8,
+    "width": 21,
+    "height": 14,
+    "text": "Send"
+   },
+   {
+    "x": 151,
+    "y": 22,
+    "width": 15,
+    "height": 16,
+    "text": ""
+   },
+   {
+    "x": 177,
+    "y": 8,
+    "width": 21,
+    "height": 14,
+    "text": "Send"
+   },
+   {
+    "x": 183,
+    "y": 22,
+    "width": 15,
+    "height": 16,
+    "text": ""
+   },
+   {
+    "x": 209,
+    "y": 8,
+    "width": 21,
+    "height": 14,
+    "text": "Send"
+   },
+   {
+    "x": 215,
+    "y": 22,
+    "width": 15,
+    "height": 16,
+    "text": ""
+   },
+   {
+    "x": 113,
+    "y": 200,
+    "width": 21,
+    "height": 14,
+    "text": "Send"
+   },
+   {
+    "x": 119,
+    "y": 214,
+    "width": 15,
+    "height": 16,
+    "text": ""
+   },
+   {
+    "x": 145,
+    "y": 200,
+    "width": 21,
+    "height": 14,
+    "text": "Send"
+   },
+   {
+    "x": 151,
+    "y": 214,
+    "width": 15,
+    "height": 16,
+    "text": ""
+   },
+   {
+    "x": 177,
+    "y": 200,
+    "width": 21,
+    "height": 14,
+    "text": "Send"
+   },
+   {
+    "x": 183,
+    "y": 214,
+    "width": 15,
+    "height": 16,
+    "text": ""
+   },
+   {
+    "x": 209,
+    "y": 200,
+    "width": 21,
+    "height": 14,
+    "text": "Send"
+   },
+   {
+    "x": 215,
+    "y": 214,
+    "width": 15,
+    "height": 16,
+    "text": ""
+   },
+   {
+    "x": 126,
+    "y": 152,
+    "width": 104,
+    "height": 30,
+    "text": "Labyrinth Map"
+   }
+  ]
+ },
+ "dlc_menu": {
+  "state": "redrawn",
+  "width": 512,
+  "height": 512,
+  "labels": [
+   {
+    "x": 260,
+    "y": 22,
+    "width": 48,
+    "height": 38,
+    "text": "Buy"
+   },
+   {
+    "x": 316,
+    "y": 22,
+    "width": 48,
+    "height": 38,
+    "text": "Buy"
+   },
+   {
+    "x": 372,
+    "y": 22,
+    "width": 48,
+    "height": 38,
+    "text": "Buy"
+   },
+   {
+    "x": 428,
+    "y": 22,
+    "width": 48,
+    "height": 38,
+    "text": "Delete"
+   },
+   {
+    "x": 260,
+    "y": 86,
+    "width": 48,
+    "height": 38,
+    "text": "Down-\nload"
+   },
+   {
+    "x": 316,
+    "y": 86,
+    "width": 48,
+    "height": 38,
+    "text": "Down-\nload"
+   },
+   {
+    "x": 372,
+    "y": 86,
+    "width": 48,
+    "height": 38,
+    "text": "Down-\nload"
+   },
+   {
+    "x": 428,
+    "y": 86,
+    "width": 48,
+    "height": 38,
+    "text": "Delete"
+   },
+   {
+    "x": 260,
+    "y": 150,
+    "width": 48,
+    "height": 38,
+    "text": "Add\nFunds"
+   },
+   {
+    "x": 316,
+    "y": 150,
+    "width": 48,
+    "height": 38,
+    "text": "Add\nFunds"
+   },
+   {
+    "x": 372,
+    "y": 150,
+    "width": 48,
+    "height": 38,
+    "text": "Add\nFunds"
+   },
+   {
+    "x": 428,
+    "y": 150,
+    "width": 48,
+    "height": 38,
+    "text": "Delete"
+   },
+   {
+    "x": 260,
+    "y": 212,
+    "width": 48,
+    "height": 20,
+    "text": "Close"
+   },
+   {
+    "x": 316,
+    "y": 212,
+    "width": 48,
+    "height": 20,
+    "text": "Close"
+   },
+   {
+    "x": 372,
+    "y": 212,
+    "width": 48,
+    "height": 20,
+    "text": "Close"
+   },
+   {
+    "x": 6,
+    "y": 196,
+    "width": 32,
+    "height": 16,
+    "text": "Price"
+   },
+   {
+    "x": 16,
+    "y": 220,
+    "width": 64,
+    "height": 16,
+    "text": "Bought"
+   },
+   {
+    "x": 16,
+    "y": 244,
+    "width": 64,
+    "height": 16,
+    "text": "Received"
+   },
+   {
+    "x": 160,
+    "y": 193,
+    "width": 48,
+    "height": 15,
+    "text": "Price"
+   },
+   {
+    "x": 131,
+    "y": 233,
+    "width": 104,
+    "height": 15,
+    "text": "Blocks Needed"
+   },
+   {
+    "x": 270,
+    "y": 260,
+    "width": 36,
+    "height": 17,
+    "text": "Funds"
+   },
+   {
+    "x": 270,
+    "y": 284,
+    "width": 36,
+    "height": 17,
+    "text": "Funds"
+   }
+  ]
+ },
+ "guide01": {
+  "state": "redrawn",
+  "width": 256,
+  "height": 512,
+  "labels": [
+   {
+    "x": 18,
+    "y": 1,
+    "width": 46,
+    "height": 15,
+    "text": "OK"
+   },
+   {
+    "x": 18,
+    "y": 17,
+    "width": 46,
+    "height": 15,
+    "text": "Enter"
+   },
+   {
+    "x": 18,
+    "y": 33,
+    "width": 46,
+    "height": 15,
+    "text": "List"
+   },
+   {
+    "x": 18,
+    "y": 49,
+    "width": 46,
+    "height": 15,
+    "text": "Play/Stop"
+   },
+   {
+    "x": 18,
+    "y": 65,
+    "width": 46,
+    "height": 15,
+    "text": "Attack"
+   },
+   {
+    "x": 18,
+    "y": 81,
+    "width": 46,
+    "height": 15,
+    "text": "Send"
+   },
+   {
+    "x": 18,
+    "y": 97,
+    "width": 46,
+    "height": 15,
+    "text": "Return"
+   },
+   {
+    "x": 18,
+    "y": 113,
+    "width": 46,
+    "height": 15,
+    "text": "Build"
+   },
+   {
+    "x": 18,
+    "y": 129,
+    "width": 46,
+    "height": 15,
+    "text": "Dismantle"
+   },
+   {
+    "x": 18,
+    "y": 145,
+    "width": 46,
+    "height": 15,
+    "text": "Cancel"
+   },
+   {
+    "x": 18,
+    "y": 161,
+    "width": 46,
+    "height": 15,
+    "text": "Back"
+   },
+   {
+    "x": 18,
+    "y": 177,
+    "width": 46,
+    "height": 15,
+    "text": "End"
+   },
+   {
+    "x": 18,
+    "y": 193,
+    "width": 46,
+    "height": 15,
+    "text": "Change"
+   },
+   {
+    "x": 18,
+    "y": 209,
+    "width": 46,
+    "height": 15,
+    "text": "Finish"
+   },
+   {
+    "x": 18,
+    "y": 225,
+    "width": 46,
+    "height": 15,
+    "text": "Arrange"
+   },
+   {
+    "x": 18,
+    "y": 241,
+    "width": 46,
+    "height": 15,
+    "text": "Sections"
+   },
+   {
+    "x": 82,
+    "y": 1,
+    "width": 46,
+    "height": 15,
+    "text": "Rename"
+   },
+   {
+    "x": 82,
+    "y": 17,
+    "width": 46,
+    "height": 15,
+    "text": "All at once"
+   },
+   {
+    "x": 82,
+    "y": 33,
+    "width": 46,
+    "height": 15,
+    "text": "Fort List"
+   },
+   {
+    "x": 82,
+    "y": 49,
+    "width": 46,
+    "height": 15,
+    "text": "Delete"
+   },
+   {
+    "x": 82,
+    "y": 65,
+    "width": 46,
+    "height": 15,
+    "text": "All"
+   },
+   {
+    "x": 82,
+    "y": 81,
+    "width": 46,
+    "height": 15,
+    "text": "Best Gear"
+   },
+   {
+    "x": 82,
+    "y": 97,
+    "width": 46,
+    "height": 15,
+    "text": "Move"
+   },
+   {
+    "x": 82,
+    "y": 113,
+    "width": 46,
+    "height": 15,
+    "text": "Same as last"
+   },
+   {
+    "x": 82,
+    "y": 129,
+    "width": 46,
+    "height": 15,
+    "text": "Tidy"
+   },
+   {
+    "x": 82,
+    "y": 145,
+    "width": 46,
+    "height": 15,
+    "text": "Sort"
+   },
+   {
+    "x": 82,
+    "y": 161,
+    "width": 46,
+    "height": 15,
+    "text": "Skills"
+   },
+   {
+    "x": 82,
+    "y": 177,
+    "width": 46,
+    "height": 15,
+    "text": "Info"
+   },
+   {
+    "x": 82,
+    "y": 193,
+    "width": 46,
+    "height": 15,
+    "text": "Grid"
+   },
+   {
+    "x": 82,
+    "y": 209,
+    "width": 46,
+    "height": 15,
+    "text": "Get"
+   },
+   {
+    "x": 82,
+    "y": 225,
+    "width": 46,
+    "height": 15,
+    "text": "Set Skills"
+   },
+   {
+    "x": 106,
+    "y": 241,
+    "width": 22,
+    "height": 15,
+    "text": "Set"
+   },
+   {
+    "x": 18,
+    "y": 257,
+    "width": 46,
+    "height": 15,
+    "text": "Select"
+   },
+   {
+    "x": 18,
+    "y": 273,
+    "width": 46,
+    "height": 15,
+    "text": "Select"
+   },
+   {
+    "x": 18,
+    "y": 289,
+    "width": 46,
+    "height": 15,
+    "text": "Page"
+   },
+   {
+    "x": 18,
+    "y": 305,
+    "width": 46,
+    "height": 15,
+    "text": "Move"
+   },
+   {
+    "x": 18,
+    "y": 321,
+    "width": 46,
+    "height": 15,
+    "text": "Cursor"
+   },
+   {
+    "x": 33,
+    "y": 337,
+    "width": 31,
+    "height": 15,
+    "text": "Switch"
+   },
+   {
+    "x": 18,
+    "y": 353,
+    "width": 46,
+    "height": 15,
+    "text": "Chg. Leader"
+   },
+   {
+    "x": 18,
+    "y": 369,
+    "width": 46,
+    "height": 15,
+    "text": "Chg. Leader"
+   },
+   {
+    "x": 29,
+    "y": 385,
+    "width": 35,
+    "height": 15,
+    "text": "Store"
+   },
+   {
+    "x": 29,
+    "y": 401,
+    "width": 35,
+    "height": 15,
+    "text": "Buy"
+   },
+   {
+    "x": 29,
+    "y": 417,
+    "width": 35,
+    "height": 15,
+    "text": "Sell"
+   },
+   {
+    "x": 29,
+    "y": 433,
+    "width": 35,
+    "height": 15,
+    "text": "Report"
+   },
+   {
+    "x": 28,
+    "y": 449,
+    "width": 36,
+    "height": 15,
+    "text": "Help"
+   },
+   {
+    "x": 28,
+    "y": 465,
+    "width": 36,
+    "height": 15,
+    "text": "Fort"
+   },
+   {
+    "x": 82,
+    "y": 257,
+    "width": 46,
+    "height": 15,
+    "text": "Next Set"
+   },
+   {
+    "x": 82,
+    "y": 273,
+    "width": 46,
+    "height": 15,
+    "text": "Seals"
+   },
+   {
+    "x": 82,
+    "y": 289,
+    "width": 46,
+    "height": 15,
+    "text": "Switch"
+   },
+   {
+    "x": 82,
+    "y": 305,
+    "width": 46,
+    "height": 15,
+    "text": "Move"
+   },
+   {
+    "x": 92,
+    "y": 321,
+    "width": 36,
+    "height": 15,
+    "text": "Tabs"
+   },
+   {
+    "x": 98,
+    "y": 337,
+    "width": 30,
+    "height": 15,
+    "text": "Rotate"
+   },
+   {
+    "x": 82,
+    "y": 353,
+    "width": 46,
+    "height": 15,
+    "text": "Remove"
+   },
+   {
+    "x": 82,
+    "y": 369,
+    "width": 46,
+    "height": 15,
+    "text": "Fort Gear"
+   },
+   {
+    "x": 93,
+    "y": 385,
+    "width": 35,
+    "height": 15,
+    "text": "Quest"
+   },
+   {
+    "x": 93,
+    "y": 401,
+    "width": 35,
+    "height": 15,
+    "text": "Ask"
+   },
+   {
+    "x": 93,
+    "y": 417,
+    "width": 35,
+    "height": 15,
+    "text": "Mission"
+   },
+   {
+    "x": 93,
+    "y": 433,
+    "width": 35,
+    "height": 15,
+    "text": "Touch"
+   },
+   {
+    "x": 82,
+    "y": 449,
+    "width": 46,
+    "height": 15,
+    "text": "Scroll"
+   },
+   {
+    "x": 82,
+    "y": 465,
+    "width": 46,
+    "height": 15,
+    "text": "Shortcut"
+   },
+   {
+    "x": 28,
+    "y": 481,
+    "width": 56,
+    "height": 15,
+    "text": "Menu"
+   },
+   {
+    "x": 27,
+    "y": 497,
+    "width": 61,
+    "height": 15,
+    "text": "Submenu"
+   },
+   {
+    "x": 132,
+    "y": 16,
+    "width": 60,
+    "height": 16,
+    "text": "Diagonal"
+   },
+   {
+    "x": 132,
+    "y": 48,
+    "width": 60,
+    "height": 16,
+    "text": "Turn"
+   },
+   {
+    "x": 132,
+    "y": 80,
+    "width": 60,
+    "height": 16,
+    "text": "Look Around"
+   },
+   {
+    "x": 132,
+    "y": 112,
+    "width": 60,
+    "height": 16,
+    "text": "Msg. Log"
+   },
+   {
+    "x": 132,
+    "y": 144,
+    "width": 60,
+    "height": 16,
+    "text": "Wait"
+   },
+   {
+    "x": 132,
+    "y": 176,
+    "width": 60,
+    "height": 16,
+    "text": "Dash"
+   },
+   {
+    "x": 132,
+    "y": 208,
+    "width": 60,
+    "height": 16,
+    "text": "Chg. Leader"
+   },
+   {
+    "x": 132,
+    "y": 240,
+    "width": 60,
+    "height": 16,
+    "text": "Spread Out"
+   },
+   {
+    "x": 196,
+    "y": 16,
+    "width": 60,
+    "height": 16,
+    "text": "Show Guide"
+   },
+   {
+    "x": 196,
+    "y": 48,
+    "width": 60,
+    "height": 16,
+    "text": "Next Guide"
+   },
+   {
+    "x": 196,
+    "y": 80,
+    "width": 60,
+    "height": 16,
+    "text": "Next Guide"
+   },
+   {
+    "x": 196,
+    "y": 112,
+    "width": 60,
+    "height": 16,
+    "text": "Set Skill"
+   },
+   {
+    "x": 196,
+    "y": 240,
+    "width": 60,
+    "height": 16,
+    "text": "Turn Page"
+   },
+   {
+    "x": 210,
+    "y": 129,
+    "width": 46,
+    "height": 15,
+    "text": "Tap:"
+   },
+   {
+    "x": 196,
+    "y": 144,
+    "width": 60,
+    "height": 16,
+    "text": "Item"
+   },
+   {
+    "x": 210,
+    "y": 161,
+    "width": 46,
+    "height": 15,
+    "text": "Edit"
+   },
+   {
+    "x": 196,
+    "y": 176,
+    "width": 60,
+    "height": 16,
+    "text": "Message"
+   },
+   {
+    "x": 210,
+    "y": 193,
+    "width": 46,
+    "height": 15,
+    "text": "Welcome"
+   },
+   {
+    "x": 196,
+    "y": 208,
+    "width": 60,
+    "height": 16,
+    "text": "Explorer"
+   },
+   {
+    "x": 132,
+    "y": 272,
+    "width": 60,
+    "height": 16,
+    "text": "Character"
+   },
+   {
+    "x": 132,
+    "y": 304,
+    "width": 60,
+    "height": 16,
+    "text": "Change Floor"
+   },
+   {
+    "x": 132,
+    "y": 336,
+    "width": 60,
+    "height": 16,
+    "text": "Change Card"
+   },
+   {
+    "x": 196,
+    "y": 272,
+    "width": 60,
+    "height": 16,
+    "text": "Turn Page"
+   },
+   {
+    "x": 210,
+    "y": 289,
+    "width": 46,
+    "height": 15,
+    "text": "Change"
+   },
+   {
+    "x": 196,
+    "y": 304,
+    "width": 60,
+    "height": 16,
+    "text": "Auto Mode"
+   },
+   {
+    "x": 156,
+    "y": 353,
+    "width": 58,
+    "height": 15,
+    "text": "Subclass"
+   },
+   {
+    "x": 156,
+    "y": 368,
+    "width": 58,
+    "height": 16,
+    "text": "Skill List"
+   },
+   {
+    "x": 146,
+    "y": 385,
+    "width": 46,
+    "height": 15,
+    "text": "Set Char."
+   },
+   {
+    "x": 146,
+    "y": 401,
+    "width": 46,
+    "height": 15,
+    "text": "Action"
+   },
+   {
+    "x": 146,
+    "y": 417,
+    "width": 46,
+    "height": 15,
+    "text": "Place"
+   },
+   {
+    "x": 146,
+    "y": 433,
+    "width": 46,
+    "height": 15,
+    "text": "View"
+   },
+   {
+    "x": 146,
+    "y": 449,
+    "width": 46,
+    "height": 15,
+    "text": "Add Card"
+   },
+   {
+    "x": 210,
+    "y": 385,
+    "width": 46,
+    "height": 15,
+    "text": "Reset"
+   },
+   {
+    "x": 210,
+    "y": 401,
+    "width": 46,
+    "height": 15,
+    "text": "Chg. List"
+   },
+   {
+    "x": 210,
+    "y": 417,
+    "width": 46,
+    "height": 15,
+    "text": "Auto Fill"
+   },
+   {
+    "x": 210,
+    "y": 433,
+    "width": 46,
+    "height": 15,
+    "text": "Options"
+   },
+   {
+    "x": 210,
+    "y": 449,
+    "width": 46,
+    "height": 15,
+    "text": "Turn Off"
+   },
+   {
+    "x": 210,
+    "y": 465,
+    "width": 46,
+    "height": 15,
+    "text": "Skill List"
+   },
+   {
+    "x": 210,
+    "y": 481,
+    "width": 46,
+    "height": 15,
+    "text": "Effects"
+   },
+   {
+    "x": 156,
+    "y": 497,
+    "width": 50,
+    "height": 15,
+    "text": "Status"
+   }
+  ]
+ },
+ "guide02": {
+  "state": "redrawn",
+  "width": 128,
+  "height": 256,
+  "labels": [
+   {
+    "x": 20,
+    "y": 1,
+    "width": 107,
+    "height": 15,
+    "text": "Add New Cards"
+   },
+   {
+    "x": 35,
+    "y": 17,
+    "width": 92,
+    "height": 15,
+    "text": "Next Menu"
+   },
+   {
+    "x": 35,
+    "y": 33,
+    "width": 92,
+    "height": 15,
+    "text": "Change Leader"
+   },
+   {
+    "x": 35,
+    "y": 49,
+    "width": 92,
+    "height": 15,
+    "text": "Spread ON/OFF"
+   },
+   {
+    "x": 67,
+    "y": 65,
+    "width": 60,
+    "height": 15,
+    "text": "Enter Name"
+   },
+   {
+    "x": 94,
+    "y": 81,
+    "width": 33,
+    "height": 15,
+    "text": "Enter"
+   },
+   {
+    "x": 82,
+    "y": 97,
+    "width": 45,
+    "height": 15,
+    "text": "Tabs"
+   },
+   {
+    "x": 82,
+    "y": 113,
+    "width": 45,
+    "height": 15,
+    "text": "Rotate"
+   },
+   {
+    "x": 67,
+    "y": 129,
+    "width": 60,
+    "height": 15,
+    "text": "Action"
+   },
+   {
+    "x": 31,
+    "y": 145,
+    "width": 96,
+    "height": 15,
+    "text": "Switch Class"
+   },
+   {
+    "x": 53,
+    "y": 236,
+    "width": 74,
+    "height": 17,
+    "text": "Message Link"
+   }
+  ]
+ },
+ "guide03": {
+  "state": "redrawn",
+  "width": 128,
+  "height": 128,
+  "labels": [
+   {
+    "x": 19,
+    "y": 1,
+    "width": 44,
+    "height": 15,
+    "text": "Retake"
+   },
+   {
+    "x": 19,
+    "y": 17,
+    "width": 44,
+    "height": 15,
+    "text": "Accepted"
+   },
+   {
+    "x": 19,
+    "y": 33,
+    "width": 44,
+    "height": 15,
+    "text": "Received"
+   },
+   {
+    "x": 19,
+    "y": 49,
+    "width": 44,
+    "height": 15,
+    "text": "Achieved"
+   },
+   {
+    "x": 19,
+    "y": 65,
+    "width": 44,
+    "height": 15,
+    "text": "Reported"
+   }
+  ]
+ },
+ "key_board000": {
+  "state": "redrawn",
+  "width": 1024,
+  "height": 512,
+  "labels": [
+   {
+    "x": 328,
+    "y": 112,
+    "width": 44,
+    "height": 18,
+    "text": "Conv."
+   },
+   {
+    "x": 328,
+    "y": 272,
+    "width": 44,
+    "height": 18,
+    "text": "Conv."
+   }
+  ]
+ },
+ "key_kana": {
+  "state": "kana-keys",
+  "width": 32,
+  "height": 128
+ },
+ "shop": {
+  "state": "no-japanese",
+  "width": 64,
+  "height": 64
+ },
+ "sk_cus_cl": {
+  "state": "redrawn",
+  "width": 128,
+  "height": 256,
+  "labels": [
+   {
+    "x": 1,
+    "y": 1,
+    "width": 85,
+    "height": 15,
+    "text": "Landsknecht"
+   },
+   {
+    "x": 1,
+    "y": 17,
+    "width": 85,
+    "height": 15,
+    "text": "Protector"
+   },
+   {
+    "x": 1,
+    "y": 33,
+    "width": 85,
+    "height": 15,
+    "text": "Gunner"
+   },
+   {
+    "x": 1,
+    "y": 49,
+    "width": 85,
+    "height": 15,
+    "text": "Runemaster"
+   },
+   {
+    "x": 1,
+    "y": 65,
+    "width": 85,
+    "height": 15,
+    "text": "Medic"
+   },
+   {
+    "x": 1,
+    "y": 81,
+    "width": 85,
+    "height": 15,
+    "text": "Dancer"
+   },
+   {
+    "x": 1,
+    "y": 97,
+    "width": 85,
+    "height": 15,
+    "text": "Hexer"
+   },
+   {
+    "x": 1,
+    "y": 113,
+    "width": 85,
+    "height": 15,
+    "text": "Ninja"
+   },
+   {
+    "x": 1,
+    "y": 129,
+    "width": 85,
+    "height": 15,
+    "text": "Sovereign"
+   },
+   {
+    "x": 1,
+    "y": 145,
+    "width": 85,
+    "height": 15,
+    "text": "Sovereign"
+   },
+   {
+    "x": 1,
+    "y": 161,
+    "width": 85,
+    "height": 15,
+    "text": "Wanderer"
+   },
+   {
+    "x": 1,
+    "y": 177,
+    "width": 85,
+    "height": 15,
+    "text": "Alchemist"
+   },
+   {
+    "x": 1,
+    "y": 193,
+    "width": 85,
+    "height": 15,
+    "text": "Monk"
+   },
+   {
+    "x": 1,
+    "y": 209,
+    "width": 85,
+    "height": 15,
+    "text": "Pirate"
+   },
+   {
+    "x": 1,
+    "y": 225,
+    "width": 85,
+    "height": 15,
+    "text": "Farmer"
+   },
+   {
+    "x": 1,
+    "y": 241,
+    "width": 85,
+    "height": 15,
+    "text": "Kenkaku"
+   }
+  ]
+ },
+ "specialpanel": {
+  "state": "no-japanese",
+  "width": 128,
+  "height": 256
+ },
+ "sys00_black": {
+  "state": "no-japanese",
+  "width": 512,
+  "height": 256
+ },
+ "sys01_white": {
+  "state": "no-japanese",
+  "width": 512,
+  "height": 256
+ },
+ "sys02_blue": {
+  "state": "no-japanese",
+  "width": 512,
+  "height": 256
+ },
+ "sys03_red": {
+  "state": "no-japanese",
+  "width": 512,
+  "height": 256
+ },
+ "sys10_caution": {
+  "state": "redrawn",
+  "width": 512,
+  "height": 256
+ },
+ "sys_miss": {
+  "state": "no-japanese",
+  "width": 128,
+  "height": 32
+ },
+ "tab_all": {
+  "state": "redrawn",
+  "width": 256,
+  "height": 64,
+  "labels": [
+   {
+    "x": 6,
+    "y": 2,
+    "width": 132,
+    "height": 15,
+    "text": "Equipment & Items"
+   },
+   {
+    "x": 6,
+    "y": 34,
+    "width": 132,
+    "height": 15,
+    "text": "Equipment & Items"
+   },
+   {
+    "x": 147,
+    "y": 2,
+    "width": 26,
+    "height": 15,
+    "text": "Feet"
+   },
+   {
+    "x": 147,
+    "y": 34,
+    "width": 26,
+    "height": 15,
+    "text": "Feet"
+   },
+   {
+    "x": 127,
+    "y": 18,
+    "width": 14,
+    "height": 13,
+    "text": ""
+   },
+   {
+    "x": 160,
+    "y": 18,
+    "width": 13,
+    "height": 13,
+    "text": ""
+   },
+   {
+    "x": 127,
+    "y": 50,
+    "width": 14,
+    "height": 13,
+    "text": ""
+   },
+   {
+    "x": 160,
+    "y": 50,
+    "width": 13,
+    "height": 13,
+    "text": ""
+   }
+  ]
+ },
+ "tab_bar01": {
+  "state": "redrawn",
+  "width": 256,
+  "height": 64,
+  "labels": [
+   {
+    "x": 2,
+    "y": 18,
+    "width": 50,
+    "height": 14,
+    "text": "Requests"
+   },
+   {
+    "x": 66,
+    "y": 18,
+    "width": 50,
+    "height": 14,
+    "text": "Done"
+   },
+   {
+    "x": 130,
+    "y": 18,
+    "width": 50,
+    "height": 14,
+    "text": "Requests"
+   },
+   {
+    "x": 194,
+    "y": 18,
+    "width": 50,
+    "height": 14,
+    "text": "Done"
+   }
+  ]
+ },
+ "tab_dic_i": {
+  "state": "redrawn",
+  "width": 256,
+  "height": 64,
+  "labels": [
+   {
+    "x": 2,
+    "y": 18,
+    "width": 28,
+    "height": 14,
+    "text": "Wpn"
+   },
+   {
+    "x": 34,
+    "y": 18,
+    "width": 28,
+    "height": 14,
+    "text": "Armor"
+   },
+   {
+    "x": 66,
+    "y": 18,
+    "width": 28,
+    "height": 14,
+    "text": "Acc."
+   },
+   {
+    "x": 98,
+    "y": 18,
+    "width": 28,
+    "height": 14,
+    "text": "Use"
+   },
+   {
+    "x": 2,
+    "y": 50,
+    "width": 26,
+    "height": 14,
+    "text": "Mat."
+   },
+   {
+    "x": 130,
+    "y": 18,
+    "width": 28,
+    "height": 14,
+    "text": "Wpn"
+   },
+   {
+    "x": 162,
+    "y": 18,
+    "width": 28,
+    "height": 14,
+    "text": "Armor"
+   },
+   {
+    "x": 194,
+    "y": 18,
+    "width": 28,
+    "height": 14,
+    "text": "Acc."
+   },
+   {
+    "x": 226,
+    "y": 18,
+    "width": 28,
+    "height": 14,
+    "text": "Use"
+   },
+   {
+    "x": 130,
+    "y": 50,
+    "width": 26,
+    "height": 14,
+    "text": "Mat."
+   }
+  ]
+ },
+ "tab_dic_m": {
+  "state": "no-japanese",
+  "width": 256,
+  "height": 64
+ },
+ "tab_dun": {
+  "state": "redrawn",
+  "width": 256,
+  "height": 32,
+  "labels": [
+   {
+    "x": 2,
+    "y": 2,
+    "width": 67,
+    "height": 14,
+    "text": "Mystery -"
+   },
+   {
+    "x": 74,
+    "y": 2,
+    "width": 52,
+    "height": 14,
+    "text": "Mystery"
+   },
+   {
+    "x": 2,
+    "y": 18,
+    "width": 60,
+    "height": 14,
+    "text": "Mystery +"
+   },
+   {
+    "x": 130,
+    "y": 2,
+    "width": 67,
+    "height": 14,
+    "text": "Mystery -"
+   },
+   {
+    "x": 202,
+    "y": 2,
+    "width": 52,
+    "height": 14,
+    "text": "Mystery"
+   },
+   {
+    "x": 130,
+    "y": 18,
+    "width": 60,
+    "height": 14,
+    "text": "Mystery +"
+   }
+  ]
+ },
+ "tab_guild": {
+  "state": "redrawn",
+  "width": 128,
+  "height": 128,
+  "labels": [
+   {
+    "x": 2,
+    "y": 50,
+    "width": 35,
+    "height": 13,
+    "text": "Basic"
+   },
+   {
+    "x": 2,
+    "y": 82,
+    "width": 35,
+    "height": 13,
+    "text": "Explorer"
+   },
+   {
+    "x": 2,
+    "y": 114,
+    "width": 35,
+    "height": 13,
+    "text": "Search"
+   },
+   {
+    "x": 66,
+    "y": 50,
+    "width": 35,
+    "height": 13,
+    "text": "Basic"
+   },
+   {
+    "x": 66,
+    "y": 82,
+    "width": 35,
+    "height": 13,
+    "text": "Explorer"
+   },
+   {
+    "x": 66,
+    "y": 114,
+    "width": 35,
+    "height": 13,
+    "text": "Search"
+   }
+  ]
+ },
+ "tab_labo_r": {
+  "state": "redrawn",
+  "width": 256,
+  "height": 32,
+  "labels": [
+   {
+    "x": 66,
+    "y": 18,
+    "width": 50,
+    "height": 14,
+    "text": "List"
+   },
+   {
+    "x": 194,
+    "y": 18,
+    "width": 50,
+    "height": 14,
+    "text": "List"
+   }
+  ]
+ },
+ "tab_list01": {
+  "state": "redrawn",
+  "width": 256,
+  "height": 128,
+  "labels": [
+   {
+    "x": 2,
+    "y": 2,
+    "width": 50,
+    "height": 14,
+    "text": "Items"
+   },
+   {
+    "x": 114,
+    "y": 2,
+    "width": 12,
+    "height": 14,
+    "text": "I"
+   },
+   {
+    "x": 2,
+    "y": 18,
+    "width": 35,
+    "height": 14,
+    "text": "Mat."
+   },
+   {
+    "x": 114,
+    "y": 18,
+    "width": 12,
+    "height": 14,
+    "text": "M"
+   },
+   {
+    "x": 2,
+    "y": 34,
+    "width": 50,
+    "height": 14,
+    "text": "Key Items"
+   },
+   {
+    "x": 114,
+    "y": 34,
+    "width": 12,
+    "height": 14,
+    "text": "K"
+   },
+   {
+    "x": 2,
+    "y": 50,
+    "width": 26,
+    "height": 14,
+    "text": "Feet"
+   },
+   {
+    "x": 114,
+    "y": 50,
+    "width": 12,
+    "height": 14,
+    "text": "F"
+   },
+   {
+    "x": 2,
+    "y": 66,
+    "width": 51,
+    "height": 14,
+    "text": "Items"
+   },
+   {
+    "x": 41,
+    "y": 81,
+    "width": 12,
+    "height": 14,
+    "text": ""
+   },
+   {
+    "x": 66,
+    "y": 66,
+    "width": 42,
+    "height": 14,
+    "text": "Key"
+   },
+   {
+    "x": 95,
+    "y": 81,
+    "width": 14,
+    "height": 14,
+    "text": ""
+   },
+   {
+    "x": 2,
+    "y": 98,
+    "width": 35,
+    "height": 14,
+    "text": "Mat."
+   },
+   {
+    "x": 25,
+    "y": 113,
+    "width": 13,
+    "height": 14,
+    "text": ""
+   },
+   {
+    "x": 66,
+    "y": 98,
+    "width": 26,
+    "height": 14,
+    "text": "Feet"
+   },
+   {
+    "x": 81,
+    "y": 113,
+    "width": 12,
+    "height": 14,
+    "text": ""
+   },
+   {
+    "x": 130,
+    "y": 2,
+    "width": 50,
+    "height": 14,
+    "text": "Items"
+   },
+   {
+    "x": 242,
+    "y": 2,
+    "width": 12,
+    "height": 14,
+    "text": "I"
+   },
+   {
+    "x": 130,
+    "y": 18,
+    "width": 35,
+    "height": 14,
+    "text": "Mat."
+   },
+   {
+    "x": 242,
+    "y": 18,
+    "width": 12,
+    "height": 14,
+    "text": "M"
+   },
+   {
+    "x": 130,
+    "y": 34,
+    "width": 50,
+    "height": 14,
+    "text": "Key Items"
+   },
+   {
+    "x": 242,
+    "y": 34,
+    "width": 12,
+    "height": 14,
+    "text": "K"
+   },
+   {
+    "x": 130,
+    "y": 50,
+    "width": 26,
+    "height": 14,
+    "text": "Feet"
+   },
+   {
+    "x": 242,
+    "y": 50,
+    "width": 12,
+    "height": 14,
+    "text": "F"
+   },
+   {
+    "x": 130,
+    "y": 66,
+    "width": 51,
+    "height": 14,
+    "text": "Items"
+   },
+   {
+    "x": 169,
+    "y": 81,
+    "width": 12,
+    "height": 14,
+    "text": ""
+   },
+   {
+    "x": 194,
+    "y": 66,
+    "width": 42,
+    "height": 14,
+    "text": "Key"
+   },
+   {
+    "x": 223,
+    "y": 81,
+    "width": 14,
+    "height": 14,
+    "text": ""
+   },
+   {
+    "x": 130,
+    "y": 98,
+    "width": 35,
+    "height": 14,
+    "text": "Mat."
+   },
+   {
+    "x": 153,
+    "y": 113,
+    "width": 13,
+    "height": 14,
+    "text": ""
+   },
+   {
+    "x": 194,
+    "y": 98,
+    "width": 26,
+    "height": 14,
+    "text": "Feet"
+   },
+   {
+    "x": 209,
+    "y": 113,
+    "width": 12,
+    "height": 14,
+    "text": ""
+   }
+  ]
+ },
+ "tab_name_e": {
+  "state": "redrawn",
+  "width": 128,
+  "height": 128,
+  "labels": [
+   {
+    "x": 4,
+    "y": 34,
+    "width": 45,
+    "height": 13,
+    "text": "Symbol"
+   },
+   {
+    "x": 4,
+    "y": 50,
+    "width": 45,
+    "height": 13,
+    "text": "Kanji"
+   },
+   {
+    "x": 4,
+    "y": 66,
+    "width": 45,
+    "height": 13,
+    "text": "Dict."
+   },
+   {
+    "x": 68,
+    "y": 34,
+    "width": 45,
+    "height": 13,
+    "text": "Symbol"
+   },
+   {
+    "x": 68,
+    "y": 50,
+    "width": 45,
+    "height": 13,
+    "text": "Kanji"
+   },
+   {
+    "x": 68,
+    "y": 66,
+    "width": 45,
+    "height": 13,
+    "text": "Dict."
+   }
+  ]
+ },
+ "tab_shop01": {
+  "state": "redrawn",
+  "width": 256,
+  "height": 128,
+  "labels": [
+   {
+    "x": 2,
+    "y": 1,
+    "width": 34,
+    "height": 14,
+    "text": "Weapon"
+   },
+   {
+    "x": 65,
+    "y": 1,
+    "width": 12,
+    "height": 14,
+    "text": "W"
+   },
+   {
+    "x": 2,
+    "y": 17,
+    "width": 34,
+    "height": 14,
+    "text": "Armor"
+   },
+   {
+    "x": 65,
+    "y": 17,
+    "width": 12,
+    "height": 14,
+    "text": "A"
+   },
+   {
+    "x": 2,
+    "y": 33,
+    "width": 59,
+    "height": 14,
+    "text": "Accessory"
+   },
+   {
+    "x": 65,
+    "y": 33,
+    "width": 12,
+    "height": 14,
+    "text": "Ac"
+   },
+   {
+    "x": 2,
+    "y": 49,
+    "width": 43,
+    "height": 14,
+    "text": "Items"
+   },
+   {
+    "x": 65,
+    "y": 49,
+    "width": 12,
+    "height": 14,
+    "text": "It"
+   },
+   {
+    "x": 2,
+    "y": 65,
+    "width": 43,
+    "height": 14,
+    "text": "Gear"
+   },
+   {
+    "x": 65,
+    "y": 65,
+    "width": 12,
+    "height": 14,
+    "text": "G"
+   },
+   {
+    "x": 2,
+    "y": 81,
+    "width": 19,
+    "height": 14,
+    "text": "Shd"
+   },
+   {
+    "x": 65,
+    "y": 81,
+    "width": 12,
+    "height": 14,
+    "text": "Sh"
+   },
+   {
+    "x": 2,
+    "y": 97,
+    "width": 28,
+    "height": 14,
+    "text": "Stock"
+   },
+   {
+    "x": 65,
+    "y": 97,
+    "width": 12,
+    "height": 14,
+    "text": "St"
+   },
+   {
+    "x": 2,
+    "y": 113,
+    "width": 43,
+    "height": 14,
+    "text": "Bag"
+   },
+   {
+    "x": 65,
+    "y": 113,
+    "width": 12,
+    "height": 14,
+    "text": "B"
+   },
+   {
+    "x": 130,
+    "y": 1,
+    "width": 34,
+    "height": 14,
+    "text": "Weapon"
+   },
+   {
+    "x": 193,
+    "y": 1,
+    "width": 12,
+    "height": 14,
+    "text": "W"
+   },
+   {
+    "x": 130,
+    "y": 17,
+    "width": 34,
+    "height": 14,
+    "text": "Armor"
+   },
+   {
+    "x": 193,
+    "y": 17,
+    "width": 12,
+    "height": 14,
+    "text": "A"
+   },
+   {
+    "x": 130,
+    "y": 33,
+    "width": 59,
+    "height": 14,
+    "text": "Accessory"
+   },
+   {
+    "x": 193,
+    "y": 33,
+    "width": 12,
+    "height": 14,
+    "text": "Ac"
+   },
+   {
+    "x": 130,
+    "y": 49,
+    "width": 43,
+    "height": 14,
+    "text": "Items"
+   },
+   {
+    "x": 193,
+    "y": 49,
+    "width": 12,
+    "height": 14,
+    "text": "It"
+   },
+   {
+    "x": 130,
+    "y": 65,
+    "width": 43,
+    "height": 14,
+    "text": "Gear"
+   },
+   {
+    "x": 193,
+    "y": 65,
+    "width": 12,
+    "height": 14,
+    "text": "G"
+   },
+   {
+    "x": 130,
+    "y": 81,
+    "width": 19,
+    "height": 14,
+    "text": "Shd"
+   },
+   {
+    "x": 193,
+    "y": 81,
+    "width": 12,
+    "height": 14,
+    "text": "Sh"
+   },
+   {
+    "x": 130,
+    "y": 97,
+    "width": 28,
+    "height": 14,
+    "text": "Stock"
+   },
+   {
+    "x": 193,
+    "y": 97,
+    "width": 12,
+    "height": 14,
+    "text": "St"
+   },
+   {
+    "x": 130,
+    "y": 113,
+    "width": 43,
+    "height": 14,
+    "text": "Bag"
+   },
+   {
+    "x": 193,
+    "y": 113,
+    "width": 12,
+    "height": 14,
+    "text": "B"
+   }
+  ]
+ },
+ "tab_sk": {
+  "state": "redrawn",
+  "width": 256,
+  "height": 32,
+  "labels": [
+   {
+    "x": 2,
+    "y": 2,
+    "width": 35,
+    "height": 14,
+    "text": "Skill"
+   },
+   {
+    "x": 42,
+    "y": 2,
+    "width": 74,
+    "height": 14,
+    "text": "Shortcut"
+   },
+   {
+    "x": 2,
+    "y": 18,
+    "width": 43,
+    "height": 14,
+    "text": "Blast"
+   },
+   {
+    "x": 130,
+    "y": 2,
+    "width": 35,
+    "height": 14,
+    "text": "Skill"
+   },
+   {
+    "x": 170,
+    "y": 2,
+    "width": 74,
+    "height": 14,
+    "text": "Shortcut"
+   },
+   {
+    "x": 130,
+    "y": 18,
+    "width": 43,
+    "height": 14,
+    "text": "Blast"
+   }
+  ]
+ },
+ "tab_status": {
+  "state": "redrawn",
+  "width": 256,
+  "height": 32,
+  "labels": [
+   {
+    "x": 2,
+    "y": 2,
+    "width": 59,
+    "height": 14,
+    "text": "Ailments"
+   },
+   {
+    "x": 66,
+    "y": 2,
+    "width": 59,
+    "height": 14,
+    "text": "Buffs"
+   },
+   {
+    "x": 2,
+    "y": 18,
+    "width": 35,
+    "height": 14,
+    "text": "Other"
+   },
+   {
+    "x": 130,
+    "y": 2,
+    "width": 59,
+    "height": 14,
+    "text": "Ailments"
+   },
+   {
+    "x": 194,
+    "y": 2,
+    "width": 59,
+    "height": 14,
+    "text": "Buffs"
+   },
+   {
+    "x": 130,
+    "y": 18,
+    "width": 35,
+    "height": 14,
+    "text": "Other"
+   }
+  ]
+ },
+ "title01": {
+  "state": "redrawn",
+  "width": 512,
+  "height": 256
+ },
+ "title01demo": {
+  "state": "redrawn",
+  "width": 512,
+  "height": 256
+ },
+ "tuto010": {
+  "state": "redrawn",
+  "width": 512,
+  "height": 256,
+  "menu_labels": [
+   {
+    "x": 371,
+    "y": 24,
+    "width": 36,
+    "height": 17,
+    "text": "Turns"
+   }
+  ]
+ },
+ "tuto020": {
+  "state": "redrawn",
+  "width": 512,
+  "height": 256,
+  "menu_labels": [
+   {
+    "x": 371,
+    "y": 24,
+    "width": 36,
+    "height": 17,
+    "text": "Turns"
+   }
+  ]
+ },
+ "tuto030": {
+  "state": "redrawn",
+  "width": 512,
+  "height": 256,
+  "menu_labels": [
+   {
+    "x": 371,
+    "y": 24,
+    "width": 36,
+    "height": 17,
+    "text": "Turns"
+   }
+  ]
+ },
+ "tuto040": {
+  "state": "redrawn",
+  "width": 512,
+  "height": 256,
+  "menu_labels": [
+   {
+    "x": 371,
+    "y": 24,
+    "width": 36,
+    "height": 17,
+    "text": "Turns"
+   }
+  ]
+ },
+ "tuto050": {
+  "state": "redrawn",
+  "width": 512,
+  "height": 256,
+  "menu_labels": [
+   {
+    "x": 371,
+    "y": 24,
+    "width": 36,
+    "height": 17,
+    "text": "Turns"
+   }
+  ]
+ },
+ "tuto060": {
+  "state": "redrawn",
+  "width": 512,
+  "height": 256,
+  "menu_labels": [
+   {
+    "x": 371,
+    "y": 24,
+    "width": 36,
+    "height": 17,
+    "text": "Turns"
+   }
+  ]
+ },
+ "tuto070": {
+  "state": "redrawn",
+  "width": 512,
+  "height": 256,
+  "menu_labels": [
+   {
+    "x": 157,
+    "y": 31,
+    "width": 60,
+    "height": 14,
+    "text": "Claudo"
+   },
+   {
+    "x": 337,
+    "y": 45,
+    "width": 45,
+    "height": 13,
+    "text": "Turn Page"
+   },
+   {
+    "x": 347,
+    "y": 58,
+    "width": 37,
+    "height": 13,
+    "text": "Set Skill"
+   },
+   {
+    "x": 347,
+    "y": 70,
+    "width": 37,
+    "height": 12,
+    "text": "Turn Off"
+   },
+   {
+    "x": 347,
+    "y": 84,
+    "width": 37,
+    "height": 13,
+    "text": "Cancel"
+   },
+   {
+    "x": 149,
+    "y": 71,
+    "width": 32,
+    "height": 13,
+    "text": "Skill"
+   },
+   {
+    "x": 182,
+    "y": 71,
+    "width": 35,
+    "height": 13,
+    "text": "Blast"
+   },
+   {
+    "x": 219,
+    "y": 71,
+    "width": 61,
+    "height": 13,
+    "text": "Shortcut"
+   },
+   {
+    "x": 139,
+    "y": 163,
+    "width": 109,
+    "height": 16,
+    "text": "Raging Edge"
+   },
+   {
+    "x": 320,
+    "y": 163,
+    "width": 21,
+    "height": 17,
+    "text": ""
+   },
+   {
+    "x": 146,
+    "y": 84,
+    "width": 80,
+    "height": 13,
+    "text": "Raging Edge"
+   },
+   {
+    "x": 146,
+    "y": 96,
+    "width": 80,
+    "height": 13,
+    "text": "Solid Spike"
+   },
+   {
+    "x": 140,
+    "y": 184,
+    "width": 190,
+    "height": 14,
+    "text": "Sword: Cut attack to the front."
+   },
+   {
+    "x": 140,
+    "y": 197,
+    "width": 190,
+    "height": 14,
+    "text": "Stronger the more STR is above"
+   },
+   {
+    "x": 140,
+    "y": 210,
+    "width": 190,
+    "height": 14,
+    "text": "normal."
+   }
+  ]
+ },
+ "tuto080": {
+  "state": "redrawn",
+  "width": 512,
+  "height": 256,
+  "menu_labels": [
+   {
+    "x": 162,
+    "y": 45,
+    "width": 62,
+    "height": 14,
+    "text": "Landsknecht"
+   },
+   {
+    "x": 136,
+    "y": 67,
+    "width": 97,
+    "height": 15,
+    "text": "Raging Edge"
+   },
+   {
+    "x": 136,
+    "y": 91,
+    "width": 97,
+    "height": 15,
+    "text": "Solid Spike"
+   },
+   {
+    "x": 209,
+    "y": 172,
+    "width": 65,
+    "height": 15,
+    "text": "Landsknecht"
+   },
+   {
+    "x": 182,
+    "y": 195,
+    "width": 99,
+    "height": 15,
+    "text": "Raging Edge"
+   },
+   {
+    "x": 182,
+    "y": 219,
+    "width": 99,
+    "height": 15,
+    "text": "Solid Spike"
+   }
+  ]
+ },
+ "tuto090": {
+  "state": "redrawn",
+  "width": 512,
+  "height": 256,
+  "menu_labels": [
+   {
+    "x": 112,
+    "y": 204,
+    "width": 60,
+    "height": 15,
+    "text": "Claudo"
+   },
+   {
+    "x": 193,
+    "y": 212,
+    "width": 43,
+    "height": 14,
+    "text": "Agnes"
+   },
+   {
+    "x": 273,
+    "y": 212,
+    "width": 51,
+    "height": 14,
+    "text": "Norbo"
+   },
+   {
+    "x": 353,
+    "y": 212,
+    "width": 43,
+    "height": 14,
+    "text": "Diana"
+   },
+   {
+    "x": 117,
+    "y": 51,
+    "width": 35,
+    "height": 13,
+    "text": "Menu"
+   }
+  ]
+ },
+ "tuto100": {
+  "state": "redrawn",
+  "width": 512,
+  "height": 256
+ },
+ "tuto110": {
+  "state": "redrawn",
+  "width": 512,
+  "height": 256,
+  "menu_labels": [
+   {
+    "x": 112,
+    "y": 204,
+    "width": 60,
+    "height": 15,
+    "text": "Claudo"
+   },
+   {
+    "x": 193,
+    "y": 212,
+    "width": 43,
+    "height": 14,
+    "text": "Agnes"
+   },
+   {
+    "x": 273,
+    "y": 212,
+    "width": 51,
+    "height": 14,
+    "text": "Norbo"
+   },
+   {
+    "x": 353,
+    "y": 212,
+    "width": 43,
+    "height": 14,
+    "text": "Diana"
+   },
+   {
+    "x": 117,
+    "y": 51,
+    "width": 35,
+    "height": 13,
+    "text": "Menu"
+   }
+  ]
+ },
+ "tuto120": {
+  "state": "redrawn",
+  "width": 512,
+  "height": 256
+ },
+ "tuto130": {
+  "state": "redrawn",
+  "width": 512,
+  "height": 256,
+  "menu_labels": [
+   {
+    "x": 112,
+    "y": 204,
+    "width": 60,
+    "height": 15,
+    "text": "Claudo"
+   },
+   {
+    "x": 193,
+    "y": 212,
+    "width": 43,
+    "height": 14,
+    "text": "Agnes"
+   },
+   {
+    "x": 273,
+    "y": 212,
+    "width": 51,
+    "height": 14,
+    "text": "Norbo"
+   },
+   {
+    "x": 353,
+    "y": 212,
+    "width": 43,
+    "height": 14,
+    "text": "Diana"
+   },
+   {
+    "x": 117,
+    "y": 51,
+    "width": 35,
+    "height": 13,
+    "text": "Menu"
+   }
+  ]
+ },
+ "tuto140": {
+  "state": "redrawn",
+  "width": 512,
+  "height": 256
+ },
+ "tuto150": {
+  "state": "redrawn",
+  "width": 512,
+  "height": 256
+ },
+ "tuto160": {
+  "state": "redrawn",
+  "width": 512,
+  "height": 256,
+  "menu_labels": [
+   {
+    "x": 194,
+    "y": 54,
+    "width": 148,
+    "height": 14,
+    "text": "2nd Branch Emerald Hollow B1F-4"
+   },
+   {
+    "x": 402,
+    "y": 27,
+    "width": 14,
+    "height": 14,
+    "text": "Ch"
+   },
+   {
+    "x": 403,
+    "y": 54,
+    "width": 13,
+    "height": 13,
+    "text": "Fo"
+   },
+   {
+    "x": 403,
+    "y": 67,
+    "width": 13,
+    "height": 13,
+    "text": "Ca"
+   },
+   {
+    "x": 347,
+    "y": 136,
+    "width": 37,
+    "height": 13,
+    "text": "Cancel"
+   },
+   {
+    "x": 143,
+    "y": 180,
+    "width": 41,
+    "height": 15,
+    "text": "Basic Fort"
+   },
+   {
+    "x": 245,
+    "y": 180,
+    "width": 35,
+    "height": 15,
+    "text": "Cost:"
+   },
+   {
+    "x": 142,
+    "y": 196,
+    "width": 158,
+    "height": 14,
+    "text": "A basic fort with no special function"
+   },
+   {
+    "x": 142,
+    "y": 209,
+    "width": 158,
+    "height": 14,
+    "text": "Function: None"
+   },
+   {
+    "x": 142,
+    "y": 222,
+    "width": 158,
+    "height": 13,
+    "text": "Floor search: 1 area around"
+   },
+   {
+    "x": 142,
+    "y": 235,
+    "width": 158,
+    "height": 6,
+    "text": ""
+   }
+  ]
+ },
+ "tuto170": {
+  "state": "redrawn",
+  "width": 512,
+  "height": 256,
+  "menu_labels": [
+   {
+    "x": 137,
+    "y": 51,
+    "width": 49,
+    "height": 14,
+    "text": "Building..."
+   },
+   {
+    "x": 133,
+    "y": 70,
+    "width": 151,
+    "height": 14,
+    "text": "2nd Branch Emerald Hollow B1F-4"
+   },
+   {
+    "x": 340,
+    "y": 44,
+    "width": 44,
+    "height": 14,
+    "text": "Chg. Floor"
+   },
+   {
+    "x": 354,
+    "y": 58,
+    "width": 30,
+    "height": 13,
+    "text": "Fort"
+   },
+   {
+    "x": 347,
+    "y": 71,
+    "width": 37,
+    "height": 13,
+    "text": "Fort List"
+   },
+   {
+    "x": 347,
+    "y": 84,
+    "width": 37,
+    "height": 13,
+    "text": "Cancel"
+   },
+   {
+    "x": 358,
+    "y": 124,
+    "width": 26,
+    "height": 14,
+    "text": "Switch"
+   }
+  ]
+ },
+ "tuto180": {
+  "state": "redrawn",
+  "width": 512,
+  "height": 256,
+  "menu_labels": [
+   {
+    "x": 133,
+    "y": 70,
+    "width": 151,
+    "height": 14,
+    "text": "2nd Branch Emerald Hollow B1F-4"
+   }
+  ]
+ },
+ "tuto190": {
+  "state": "redrawn",
+  "width": 512,
+  "height": 256,
+  "menu_labels": [
+   {
+    "x": 136,
+    "y": 50,
+    "width": 44,
+    "height": 15,
+    "text": "Basic Fort"
+   },
+   {
+    "x": 133,
+    "y": 70,
+    "width": 151,
+    "height": 14,
+    "text": "2nd Branch Emerald Hollow B2F-5"
+   },
+   {
+    "x": 340,
+    "y": 44,
+    "width": 44,
+    "height": 14,
+    "text": "Chg. Floor"
+   },
+   {
+    "x": 354,
+    "y": 58,
+    "width": 30,
+    "height": 13,
+    "text": "Fort"
+   },
+   {
+    "x": 347,
+    "y": 71,
+    "width": 37,
+    "height": 13,
+    "text": "Fort List"
+   },
+   {
+    "x": 347,
+    "y": 84,
+    "width": 37,
+    "height": 13,
+    "text": "Cancel"
+   },
+   {
+    "x": 358,
+    "y": 124,
+    "width": 26,
+    "height": 14,
+    "text": "Switch"
+   },
+   {
+    "x": 218,
+    "y": 38,
+    "width": 13,
+    "height": 14,
+    "text": ""
+   },
+   {
+    "x": 224,
+    "y": 51,
+    "width": 12,
+    "height": 17,
+    "text": ""
+   },
+   {
+    "x": 244,
+    "y": 38,
+    "width": 13,
+    "height": 14,
+    "text": ""
+   },
+   {
+    "x": 250,
+    "y": 51,
+    "width": 12,
+    "height": 17,
+    "text": ""
+   },
+   {
+    "x": 269,
+    "y": 38,
+    "width": 13,
+    "height": 14,
+    "text": ""
+   },
+   {
+    "x": 275,
+    "y": 51,
+    "width": 12,
+    "height": 17,
+    "text": ""
+   },
+   {
+    "x": 295,
+    "y": 38,
+    "width": 13,
+    "height": 14,
+    "text": ""
+   },
+   {
+    "x": 301,
+    "y": 51,
+    "width": 12,
+    "height": 17,
+    "text": ""
+   }
+  ]
+ },
+ "tuto200": {
+  "state": "redrawn",
+  "width": 512,
+  "height": 256,
+  "menu_labels": [
+   {
+    "x": 305,
+    "y": 18,
+    "width": 44,
+    "height": 15,
+    "text": "Cancel"
+   },
+   {
+    "x": 297,
+    "y": 103,
+    "width": 59,
+    "height": 15,
+    "text": "Agnes"
+   },
+   {
+    "x": 297,
+    "y": 119,
+    "width": 63,
+    "height": 15,
+    "text": "Norbo"
+   },
+   {
+    "x": 297,
+    "y": 135,
+    "width": 59,
+    "height": 15,
+    "text": "Diana"
+   },
+   {
+    "x": 297,
+    "y": 150,
+    "width": 55,
+    "height": 10,
+    "text": ""
+   },
+   {
+    "x": 305,
+    "y": 178,
+    "width": 44,
+    "height": 15,
+    "text": "Fort Gear"
+   },
+   {
+    "x": 305,
+    "y": 193,
+    "width": 44,
+    "height": 15,
+    "text": "Cancel"
+   },
+   {
+    "x": 96,
+    "y": 226,
+    "width": 30,
+    "height": 14,
+    "text": "ctor"
+   },
+   {
+    "x": 142,
+    "y": 23,
+    "width": 13,
+    "height": 14,
+    "text": ""
+   },
+   {
+    "x": 152,
+    "y": 36,
+    "width": 12,
+    "height": 17,
+    "text": ""
+   },
+   {
+    "x": 174,
+    "y": 23,
+    "width": 13,
+    "height": 14,
+    "text": ""
+   },
+   {
+    "x": 184,
+    "y": 36,
+    "width": 12,
+    "height": 17,
+    "text": ""
+   },
+   {
+    "x": 206,
+    "y": 23,
+    "width": 13,
+    "height": 14,
+    "text": ""
+   },
+   {
+    "x": 216,
+    "y": 36,
+    "width": 12,
+    "height": 17,
+    "text": ""
+   },
+   {
+    "x": 238,
+    "y": 23,
+    "width": 13,
+    "height": 14,
+    "text": ""
+   },
+   {
+    "x": 248,
+    "y": 36,
+    "width": 12,
+    "height": 17,
+    "text": ""
+   },
+   {
+    "x": 174,
+    "y": 183,
+    "width": 13,
+    "height": 14,
+    "text": ""
+   },
+   {
+    "x": 184,
+    "y": 196,
+    "width": 12,
+    "height": 17,
+    "text": ""
+   },
+   {
+    "x": 206,
+    "y": 183,
+    "width": 13,
+    "height": 14,
+    "text": ""
+   },
+   {
+    "x": 216,
+    "y": 196,
+    "width": 12,
+    "height": 17,
+    "text": ""
+   },
+   {
+    "x": 238,
+    "y": 183,
+    "width": 13,
+    "height": 14,
+    "text": ""
+   },
+   {
+    "x": 248,
+    "y": 196,
+    "width": 12,
+    "height": 17,
+    "text": ""
+   }
+  ]
+ },
+ "tuto210": {
+  "state": "redrawn",
+  "width": 512,
+  "height": 256
+ },
+ "tuto220": {
+  "state": "redrawn",
+  "width": 512,
+  "height": 256
+ },
+ "tuto250": {
+  "state": "redrawn",
+  "width": 512,
+  "height": 256
+ },
+ "tuto260": {
+  "state": "redrawn",
+  "width": 512,
+  "height": 256
+ },
+ "tuto270": {
+  "state": "redrawn",
+  "width": 512,
+  "height": 256,
+  "menu_labels": [
+   {
+    "x": 112,
+    "y": 194,
+    "width": 60,
+    "height": 15,
+    "text": "Claudo"
+   },
+   {
+    "x": 193,
+    "y": 194,
+    "width": 43,
+    "height": 14,
+    "text": "Agnes"
+   },
+   {
+    "x": 273,
+    "y": 194,
+    "width": 51,
+    "height": 14,
+    "text": "Norbo"
+   },
+   {
+    "x": 353,
+    "y": 194,
+    "width": 43,
+    "height": 14,
+    "text": "Diana"
+   },
+   {
+    "x": 350,
+    "y": 73,
+    "width": 62,
+    "height": 15,
+    "text": "Chg. Leader"
+   },
+   {
+    "x": 96,
+    "y": 137,
+    "width": 63,
+    "height": 15,
+    "text": "BLAST"
+   },
+   {
+    "x": 359,
+    "y": 137,
+    "width": 52,
+    "height": 14,
+    "text": "Feet"
+   },
+   {
+    "x": 359,
+    "y": 151,
+    "width": 52,
+    "height": 14,
+    "text": "Map"
+   },
+   {
+    "x": 112,
+    "y": 212,
+    "width": 52,
+    "height": 14,
+    "text": "Landsknecht"
+   },
+   {
+    "x": 192,
+    "y": 212,
+    "width": 60,
+    "height": 14,
+    "text": "Protector"
+   },
+   {
+    "x": 263,
+    "y": 212,
+    "width": 81,
+    "height": 14,
+    "text": "Runemaster"
+   },
+   {
+    "x": 350,
+    "y": 212,
+    "width": 61,
+    "height": 14,
+    "text": "Medic"
+   }
+  ]
+ },
+ "tuto280": {
+  "state": "redrawn",
+  "width": 512,
+  "height": 256,
+  "menu_labels": [
+   {
+    "x": 133,
+    "y": 70,
+    "width": 129,
+    "height": 14,
+    "text": "3rd Branch Wyrmwind Pass B1F-4"
+   },
+   {
+    "x": 338,
+    "y": 83,
+    "width": 47,
+    "height": 14,
+    "text": "Show Guide"
+   },
+   {
+    "x": 346,
+    "y": 97,
+    "width": 39,
+    "height": 13,
+    "text": "Shortcut"
+   }
+  ]
+ },
+ "tuto290": {
+  "state": "redrawn",
+  "width": 512,
+  "height": 256,
+  "menu_labels": [
+   {
+    "x": 354,
+    "y": 47,
+    "width": 28,
+    "height": 15,
+    "text": "Back"
+   },
+   {
+    "x": 143,
+    "y": 99,
+    "width": 67,
+    "height": 15,
+    "text": "Sloth"
+   },
+   {
+    "x": 271,
+    "y": 94,
+    "width": 81,
+    "height": 15,
+    "text": "Beatdown"
+   },
+   {
+    "x": 139,
+    "y": 167,
+    "width": 87,
+    "height": 16,
+    "text": "Sloth"
+   },
+   {
+    "x": 144,
+    "y": 182,
+    "width": 222,
+    "height": 14,
+    "text": "A beast that lives slowly in the forest."
+   },
+   {
+    "x": 144,
+    "y": 196,
+    "width": 198,
+    "height": 12,
+    "text": ""
+   },
+   {
+    "x": 138,
+    "y": 207,
+    "width": 12,
+    "height": 14,
+    "text": "C"
+   },
+   {
+    "x": 178,
+    "y": 207,
+    "width": 12,
+    "height": 14,
+    "text": "S"
+   },
+   {
+    "x": 218,
+    "y": 207,
+    "width": 12,
+    "height": 14,
+    "text": "B"
+   },
+   {
+    "x": 150,
+    "y": 206,
+    "width": 22,
+    "height": 15,
+    "text": "Norm."
+   },
+   {
+    "x": 190,
+    "y": 206,
+    "width": 22,
+    "height": 15,
+    "text": "Norm."
+   },
+   {
+    "x": 230,
+    "y": 206,
+    "width": 22,
+    "height": 15,
+    "text": "Norm."
+   },
+   {
+    "x": 270,
+    "y": 206,
+    "width": 22,
+    "height": 15,
+    "text": "Res."
+   },
+   {
+    "x": 310,
+    "y": 206,
+    "width": 22,
+    "height": 15,
+    "text": "Weak"
+   },
+   {
+    "x": 350,
+    "y": 206,
+    "width": 22,
+    "height": 15,
+    "text": "Norm."
+   }
+  ]
+ },
+ "tuto300": {
+  "state": "redrawn",
+  "width": 512,
+  "height": 256,
+  "menu_labels": [
+   {
+    "x": 371,
+    "y": 24,
+    "width": 36,
+    "height": 17,
+    "text": "Turns"
+   }
+  ]
+ },
+ "tuto310": {
+  "state": "redrawn",
+  "width": 512,
+  "height": 256,
+  "menu_labels": [
+   {
+    "x": 371,
+    "y": 24,
+    "width": 36,
+    "height": 17,
+    "text": "Turns"
+   }
+  ]
+ },
+ "tuto320": {
+  "state": "redrawn",
+  "width": 512,
+  "height": 256,
+  "menu_labels": [
+   {
+    "x": 371,
+    "y": 24,
+    "width": 36,
+    "height": 17,
+    "text": "Turns"
+   }
+  ]
+ },
+ "tuto330": {
+  "state": "redrawn",
+  "width": 512,
+  "height": 256,
+  "menu_labels": [
+   {
+    "x": 371,
+    "y": 24,
+    "width": 36,
+    "height": 17,
+    "text": "Turns"
+   }
+  ]
+ },
+ "tuto350": {
+  "state": "redrawn",
+  "width": 512,
+  "height": 256,
+  "menu_labels": [
+   {
+    "x": 157,
+    "y": 31,
+    "width": 60,
+    "height": 14,
+    "text": "Norbo"
+   },
+   {
+    "x": 337,
+    "y": 45,
+    "width": 45,
+    "height": 13,
+    "text": "Turn Page"
+   },
+   {
+    "x": 347,
+    "y": 58,
+    "width": 37,
+    "height": 13,
+    "text": "Set Skill"
+   },
+   {
+    "x": 347,
+    "y": 70,
+    "width": 37,
+    "height": 12,
+    "text": "Turn Off"
+   },
+   {
+    "x": 347,
+    "y": 84,
+    "width": 37,
+    "height": 13,
+    "text": "Cancel"
+   },
+   {
+    "x": 149,
+    "y": 71,
+    "width": 32,
+    "height": 13,
+    "text": "Skill"
+   },
+   {
+    "x": 182,
+    "y": 71,
+    "width": 35,
+    "height": 13,
+    "text": "Blast"
+   },
+   {
+    "x": 219,
+    "y": 71,
+    "width": 61,
+    "height": 13,
+    "text": "Shortcut"
+   },
+   {
+    "x": 139,
+    "y": 163,
+    "width": 109,
+    "height": 16,
+    "text": "Ice Lance Rune"
+   },
+   {
+    "x": 320,
+    "y": 163,
+    "width": 21,
+    "height": 17,
+    "text": ""
+   },
+   {
+    "x": 146,
+    "y": 84,
+    "width": 80,
+    "height": 13,
+    "text": "Fireball Rune"
+   },
+   {
+    "x": 146,
+    "y": 96,
+    "width": 80,
+    "height": 13,
+    "text": "Ice Lance Rune"
+   },
+   {
+    "x": 146,
+    "y": 109,
+    "width": 80,
+    "height": 13,
+    "text": "Lightning Rune"
+   },
+   {
+    "x": 140,
+    "y": 184,
+    "width": 190,
+    "height": 14,
+    "text": ""
+   },
+   {
+    "x": 140,
+    "y": 197,
+    "width": 190,
+    "height": 14,
+    "text": ""
+   }
+  ]
+ },
+ "tuto360": {
+  "state": "redrawn",
+  "width": 512,
+  "height": 256,
+  "menu_labels": [
+   {
+    "x": 112,
+    "y": 57,
+    "width": 58,
+    "height": 13,
+    "text": "Fireball Rune"
+   },
+   {
+    "x": 112,
+    "y": 73,
+    "width": 58,
+    "height": 15,
+    "text": "Ice Lance Rune"
+   },
+   {
+    "x": 112,
+    "y": 89,
+    "width": 58,
+    "height": 15,
+    "text": "Lightning Rune"
+   },
+   {
+    "x": 113,
+    "y": 42,
+    "width": 34,
+    "height": 14,
+    "text": ""
+   },
+   {
+    "x": 150,
+    "y": 42,
+    "width": 126,
+    "height": 14,
+    "text": ""
+   }
+  ]
+ },
+ "tuto370": {
+  "state": "redrawn",
+  "width": 512,
+  "height": 256,
+  "menu_labels": [
+   {
+    "x": 157,
+    "y": 31,
+    "width": 60,
+    "height": 14,
+    "text": "Claudo"
+   },
+   {
+    "x": 337,
+    "y": 45,
+    "width": 45,
+    "height": 13,
+    "text": "Turn Page"
+   },
+   {
+    "x": 347,
+    "y": 58,
+    "width": 37,
+    "height": 13,
+    "text": "Set Skill"
+   },
+   {
+    "x": 347,
+    "y": 70,
+    "width": 37,
+    "height": 12,
+    "text": "Turn Off"
+   },
+   {
+    "x": 347,
+    "y": 84,
+    "width": 37,
+    "height": 13,
+    "text": "Cancel"
+   },
+   {
+    "x": 149,
+    "y": 71,
+    "width": 32,
+    "height": 13,
+    "text": "Skill"
+   },
+   {
+    "x": 182,
+    "y": 71,
+    "width": 35,
+    "height": 13,
+    "text": "Blast"
+   },
+   {
+    "x": 219,
+    "y": 71,
+    "width": 61,
+    "height": 13,
+    "text": "Shortcut"
+   },
+   {
+    "x": 139,
+    "y": 163,
+    "width": 109,
+    "height": 16,
+    "text": "Raging Edge"
+   },
+   {
+    "x": 320,
+    "y": 163,
+    "width": 21,
+    "height": 17,
+    "text": ""
+   },
+   {
+    "x": 146,
+    "y": 84,
+    "width": 80,
+    "height": 13,
+    "text": "Raging Edge"
+   },
+   {
+    "x": 146,
+    "y": 96,
+    "width": 80,
+    "height": 13,
+    "text": "Solid Spike"
+   },
+   {
+    "x": 140,
+    "y": 184,
+    "width": 190,
+    "height": 14,
+    "text": "Sword: Cut attack to the front."
+   },
+   {
+    "x": 140,
+    "y": 197,
+    "width": 190,
+    "height": 14,
+    "text": "Stronger the more STR is above"
+   },
+   {
+    "x": 140,
+    "y": 210,
+    "width": 190,
+    "height": 14,
+    "text": "normal."
+   }
+  ]
+ },
+ "tuto380": {
+  "state": "redrawn",
+  "width": 512,
+  "height": 256,
+  "menu_labels": [
+   {
+    "x": 112,
+    "y": 204,
+    "width": 60,
+    "height": 15,
+    "text": "Claudo"
+   },
+   {
+    "x": 193,
+    "y": 212,
+    "width": 43,
+    "height": 14,
+    "text": "Agnes"
+   },
+   {
+    "x": 353,
+    "y": 212,
+    "width": 43,
+    "height": 14,
+    "text": "Diana"
+   },
+   {
+    "x": 117,
+    "y": 51,
+    "width": 35,
+    "height": 13,
+    "text": "Menu"
+   }
+  ]
+ },
+ "tuto390": {
+  "state": "redrawn",
+  "width": 512,
+  "height": 256,
+  "menu_labels": [
+   {
+    "x": 96,
+    "y": 226,
+    "width": 56,
+    "height": 14,
+    "text": ""
+   }
+  ]
+ },
+ "tuto400": {
+  "state": "redrawn",
+  "width": 512,
+  "height": 256
+ },
+ "tuto410": {
+  "state": "redrawn",
+  "width": 512,
+  "height": 256
+ },
+ "tuto450": {
+  "state": "redrawn",
+  "width": 512,
+  "height": 256,
+  "menu_labels": [
+   {
+    "x": 220,
+    "y": 18,
+    "width": 110,
+    "height": 32,
+    "text": "Labyrinth Map"
+   },
+   {
+    "x": 362,
+    "y": 23,
+    "width": 54,
+    "height": 16,
+    "text": "Change Floor"
+   },
+   {
+    "x": 368,
+    "y": 41,
+    "width": 46,
+    "height": 15,
+    "text": "Cancel"
+   },
+   {
+    "x": 102,
+    "y": 56,
+    "width": 190,
+    "height": 17,
+    "text": "1st Branch Jungle Ruins B1F-4"
+   },
+   {
+    "x": 384,
+    "y": 123,
+    "width": 30,
+    "height": 17,
+    "text": "Switch"
+   }
+  ]
+ },
+ "warehouse": {
+  "state": "no-japanese",
+  "width": 64,
+  "height": 64
+ },
+ "win_burst": {
+  "state": "no-japanese",
+  "width": 128,
+  "height": 64
+ },
+ "win_cap_blast": {
+  "state": "redrawn",
+  "width": 256,
+  "height": 256,
+  "labels": [
+   {
+    "x": 156,
+    "y": 4,
+    "width": 68,
+    "height": 17,
+    "text": "COST"
+   }
+  ]
+ },
+ "win_cap_item3": {
+  "state": "redrawn",
+  "width": 128,
+  "height": 32,
+  "labels": [
+   {
+    "x": 2,
+    "y": 1,
+    "width": 75,
+    "height": 15,
+    "text": "Usable by"
+   },
+   {
+    "x": 2,
+    "y": 17,
+    "width": 75,
+    "height": 15,
+    "text": "Item info"
+   }
+  ]
+ },
+ "win_cap_sk": {
+  "state": "redrawn",
+  "width": 256,
+  "height": 256,
+  "labels": [
+   {
+    "x": 177,
+    "y": 4,
+    "width": 49,
+    "height": 17,
+    "text": "TP cost"
+   }
+  ]
+ },
+ "win_cap_word_sk": {
+  "state": "redrawn",
+  "width": 256,
+  "height": 128,
+  "labels": [
+   {
+    "x": 177,
+    "y": 4,
+    "width": 49,
+    "height": 17,
+    "text": "TP cost"
+   }
+  ]
+ },
+ "win_caption01": {
+  "state": "redrawn",
+  "width": 128,
+  "height": 128,
+  "labels": [
+   {
+    "x": 0,
+    "y": 72,
+    "width": 120,
+    "height": 14,
+    "text": "LPGRMDHNSW"
+   },
+   {
+    "x": 0,
+    "y": 88,
+    "width": 120,
+    "height": 14,
+    "text": "LPGRMDHNSW"
+   }
+  ]
+ },
+ "win_log": {
+  "state": "no-japanese",
+  "width": 128,
+  "height": 64
+ },
+ "win_mat_bank": {
+  "state": "redrawn",
+  "width": 256,
+  "height": 128,
+  "labels": [
+   {
+    "x": 55,
+    "y": 5,
+    "width": 63,
+    "height": 16,
+    "text": "Materials"
+   }
+  ]
+ },
+ "win_mat_bank02": {
+  "state": "redrawn",
+  "width": 256,
+  "height": 128,
+  "labels": [
+   {
+    "x": 11,
+    "y": 4,
+    "width": 62,
+    "height": 17,
+    "text": "Materials"
+   },
+   {
+    "x": 86,
+    "y": 4,
+    "width": 62,
+    "height": 17,
+    "text": "Sources"
+   }
+  ]
+ },
+ "win_mat_bank03": {
+  "state": "redrawn",
+  "width": 256,
+  "height": 128,
+  "labels": [
+   {
+    "x": 48,
+    "y": 5,
+    "width": 64,
+    "height": 16,
+    "text": "Sources"
+   },
+   {
+    "x": 5,
+    "y": 23,
+    "width": 79,
+    "height": 16,
+    "text": "Found at"
+   },
+   {
+    "x": 125,
+    "y": 51,
+    "width": 29,
+    "height": 15,
+    "text": "etc."
+   },
+   {
+    "x": 5,
+    "y": 65,
+    "width": 99,
+    "height": 15,
+    "text": "Dropped by"
+   }
+  ]
+ },
+ "win_mat_cost01": {
+  "state": "redrawn",
+  "width": 256,
+  "height": 128,
+  "labels": [
+   {
+    "x": 21,
+    "y": 5,
+    "width": 46,
+    "height": 16,
+    "text": "To Buy"
+   },
+   {
+    "x": 74,
+    "y": 5,
+    "width": 46,
+    "height": 16,
+    "text": "To Forge"
+   },
+   {
+    "x": 126,
+    "y": 5,
+    "width": 29,
+    "height": 16,
+    "text": "Price"
+   }
+  ]
+ },
+ "win_mat_cost02": {
+  "state": "redrawn",
+  "width": 256,
+  "height": 128,
+  "labels": [
+   {
+    "x": 21,
+    "y": 5,
+    "width": 46,
+    "height": 16,
+    "text": "To Buy"
+   },
+   {
+    "x": 74,
+    "y": 5,
+    "width": 46,
+    "height": 16,
+    "text": "To Forge"
+   },
+   {
+    "x": 126,
+    "y": 5,
+    "width": 29,
+    "height": 16,
+    "text": "Price"
+   }
+  ]
+ },
+ "win_mat_cost03": {
+  "state": "redrawn",
+  "width": 256,
+  "height": 128,
+  "labels": [
+   {
+    "x": 21,
+    "y": 5,
+    "width": 46,
+    "height": 16,
+    "text": "To Buy"
+   },
+   {
+    "x": 74,
+    "y": 5,
+    "width": 46,
+    "height": 16,
+    "text": "To Forge"
+   },
+   {
+    "x": 126,
+    "y": 5,
+    "width": 29,
+    "height": 16,
+    "text": "Price"
+   },
+   {
+    "x": 8,
+    "y": 39,
+    "width": 34,
+    "height": 17,
+    "text": "Price"
+   }
+  ]
+ },
+ "win_mat_cost11": {
+  "state": "redrawn",
+  "width": 256,
+  "height": 128,
+  "labels": [
+   {
+    "x": 21,
+    "y": 5,
+    "width": 46,
+    "height": 16,
+    "text": "To Buy"
+   },
+   {
+    "x": 74,
+    "y": 5,
+    "width": 27,
+    "height": 16,
+    "text": "Price"
+   }
+  ]
+ },
+ "win_mat_cost12": {
+  "state": "redrawn",
+  "width": 256,
+  "height": 128,
+  "labels": [
+   {
+    "x": 21,
+    "y": 5,
+    "width": 46,
+    "height": 16,
+    "text": "To Buy"
+   },
+   {
+    "x": 74,
+    "y": 5,
+    "width": 27,
+    "height": 16,
+    "text": "Price"
+   },
+   {
+    "x": 8,
+    "y": 39,
+    "width": 34,
+    "height": 17,
+    "text": "Price"
+   }
+  ]
+ },
+ "win_mat_cost21": {
+  "state": "redrawn",
+  "width": 256,
+  "height": 128,
+  "labels": [
+   {
+    "x": 5,
+    "y": 23,
+    "width": 79,
+    "height": 16,
+    "text": "Found at"
+   },
+   {
+    "x": 125,
+    "y": 51,
+    "width": 29,
+    "height": 15,
+    "text": "etc."
+   },
+   {
+    "x": 5,
+    "y": 65,
+    "width": 99,
+    "height": 15,
+    "text": "Dropped by"
+   },
+   {
+    "x": 21,
+    "y": 5,
+    "width": 46,
+    "height": 16,
+    "text": "Sources"
+   },
+   {
+    "x": 74,
+    "y": 5,
+    "width": 27,
+    "height": 16,
+    "text": "Price"
+   }
+  ]
+ },
+ "win_mat_cost22": {
+  "state": "redrawn",
+  "width": 256,
+  "height": 128,
+  "labels": [
+   {
+    "x": 21,
+    "y": 5,
+    "width": 46,
+    "height": 16,
+    "text": "Sources"
+   },
+   {
+    "x": 74,
+    "y": 5,
+    "width": 27,
+    "height": 16,
+    "text": "Price"
+   },
+   {
+    "x": 8,
+    "y": 39,
+    "width": 34,
+    "height": 17,
+    "text": "Price"
+   }
+  ]
+ },
+ "win_member": {
+  "state": "redrawn",
+  "width": 256,
+  "height": 256,
+  "labels": [
+   {
+    "x": 46,
+    "y": 1,
+    "width": 80,
+    "height": 16,
+    "text": "Party"
+   }
+  ]
+ },
+ "win_member02": {
+  "state": "redrawn",
+  "width": 256,
+  "height": 256,
+  "labels": [
+   {
+    "x": 46,
+    "y": 1,
+    "width": 80,
+    "height": 16,
+    "text": "Party"
+   }
+  ]
+ },
+ "win_option": {
+  "state": "redrawn",
+  "width": 256,
+  "height": 256,
+  "labels": [
+   {
+    "x": 3,
+    "y": 2,
+    "width": 57,
+    "height": 13,
+    "text": "Sound"
+   },
+   {
+    "x": 66,
+    "y": 2,
+    "width": 51,
+    "height": 13,
+    "text": "Explore"
+   },
+   {
+    "x": 2,
+    "y": 18,
+    "width": 51,
+    "height": 13,
+    "text": "Battle"
+   },
+   {
+    "x": 66,
+    "y": 18,
+    "width": 43,
+    "height": 13,
+    "text": "Other"
+   },
+   {
+    "x": 131,
+    "y": 2,
+    "width": 57,
+    "height": 13,
+    "text": "Sound"
+   },
+   {
+    "x": 194,
+    "y": 2,
+    "width": 51,
+    "height": 13,
+    "text": "Explore"
+   },
+   {
+    "x": 130,
+    "y": 18,
+    "width": 51,
+    "height": 13,
+    "text": "Battle"
+   },
+   {
+    "x": 194,
+    "y": 18,
+    "width": 43,
+    "height": 13,
+    "text": "Other"
+   }
+  ]
+ },
+ "win_quest": {
+  "state": "redrawn",
+  "width": 256,
+  "height": 128,
+  "labels": [
+   {
+    "x": 30,
+    "y": 5,
+    "width": 66,
+    "height": 16,
+    "text": "Conditions"
+   }
+  ]
+ },
+ "win_sc": {
+  "state": "no-japanese",
+  "width": 64,
+  "height": 64
+ },
+ "win_skill_item01": {
+  "state": "no-japanese",
+  "width": 256,
+  "height": 128
+ },
+ "win_skill_item02": {
+  "state": "no-japanese",
+  "width": 256,
+  "height": 128
+ },
+ "win_skill_item03": {
+  "state": "redrawn",
+  "width": 256,
+  "height": 128,
+  "labels": [
+   {
+    "x": 5,
+    "y": 23,
+    "width": 79,
+    "height": 16,
+    "text": "Defeated at"
+   },
+   {
+    "x": 125,
+    "y": 51,
+    "width": 29,
+    "height": 15,
+    "text": "etc."
+   },
+   {
+    "x": 5,
+    "y": 65,
+    "width": 39,
+    "height": 15,
+    "text": "Type"
+   }
+  ]
+ },
+ "win_st_atk_def": {
+  "state": "redrawn",
+  "width": 128,
+  "height": 32,
+  "labels": [
+   {
+    "x": 3,
+    "y": 1,
+    "width": 43,
+    "height": 14,
+    "text": "Attack"
+   },
+   {
+    "x": 3,
+    "y": 17,
+    "width": 43,
+    "height": 14,
+    "text": "Defense"
+   }
+  ]
+ },
+ "win_st_eqab": {
+  "state": "redrawn",
+  "width": 256,
+  "height": 64,
+  "labels": [
+   {
+    "x": 11,
+    "y": 1,
+    "width": 114,
+    "height": 15,
+    "text": "Equip Sets"
+   }
+  ]
+ },
+ "win_st_para": {
+  "state": "no-japanese",
+  "width": 128,
+  "height": 64
+ },
+ "win_status_mini": {
+  "state": "no-japanese",
+  "width": 512,
+  "height": 64
+ },
+ "sequ_s": {
+  "width": 256,
+  "height": 128,
+  "state": "redrawn",
+  "labels": [
+   {
+    "x": 147,
+    "y": 71,
+    "width": 36,
+    "height": 15,
+    "text": "Turns"
+   }
+  ]
+ },
+ "win_sk_cap": {
+  "width": 256,
+  "height": 256,
+  "state": "redrawn",
+  "labels": [
+   {
+    "x": 178,
+    "y": 9,
+    "width": 48,
+    "height": 17,
+    "text": "TP cost"
+   }
+  ]
+ },
+ "cit_mem_slot": {
+  "width": 512,
+  "height": 64,
+  "state": "redrawn",
+  "labels": [
+   {
+    "x": 43,
+    "y": 33,
+    "width": 22,
+    "height": 11,
+    "text": "ATK"
+   },
+   {
+    "x": 87,
+    "y": 33,
+    "width": 24,
+    "height": 11,
+    "text": "DEF"
+   }
+  ]
+ },
+ "icon": {
+  "width": 256,
+  "height": 512,
+  "state": "redrawn",
+  "labels": [
+   {
+    "x": 1,
+    "y": 97,
+    "width": 14,
+    "height": 14,
+    "text": "Cut"
+   },
+   {
+    "x": 17,
+    "y": 97,
+    "width": 14,
+    "height": 14,
+    "text": "Bash"
+   },
+   {
+    "x": 33,
+    "y": 97,
+    "width": 14,
+    "height": 14,
+    "text": "Stab"
+   },
+   {
+    "x": 65,
+    "y": 129,
+    "width": 14,
+    "height": 14,
+    "text": "Fort"
+   },
+   {
+    "x": 98,
+    "y": 130,
+    "width": 12,
+    "height": 12,
+    "text": "S"
+   },
+   {
+    "x": 226,
+    "y": 146,
+    "width": 12,
+    "height": 12,
+    "text": "C"
+   },
+   {
+    "x": 208,
+    "y": 128,
+    "width": 48,
+    "height": 16,
+    "text": "Cursor"
+   },
+   {
+    "x": 163,
+    "y": 306,
+    "width": 12,
+    "height": 12,
+    "text": "St"
+   },
+   {
+    "x": 0,
+    "y": 289,
+    "width": 73,
+    "height": 14,
+    "text": "Usable by"
+   },
+   {
+    "x": 0,
+    "y": 305,
+    "width": 73,
+    "height": 14,
+    "text": "Item info"
+   }
+  ]
+ },
+ "sequ_l": {
+  "width": 256,
+  "height": 128,
+  "state": "redrawn",
+  "labels": [
+   {
+    "x": 147,
+    "y": 71,
+    "width": 36,
+    "height": 15,
+    "text": "Turns"
+   }
+  ]
+ },
+ "sequ_m": {
+  "width": 256,
+  "height": 128,
+  "state": "redrawn",
+  "labels": [
+   {
+    "x": 147,
+    "y": 71,
+    "width": 36,
+    "height": 15,
+    "text": "Turns"
+   }
+  ]
+ },
+ "lg_dr010": {
+  "width": 128,
+  "height": 64,
+  "state": "redrawn"
+ },
+ "lg_dr010n": {
+  "width": 256,
+  "height": 64,
+  "state": "redrawn"
+ },
+ "lg_dr020": {
+  "width": 128,
+  "height": 64,
+  "state": "redrawn"
+ },
+ "lg_dr020n": {
+  "width": 256,
+  "height": 64,
+  "state": "redrawn"
+ },
+ "lg_dr030": {
+  "width": 128,
+  "height": 64,
+  "state": "redrawn"
+ },
+ "lg_dr030n": {
+  "width": 256,
+  "height": 64,
+  "state": "redrawn"
+ },
+ "lg_dr040": {
+  "width": 128,
+  "height": 64,
+  "state": "redrawn"
+ },
+ "lg_dr040n": {
+  "width": 256,
+  "height": 64,
+  "state": "redrawn"
+ },
+ "lg_dr050": {
+  "width": 128,
+  "height": 64,
+  "state": "redrawn"
+ },
+ "lg_dr050n": {
+  "width": 256,
+  "height": 64,
+  "state": "redrawn"
+ },
+ "lg_dr060": {
+  "width": 128,
+  "height": 64,
+  "state": "redrawn"
+ },
+ "lg_dr060n": {
+  "width": 256,
+  "height": 64,
+  "state": "redrawn"
+ },
+ "lg_dr070": {
+  "width": 128,
+  "height": 64,
+  "state": "redrawn"
+ },
+ "lg_dr070n": {
+  "width": 256,
+  "height": 64,
+  "state": "redrawn"
+ },
+ "lg_dr080": {
+  "width": 128,
+  "height": 64,
+  "state": "redrawn"
+ },
+ "lg_dr080n": {
+  "width": 256,
+  "height": 64,
+  "state": "redrawn"
+ },
+ "lg_dr090": {
+  "width": 128,
+  "height": 64,
+  "state": "redrawn"
+ },
+ "lg_dr090n": {
+  "width": 256,
+  "height": 64,
+  "state": "redrawn"
+ },
+ "lg_dr100": {
+  "width": 128,
+  "height": 64,
+  "state": "redrawn"
+ },
+ "lg_dr100n": {
+  "width": 256,
+  "height": 64,
+  "state": "redrawn"
+ },
+ "lg_dr110": {
+  "width": 128,
+  "height": 64,
+  "state": "redrawn"
+ },
+ "lg_dr110n": {
+  "width": 256,
+  "height": 64,
+  "state": "redrawn"
+ },
+ "lg_dr120": {
+  "width": 128,
+  "height": 64,
+  "state": "redrawn"
+ },
+ "lg_dr120n": {
+  "width": 256,
+  "height": 64,
+  "state": "redrawn"
+ },
+ "lg_tw01": {
+  "width": 256,
+  "height": 32,
+  "state": "redrawn"
+ },
+ "lg_tw01j": {
+  "width": 256,
+  "height": 32,
+  "state": "redrawn"
+ },
+ "lg_tw02j": {
+  "width": 256,
+  "height": 32,
+  "state": "redrawn"
+ },
+ "lg_tw03j": {
+  "width": 256,
+  "height": 32,
+  "state": "redrawn"
+ },
+ "lg_tw04j": {
+  "width": 256,
+  "height": 32,
+  "state": "redrawn"
+ },
+ "lg_tw07j": {
+  "width": 256,
+  "height": 32,
+  "state": "redrawn"
+ },
+ "win_cap_item2": {
+  "state": "redrawn",
+  "width": 512,
+  "height": 64
+ },
+ "wp_cit01": {
+  "state": "redrawn",
+  "width": 512,
+  "height": 256
+ }
+}

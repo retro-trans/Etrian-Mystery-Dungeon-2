@@ -1,0 +1,2465 @@
+{
+ "_meta": {
+  "source": "https://mysterydungeonwiki.com/wiki/Etrian_2:Rosetta_Stone_(Class_Skills)",
+  "retrieved": "2026-12-23",
+  "note": "Names only. Not matched against game text. status=tbd: the wiki gives no English."
+ },
+ "entries": [
+  {
+   "jp": "封の呪言：上肢",
+   "en": "Abdomen Curse",
+   "type": "skill",
+   "group": "Skills",
+   "status": "wiki",
+   "basis": "Etrian Mystery Dungeon"
+  },
+  {
+   "jp": "軽業",
+   "en": "Acrobatics",
+   "type": "skill",
+   "group": "Skills",
+   "status": "wiki",
+   "basis": "Etrian Mystery Dungeon"
+  },
+  {
+   "jp": "リセットウェポン",
+   "en": "Ad Nihilo",
+   "type": "skill",
+   "group": "Skills",
+   "status": "wiki",
+   "basis": "Etrian Mystery Dungeon"
+  },
+  {
+   "jp": "決死の覚悟",
+   "en": "Aegis",
+   "type": "skill",
+   "group": "Skills",
+   "status": "wiki",
+   "basis": "Etrian Mystery Dungeon"
+  },
+  {
+   "jp": "イージスの盾",
+   "en": "Aegis Shield",
+   "type": "skill",
+   "group": "Skills",
+   "status": "wiki",
+   "basis": "Etrian Mystery Dungeon"
+  },
+  {
+   "jp": "かまいたち",
+   "en": "Airstrike",
+   "type": "skill",
+   "group": "Skills",
+   "status": "wiki",
+   "basis": "Etrian Mystery Dungeon"
+  },
+  {
+   "jp": "アナライズ",
+   "en": "Analyze",
+   "type": "skill",
+   "group": "Skills",
+   "status": "wiki",
+   "basis": "Etrian Mystery Dungeon"
+  },
+  {
+   "jp": "鳥獣退治",
+   "en": "Animal Killer",
+   "type": "skill",
+   "group": "Skills",
+   "status": "wiki",
+   "basis": "Etrian Mystery Dungeon"
+  },
+  {
+   "jp": "水棲退治",
+   "en": "Aquati-Killer",
+   "type": "skill",
+   "group": "Skills",
+   "status": "wiki",
+   "basis": "unofficial (wiki)"
+  },
+  {
+   "jp": "アームスナイプ",
+   "en": "Arm Snipe",
+   "type": "skill",
+   "group": "Skills",
+   "status": "wiki",
+   "basis": "Etrian Mystery Dungeon"
+  },
+  {
+   "jp": "物理チェイス",
+   "en": "Arms Chaser",
+   "type": "skill",
+   "group": "Skills",
+   "status": "wiki",
+   "basis": "unofficial (wiki)"
+  },
+  {
+   "jp": "攻撃の号令",
+   "en": "Attack Order",
+   "type": "skill",
+   "group": "Skills",
+   "status": "wiki",
+   "basis": "Etrian Mystery Dungeon"
+  },
+  {
+   "jp": "アタックタンゴ",
+   "en": "Attack Tango",
+   "type": "skill",
+   "group": "Skills",
+   "status": "wiki",
+   "basis": "Etrian Mystery Dungeon"
+  },
+  {
+   "jp": "オートヒール",
+   "en": "Auto-Heal",
+   "type": "skill",
+   "group": "Skills",
+   "status": "wiki",
+   "basis": "Etrian Mystery Dungeon"
+  },
+  {
+   "jp": "オートリザレクト",
+   "en": "Auto-Revive",
+   "type": "skill",
+   "group": "Skills",
+   "status": "wiki",
+   "basis": "Etrian Mystery Dungeon"
+  },
+  {
+   "jp": "抜心拳",
+   "en": "Basshinken",
+   "type": "skill",
+   "group": "Skills",
+   "status": "wiki",
+   "basis": "unofficial (wiki)"
+  },
+  {
+   "jp": "バトルタンゴ",
+   "en": "Battle Tango",
+   "type": "skill",
+   "group": "Skills",
+   "status": "wiki",
+   "basis": "unofficial (wiki)"
+  },
+  {
+   "jp": "抜刀の型",
+   "en": "Battou no Kata",
+   "type": "skill",
+   "group": "Skills",
+   "status": "wiki",
+   "basis": "unofficial (wiki)"
+  },
+  {
+   "jp": "連撃の舞",
+   "en": "Beat Dance",
+   "type": "skill",
+   "group": "Skills",
+   "status": "wiki",
+   "basis": "unofficial (wiki)"
+  },
+  {
+   "jp": "首切",
+   "en": "Beheading",
+   "type": "skill",
+   "group": "Skills",
+   "status": "wiki",
+   "basis": "Etrian Mystery Dungeon"
+  },
+  {
+   "jp": "封印切",
+   "en": "Binding Strike",
+   "type": "skill",
+   "group": "Skills",
+   "status": "wiki",
+   "basis": "Etrian Mystery Dungeon"
+  },
+  {
+   "jp": "瞬生の種",
+   "en": "Birthing Seeds",
+   "type": "skill",
+   "group": "Skills",
+   "status": "wiki",
+   "basis": "unofficial (wiki)"
+  },
+  {
+   "jp": "黒霧",
+   "en": "Black Mist",
+   "type": "skill",
+   "group": "Skills",
+   "status": "wiki",
+   "basis": "Etrian Mystery Dungeon"
+  },
+  {
+   "jp": "斬属の術式",
+   "en": "Blades Formula",
+   "type": "skill",
+   "group": "Skills",
+   "status": "wiki",
+   "basis": "unofficial (wiki)"
+  },
+  {
+   "jp": "ブラストセーブ",
+   "en": "Blast Save",
+   "type": "skill",
+   "group": "Skills",
+   "status": "wiki",
+   "basis": "Etrian Mystery Dungeon"
+  },
+  {
+   "jp": "リンクフレイム",
+   "en": "Blazing Link",
+   "type": "skill",
+   "group": "Skills",
+   "status": "wiki",
+   "basis": "Etrian Mystery Dungeon"
+  },
+  {
+   "jp": "解体の恩恵",
+   "en": "Blessed Remains",
+   "type": "skill",
+   "group": "Skills",
+   "status": "wiki",
+   "basis": "Etrian Odyssey Nexus"
+  },
+  {
+   "jp": "祝福",
+   "en": "Blessing",
+   "type": "skill",
+   "group": "Skills",
+   "status": "wiki",
+   "basis": "Etrian Mystery Dungeon"
+  },
+  {
+   "jp": "吹雪の大印術",
+   "en": "Blizzard Rune",
+   "type": "skill",
+   "group": "Skills",
+   "status": "wiki",
+   "basis": "Etrian Mystery Dungeon"
+  },
+  {
+   "jp": "辻風",
+   "en": "Blowback",
+   "type": "skill",
+   "group": "Skills",
+   "status": "wiki",
+   "basis": "Etrian Mystery Dungeon"
+  },
+  {
+   "jp": "変わり身の術",
+   "en": "Body Swap",
+   "type": "skill",
+   "group": "Skills",
+   "status": "wiki",
+   "basis": "Etrian Mystery Dungeon"
+  },
+  {
+   "jp": "壊炎拳",
+   "en": "Breakfire Fist",
+   "type": "skill",
+   "group": "Skills",
+   "status": "wiki",
+   "basis": "Etrian Odyssey 3"
+  },
+  {
+   "jp": "連斬の舞",
+   "en": "Bushido Dance",
+   "type": "skill",
+   "group": "Skills",
+   "status": "wiki",
+   "basis": "unofficial (wiki)"
+  },
+  {
+   "jp": "解体の恵み",
+   "en": "Butcherer’s Blessing",
+   "type": "skill",
+   "group": "Skills",
+   "status": "wiki",
+   "basis": "unofficial (wiki)"
+  },
+  {
+   "jp": "武息",
+   "en": "Calm Breath",
+   "type": "skill",
+   "group": "Skills",
+   "status": "wiki",
+   "basis": "Etrian Mystery Dungeon"
+  },
+  {
+   "jp": "混沌の呪言",
+   "en": "Chaotic Curse",
+   "type": "skill",
+   "group": "Skills",
+   "status": "wiki",
+   "basis": "unofficial (wiki)"
+  },
+  {
+   "jp": "チャージショット",
+   "en": "Charged Shot",
+   "type": "skill",
+   "group": "Skills",
+   "status": "wiki",
+   "basis": "Etrian Mystery Dungeon"
+  },
+  {
+   "jp": "チェイスサンバ",
+   "en": "Chase Samba",
+   "type": "skill",
+   "group": "Skills",
+   "status": "wiki",
+   "basis": "Etrian Mystery Dungeon"
+  },
+  {
+   "jp": "血返りの構え",
+   "en": "Chikaeri no Kamae",
+   "type": "skill",
+   "group": "Skills",
+   "status": "wiki",
+   "basis": "unofficial (wiki)"
+  },
+  {
+   "jp": "クリアランス",
+   "en": "Clearance",
+   "type": "skill",
+   "group": "Skills",
+   "status": "wiki",
+   "basis": "Etrian Odyssey 2 Untold"
+  },
+  {
+   "jp": "大氷嵐の術式",
+   "en": "Cocytus Formula",
+   "type": "skill",
+   "group": "Skills",
+   "status": "wiki",
+   "basis": "Etrian Odyssey Untold / Etrian Odyssey 2 Untold / Is called Cocytus in Etrian Odyssey 1 and 2"
+  },
+  {
+   "jp": "全員指揮",
+   "en": "Command All",
+   "type": "skill",
+   "group": "Skills",
+   "status": "wiki",
+   "basis": "Etrian Mystery Dungeon"
+  },
+  {
+   "jp": "圧縮の術式",
+   "en": "Compression",
+   "type": "skill",
+   "group": "Skills",
+   "status": "wiki",
+   "basis": "unofficial (wiki)"
+  },
+  {
+   "jp": "潜伏",
+   "en": "Concealment",
+   "type": "skill",
+   "group": "Skills",
+   "status": "wiki",
+   "basis": "Etrian Mystery Dungeon"
+  },
+  {
+   "jp": "命ず、輩を喰らえ",
+   "en": "Conflict Word",
+   "type": "skill",
+   "group": "Skills",
+   "status": "wiki",
+   "basis": "Etrian Mystery Dungeon"
+  },
+  {
+   "jp": "海賊乱舞",
+   "en": "Corsair's Caper",
+   "type": "skill",
+   "group": "Skills",
+   "status": "wiki",
+   "basis": "unofficial (wiki)"
+  },
+  {
+   "jp": "カウンターI",
+   "en": "Counter",
+   "type": "skill",
+   "group": "Skills",
+   "status": "wiki",
+   "basis": "Etrian Odyssey 3"
+  },
+  {
+   "jp": "カウンターサンバ",
+   "en": "Counter Samba",
+   "type": "skill",
+   "group": "Skills",
+   "status": "wiki",
+   "basis": "Etrian Mystery Dungeon"
+  },
+  {
+   "jp": "ディバイドモード",
+   "en": "Cover",
+   "type": "skill",
+   "group": "Skills",
+   "status": "wiki",
+   "basis": "Etrian Mystery Dungeon"
+  },
+  {
+   "jp": "封の呪言：頭首",
+   "en": "Cranial Curse",
+   "type": "skill",
+   "group": "Skills",
+   "status": "wiki",
+   "basis": "Etrian Mystery Dungeon"
+  },
+  {
+   "jp": "呪言マスタリ",
+   "en": "Curse Mastery",
+   "type": "skill",
+   "group": "Skills",
+   "status": "wiki",
+   "basis": "Etrian Mystery Dungeon"
+  },
+  {
+   "jp": "ダンスマスタリ",
+   "en": "Dance Mastery",
+   "type": "skill",
+   "group": "Skills",
+   "status": "wiki",
+   "basis": "Etrian Odyssey 4"
+  },
+  {
+   "jp": "暗黒拳",
+   "en": "Darkness Fist",
+   "type": "skill",
+   "group": "Skills",
+   "status": "wiki",
+   "basis": "Etrian Odyssey 3"
+  },
+  {
+   "jp": "不屈の号令",
+   "en": "Dauntless Order",
+   "type": "skill",
+   "group": "Skills",
+   "status": "wiki",
+   "basis": "Etrian Odyssey 2 Untold"
+  },
+  {
+   "jp": "スコープアイ",
+   "en": "Deadeye",
+   "type": "skill",
+   "group": "Skills",
+   "status": "wiki",
+   "basis": "unofficial (wiki)"
+  },
+  {
+   "jp": "死地に赴く",
+   "en": "Death March",
+   "type": "skill",
+   "group": "Skills",
+   "status": "wiki",
+   "basis": "unofficial (wiki)"
+  },
+  {
+   "jp": "物理防御ブースト",
+   "en": "Defense Boost",
+   "type": "skill",
+   "group": "Skills",
+   "status": "wiki",
+   "basis": "Etrian Mystery Dungeon"
+  },
+  {
+   "jp": "反骨",
+   "en": "Defiance",
+   "type": "skill",
+   "group": "Skills",
+   "status": "wiki",
+   "basis": "unofficial (wiki)"
+  },
+  {
+   "jp": "樹木学",
+   "en": "Dendrology",
+   "type": "skill",
+   "group": "Skills",
+   "status": "wiki",
+   "basis": "Etrian Mystery Dungeon"
+  },
+  {
+   "jp": "背水の守護",
+   "en": "Desperado",
+   "type": "skill",
+   "group": "Skills",
+   "status": "wiki",
+   "basis": "Etrian Mystery Dungeon"
+  },
+  {
+   "jp": "アイテム感知",
+   "en": "Detect Items",
+   "type": "skill",
+   "group": "Skills",
+   "status": "wiki",
+   "basis": "Etrian Mystery Dungeon"
+  },
+  {
+   "jp": "モンスター感知",
+   "en": "Detect Monsters",
+   "type": "skill",
+   "group": "Skills",
+   "status": "wiki",
+   "basis": "Etrian Mystery Dungeon"
+  },
+  {
+   "jp": "デビルスナイプ",
+   "en": "Devil Snipe",
+   "type": "skill",
+   "group": "Skills",
+   "status": "wiki",
+   "basis": "unofficial (wiki)"
+  },
+  {
+   "jp": "運命のダイス",
+   "en": "Dice of Fate",
+   "type": "skill",
+   "group": "Skills",
+   "status": "wiki",
+   "basis": "unofficial (wiki)"
+  },
+  {
+   "jp": "ディフュージョン",
+   "en": "Diffusion",
+   "type": "skill",
+   "group": "Skills",
+   "status": "wiki",
+   "basis": "unofficial (wiki)"
+  },
+  {
+   "jp": "トンネル",
+   "en": "Dig",
+   "type": "skill",
+   "group": "Skills",
+   "status": "wiki",
+   "basis": "Etrian Mystery Dungeon"
+  },
+  {
+   "jp": "穴掘り",
+   "en": "Dig Hole",
+   "type": "skill",
+   "group": "Skills",
+   "status": "wiki",
+   "basis": "unofficial (wiki)"
+  },
+  {
+   "jp": "変性の術式",
+   "en": "Dilution",
+   "type": "skill",
+   "group": "Skills",
+   "status": "wiki",
+   "basis": "Etrian Odyssey Untold"
+  },
+  {
+   "jp": "散開命令",
+   "en": "Disperse!",
+   "type": "skill",
+   "group": "Skills",
+   "status": "wiki",
+   "basis": "Etrian Mystery Dungeon"
+  },
+  {
+   "jp": "陽動",
+   "en": "Diversion",
+   "type": "skill",
+   "group": "Skills",
+   "status": "wiki",
+   "basis": "Etrian Mystery Dungeon"
+  },
+  {
+   "jp": "マテリアルガード",
+   "en": "Divine Wall",
+   "type": "skill",
+   "group": "Skills",
+   "status": "wiki",
+   "basis": "Etrian Mystery Dungeon"
+  },
+  {
+   "jp": "ダブルアタック",
+   "en": "Double Strike",
+   "type": "skill",
+   "group": "Skills",
+   "status": "wiki",
+   "basis": "Etrian Mystery Dungeon"
+  },
+  {
+   "jp": "ダブルストライク",
+   "en": "Double Strike",
+   "type": "skill",
+   "group": "Skills",
+   "status": "wiki",
+   "basis": "Etrian Mystery Dungeon"
+  },
+  {
+   "jp": "竜退治",
+   "en": "Dragon Killer",
+   "type": "skill",
+   "group": "Skills",
+   "status": "wiki",
+   "basis": "Etrian Mystery Dungeon"
+  },
+  {
+   "jp": "竜の息吹",
+   "en": "Dragon’s Breath",
+   "type": "skill",
+   "group": "Skills",
+   "status": "wiki",
+   "basis": "unofficial (wiki)"
+  },
+  {
+   "jp": "多元抜刀",
+   "en": "Drawing Slice",
+   "type": "skill",
+   "group": "Skills",
+   "status": "wiki",
+   "basis": "Etrian Mystery Dungeon"
+  },
+  {
+   "jp": "命ず、恐れを成せ",
+   "en": "Dreadful Word",
+   "type": "skill",
+   "group": "Skills",
+   "status": "wiki",
+   "basis": "unofficial (wiki)"
+  },
+  {
+   "jp": "二刀マスタリ",
+   "en": "Dual-Sword Mastery",
+   "type": "skill",
+   "group": "Skills",
+   "status": "wiki",
+   "basis": "unofficial (wiki)"
+  },
+  {
+   "jp": "大地の恵み",
+   "en": "Earth’s Blessing",
+   "type": "skill",
+   "group": "Skills",
+   "status": "wiki",
+   "basis": "unofficial (wiki)"
+  },
+  {
+   "jp": "リンクサンダー",
+   "en": "Electric Link",
+   "type": "skill",
+   "group": "Skills",
+   "status": "wiki",
+   "basis": "Etrian Mystery Dungeon"
+  },
+  {
+   "jp": "属性チェイス",
+   "en": "Element Chaser",
+   "type": "skill",
+   "group": "Skills",
+   "status": "wiki",
+   "basis": "unofficial (wiki)"
+  },
+  {
+   "jp": "鼓舞",
+   "en": "Encourage",
+   "type": "skill",
+   "group": "Skills",
+   "status": "wiki",
+   "basis": "Etrian Mystery Dungeon"
+  },
+  {
+   "jp": "エナジータンゴ",
+   "en": "Energy Tango",
+   "type": "skill",
+   "group": "Skills",
+   "status": "wiki",
+   "basis": "Etrian Mystery Dungeon"
+  },
+  {
+   "jp": "光明拳",
+   "en": "Enlightened Fist",
+   "type": "skill",
+   "group": "Skills",
+   "status": "wiki",
+   "basis": "unofficial (wiki)"
+  },
+  {
+   "jp": "よせよせの実",
+   "en": "Enticing Berries",
+   "type": "skill",
+   "group": "Skills",
+   "status": "wiki",
+   "basis": "unofficial (wiki)"
+  },
+  {
+   "jp": "畏れよ、我を",
+   "en": "Evil Eye",
+   "type": "skill",
+   "group": "Skills",
+   "status": "wiki",
+   "basis": "Etrian Mystery Dungeon"
+  },
+  {
+   "jp": "扇の舞",
+   "en": "Fan Dance",
+   "type": "skill",
+   "group": "Skills",
+   "status": "wiki",
+   "basis": "Etrian Mystery Dungeon"
+  },
+  {
+   "jp": "華麗な脚捌き",
+   "en": "Fancy Footwork",
+   "type": "skill",
+   "group": "Skills",
+   "status": "wiki",
+   "basis": "unofficial (wiki)"
+  },
+  {
+   "jp": "神氷の大印術",
+   "en": "Fimbulvetr Rune",
+   "type": "skill",
+   "group": "Skills",
+   "status": "wiki",
+   "basis": "unofficial (wiki)"
+  },
+  {
+   "jp": "ファイアアームズ",
+   "en": "Fire Arms",
+   "type": "skill",
+   "group": "Skills",
+   "status": "wiki",
+   "basis": "Etrian Mystery Dungeon"
+  },
+  {
+   "jp": "炎の術式",
+   "en": "Fire Formula",
+   "type": "skill",
+   "group": "Skills",
+   "status": "wiki",
+   "basis": "Etrian Odyssey Untold / Etrian Odyssey 2 Untold / Is called Fire in Etrian Odyssey 1 and 2"
+  },
+  {
+   "jp": "フレイムショット",
+   "en": "Fire Rounds",
+   "type": "skill",
+   "group": "Skills",
+   "status": "wiki",
+   "basis": "Etrian Mystery Dungeon"
+  },
+  {
+   "jp": "ファイアガード",
+   "en": "Fire Wall",
+   "type": "skill",
+   "group": "Skills",
+   "status": "wiki",
+   "basis": "Etrian Mystery Dungeon"
+  },
+  {
+   "jp": "火球の印術",
+   "en": "Fireball Rune",
+   "type": "skill",
+   "group": "Skills",
+   "status": "wiki",
+   "basis": "Etrian Mystery Dungeon"
+  },
+  {
+   "jp": "拳マスタリ",
+   "en": "Fist Mastery",
+   "type": "skill",
+   "group": "Skills",
+   "status": "wiki",
+   "basis": "Etrian Odyssey 3"
+  },
+  {
+   "jp": "火炎の術式",
+   "en": "Flame Formula",
+   "type": "skill",
+   "group": "Skills",
+   "status": "wiki",
+   "basis": "Etrian Odyssey Untold / Etrian Odyssey 2 Untold / Is called Flame in Etrian Odyssey 1 and 2"
+  },
+  {
+   "jp": "爆炎の印術",
+   "en": "Flame Rune",
+   "type": "skill",
+   "group": "Skills",
+   "status": "wiki",
+   "basis": "Etrian Mystery Dungeon"
+  },
+  {
+   "jp": "すり足",
+   "en": "Fleet-footed",
+   "type": "skill",
+   "group": "Skills",
+   "status": "wiki",
+   "basis": "unofficial (wiki)"
+  },
+  {
+   "jp": "追従命令",
+   "en": "Follow!",
+   "type": "skill",
+   "group": "Skills",
+   "status": "wiki",
+   "basis": "Etrian Mystery Dungeon"
+  },
+  {
+   "jp": "術式マスタリ",
+   "en": "Formula Mastery",
+   "type": "skill",
+   "group": "Skills",
+   "status": "wiki",
+   "basis": "Etrian Odyssey Untold / Etrian Odyssey 2 Untold"
+  },
+  {
+   "jp": "軟身の呪言",
+   "en": "Frailty Curse",
+   "type": "skill",
+   "group": "Skills",
+   "status": "wiki",
+   "basis": "Etrian Mystery Dungeon"
+  },
+  {
+   "jp": "TPカット",
+   "en": "Free Energy",
+   "type": "skill",
+   "group": "Skills",
+   "status": "wiki",
+   "basis": "Etrian Mystery Dungeon"
+  },
+  {
+   "jp": "フリーズアームズ",
+   "en": "Freeze Arms",
+   "type": "skill",
+   "group": "Skills",
+   "status": "wiki",
+   "basis": "Etrian Mystery Dungeon"
+  },
+  {
+   "jp": "氷結の術式",
+   "en": "Freeze Formula",
+   "type": "skill",
+   "group": "Skills",
+   "status": "wiki",
+   "basis": "Etrian Odyssey Untold / Etrian Odyssey 2 Untold / Is called Freeze in Etrian Odyssey 1 and 2"
+  },
+  {
+   "jp": "氷属の術式",
+   "en": "Freezing Formula",
+   "type": "skill",
+   "group": "Skills",
+   "status": "wiki",
+   "basis": "unofficial (wiki)"
+  },
+  {
+   "jp": "リンクフリーズ",
+   "en": "Freezing Link",
+   "type": "skill",
+   "group": "Skills",
+   "status": "wiki",
+   "basis": "Etrian Mystery Dungeon"
+  },
+  {
+   "jp": "フレッシュワルツ",
+   "en": "Fresh Waltz",
+   "type": "skill",
+   "group": "Skills",
+   "status": "wiki",
+   "basis": "Etrian Mystery Dungeon"
+  },
+  {
+   "jp": "突氷拳",
+   "en": "Frostbite Jab",
+   "type": "skill",
+   "group": "Skills",
+   "status": "wiki",
+   "basis": "unofficial (wiki)"
+  },
+  {
+   "jp": "カオスフルーツ",
+   "en": "Fruits of Chaos",
+   "type": "skill",
+   "group": "Skills",
+   "status": "wiki",
+   "basis": "unofficial (wiki)"
+  },
+  {
+   "jp": "フルブレイク",
+   "en": "Full Break",
+   "type": "skill",
+   "group": "Skills",
+   "status": "wiki",
+   "basis": "Etrian Odyssey Nexus"
+  },
+  {
+   "jp": "フルゲイン",
+   "en": "Full Gain",
+   "type": "skill",
+   "group": "Skills",
+   "status": "wiki",
+   "basis": "Etrian Mystery Dungeon"
+  },
+  {
+   "jp": "フルヒーリング",
+   "en": "Full Heal",
+   "type": "skill",
+   "group": "Skills",
+   "status": "wiki",
+   "basis": "Etrian Mystery Dungeon"
+  },
+  {
+   "jp": "フルリフレッシュ",
+   "en": "Full Refresh",
+   "type": "skill",
+   "group": "Skills",
+   "status": "wiki",
+   "basis": "Etrian Mystery Dungeon"
+  },
+  {
+   "jp": "全力逃走",
+   "en": "Full Retreat",
+   "type": "skill",
+   "group": "Skills",
+   "status": "wiki",
+   "basis": "Etrian Mystery Dungeon"
+  },
+  {
+   "jp": "神雷の大印術",
+   "en": "Gailleann Rune",
+   "type": "skill",
+   "group": "Skills",
+   "status": "wiki",
+   "basis": "unofficial (wiki)"
+  },
+  {
+   "jp": "天雷の大印術",
+   "en": "Galvanic Rune",
+   "type": "skill",
+   "group": "Skills",
+   "status": "wiki",
+   "basis": "Etrian Mystery Dungeon"
+  },
+  {
+   "jp": "凍牙の印術",
+   "en": "Glacier Rune",
+   "type": "skill",
+   "group": "Skills",
+   "status": "wiki",
+   "basis": "Etrian Mystery Dungeon"
+  },
+  {
+   "jp": "四散ブドウ",
+   "en": "Grape Scattershot",
+   "type": "skill",
+   "group": "Skills",
+   "status": "wiki",
+   "basis": "unofficial (wiki)"
+  },
+  {
+   "jp": "壊属の術式",
+   "en": "Gravity Formula",
+   "type": "skill",
+   "group": "Skills",
+   "status": "wiki",
+   "basis": "unofficial (wiki)"
+  },
+  {
+   "jp": "防御の号令",
+   "en": "Guard Order",
+   "type": "skill",
+   "group": "Skills",
+   "status": "wiki",
+   "basis": "Etrian Mystery Dungeon"
+  },
+  {
+   "jp": "ガードタンゴ",
+   "en": "Guard Tango",
+   "type": "skill",
+   "group": "Skills",
+   "status": "wiki",
+   "basis": "Etrian Mystery Dungeon"
+  },
+  {
+   "jp": "銃マスタリ",
+   "en": "Gun Mastery",
+   "type": "skill",
+   "group": "Skills",
+   "status": "wiki",
+   "basis": "Etrian Mystery Dungeon"
+  },
+  {
+   "jp": "ガンソドマスタリ",
+   "en": "Gunsword Mastery",
+   "type": "skill",
+   "group": "Skills",
+   "status": "wiki",
+   "basis": "unofficial (wiki)"
+  },
+  {
+   "jp": "待機命令",
+   "en": "Halt!",
+   "type": "skill",
+   "group": "Skills",
+   "status": "wiki",
+   "basis": "Etrian Mystery Dungeon"
+  },
+  {
+   "jp": "ハンギング",
+   "en": "Hanging",
+   "type": "skill",
+   "group": "Skills",
+   "status": "wiki",
+   "basis": "Etrian Odyssey 3"
+  },
+  {
+   "jp": "脱兎の如し",
+   "en": "Haste Self",
+   "type": "skill",
+   "group": "Skills",
+   "status": "wiki",
+   "basis": "Etrian Mystery Dungeon"
+  },
+  {
+   "jp": "鷹乃羽",
+   "en": "Hawk Strike",
+   "type": "skill",
+   "group": "Skills",
+   "status": "wiki",
+   "basis": "Etrian Mystery Dungeon"
+  },
+  {
+   "jp": "ヘッドスナイプ",
+   "en": "Head Snipe",
+   "type": "skill",
+   "group": "Skills",
+   "status": "wiki",
+   "basis": "Etrian Mystery Dungeon"
+  },
+  {
+   "jp": "抜け駆け",
+   "en": "Headstart",
+   "type": "skill",
+   "group": "Skills",
+   "status": "wiki",
+   "basis": "Etrian Mystery Dungeon"
+  },
+  {
+   "jp": "ヒールマスタリ",
+   "en": "Heal Mastery",
+   "type": "skill",
+   "group": "Skills",
+   "status": "wiki",
+   "basis": "Etrian Mystery Dungeon"
+  },
+  {
+   "jp": "ヒーリング",
+   "en": "Healing",
+   "type": "skill",
+   "group": "Skills",
+   "status": "wiki",
+   "basis": "Etrian Mystery Dungeon"
+  },
+  {
+   "jp": "治療体勢",
+   "en": "Healing Stance",
+   "type": "skill",
+   "group": "Skills",
+   "status": "wiki",
+   "basis": "unofficial (wiki)"
+  },
+  {
+   "jp": "ヒールダンス",
+   "en": "Healing Step",
+   "type": "skill",
+   "group": "Skills",
+   "status": "wiki",
+   "basis": "Etrian Mystery Dungeon"
+  },
+  {
+   "jp": "ハートスナイプ",
+   "en": "Heart Snipe",
+   "type": "skill",
+   "group": "Skills",
+   "status": "wiki",
+   "basis": "unofficial (wiki)"
+  },
+  {
+   "jp": "天撃",
+   "en": "Heavenly Wrath",
+   "type": "skill",
+   "group": "Skills",
+   "status": "wiki",
+   "basis": "unofficial (wiki)"
+  },
+  {
+   "jp": "ヘビーショット",
+   "en": "Heavy Shot",
+   "type": "skill",
+   "group": "Skills",
+   "status": "wiki",
+   "basis": "Etrian Odyssey 3"
+  },
+  {
+   "jp": "ヘヴィストライク",
+   "en": "Heavy Strike",
+   "type": "skill",
+   "group": "Skills",
+   "status": "wiki",
+   "basis": "Etrian Mystery Dungeon"
+  },
+  {
+   "jp": "薬草学",
+   "en": "Herbology",
+   "type": "skill",
+   "group": "Skills",
+   "status": "wiki",
+   "basis": "Etrian Mystery Dungeon"
+  },
+  {
+   "jp": "ホーリーギフト",
+   "en": "Holy Gift",
+   "type": "skill",
+   "group": "Skills",
+   "status": "wiki",
+   "basis": "Etrian Mystery Dungeon"
+  },
+  {
+   "jp": "ハリケーン",
+   "en": "Hurricane",
+   "type": "skill",
+   "group": "Skills",
+   "status": "wiki",
+   "basis": "Etrian Odyssey 2 Untold"
+  },
+  {
+   "jp": "氷の術式",
+   "en": "Ice Formula",
+   "type": "skill",
+   "group": "Skills",
+   "status": "wiki",
+   "basis": "Etrian Odyssey Untold / Etrian Odyssey 2 Untold / Is called Ice in Etrian Odyssey 1 and 2"
+  },
+  {
+   "jp": "氷槍の印術",
+   "en": "Ice Lance Rune",
+   "type": "skill",
+   "group": "Skills",
+   "status": "wiki",
+   "basis": "Etrian Mystery Dungeon"
+  },
+  {
+   "jp": "アイスショット",
+   "en": "Ice Rounds",
+   "type": "skill",
+   "group": "Skills",
+   "status": "wiki",
+   "basis": "Etrian Mystery Dungeon"
+  },
+  {
+   "jp": "フリーズガード",
+   "en": "Ice Wall",
+   "type": "skill",
+   "group": "Skills",
+   "status": "wiki",
+   "basis": "Etrian Mystery Dungeon"
+  },
+  {
+   "jp": "封の呪言：下肢",
+   "en": "Immobile Curse",
+   "type": "skill",
+   "group": "Skills",
+   "status": "wiki",
+   "basis": "Etrian Mystery Dungeon"
+  },
+  {
+   "jp": "王家の剣",
+   "en": "Imperial Blade",
+   "type": "skill",
+   "group": "Skills",
+   "status": "wiki",
+   "basis": "unofficial (wiki)"
+  },
+  {
+   "jp": "リンクプラス",
+   "en": "Improved Link",
+   "type": "skill",
+   "group": "Skills",
+   "status": "wiki",
+   "basis": "Etrian Mystery Dungeon"
+  },
+  {
+   "jp": "大爆炎の術式",
+   "en": "Inferno Formula",
+   "type": "skill",
+   "group": "Skills",
+   "status": "wiki",
+   "basis": "Etrian Odyssey Untold / Etrian Odyssey 2 Untold / Is called Inferno in Etrian Odyssey 1 and 2"
+  },
+  {
+   "jp": "劫火の大印術",
+   "en": "Inferno Rune",
+   "type": "skill",
+   "group": "Skills",
+   "status": "wiki",
+   "basis": "Etrian Mystery Dungeon"
+  },
+  {
+   "jp": "昆虫退治",
+   "en": "Insect Killer",
+   "type": "skill",
+   "group": "Skills",
+   "status": "wiki",
+   "basis": "Etrian Mystery Dungeon"
+  },
+  {
+   "jp": "リニューライフ",
+   "en": "Inspire",
+   "type": "skill",
+   "group": "Skills",
+   "status": "wiki",
+   "basis": "Etrian Mystery Dungeon"
+  },
+  {
+   "jp": "会心剣",
+   "en": "Kaishinken",
+   "type": "skill",
+   "group": "Skills",
+   "status": "wiki",
+   "basis": "unofficial (wiki)"
+  },
+  {
+   "jp": "剣撃",
+   "en": "Kengeki",
+   "type": "skill",
+   "group": "Skills",
+   "status": "wiki",
+   "basis": "unofficial (wiki)"
+  },
+  {
+   "jp": "気功拳",
+   "en": "Kikouken",
+   "type": "skill",
+   "group": "Skills",
+   "status": "wiki",
+   "basis": "Etrian Odyssey 3"
+  },
+  {
+   "jp": "鬼月",
+   "en": "Kizuki",
+   "type": "skill",
+   "group": "Skills",
+   "status": "wiki",
+   "basis": "unofficial (wiki)"
+  },
+  {
+   "jp": "スリープブロー",
+   "en": "Knockout Blow",
+   "type": "skill",
+   "group": "Skills",
+   "status": "wiki",
+   "basis": "Etrian Mystery Dungeon"
+  },
+  {
+   "jp": "大盤振る舞い",
+   "en": "Lavish Feast",
+   "type": "skill",
+   "group": "Skills",
+   "status": "wiki",
+   "basis": "unofficial (wiki)"
+  },
+  {
+   "jp": "巧者の左手",
+   "en": "Left Hand Adept",
+   "type": "skill",
+   "group": "Skills",
+   "status": "wiki",
+   "basis": "unofficial (wiki)"
+  },
+  {
+   "jp": "レッグスナイプ",
+   "en": "Leg Snipe",
+   "type": "skill",
+   "group": "Skills",
+   "status": "wiki",
+   "basis": "Etrian Mystery Dungeon"
+  },
+  {
+   "jp": "ライフトレード",
+   "en": "Life Trade",
+   "type": "skill",
+   "group": "Skills",
+   "status": "wiki",
+   "basis": "Etrian Odyssey 2 Untold"
+  },
+  {
+   "jp": "雷撃の印術",
+   "en": "Lightning Rune",
+   "type": "skill",
+   "group": "Skills",
+   "status": "wiki",
+   "basis": "Etrian Mystery Dungeon"
+  },
+  {
+   "jp": "インザダーク",
+   "en": "Lights Out",
+   "type": "skill",
+   "group": "Skills",
+   "status": "wiki",
+   "basis": "Etrian Odyssey 3"
+  },
+  {
+   "jp": "スポットブレイク",
+   "en": "Limb Breaker",
+   "type": "skill",
+   "group": "Skills",
+   "status": "wiki",
+   "basis": "unofficial (wiki)"
+  },
+  {
+   "jp": "リンクマスタリ",
+   "en": "Link Mastery",
+   "type": "skill",
+   "group": "Skills",
+   "status": "wiki",
+   "basis": "Etrian Mystery Dungeon"
+  },
+  {
+   "jp": "奥義 八双飛び",
+   "en": "Lost Art: Hassou Tobi",
+   "type": "skill",
+   "group": "Skills",
+   "status": "wiki",
+   "basis": "unofficial (wiki)"
+  },
+  {
+   "jp": "奥義 紅鳥破",
+   "en": "Lost Art: Phoenix Blast",
+   "type": "skill",
+   "group": "Skills",
+   "status": "wiki",
+   "basis": "unofficial (wiki)"
+  },
+  {
+   "jp": "奥義 死の門",
+   "en": "Lost Art: Shi no Mon",
+   "type": "skill",
+   "group": "Skills",
+   "status": "wiki",
+   "basis": "unofficial (wiki)"
+  },
+  {
+   "jp": "幸運の星",
+   "en": "Lucky Stars",
+   "type": "skill",
+   "group": "Skills",
+   "status": "wiki",
+   "basis": "unofficial (wiki)"
+  },
+  {
+   "jp": "子守歌",
+   "en": "Lullaby",
+   "type": "skill",
+   "group": "Skills",
+   "status": "wiki",
+   "basis": "unofficial (wiki)"
+  },
+  {
+   "jp": "マシンキラー",
+   "en": "Machine Killer",
+   "type": "skill",
+   "group": "Skills",
+   "status": "wiki",
+   "basis": "unofficial (wiki)"
+  },
+  {
+   "jp": "ドラッグバレット",
+   "en": "Medic Bullet",
+   "type": "skill",
+   "group": "Skills",
+   "status": "wiki",
+   "basis": "Etrian Mystery Dungeon"
+  },
+  {
+   "jp": "薬品知識",
+   "en": "Medical Know-how",
+   "type": "skill",
+   "group": "Skills",
+   "status": "wiki",
+   "basis": "unofficial (wiki)"
+  },
+  {
+   "jp": "超医術",
+   "en": "Medical Miracle",
+   "type": "skill",
+   "group": "Skills",
+   "status": "wiki",
+   "basis": "Etrian Mystery Dungeon"
+  },
+  {
+   "jp": "殺気の眼差し",
+   "en": "Menacing Gaze",
+   "type": "skill",
+   "group": "Skills",
+   "status": "wiki",
+   "basis": "unofficial (wiki)"
+  },
+  {
+   "jp": "マインドブレイク",
+   "en": "Mind Break",
+   "type": "skill",
+   "group": "Skills",
+   "status": "wiki",
+   "basis": "Etrian Mystery Dungeon"
+  },
+  {
+   "jp": "鉱物学",
+   "en": "Mineralogy",
+   "type": "skill",
+   "group": "Skills",
+   "status": "wiki",
+   "basis": "Etrian Mystery Dungeon"
+  },
+  {
+   "jp": "秘伝 霞斬り",
+   "en": "Mist Cutter",
+   "type": "skill",
+   "group": "Skills",
+   "status": "wiki",
+   "basis": "Etrian Mystery Dungeon"
+  },
+  {
+   "jp": "困惑の舞",
+   "en": "Mist Dance",
+   "type": "skill",
+   "group": "Skills",
+   "status": "wiki",
+   "basis": "Etrian Mystery Dungeon"
+  },
+  {
+   "jp": "剛腕",
+   "en": "Muscular",
+   "type": "skill",
+   "group": "Skills",
+   "status": "wiki",
+   "basis": "unofficial (wiki)"
+  },
+  {
+   "jp": "命ず、言動能ず",
+   "en": "Muting Word",
+   "type": "skill",
+   "group": "Skills",
+   "status": "wiki",
+   "basis": "Etrian Mystery Dungeon"
+  },
+  {
+   "jp": "エクスチェンジ",
+   "en": "Negotiation",
+   "type": "skill",
+   "group": "Skills",
+   "status": "wiki",
+   "basis": "Etrian Mystery Dungeon"
+  },
+  {
+   "jp": "ポイントショット",
+   "en": "Nerve Shot",
+   "type": "skill",
+   "group": "Skills",
+   "status": "wiki",
+   "basis": "unofficial (wiki)"
+  },
+  {
+   "jp": "忍法マスタリ",
+   "en": "Ninpo Mastery",
+   "type": "skill",
+   "group": "Skills",
+   "status": "wiki",
+   "basis": "unofficial (wiki)"
+  },
+  {
+   "jp": "忍法 撒菱",
+   "en": "Ninpo: Caltrops",
+   "type": "skill",
+   "group": "Skills",
+   "status": "wiki",
+   "basis": "Etrian Mystery Dungeon"
+  },
+  {
+   "jp": "忍法 含針",
+   "en": "Ninpo: Daggers",
+   "type": "skill",
+   "group": "Skills",
+   "status": "wiki",
+   "basis": "Etrian Mystery Dungeon"
+  },
+  {
+   "jp": "忍法 空蝉",
+   "en": "Ninpo: Decoy",
+   "type": "skill",
+   "group": "Skills",
+   "status": "wiki",
+   "basis": "Etrian Mystery Dungeon"
+  },
+  {
+   "jp": "忍法 猿飛",
+   "en": "Ninpo: Flight",
+   "type": "skill",
+   "group": "Skills",
+   "status": "wiki",
+   "basis": "Etrian Mystery Dungeon"
+  },
+  {
+   "jp": "忍法 隠れ身",
+   "en": "Ninpo: Kakuremi",
+   "type": "skill",
+   "group": "Skills",
+   "status": "wiki",
+   "basis": "unofficial (wiki)"
+  },
+  {
+   "jp": "忍法 霧隠れ",
+   "en": "Ninpo: Kirigakure",
+   "type": "skill",
+   "group": "Skills",
+   "status": "wiki",
+   "basis": "unofficial (wiki)"
+  },
+  {
+   "jp": "忍法 水鏡",
+   "en": "Ninpo: Mirror",
+   "type": "skill",
+   "group": "Skills",
+   "status": "wiki",
+   "basis": "Etrian Mystery Dungeon"
+  },
+  {
+   "jp": "忍法 雲隠",
+   "en": "Ninpo: Smoke",
+   "type": "skill",
+   "group": "Skills",
+   "status": "wiki",
+   "basis": "Etrian Mystery Dungeon"
+  },
+  {
+   "jp": "王たる証",
+   "en": "Nobility Proof",
+   "type": "skill",
+   "group": "Skills",
+   "status": "wiki",
+   "basis": "Etrian Mystery Dungeon"
+  },
+  {
+   "jp": "黄幡の呪言",
+   "en": "Oban's Curse",
+   "type": "skill",
+   "group": "Skills",
+   "status": "wiki",
+   "basis": "Etrian Mystery Dungeon"
+  },
+  {
+   "jp": "鬼突き",
+   "en": "Onitsuki",
+   "type": "skill",
+   "group": "Skills",
+   "status": "wiki",
+   "basis": "unofficial (wiki)"
+  },
+  {
+   "jp": "連撃",
+   "en": "Onslaught",
+   "type": "skill",
+   "group": "Skills",
+   "status": "wiki",
+   "basis": "unofficial (wiki)"
+  },
+  {
+   "jp": "チャクラ解放",
+   "en": "Open Chakra",
+   "type": "skill",
+   "group": "Skills",
+   "status": "wiki",
+   "basis": "unofficial (wiki)"
+  },
+  {
+   "jp": "始原の印術",
+   "en": "Origin Rune",
+   "type": "skill",
+   "group": "Skills",
+   "status": "wiki",
+   "basis": "Etrian Mystery Dungeon"
+  },
+  {
+   "jp": "オーバーヒール",
+   "en": "Overheal",
+   "type": "skill",
+   "group": "Skills",
+   "status": "wiki",
+   "basis": "Etrian Odyssey 2 Untold"
+  },
+  {
+   "jp": "品格",
+   "en": "Panache",
+   "type": "skill",
+   "group": "Skills",
+   "status": "wiki",
+   "basis": "unofficial (wiki)"
+  },
+  {
+   "jp": "パリング",
+   "en": "Parry",
+   "type": "skill",
+   "group": "Skills",
+   "status": "wiki",
+   "basis": "Etrian Odyssey 1 / Etrian Odyssey 2 / Etrian Odyssey Untold / Etrian Odyssey 2 Untold"
+  },
+  {
+   "jp": "パーティヒール",
+   "en": "Party Heal",
+   "type": "skill",
+   "group": "Skills",
+   "status": "wiki",
+   "basis": "Etrian Mystery Dungeon"
+  },
+  {
+   "jp": "ペネトレイト",
+   "en": "Penetrate",
+   "type": "skill",
+   "group": "Skills",
+   "status": "wiki",
+   "basis": "Etrian Mystery Dungeon"
+  },
+  {
+   "jp": "五分の魂",
+   "en": "Persistence",
+   "type": "skill",
+   "group": "Skills",
+   "status": "wiki",
+   "basis": "Etrian Odyssey 3"
+  },
+  {
+   "jp": "突属の術式",
+   "en": "Piercing Formula",
+   "type": "skill",
+   "group": "Skills",
+   "status": "wiki",
+   "basis": "unofficial (wiki)"
+  },
+  {
+   "jp": "ミリオンスラスト",
+   "en": "Pincushion",
+   "type": "skill",
+   "group": "Skills",
+   "status": "wiki",
+   "basis": "Etrian Odyssey 3"
+  },
+  {
+   "jp": "ウィークショット",
+   "en": "Pinpoint Shot",
+   "type": "skill",
+   "group": "Skills",
+   "status": "wiki",
+   "basis": "Etrian Mystery Dungeon"
+  },
+  {
+   "jp": "草木退治",
+   "en": "Plant Killer",
+   "type": "skill",
+   "group": "Skills",
+   "status": "wiki",
+   "basis": "Etrian Mystery Dungeon"
+  },
+  {
+   "jp": "毒の呪言",
+   "en": "Poison Curse",
+   "type": "skill",
+   "group": "Skills",
+   "status": "wiki",
+   "basis": "Etrian Mystery Dungeon"
+  },
+  {
+   "jp": "パワーブレイク",
+   "en": "Power Break",
+   "type": "skill",
+   "group": "Skills",
+   "status": "wiki",
+   "basis": "Etrian Mystery Dungeon"
+  },
+  {
+   "jp": "のろいのことば",
+   "en": "Power Word",
+   "type": "skill",
+   "group": "Skills",
+   "status": "wiki",
+   "basis": "Etrian Mystery Dungeon"
+  },
+  {
+   "jp": "予防の号令",
+   "en": "Prevent Order",
+   "type": "skill",
+   "group": "Skills",
+   "status": "wiki",
+   "basis": "Etrian Mystery Dungeon"
+  },
+  {
+   "jp": "高潔の証",
+   "en": "Proof of Nobility",
+   "type": "skill",
+   "group": "Skills",
+   "status": "wiki",
+   "basis": "Etrian Odyssey 2 Untold"
+  },
+  {
+   "jp": "庇護の号令",
+   "en": "Protect Order",
+   "type": "skill",
+   "group": "Skills",
+   "status": "wiki",
+   "basis": "Etrian Mystery Dungeon"
+  },
+  {
+   "jp": "挑発",
+   "en": "Provoke",
+   "type": "skill",
+   "group": "Skills",
+   "status": "wiki",
+   "basis": "Etrian Mystery Dungeon"
+  },
+  {
+   "jp": "クイックショット",
+   "en": "Quick Shot",
+   "type": "skill",
+   "group": "Skills",
+   "status": "wiki",
+   "basis": "unofficial (wiki)"
+  },
+  {
+   "jp": "ファストステップ",
+   "en": "Quick Step",
+   "type": "skill",
+   "group": "Skills",
+   "status": "wiki",
+   "basis": "Etrian Mystery Dungeon"
+  },
+  {
+   "jp": "レイジングエッジ",
+   "en": "Raging Edge",
+   "type": "skill",
+   "group": "Skills",
+   "status": "wiki",
+   "basis": "Etrian Odyssey Untold / Etrian Odyssey 2 Untold / Is called Cleaver in Etrian Odyssey 1 and 2"
+  },
+  {
+   "jp": "神炎の大印術",
+   "en": "Ragnarok Rune",
+   "type": "skill",
+   "group": "Skills",
+   "status": "wiki",
+   "basis": "unofficial (wiki)"
+  },
+  {
+   "jp": "乱舞の型",
+   "en": "Ranbu no Kata",
+   "type": "skill",
+   "group": "Skills",
+   "status": "wiki",
+   "basis": "unofficial (wiki)"
+  },
+  {
+   "jp": "ラピッドファイア",
+   "en": "Rapid Fire",
+   "type": "skill",
+   "group": "Skills",
+   "status": "wiki",
+   "basis": "Etrian Odyssey 3"
+  },
+  {
+   "jp": "突剣マスタリ",
+   "en": "Rapier Mastery",
+   "type": "skill",
+   "group": "Skills",
+   "status": "wiki",
+   "basis": "Etrian Odyssey 3"
+  },
+  {
+   "jp": "リフレッシュ",
+   "en": "Refresh",
+   "type": "skill",
+   "group": "Skills",
+   "status": "wiki",
+   "basis": "Etrian Mystery Dungeon"
+  },
+  {
+   "jp": "エミットウェポン",
+   "en": "Regal Radiance",
+   "type": "skill",
+   "group": "Skills",
+   "status": "wiki",
+   "basis": "Etrian Mystery Dungeon"
+  },
+  {
+   "jp": "リジェネワルツ",
+   "en": "Regen Waltz",
+   "type": "skill",
+   "group": "Skills",
+   "status": "wiki",
+   "basis": "Etrian Mystery Dungeon"
+  },
+  {
+   "jp": "リインフォース",
+   "en": "Reinforce",
+   "type": "skill",
+   "group": "Skills",
+   "status": "wiki",
+   "basis": "Etrian Mystery Dungeon"
+  },
+  {
+   "jp": "レスキューモード",
+   "en": "Rescue Mode",
+   "type": "skill",
+   "group": "Skills",
+   "status": "wiki",
+   "basis": "unofficial (wiki)"
+  },
+  {
+   "jp": "百草の功徳",
+   "en": "Restore Ability",
+   "type": "skill",
+   "group": "Skills",
+   "status": "wiki",
+   "basis": "Etrian Mystery Dungeon"
+  },
+  {
+   "jp": "カウンターII",
+   "en": "Retaliate",
+   "type": "skill",
+   "group": "Skills",
+   "status": "wiki",
+   "basis": "Etrian Odyssey 3"
+  },
+  {
+   "jp": "ペイントレード",
+   "en": "Revenge",
+   "type": "skill",
+   "group": "Skills",
+   "status": "wiki",
+   "basis": "Etrian Mystery Dungeon"
+  },
+  {
+   "jp": "リザレクト",
+   "en": "Revive",
+   "type": "skill",
+   "group": "Skills",
+   "status": "wiki",
+   "basis": "Etrian Mystery Dungeon"
+  },
+  {
+   "jp": "命令解除",
+   "en": "Revoke Orders",
+   "type": "skill",
+   "group": "Skills",
+   "status": "wiki",
+   "basis": "Etrian Mystery Dungeon"
+  },
+  {
+   "jp": "跳弾",
+   "en": "Ricochet",
+   "type": "skill",
+   "group": "Skills",
+   "status": "wiki",
+   "basis": "Etrian Mystery Dungeon"
+  },
+  {
+   "jp": "ライフルショット",
+   "en": "Rifle Shot",
+   "type": "skill",
+   "group": "Skills",
+   "status": "wiki",
+   "basis": "Etrian Mystery Dungeon"
+  },
+  {
+   "jp": "暴走の術式",
+   "en": "Riot Formula",
+   "type": "skill",
+   "group": "Skills",
+   "status": "wiki",
+   "basis": "Etrian Odyssey 2 Untold"
+  },
+  {
+   "jp": "屈強",
+   "en": "Robust",
+   "type": "skill",
+   "group": "Skills",
+   "status": "wiki",
+   "basis": "unofficial (wiki)"
+  },
+  {
+   "jp": "ロックストーン",
+   "en": "Rock Toss",
+   "type": "skill",
+   "group": "Skills",
+   "status": "wiki",
+   "basis": "Etrian Mystery Dungeon"
+  },
+  {
+   "jp": "印術マスタリ",
+   "en": "Rune Mastery",
+   "type": "skill",
+   "group": "Skills",
+   "status": "wiki",
+   "basis": "Etrian Mystery Dungeon"
+  },
+  {
+   "jp": "ルーンの輝き",
+   "en": "Runic Gleam",
+   "type": "skill",
+   "group": "Skills",
+   "status": "wiki",
+   "basis": "Etrian Mystery Dungeon"
+  },
+  {
+   "jp": "聡明",
+   "en": "Runic Prowess",
+   "type": "skill",
+   "group": "Skills",
+   "status": "wiki",
+   "basis": "unofficial (wiki)"
+  },
+  {
+   "jp": "ルーンの盾",
+   "en": "Runic Shield",
+   "type": "skill",
+   "group": "Skills",
+   "status": "wiki",
+   "basis": "Etrian Mystery Dungeon"
+  },
+  {
+   "jp": "ルーンの叡智",
+   "en": "Runic Wisdom",
+   "type": "skill",
+   "group": "Skills",
+   "status": "wiki",
+   "basis": "unofficial (wiki)"
+  },
+  {
+   "jp": "ラッシュアタック",
+   "en": "Rush Attack",
+   "type": "skill",
+   "group": "Skills",
+   "status": "wiki",
+   "basis": "unofficial (wiki)"
+  },
+  {
+   "jp": "五月雨突き",
+   "en": "Samidare Tsuki",
+   "type": "skill",
+   "group": "Skills",
+   "status": "wiki",
+   "basis": "unofficial (wiki)"
+  },
+  {
+   "jp": "力祓いの呪言",
+   "en": "Sapping Curse",
+   "type": "skill",
+   "group": "Skills",
+   "status": "wiki",
+   "basis": "Etrian Mystery Dungeon"
+  },
+  {
+   "jp": "掃射",
+   "en": "Scattershot",
+   "type": "skill",
+   "group": "Skills",
+   "status": "wiki",
+   "basis": "Etrian Mystery Dungeon"
+  },
+  {
+   "jp": "炎属の術式",
+   "en": "Searing Formula",
+   "type": "skill",
+   "group": "Skills",
+   "status": "wiki",
+   "basis": "unofficial (wiki)"
+  },
+  {
+   "jp": "秘剣",
+   "en": "Secret Sword",
+   "type": "skill",
+   "group": "Skills",
+   "status": "wiki",
+   "basis": "unofficial (wiki)"
+  },
+  {
+   "jp": "センチネルガード",
+   "en": "Sentinel Guard",
+   "type": "skill",
+   "group": "Skills",
+   "status": "wiki",
+   "basis": "Etrian Odyssey 2 Untold"
+  },
+  {
+   "jp": "セブンスショット",
+   "en": "Seventh Shot",
+   "type": "skill",
+   "group": "Skills",
+   "status": "wiki",
+   "basis": "unofficial (wiki)"
+  },
+  {
+   "jp": "影縫",
+   "en": "Shadow Bind",
+   "type": "skill",
+   "group": "Skills",
+   "status": "wiki",
+   "basis": "Etrian Mystery Dungeon"
+  },
+  {
+   "jp": "シールドバッシュ",
+   "en": "Shield Bash",
+   "type": "skill",
+   "group": "Skills",
+   "status": "wiki",
+   "basis": "Etrian Mystery Dungeon"
+  },
+  {
+   "jp": "シールドチャージ",
+   "en": "Shield Charge",
+   "type": "skill",
+   "group": "Skills",
+   "status": "wiki",
+   "basis": "unofficial (wiki)"
+  },
+  {
+   "jp": "盾マスタリ",
+   "en": "Shield Mastery",
+   "type": "skill",
+   "group": "Skills",
+   "status": "wiki",
+   "basis": "Etrian Odyssey 2 / Etrian Odyssey Untold / Etrian Odyssey 2 Untold / Is called Shields in Etrian Odyssey 1"
+  },
+  {
+   "jp": "四方剣",
+   "en": "Shihouken",
+   "type": "skill",
+   "group": "Skills",
+   "status": "wiki",
+   "basis": "unofficial (wiki)"
+  },
+  {
+   "jp": "神速剣",
+   "en": "Shinsokuken",
+   "type": "skill",
+   "group": "Skills",
+   "status": "wiki",
+   "basis": "unofficial (wiki)"
+  },
+  {
+   "jp": "ショックアームズ",
+   "en": "Shock Arms",
+   "type": "skill",
+   "group": "Skills",
+   "status": "wiki",
+   "basis": "Etrian Mystery Dungeon"
+  },
+  {
+   "jp": "一刀マスタリ",
+   "en": "Single-Sword Mastery",
+   "type": "skill",
+   "group": "Skills",
+   "status": "wiki",
+   "basis": "unofficial (wiki)"
+  },
+  {
+   "jp": "鈍亀の仇",
+   "en": "Slow Monster",
+   "type": "skill",
+   "group": "Skills",
+   "status": "wiki",
+   "basis": "Etrian Mystery Dungeon"
+  },
+  {
+   "jp": "ソリッドスパイク",
+   "en": "Solid Spike",
+   "type": "skill",
+   "group": "Skills",
+   "status": "wiki",
+   "basis": "unofficial (wiki)"
+  },
+  {
+   "jp": "ソニックダンス",
+   "en": "Sonic Dance",
+   "type": "skill",
+   "group": "Skills",
+   "status": "wiki",
+   "basis": "Etrian Mystery Dungeon"
+  },
+  {
+   "jp": "癒しの種",
+   "en": "Soothing Seeds",
+   "type": "skill",
+   "group": "Skills",
+   "status": "wiki",
+   "basis": "unofficial (wiki)"
+  },
+  {
+   "jp": "雷撃の術式",
+   "en": "Spark Formula",
+   "type": "skill",
+   "group": "Skills",
+   "status": "wiki",
+   "basis": "Etrian Odyssey Untold / Etrian Odyssey 2 Untold / Is called Thunder in Etrian Odyssey 1 and 2"
+  },
+  {
+   "jp": "雷属の術式",
+   "en": "Sparking Formula",
+   "type": "skill",
+   "group": "Skills",
+   "status": "wiki",
+   "basis": "unofficial (wiki)"
+  },
+  {
+   "jp": "太古の呪縛",
+   "en": "Spectral Cage",
+   "type": "skill",
+   "group": "Skills",
+   "status": "wiki",
+   "basis": "Etrian Mystery Dungeon"
+  },
+  {
+   "jp": "スピードブレイク",
+   "en": "Speed Break",
+   "type": "skill",
+   "group": "Skills",
+   "status": "wiki",
+   "basis": "Etrian Odyssey Nexus"
+  },
+  {
+   "jp": "ラウンドソード",
+   "en": "Spiral Slice",
+   "type": "skill",
+   "group": "Skills",
+   "status": "wiki",
+   "basis": "Etrian Mystery Dungeon"
+  },
+  {
+   "jp": "泣き所看破",
+   "en": "Spot Weakness",
+   "type": "skill",
+   "group": "Skills",
+   "status": "wiki",
+   "basis": "unofficial (wiki)"
+  },
+  {
+   "jp": "スコールショット",
+   "en": "Squall Shot",
+   "type": "skill",
+   "group": "Skills",
+   "status": "wiki",
+   "basis": "unofficial (wiki)"
+  },
+  {
+   "jp": "スタードロップ",
+   "en": "Star Drop",
+   "type": "skill",
+   "group": "Skills",
+   "status": "wiki",
+   "basis": "Etrian Mystery Dungeon"
+  },
+  {
+   "jp": "稲妻の印術",
+   "en": "Storm Rune",
+   "type": "skill",
+   "group": "Skills",
+   "status": "wiki",
+   "basis": "Etrian Mystery Dungeon"
+  },
+  {
+   "jp": "不思議な種",
+   "en": "Strange Seeds",
+   "type": "skill",
+   "group": "Skills",
+   "status": "wiki",
+   "basis": "Etrian Odyssey 3"
+  },
+  {
+   "jp": "地層マスター",
+   "en": "Stratum Master",
+   "type": "skill",
+   "group": "Skills",
+   "status": "wiki",
+   "basis": "unofficial (wiki)"
+  },
+  {
+   "jp": "フィジカルガード",
+   "en": "Strike Guard",
+   "type": "skill",
+   "group": "Skills",
+   "status": "wiki",
+   "basis": "unofficial (wiki)"
+  },
+  {
+   "jp": "突風",
+   "en": "Sudden Squall",
+   "type": "skill",
+   "group": "Skills",
+   "status": "wiki",
+   "basis": "Etrian Mystery Dungeon"
+  },
+  {
+   "jp": "命ず、自ら滅せよ",
+   "en": "Suicide Word",
+   "type": "skill",
+   "group": "Skills",
+   "status": "wiki",
+   "basis": "Etrian Mystery Dungeon"
+  },
+  {
+   "jp": "至高の魔弾",
+   "en": "Supreme Bolt",
+   "type": "skill",
+   "group": "Skills",
+   "status": "wiki",
+   "basis": "Etrian Mystery Dungeon"
+  },
+  {
+   "jp": "我流の剣術",
+   "en": "Swashbuckling",
+   "type": "skill",
+   "group": "Skills",
+   "status": "wiki",
+   "basis": "Etrian Odyssey 3"
+  },
+  {
+   "jp": "ハヤブサ突き",
+   "en": "Swift Stab",
+   "type": "skill",
+   "group": "Skills",
+   "status": "wiki",
+   "basis": "Etrian Mystery Dungeon"
+  },
+  {
+   "jp": "剣の舞",
+   "en": "Sword Dance",
+   "type": "skill",
+   "group": "Skills",
+   "status": "wiki",
+   "basis": "Etrian Mystery Dungeon"
+  },
+  {
+   "jp": "ソードテンペスト",
+   "en": "Sword Tempest",
+   "type": "skill",
+   "group": "Skills",
+   "status": "wiki",
+   "basis": "Etrian Mystery Dungeon"
+  },
+  {
+   "jp": "怪我の功名",
+   "en": "Sympathy Pain",
+   "type": "skill",
+   "group": "Skills",
+   "status": "wiki",
+   "basis": "Etrian Odyssey 3"
+  },
+  {
+   "jp": "TPブースト",
+   "en": "TP Boost",
+   "type": "skill",
+   "group": "Skills",
+   "status": "wiki",
+   "basis": "Etrian Mystery Dungeon"
+  },
+  {
+   "jp": "反逆の心",
+   "en": "Terminal Animus",
+   "type": "skill",
+   "group": "Skills",
+   "status": "wiki",
+   "basis": "unofficial (wiki)"
+  },
+  {
+   "jp": "大雷光の術式",
+   "en": "Thor Formula",
+   "type": "skill",
+   "group": "Skills",
+   "status": "wiki",
+   "basis": "Etrian Odyssey Untold / Etrian Odyssey 2 Untold / Is called Thor in Etrian Odyssey 1 and 2"
+  },
+  {
+   "jp": "遁走",
+   "en": "Tonsou",
+   "type": "skill",
+   "group": "Skills",
+   "status": "wiki",
+   "basis": "unofficial (wiki)"
+  },
+  {
+   "jp": "道具知識",
+   "en": "Tool Knowledge",
+   "type": "skill",
+   "group": "Skills",
+   "status": "wiki",
+   "basis": "unofficial (wiki)"
+  },
+  {
+   "jp": "睡眠の呪言",
+   "en": "Torpor Curse",
+   "type": "skill",
+   "group": "Skills",
+   "status": "wiki",
+   "basis": "Etrian Mystery Dungeon"
+  },
+  {
+   "jp": "トリート",
+   "en": "Treat",
+   "type": "skill",
+   "group": "Skills",
+   "status": "wiki",
+   "basis": "Etrian Mystery Dungeon"
+  },
+  {
+   "jp": "トリックサンバ",
+   "en": "Trick Samba",
+   "type": "skill",
+   "group": "Skills",
+   "status": "wiki",
+   "basis": "Etrian Mystery Dungeon"
+  },
+  {
+   "jp": "トラブルメーカ",
+   "en": "Troublemaker",
+   "type": "skill",
+   "group": "Skills",
+   "status": "wiki",
+   "basis": "unofficial (wiki)"
+  },
+  {
+   "jp": "燕返し",
+   "en": "Tsubame Gaeshi",
+   "type": "skill",
+   "group": "Skills",
+   "status": "wiki",
+   "basis": "unofficial (wiki)"
+  },
+  {
+   "jp": "受け流し",
+   "en": "Ukenagashi",
+   "type": "skill",
+   "group": "Skills",
+   "status": "wiki",
+   "basis": "unofficial (wiki)"
+  },
+  {
+   "jp": "オールチェイス",
+   "en": "Universi-Chaser",
+   "type": "skill",
+   "group": "Skills",
+   "status": "wiki",
+   "basis": "unofficial (wiki)"
+  },
+  {
+   "jp": "全弾射出",
+   "en": "Unload",
+   "type": "skill",
+   "group": "Skills",
+   "status": "wiki",
+   "basis": "unofficial (wiki)"
+  },
+  {
+   "jp": "罠破壊",
+   "en": "Untrap",
+   "type": "skill",
+   "group": "Skills",
+   "status": "wiki",
+   "basis": "Etrian Mystery Dungeon"
+  },
+  {
+   "jp": "裏当て身",
+   "en": "Ura Atemi",
+   "type": "skill",
+   "group": "Skills",
+   "status": "wiki",
+   "basis": "unofficial (wiki)"
+  },
+  {
+   "jp": "必勝の号令",
+   "en": "Victory Order",
+   "type": "skill",
+   "group": "Skills",
+   "status": "wiki",
+   "basis": "Etrian Mystery Dungeon"
+  },
+  {
+   "jp": "術式変換",
+   "en": "Volatile Formula",
+   "type": "skill",
+   "group": "Skills",
+   "status": "wiki",
+   "basis": "unofficial (wiki)"
+  },
+  {
+   "jp": "雷の術式",
+   "en": "Volt Formula",
+   "type": "skill",
+   "group": "Skills",
+   "status": "wiki",
+   "basis": "Etrian Odyssey Untold / Etrian Odyssey 2 Untold / Is called Volt in Etrian Odyssey 1 and 2"
+  },
+  {
+   "jp": "サンダーショット",
+   "en": "Volt Rounds",
+   "type": "skill",
+   "group": "Skills",
+   "status": "wiki",
+   "basis": "Etrian Mystery Dungeon"
+  },
+  {
+   "jp": "ショックガード",
+   "en": "Volt Wall",
+   "type": "skill",
+   "group": "Skills",
+   "status": "wiki",
+   "basis": "Etrian Mystery Dungeon"
+  },
+  {
+   "jp": "解体マスター",
+   "en": "Waste Not",
+   "type": "skill",
+   "group": "Skills",
+   "status": "wiki",
+   "basis": "Etrian Odyssey 3"
+  },
+  {
+   "jp": "水蜘蛛の術",
+   "en": "Water Beetle",
+   "type": "skill",
+   "group": "Skills",
+   "status": "wiki",
+   "basis": "Etrian Mystery Dungeon"
+  },
+  {
+   "jp": "ワイドダンス",
+   "en": "Wide Dance",
+   "type": "skill",
+   "group": "Skills",
+   "status": "wiki",
+   "basis": "Etrian Mystery Dungeon"
+  },
+  {
+   "jp": "広域ヒール",
+   "en": "Wide Heal",
+   "type": "skill",
+   "group": "Skills",
+   "status": "wiki",
+   "basis": "unofficial (wiki)"
+  },
+  {
+   "jp": "広域リフレッシュ",
+   "en": "Wide Refresh",
+   "type": "skill",
+   "group": "Skills",
+   "status": "wiki",
+   "basis": "unofficial (wiki)"
+  },
+  {
+   "jp": "斬鉄",
+   "en": "Zantetsu",
+   "type": "skill",
+   "group": "Skills",
+   "status": "wiki",
+   "basis": "unofficial (wiki)"
+  }
+ ]
+}

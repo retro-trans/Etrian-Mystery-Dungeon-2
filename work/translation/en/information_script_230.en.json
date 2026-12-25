@@ -1,0 +1,30 @@
+{
+ "88058EED": {
+  "en": "Try your luck for the treasure, or\nplay it safe and stay away. It's all up\nto you.",
+  "status": "reviewed"
+ },
+ "911EBFAC": {
+  "en": "{D109} means you can't tell if it's a\ntreasure floor or a skull floor until\nyou go in.",
+  "status": "reviewed"
+ },
+ "A328DD2E": {
+  "en": "Managing risk is part of being an\nexplorer. Use good judgment out\nthere.",
+  "status": "reviewed"
+ },
+ "C744182A": {
+  "en": "What you want to watch out for is a\n{C102}skull floor{C1FF}, marked with {D108}.",
+  "status": "reviewed"
+ },
+ "DE5F296B": {
+  "en": "There are lots of monsters, and it's\nreally tough.{EB00} If you're not confident,\nbetter not set foot there.",
+  "status": "reviewed"
+ },
+ "EC694BE9": {
+  "en": "{D107} marks a {C102}treasure floor{C1FF}.{EB00} Legend\nsays there are good things there,\nso if you see one, go for it.",
+  "status": "reviewed"
+ },
+ "F5727AA8": {
+  "en": "When you look at the {C102}labyrinth map{C1FF}\nin a dungeon, you may see marks\nlike {D107} and {D108}.",
+  "status": "reviewed"
+ }
+}

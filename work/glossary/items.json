@@ -1,0 +1,8045 @@
+{
+ "_meta": {
+  "source": "https://mysterydungeonwiki.com/wiki/Etrian_2:Rosetta_Stone_(Items)",
+  "retrieved": "2026-12-23",
+  "note": "Names only. Not matched against game text. status=tbd: the wiki gives no English."
+ },
+ "entries": [
+  {
+   "jp": "百中ゴーグル",
+   "en": "Aim Goggles",
+   "type": "item",
+   "group": "Accessories",
+   "status": "wiki",
+   "basis": "Etrian Mystery Dungeon"
+  },
+  {
+   "jp": "アームガード",
+   "en": "Arm Guard",
+   "type": "item",
+   "group": "Accessories",
+   "status": "wiki",
+   "basis": "Etrian Mystery Dungeon"
+  },
+  {
+   "jp": "壊撃のアミュレット",
+   "en": "Bash Amulet",
+   "type": "item",
+   "group": "Accessories",
+   "status": "wiki",
+   "basis": "unofficial (wiki)"
+  },
+  {
+   "jp": "シールガード",
+   "en": "Bind Guard",
+   "type": "item",
+   "group": "Accessories",
+   "status": "wiki",
+   "basis": "unofficial (wiki)"
+  },
+  {
+   "jp": "雷のアミュレット",
+   "en": "Bolt Amulet",
+   "type": "item",
+   "group": "Accessories",
+   "status": "wiki",
+   "basis": "unofficial (wiki)"
+  },
+  {
+   "jp": "英気のオーブ",
+   "en": "Brilliance Belt",
+   "type": "item",
+   "group": "Accessories",
+   "status": "wiki",
+   "basis": "Etrian Mystery Dungeon"
+  },
+  {
+   "jp": "キャンセルガード",
+   "en": "Cancel Guard",
+   "type": "item",
+   "group": "Accessories",
+   "status": "wiki",
+   "basis": "unofficial (wiki)"
+  },
+  {
+   "jp": "千里眼の眼鏡",
+   "en": "Clairvoyant Specs",
+   "type": "item",
+   "group": "Accessories",
+   "status": "wiki",
+   "basis": "Etrian Mystery Dungeon"
+  },
+  {
+   "jp": "恐祓のピアス",
+   "en": "Courage Earring",
+   "type": "item",
+   "group": "Accessories",
+   "status": "wiki",
+   "basis": "Etrian Mystery Dungeon"
+  },
+  {
+   "jp": "会心バンド",
+   "en": "Critical Belt",
+   "type": "item",
+   "group": "Accessories",
+   "status": "wiki",
+   "basis": "Etrian Mystery Dungeon"
+  },
+  {
+   "jp": "死祓の勾玉",
+   "en": "Death Magatama",
+   "type": "item",
+   "group": "Accessories",
+   "status": "wiki",
+   "basis": "Etrian Mystery Dungeon"
+  },
+  {
+   "jp": "弱体ガード",
+   "en": "Debuff Guard",
+   "type": "item",
+   "group": "Accessories",
+   "status": "wiki",
+   "basis": "unofficial (wiki)"
+  },
+  {
+   "jp": "大鷲の紋章",
+   "en": "Eagle Crest",
+   "type": "item",
+   "group": "Accessories",
+   "status": "wiki",
+   "basis": "Etrian Mystery Dungeon"
+  },
+  {
+   "jp": "爆発の守り",
+   "en": "Explosion Charm",
+   "type": "item",
+   "group": "Accessories",
+   "status": "wiki",
+   "basis": "Etrian Mystery Dungeon"
+  },
+  {
+   "jp": "遠見のオーブ",
+   "en": "Farsight Orb",
+   "type": "item",
+   "group": "Accessories",
+   "status": "wiki",
+   "basis": "Etrian Mystery Dungeon"
+  },
+  {
+   "jp": "炎のアミュレット",
+   "en": "Fire Amulet",
+   "type": "item",
+   "group": "Accessories",
+   "status": "wiki",
+   "basis": "unofficial (wiki)"
+  },
+  {
+   "jp": "幸運のネックレス",
+   "en": "Fortune Choker",
+   "type": "item",
+   "group": "Accessories",
+   "status": "wiki",
+   "basis": "Etrian Mystery Dungeon"
+  },
+  {
+   "jp": "疾風のお守り",
+   "en": "Gale Amulet",
+   "type": "item",
+   "group": "Accessories",
+   "status": "wiki",
+   "basis": "Etrian Mystery Dungeon"
+  },
+  {
+   "jp": "神気のオーブ",
+   "en": "Godly Belt",
+   "type": "item",
+   "group": "Accessories",
+   "status": "wiki",
+   "basis": "Etrian Mystery Dungeon"
+  },
+  {
+   "jp": "ヘッドガード",
+   "en": "Head Guard",
+   "type": "item",
+   "group": "Accessories",
+   "status": "wiki",
+   "basis": "Etrian Mystery Dungeon"
+  },
+  {
+   "jp": "体力の腕輪",
+   "en": "Health Armlet",
+   "type": "item",
+   "group": "Accessories",
+   "status": "wiki",
+   "basis": "Etrian Mystery Dungeon"
+  },
+  {
+   "jp": "氷のアミュレット",
+   "en": "Ice Amulet",
+   "type": "item",
+   "group": "Accessories",
+   "status": "wiki",
+   "basis": "unofficial (wiki)"
+  },
+  {
+   "jp": "操祓の玉",
+   "en": "Indomitable Gem",
+   "type": "item",
+   "group": "Accessories",
+   "status": "wiki",
+   "basis": "Etrian Mystery Dungeon"
+  },
+  {
+   "jp": "レッグガード",
+   "en": "Leg Guard",
+   "type": "item",
+   "group": "Accessories",
+   "status": "wiki",
+   "basis": "Etrian Mystery Dungeon"
+  },
+  {
+   "jp": "必殺バンド",
+   "en": "Lethal Belt",
+   "type": "item",
+   "group": "Accessories",
+   "status": "wiki",
+   "basis": "Etrian Mystery Dungeon"
+  },
+  {
+   "jp": "命のベルト",
+   "en": "Life Belt",
+   "type": "item",
+   "group": "Accessories",
+   "status": "wiki",
+   "basis": "Etrian Mystery Dungeon"
+  },
+  {
+   "jp": "獅子の紋章",
+   "en": "Lion Crest",
+   "type": "item",
+   "group": "Accessories",
+   "status": "wiki",
+   "basis": "Etrian Mystery Dungeon"
+  },
+  {
+   "jp": "活力の腕輪",
+   "en": "Lively Armlet",
+   "type": "item",
+   "group": "Accessories",
+   "status": "wiki",
+   "basis": "Etrian Mystery Dungeon"
+  },
+  {
+   "jp": "運のネックレス",
+   "en": "Lucky Choker",
+   "type": "item",
+   "group": "Accessories",
+   "status": "wiki",
+   "basis": "Etrian Mystery Dungeon"
+  },
+  {
+   "jp": "のん兵衛の徳利",
+   "en": "Nonbei Sake Bottle",
+   "type": "item",
+   "group": "Accessories",
+   "status": "wiki",
+   "basis": "unofficial (wiki)"
+  },
+  {
+   "jp": "乱祓の帯",
+   "en": "Panic Guard",
+   "type": "item",
+   "group": "Accessories",
+   "status": "wiki",
+   "basis": "Etrian Mystery Dungeon"
+  },
+  {
+   "jp": "痺祓アンク",
+   "en": "Paralysis Ankh",
+   "type": "item",
+   "group": "Accessories",
+   "status": "wiki",
+   "basis": "Etrian Mystery Dungeon"
+  },
+  {
+   "jp": "毒祓のタリスマン",
+   "en": "Poison Charm",
+   "type": "item",
+   "group": "Accessories",
+   "status": "wiki",
+   "basis": "Etrian Mystery Dungeon"
+  },
+  {
+   "jp": "力の指輪",
+   "en": "Power Ring",
+   "type": "item",
+   "group": "Accessories",
+   "status": "wiki",
+   "basis": "Etrian Mystery Dungeon"
+  },
+  {
+   "jp": "脱兎のお守り",
+   "en": "Rabbit Amulet",
+   "type": "item",
+   "group": "Accessories",
+   "status": "wiki",
+   "basis": "Etrian Mystery Dungeon"
+  },
+  {
+   "jp": "必着の帯",
+   "en": "Skintight Belt",
+   "type": "item",
+   "group": "Accessories",
+   "status": "wiki",
+   "basis": "Etrian Mystery Dungeon"
+  },
+  {
+   "jp": "斬撃のアミュレット",
+   "en": "Slash Amulet",
+   "type": "item",
+   "group": "Accessories",
+   "status": "wiki",
+   "basis": "unofficial (wiki)"
+  },
+  {
+   "jp": "眠祓の鏡",
+   "en": "Sleep Guard",
+   "type": "item",
+   "group": "Accessories",
+   "status": "wiki",
+   "basis": "Etrian Mystery Dungeon"
+  },
+  {
+   "jp": "知恵のピアス",
+   "en": "Smart Earring",
+   "type": "item",
+   "group": "Accessories",
+   "status": "wiki",
+   "basis": "Etrian Mystery Dungeon"
+  },
+  {
+   "jp": "突撃のアミュレット",
+   "en": "Stab Amulet",
+   "type": "item",
+   "group": "Accessories",
+   "status": "wiki",
+   "basis": "unofficial (wiki)"
+  },
+  {
+   "jp": "怪力の指輪",
+   "en": "Strength Ring",
+   "type": "item",
+   "group": "Accessories",
+   "status": "wiki",
+   "basis": "Etrian Mystery Dungeon"
+  },
+  {
+   "jp": "必中ゴーグル",
+   "en": "Target Goggles",
+   "type": "item",
+   "group": "Accessories",
+   "status": "wiki",
+   "basis": "Etrian Mystery Dungeon"
+  },
+  {
+   "jp": "地獄耳のピアス",
+   "en": "Vigilant Earring",
+   "type": "item",
+   "group": "Accessories",
+   "status": "wiki",
+   "basis": "Etrian Mystery Dungeon"
+  },
+  {
+   "jp": "生命のベルト",
+   "en": "Vital Belt",
+   "type": "item",
+   "group": "Accessories",
+   "status": "wiki",
+   "basis": "Etrian Mystery Dungeon"
+  },
+  {
+   "jp": "英知のピアス",
+   "en": "Wisdom Earring",
+   "type": "item",
+   "group": "Accessories",
+   "status": "wiki",
+   "basis": "Etrian Mystery Dungeon"
+  },
+  {
+   "jp": "アクアミトン",
+   "en": "Aqua Mittens",
+   "type": "item",
+   "group": "Armwear",
+   "status": "wiki",
+   "basis": "Etrian Odyssey 3"
+  },
+  {
+   "jp": "魔獣の手甲",
+   "en": "Beast Gauntlets",
+   "type": "item",
+   "group": "Armwear",
+   "status": "wiki",
+   "basis": "Etrian Mystery Dungeon"
+  },
+  {
+   "jp": "ボーングローブ",
+   "en": "Bone Glove",
+   "type": "item",
+   "group": "Armwear",
+   "status": "wiki",
+   "basis": "Etrian Odyssey 2"
+  },
+  {
+   "jp": "ブレイブブレーサー",
+   "en": "Brave Bracers",
+   "type": "item",
+   "group": "Armwear",
+   "status": "wiki",
+   "basis": "Etrian Mystery Dungeon"
+  },
+  {
+   "jp": "宵闇の篭手",
+   "en": "Dark Gauntlets",
+   "type": "item",
+   "group": "Armwear",
+   "status": "wiki",
+   "basis": "Etrian Mystery Dungeon"
+  },
+  {
+   "jp": "闇の手袋",
+   "en": "Darkness Gloves",
+   "type": "item",
+   "group": "Armwear",
+   "status": "wiki",
+   "basis": "unofficial (wiki)"
+  },
+  {
+   "jp": "フェザーグローブ",
+   "en": "Down Glove",
+   "type": "item",
+   "group": "Armwear",
+   "status": "wiki",
+   "basis": "Etrian Odyssey 1 / Etrian Odyssey Untold / Etrian Odyssey 2 Untold"
+  },
+  {
+   "jp": "降魔の手袋",
+   "en": "Exorcist Gloves",
+   "type": "item",
+   "group": "Armwear",
+   "status": "wiki",
+   "basis": "Etrian Mystery Dungeon"
+  },
+  {
+   "jp": "破邪の手甲",
+   "en": "Expel Bracers",
+   "type": "item",
+   "group": "Armwear",
+   "status": "wiki",
+   "basis": "Etrian Mystery Dungeon"
+  },
+  {
+   "jp": "ゴーントレット",
+   "en": "Gauntlets",
+   "type": "item",
+   "group": "Armwear",
+   "status": "wiki",
+   "basis": "Etrian Mystery Dungeon"
+  },
+  {
+   "jp": "ラバーグローブ",
+   "en": "Gum Glove",
+   "type": "item",
+   "group": "Armwear",
+   "status": "wiki",
+   "basis": "Etrian Odyssey 1 / Etrian Odyssey Untold"
+  },
+  {
+   "jp": "アフロミトン",
+   "en": "Hair Mittens",
+   "type": "item",
+   "group": "Armwear",
+   "status": "wiki",
+   "basis": "Etrian Mystery Dungeon"
+  },
+  {
+   "jp": "ハードグラブ",
+   "en": "Hard Gloves",
+   "type": "item",
+   "group": "Armwear",
+   "status": "wiki",
+   "basis": "Etrian Mystery Dungeon"
+  },
+  {
+   "jp": "チェイングラブ",
+   "en": "Iron Gloves",
+   "type": "item",
+   "group": "Armwear",
+   "status": "wiki",
+   "basis": "Etrian Mystery Dungeon"
+  },
+  {
+   "jp": "風の手甲",
+   "en": "Jarngreipr",
+   "type": "item",
+   "group": "Armwear",
+   "status": "wiki",
+   "basis": "Etrian Mystery Dungeon"
+  },
+  {
+   "jp": "覇王の手甲",
+   "en": "King's Armguard",
+   "type": "item",
+   "group": "Armwear",
+   "status": "wiki",
+   "basis": "Etrian Odyssey 2 Untold / Is called King's Arm in Etrian Odyssey 2"
+  },
+  {
+   "jp": "レザーグラブ",
+   "en": "Leather Gloves",
+   "type": "item",
+   "group": "Armwear",
+   "status": "wiki",
+   "basis": "Etrian Mystery Dungeon"
+  },
+  {
+   "jp": "ライトマフ",
+   "en": "Light Muffs",
+   "type": "item",
+   "group": "Armwear",
+   "status": "wiki",
+   "basis": "Etrian Mystery Dungeon"
+  },
+  {
+   "jp": "獅子の篭手",
+   "en": "Lion Gauntlets",
+   "type": "item",
+   "group": "Armwear",
+   "status": "wiki",
+   "basis": "Etrian Mystery Dungeon"
+  },
+  {
+   "jp": "不屈の腕甲",
+   "en": "Power Bracers",
+   "type": "item",
+   "group": "Armwear",
+   "status": "wiki",
+   "basis": "Etrian Mystery Dungeon"
+  },
+  {
+   "jp": "パワーグラブ",
+   "en": "Power Gloves",
+   "type": "item",
+   "group": "Armwear",
+   "status": "wiki",
+   "basis": "Etrian Odyssey 4"
+  },
+  {
+   "jp": "羽根の手甲",
+   "en": "Quill Armguard",
+   "type": "item",
+   "group": "Armwear",
+   "status": "wiki",
+   "basis": "Etrian Odyssey 2 Untold / Is called Quill Arm in Etrian Odyssey 2"
+  },
+  {
+   "jp": "ルーングラブ",
+   "en": "Rune Gages",
+   "type": "item",
+   "group": "Armwear",
+   "status": "wiki",
+   "basis": "Etrian Mystery Dungeon"
+  },
+  {
+   "jp": "まだらの手袋",
+   "en": "Stained Gloves",
+   "type": "item",
+   "group": "Armwear",
+   "status": "wiki",
+   "basis": "Etrian Mystery Dungeon"
+  },
+  {
+   "jp": "雷帝の手袋",
+   "en": "Storm Gloves",
+   "type": "item",
+   "group": "Armwear",
+   "status": "wiki",
+   "basis": "Etrian Mystery Dungeon"
+  },
+  {
+   "jp": "スタデッドグラブ",
+   "en": "Studded Gloves",
+   "type": "item",
+   "group": "Armwear",
+   "status": "wiki",
+   "basis": "Etrian Mystery Dungeon"
+  },
+  {
+   "jp": "厚手の手袋",
+   "en": "Thick Gloves",
+   "type": "item",
+   "group": "Armwear",
+   "status": "wiki",
+   "basis": "Etrian Mystery Dungeon"
+  },
+  {
+   "jp": "ヴァンブレイス",
+   "en": "Vambraces",
+   "type": "item",
+   "group": "Armwear",
+   "status": "wiki",
+   "basis": "Etrian Mystery Dungeon"
+  },
+  {
+   "jp": "知の宝典",
+   "en": "Intelligence Book",
+   "type": "item",
+   "group": "Books",
+   "status": "wiki",
+   "basis": "Etrian Mystery Dungeon"
+  },
+  {
+   "jp": "命の宝典",
+   "en": "Life Book",
+   "type": "item",
+   "group": "Books",
+   "status": "wiki",
+   "basis": "Etrian Mystery Dungeon"
+  },
+  {
+   "jp": "運の宝典",
+   "en": "Luck Book",
+   "type": "item",
+   "group": "Books",
+   "status": "wiki",
+   "basis": "Etrian Mystery Dungeon"
+  },
+  {
+   "jp": "力の宝典",
+   "en": "Power Book",
+   "type": "item",
+   "group": "Books",
+   "status": "wiki",
+   "basis": "Etrian Mystery Dungeon"
+  },
+  {
+   "jp": "技の宝典",
+   "en": "Skill Book",
+   "type": "item",
+   "group": "Books",
+   "status": "wiki",
+   "basis": "Etrian Mystery Dungeon"
+  },
+  {
+   "jp": "速の宝典",
+   "en": "Speed Book",
+   "type": "item",
+   "group": "Books",
+   "status": "wiki",
+   "basis": "Etrian Mystery Dungeon"
+  },
+  {
+   "jp": "体の宝典",
+   "en": "Vigor Book",
+   "type": "item",
+   "group": "Books",
+   "status": "wiki",
+   "basis": "Etrian Mystery Dungeon"
+  },
+  {
+   "jp": "アムリタ",
+   "en": "Amrita",
+   "type": "item",
+   "group": "Bottles",
+   "status": "wiki",
+   "basis": "Etrian Mystery Dungeon"
+  },
+  {
+   "jp": "アムリタⅡ",
+   "en": "Amrita II",
+   "type": "item",
+   "group": "Bottles",
+   "status": "wiki",
+   "basis": "Etrian Mystery Dungeon"
+  },
+  {
+   "jp": "毒消しの水薬",
+   "en": "Antidote Potion",
+   "type": "item",
+   "group": "Bottles",
+   "status": "wiki",
+   "basis": "unofficial (wiki)"
+  },
+  {
+   "jp": "ファイアオイル",
+   "en": "Blaze Oil",
+   "type": "item",
+   "group": "Bottles",
+   "status": "wiki",
+   "basis": "Etrian Odyssey 1 / Etrian Odyssey 2 / Etrian Odyssey 3 / Etrian Odyssey 4 / Etrian Odyssey 5 / Etrian Odyssey Untold / Etrian Odyssey 2 Untold"
+  },
+  {
+   "jp": "ブレイバント",
+   "en": "Bravant",
+   "type": "item",
+   "group": "Bottles",
+   "status": "wiki",
+   "basis": "Etrian Mystery Dungeon"
+  },
+  {
+   "jp": "魅惑の水薬",
+   "en": "Charm Potion",
+   "type": "item",
+   "group": "Bottles",
+   "status": "wiki",
+   "basis": "unofficial (wiki)"
+  },
+  {
+   "jp": "混乱の水薬",
+   "en": "Confusion Potion",
+   "type": "item",
+   "group": "Bottles",
+   "status": "wiki",
+   "basis": "unofficial (wiki)"
+  },
+  {
+   "jp": "魔神の吐息",
+   "en": "Demon Breath",
+   "type": "item",
+   "group": "Bottles",
+   "status": "wiki",
+   "basis": "Etrian Mystery Dungeon"
+  },
+  {
+   "jp": "よくみえの目薬",
+   "en": "Eye Drops",
+   "type": "item",
+   "group": "Bottles",
+   "status": "wiki",
+   "basis": "Etrian Mystery Dungeon"
+  },
+  {
+   "jp": "フリーズオイル",
+   "en": "Freeze Oil",
+   "type": "item",
+   "group": "Bottles",
+   "status": "wiki",
+   "basis": "Etrian Odyssey 1 / Etrian Odyssey 2 / Etrian Odyssey 3 / Etrian Odyssey 4 / Etrian Odyssey 5 / Etrian Odyssey Untold / Etrian Odyssey 2 Untold"
+  },
+  {
+   "jp": "大喰の水薬",
+   "en": "Glutton Potion",
+   "type": "item",
+   "group": "Bottles",
+   "status": "wiki",
+   "basis": "Etrian Mystery Dungeon"
+  },
+  {
+   "jp": "黄金の水薬",
+   "en": "Golden Potion",
+   "type": "item",
+   "group": "Bottles",
+   "status": "wiki",
+   "basis": "Etrian Mystery Dungeon"
+  },
+  {
+   "jp": "メディカ",
+   "en": "Medica",
+   "type": "item",
+   "group": "Bottles",
+   "status": "wiki",
+   "basis": "Etrian Mystery Dungeon"
+  },
+  {
+   "jp": "メディカⅡ",
+   "en": "Medica II",
+   "type": "item",
+   "group": "Bottles",
+   "status": "wiki",
+   "basis": "Etrian Mystery Dungeon"
+  },
+  {
+   "jp": "ネクタル",
+   "en": "Nectar",
+   "type": "item",
+   "group": "Bottles",
+   "status": "wiki",
+   "basis": "Etrian Mystery Dungeon"
+  },
+  {
+   "jp": "黄泉の粉",
+   "en": "Nether Dust",
+   "type": "item",
+   "group": "Bottles",
+   "status": "wiki",
+   "basis": "Etrian Mystery Dungeon"
+  },
+  {
+   "jp": "麻痺の水薬",
+   "en": "Paralysis Potion",
+   "type": "item",
+   "group": "Bottles",
+   "status": "wiki",
+   "basis": "unofficial (wiki)"
+  },
+  {
+   "jp": "小食の水薬",
+   "en": "Picky Potion",
+   "type": "item",
+   "group": "Bottles",
+   "status": "wiki",
+   "basis": "Etrian Mystery Dungeon"
+  },
+  {
+   "jp": "妖精の粉",
+   "en": "Pixie Dust",
+   "type": "item",
+   "group": "Bottles",
+   "status": "wiki",
+   "basis": "Etrian Mystery Dungeon"
+  },
+  {
+   "jp": "毒の水薬",
+   "en": "Poison Potion",
+   "type": "item",
+   "group": "Bottles",
+   "status": "wiki",
+   "basis": "unofficial (wiki)"
+  },
+  {
+   "jp": "クイック軟膏",
+   "en": "Quick Salve",
+   "type": "item",
+   "group": "Bottles",
+   "status": "wiki",
+   "basis": "Etrian Mystery Dungeon"
+  },
+  {
+   "jp": "ショックオイル",
+   "en": "Shock Oil",
+   "type": "item",
+   "group": "Bottles",
+   "status": "wiki",
+   "basis": "Etrian Odyssey 1 / Etrian Odyssey 2 / Etrian Odyssey 3 / Etrian Odyssey 4 / Etrian Odyssey 5 / Etrian Odyssey Untold / Etrian Odyssey 2 Untold"
+  },
+  {
+   "jp": "睡眠の水薬",
+   "en": "Sleeping Potion",
+   "type": "item",
+   "group": "Bottles",
+   "status": "wiki",
+   "basis": "unofficial (wiki)"
+  },
+  {
+   "jp": "スロウ軟膏",
+   "en": "Slow Salve",
+   "type": "item",
+   "group": "Bottles",
+   "status": "wiki",
+   "basis": "Etrian Mystery Dungeon"
+  },
+  {
+   "jp": "ストナード",
+   "en": "Stonard",
+   "type": "item",
+   "group": "Bottles",
+   "status": "wiki",
+   "basis": "Etrian Odyssey 1 / Etrian Odyssey 2 / Etrian Odyssey 3 / Etrian Odyssey 4 / Etrian Odyssey 5 / Etrian Odyssey Untold / Etrian Odyssey 2 Untold"
+  },
+  {
+   "jp": "テリアカΩ",
+   "en": "Theriaca O",
+   "type": "item",
+   "group": "Bottles",
+   "status": "wiki",
+   "basis": "Etrian Mystery Dungeon"
+  },
+  {
+   "jp": "白の水薬",
+   "en": "White Potion",
+   "type": "item",
+   "group": "Bottles",
+   "status": "wiki",
+   "basis": "Etrian Mystery Dungeon"
+  },
+  {
+   "jp": "世界樹の葉",
+   "en": "Yggdrasil Leaf",
+   "type": "item",
+   "group": "Bottles",
+   "status": "wiki",
+   "basis": "Etrian Mystery Dungeon"
+  },
+  {
+   "jp": "オーロラヴェール",
+   "en": "Aurora Veil",
+   "type": "item",
+   "group": "Cloth Armors",
+   "status": "wiki",
+   "basis": "Etrian Mystery Dungeon"
+  },
+  {
+   "jp": "アズライトダブレット",
+   "en": "Azure Coat",
+   "type": "item",
+   "group": "Cloth Armors",
+   "status": "wiki",
+   "basis": "Etrian Odyssey Untold"
+  },
+  {
+   "jp": "法術師の外套",
+   "en": "Caster's Robe",
+   "type": "item",
+   "group": "Cloth Armors",
+   "status": "wiki",
+   "basis": "Etrian Mystery Dungeon"
+  },
+  {
+   "jp": "シミーズ",
+   "en": "Chemise",
+   "type": "item",
+   "group": "Cloth Armors",
+   "status": "wiki",
+   "basis": "Etrian Mystery Dungeon"
+  },
+  {
+   "jp": "コートハーディ",
+   "en": "Cotardie",
+   "type": "item",
+   "group": "Cloth Armors",
+   "status": "wiki",
+   "basis": "Etrian Mystery Dungeon"
+  },
+  {
+   "jp": "常闇の装束",
+   "en": "Dark Attire",
+   "type": "item",
+   "group": "Cloth Armors",
+   "status": "wiki",
+   "basis": "Etrian Mystery Dungeon"
+  },
+  {
+   "jp": "巨人の衣",
+   "en": "Giant's Gown",
+   "type": "item",
+   "group": "Cloth Armors",
+   "status": "wiki",
+   "basis": "Etrian Odyssey 2 Untold"
+  },
+  {
+   "jp": "ジレ",
+   "en": "Gilet",
+   "type": "item",
+   "group": "Cloth Armors",
+   "status": "wiki",
+   "basis": "Etrian Mystery Dungeon"
+  },
+  {
+   "jp": "グレートコート",
+   "en": "Greatcoat",
+   "type": "item",
+   "group": "Cloth Armors",
+   "status": "wiki",
+   "basis": "Etrian Mystery Dungeon"
+  },
+  {
+   "jp": "呪詛の鎖",
+   "en": "Hex Mantle",
+   "type": "item",
+   "group": "Cloth Armors",
+   "status": "wiki",
+   "basis": "Etrian Mystery Dungeon"
+  },
+  {
+   "jp": "カザック",
+   "en": "Kazak",
+   "type": "item",
+   "group": "Cloth Armors",
+   "status": "wiki",
+   "basis": "Etrian Mystery Dungeon"
+  },
+  {
+   "jp": "拳法着",
+   "en": "Kenpogi",
+   "type": "item",
+   "group": "Cloth Armors",
+   "status": "wiki",
+   "basis": "unofficial (wiki)"
+  },
+  {
+   "jp": "リーファージャケット",
+   "en": "Leaf Jacket",
+   "type": "item",
+   "group": "Cloth Armors",
+   "status": "wiki",
+   "basis": "Etrian Mystery Dungeon"
+  },
+  {
+   "jp": "リネンキュラッサ",
+   "en": "Linen Cuirass",
+   "type": "item",
+   "group": "Cloth Armors",
+   "status": "wiki",
+   "basis": "Etrian Mystery Dungeon"
+  },
+  {
+   "jp": "マントヴァ",
+   "en": "Mantle",
+   "type": "item",
+   "group": "Cloth Armors",
+   "status": "wiki",
+   "basis": "Etrian Mystery Dungeon"
+  },
+  {
+   "jp": "ミストローブ",
+   "en": "Mist Robe",
+   "type": "item",
+   "group": "Cloth Armors",
+   "status": "wiki",
+   "basis": "Etrian Mystery Dungeon"
+  },
+  {
+   "jp": "神秘のニスデール",
+   "en": "Mythic Nithsdale",
+   "type": "item",
+   "group": "Cloth Armors",
+   "status": "wiki",
+   "basis": "Etrian Mystery Dungeon"
+  },
+  {
+   "jp": "ルーンチュニック",
+   "en": "Rune Tunic",
+   "type": "item",
+   "group": "Cloth Armors",
+   "status": "wiki",
+   "basis": "Etrian Odyssey 1 / Etrian Odyssey 2 / Etrian Odyssey 5 / Etrian Odyssey Untold / Etrian Odyssey 2 Untold"
+  },
+  {
+   "jp": "サックドレス",
+   "en": "Sack Dress",
+   "type": "item",
+   "group": "Cloth Armors",
+   "status": "wiki",
+   "basis": "Etrian Mystery Dungeon"
+  },
+  {
+   "jp": "スケイルジャーキン",
+   "en": "Scale Jerkin",
+   "type": "item",
+   "group": "Cloth Armors",
+   "status": "wiki",
+   "basis": "Etrian Mystery Dungeon"
+  },
+  {
+   "jp": "サイレンチュニック",
+   "en": "Siren Tunic",
+   "type": "item",
+   "group": "Cloth Armors",
+   "status": "wiki",
+   "basis": "Etrian Mystery Dungeon"
+  },
+  {
+   "jp": "蛇竜のローブ",
+   "en": "Snake Dragon Robe",
+   "type": "item",
+   "group": "Cloth Armors",
+   "status": "wiki",
+   "basis": "unofficial (wiki)"
+  },
+  {
+   "jp": "スピリットケープ",
+   "en": "Spirit Cape",
+   "type": "item",
+   "group": "Cloth Armors",
+   "status": "wiki",
+   "basis": "Etrian Mystery Dungeon"
+  },
+  {
+   "jp": "ツイード",
+   "en": "Tweed",
+   "type": "item",
+   "group": "Cloth Armors",
+   "status": "wiki",
+   "basis": "Etrian Mystery Dungeon"
+  },
+  {
+   "jp": "旅烏の道中合羽",
+   "en": "Vagabond Tunic",
+   "type": "item",
+   "group": "Cloth Armors",
+   "status": "wiki",
+   "basis": "Etrian Mystery Dungeon"
+  },
+  {
+   "jp": "風魔の陣羽織",
+   "en": "Windstorm Haori",
+   "type": "item",
+   "group": "Cloth Armors",
+   "status": "wiki",
+   "basis": "unofficial (wiki)"
+  },
+  {
+   "jp": "ウィッチドロワーズ",
+   "en": "Witch's Cloak",
+   "type": "item",
+   "group": "Cloth Armors",
+   "status": "wiki",
+   "basis": "Etrian Mystery Dungeon"
+  },
+  {
+   "jp": "よれよれの陣羽織",
+   "en": "Worn-out Haori",
+   "type": "item",
+   "group": "Cloth Armors",
+   "status": "wiki",
+   "basis": "unofficial (wiki)"
+  },
+  {
+   "jp": "パン",
+   "en": "Bread",
+   "type": "item",
+   "group": "Food",
+   "status": "wiki",
+   "basis": "Etrian Mystery Dungeon"
+  },
+  {
+   "jp": "カニカニ弁当",
+   "en": "Crab Crab Lunch",
+   "type": "item",
+   "group": "Food",
+   "status": "wiki",
+   "basis": "unofficial (wiki)"
+  },
+  {
+   "jp": "爆発うま味弁当",
+   "en": "Explosive Umami Lunch",
+   "type": "item",
+   "group": "Food",
+   "status": "wiki",
+   "basis": "unofficial (wiki)"
+  },
+  {
+   "jp": "コヌアのお弁当",
+   "en": "Konua's Lunch",
+   "type": "item",
+   "group": "Food",
+   "status": "wiki",
+   "basis": "unofficial (wiki)"
+  },
+  {
+   "jp": "大きなパン",
+   "en": "Large Loaf",
+   "type": "item",
+   "group": "Food",
+   "status": "wiki",
+   "basis": "Etrian Mystery Dungeon"
+  },
+  {
+   "jp": "ラスト究極弁当",
+   "en": "Last Ultimate Lunch",
+   "type": "item",
+   "group": "Food",
+   "status": "wiki",
+   "basis": "unofficial (wiki)"
+  },
+  {
+   "jp": "アンクレット",
+   "en": "Anklet",
+   "type": "item",
+   "group": "Footwear",
+   "status": "wiki",
+   "basis": "unofficial (wiki)"
+  },
+  {
+   "jp": "バトルブーツ",
+   "en": "Battle Boots",
+   "type": "item",
+   "group": "Footwear",
+   "status": "wiki",
+   "basis": "Etrian Mystery Dungeon"
+  },
+  {
+   "jp": "チェイングリーブ",
+   "en": "Chain Greaves",
+   "type": "item",
+   "group": "Footwear",
+   "status": "wiki",
+   "basis": "Etrian Mystery Dungeon"
+  },
+  {
+   "jp": "閉ざす者の靴",
+   "en": "Closing Boots",
+   "type": "item",
+   "group": "Footwear",
+   "status": "wiki",
+   "basis": "unofficial (wiki)"
+  },
+  {
+   "jp": "指揮官の長靴",
+   "en": "Commander Boots",
+   "type": "item",
+   "group": "Footwear",
+   "status": "wiki",
+   "basis": "Etrian Mystery Dungeon"
+  },
+  {
+   "jp": "妖精の靴",
+   "en": "Fairy Boots",
+   "type": "item",
+   "group": "Footwear",
+   "status": "wiki",
+   "basis": "Etrian Mystery Dungeon"
+  },
+  {
+   "jp": "フロントキュイス",
+   "en": "Front Cuisse",
+   "type": "item",
+   "group": "Footwear",
+   "status": "wiki",
+   "basis": "Etrian Mystery Dungeon"
+  },
+  {
+   "jp": "ガードポレイン",
+   "en": "Guard Poleyn",
+   "type": "item",
+   "group": "Footwear",
+   "status": "wiki",
+   "basis": "Etrian Mystery Dungeon"
+  },
+  {
+   "jp": "レザーブーツ",
+   "en": "Hide Boots",
+   "type": "item",
+   "group": "Footwear",
+   "status": "wiki",
+   "basis": "Etrian Mystery Dungeon"
+  },
+  {
+   "jp": "虹のサンダル",
+   "en": "Insect Sandals",
+   "type": "item",
+   "group": "Footwear",
+   "status": "wiki",
+   "basis": "Etrian Mystery Dungeon"
+  },
+  {
+   "jp": "アイビーアンクル",
+   "en": "Ivy Anklets",
+   "type": "item",
+   "group": "Footwear",
+   "status": "wiki",
+   "basis": "Etrian Mystery Dungeon"
+  },
+  {
+   "jp": "ジャッグブーツ",
+   "en": "Jackboots",
+   "type": "item",
+   "group": "Footwear",
+   "status": "wiki",
+   "basis": "Etrian Mystery Dungeon"
+  },
+  {
+   "jp": "キルトタッセル",
+   "en": "Kilt Tassels",
+   "type": "item",
+   "group": "Footwear",
+   "status": "wiki",
+   "basis": "Etrian Mystery Dungeon"
+  },
+  {
+   "jp": "リーフサンダル",
+   "en": "Leaf Sandals",
+   "type": "item",
+   "group": "Footwear",
+   "status": "wiki",
+   "basis": "Etrian Odyssey 5 / Etrian Odyssey 2 Untold / Is called Leaf Boot in Etrian Odyssey 1, Etrian Odyssey 2 and Etrian Odyssey Untold"
+  },
+  {
+   "jp": "マーシャルシューズ",
+   "en": "Marshall Shoes",
+   "type": "item",
+   "group": "Footwear",
+   "status": "wiki",
+   "basis": "unofficial (wiki)"
+  },
+  {
+   "jp": "モールバラバケツ",
+   "en": "Morbarabakets",
+   "type": "item",
+   "group": "Footwear",
+   "status": "wiki",
+   "basis": "Etrian Odyssey 3 / Etrian Odyssey 4"
+  },
+  {
+   "jp": "ナイトグリーブ",
+   "en": "Night Greaves",
+   "type": "item",
+   "group": "Footwear",
+   "status": "wiki",
+   "basis": "Etrian Mystery Dungeon"
+  },
+  {
+   "jp": "プレートグリーブ",
+   "en": "Plate Greaves",
+   "type": "item",
+   "group": "Footwear",
+   "status": "wiki",
+   "basis": "unofficial (wiki)"
+  },
+  {
+   "jp": "羽飾りのブーツ",
+   "en": "Quill Boots",
+   "type": "item",
+   "group": "Footwear",
+   "status": "wiki",
+   "basis": "Etrian Mystery Dungeon"
+  },
+  {
+   "jp": "避水の足袋",
+   "en": "River Tabi",
+   "type": "item",
+   "group": "Footwear",
+   "status": "wiki",
+   "basis": "Etrian Mystery Dungeon"
+  },
+  {
+   "jp": "サバトン",
+   "en": "Sabaton",
+   "type": "item",
+   "group": "Footwear",
+   "status": "wiki",
+   "basis": "Etrian Mystery Dungeon"
+  },
+  {
+   "jp": "スケイルブーツ",
+   "en": "Scale Boots",
+   "type": "item",
+   "group": "Footwear",
+   "status": "wiki",
+   "basis": "Etrian Odyssey 1 / Etrian Odyssey 2 / Etrian Odyssey Untold / Etrian Odyssey 2 Untold /"
+  },
+  {
+   "jp": "ソリッドモカシン",
+   "en": "Solid Moccasins",
+   "type": "item",
+   "group": "Footwear",
+   "status": "wiki",
+   "basis": "Etrian Mystery Dungeon"
+  },
+  {
+   "jp": "妖光の臑当",
+   "en": "Spectral Light Sangu",
+   "type": "item",
+   "group": "Footwear",
+   "status": "wiki",
+   "basis": "unofficial (wiki)"
+  },
+  {
+   "jp": "ストラップシューズ",
+   "en": "Strap Shoes",
+   "type": "item",
+   "group": "Footwear",
+   "status": "wiki",
+   "basis": "Etrian Mystery Dungeon"
+  },
+  {
+   "jp": "タラリア",
+   "en": "Talaria",
+   "type": "item",
+   "group": "Footwear",
+   "status": "wiki",
+   "basis": "Etrian Mystery Dungeon"
+  },
+  {
+   "jp": "ヴィーザルブーツ",
+   "en": "Vitharr Boots",
+   "type": "item",
+   "group": "Footwear",
+   "status": "wiki",
+   "basis": "Etrian Mystery Dungeon"
+  },
+  {
+   "jp": "ウォーグリーブ",
+   "en": "War Greaves",
+   "type": "item",
+   "group": "Footwear",
+   "status": "wiki",
+   "basis": "Etrian Mystery Dungeon"
+  },
+  {
+   "jp": "バグナウ",
+   "en": "Bagnow",
+   "type": "item",
+   "group": "Gauntlets",
+   "status": "wiki",
+   "basis": "unofficial (wiki)"
+  },
+  {
+   "jp": "ブラストパイル",
+   "en": "Blast Piledriver",
+   "type": "item",
+   "group": "Gauntlets",
+   "status": "wiki",
+   "basis": "Etrian Odyssey 5"
+  },
+  {
+   "jp": "ブラッドネイル",
+   "en": "Blood Nail",
+   "type": "item",
+   "group": "Gauntlets",
+   "status": "wiki",
+   "basis": "Etrian Odyssey 2 / Etrian Odyssey 2 Untold"
+  },
+  {
+   "jp": "血染めのバンテージ",
+   "en": "Bloody Bandages",
+   "type": "item",
+   "group": "Gauntlets",
+   "status": "wiki",
+   "basis": "unofficial (wiki)"
+  },
+  {
+   "jp": "ボンデージベルト",
+   "en": "Bondage Belt",
+   "type": "item",
+   "group": "Gauntlets",
+   "status": "wiki",
+   "basis": "unofficial (wiki)"
+  },
+  {
+   "jp": "チャレンジスピリット",
+   "en": "Challenge Spirit",
+   "type": "item",
+   "group": "Gauntlets",
+   "status": "wiki",
+   "basis": "unofficial (wiki)"
+  },
+  {
+   "jp": "チャンピオンプライド",
+   "en": "Champion Pride",
+   "type": "item",
+   "group": "Gauntlets",
+   "status": "wiki",
+   "basis": "unofficial (wiki)"
+  },
+  {
+   "jp": "バグズバンテージ",
+   "en": "Chitin Bandages",
+   "type": "item",
+   "group": "Gauntlets",
+   "status": "wiki",
+   "basis": "Etrian Odyssey 5"
+  },
+  {
+   "jp": "クロウラーナックル",
+   "en": "Crawler Knuckles",
+   "type": "item",
+   "group": "Gauntlets",
+   "status": "wiki",
+   "basis": "Etrian Odyssey 5"
+  },
+  {
+   "jp": "クリーパフィスト",
+   "en": "Creeper Fist",
+   "type": "item",
+   "group": "Gauntlets",
+   "status": "wiki",
+   "basis": "Etrian Odyssey 5"
+  },
+  {
+   "jp": "闇の爪",
+   "en": "Darkness Claw",
+   "type": "item",
+   "group": "Gauntlets",
+   "status": "wiki",
+   "basis": "unofficial (wiki)"
+  },
+  {
+   "jp": "炎竜の爪",
+   "en": "Flame Dragon Claw",
+   "type": "item",
+   "group": "Gauntlets",
+   "status": "wiki",
+   "basis": "unofficial (wiki)"
+  },
+  {
+   "jp": "グリフバスター",
+   "en": "Gryphbreaker",
+   "type": "item",
+   "group": "Gauntlets",
+   "status": "wiki",
+   "basis": "Etrian Odyssey 5"
+  },
+  {
+   "jp": "フルングニル",
+   "en": "Hrungnir",
+   "type": "item",
+   "group": "Gauntlets",
+   "status": "wiki",
+   "basis": "unofficial (wiki)"
+  },
+  {
+   "jp": "アイアンクロー",
+   "en": "Iron Claw",
+   "type": "item",
+   "group": "Gauntlets",
+   "status": "wiki",
+   "basis": "Etrian Odyssey 2 / Etrian Odyssey 2 Untold"
+  },
+  {
+   "jp": "アイアンネイル",
+   "en": "Iron Nail",
+   "type": "item",
+   "group": "Gauntlets",
+   "status": "wiki",
+   "basis": "unofficial (wiki)"
+  },
+  {
+   "jp": "ナックルガーダー",
+   "en": "Knuckle Guards",
+   "type": "item",
+   "group": "Gauntlets",
+   "status": "wiki",
+   "basis": "Etrian Odyssey 5"
+  },
+  {
+   "jp": "ライトニングフィスト",
+   "en": "Lightning Fist",
+   "type": "item",
+   "group": "Gauntlets",
+   "status": "wiki",
+   "basis": "unofficial (wiki)"
+  },
+  {
+   "jp": "ライオンハート",
+   "en": "Lion Heart",
+   "type": "item",
+   "group": "Gauntlets",
+   "status": "wiki",
+   "basis": "unofficial (wiki)"
+  },
+  {
+   "jp": "ミラージフィスト",
+   "en": "Mirage Fist",
+   "type": "item",
+   "group": "Gauntlets",
+   "status": "wiki",
+   "basis": "Etrian Odyssey 5"
+  },
+  {
+   "jp": "プラズマフィスト",
+   "en": "Plasma Fist",
+   "type": "item",
+   "group": "Gauntlets",
+   "status": "wiki",
+   "basis": "Etrian Odyssey 5"
+  },
+  {
+   "jp": "ポリュデウケス",
+   "en": "Polydeuces",
+   "type": "item",
+   "group": "Gauntlets",
+   "status": "wiki",
+   "basis": "Etrian Odyssey 5"
+  },
+  {
+   "jp": "にゃん２クロー",
+   "en": "Purr Claw",
+   "type": "item",
+   "group": "Gauntlets",
+   "status": "wiki",
+   "basis": "Etrian Odyssey 2"
+  },
+  {
+   "jp": "クオーツナックル",
+   "en": "Quartz Knuckles",
+   "type": "item",
+   "group": "Gauntlets",
+   "status": "wiki",
+   "basis": "Etrian Odyssey 5"
+  },
+  {
+   "jp": "アンガーフィスト",
+   "en": "Rage Fist",
+   "type": "item",
+   "group": "Gauntlets",
+   "status": "wiki",
+   "basis": "Etrian Odyssey 5"
+  },
+  {
+   "jp": "縄のバンテージ",
+   "en": "Rope Bandages",
+   "type": "item",
+   "group": "Gauntlets",
+   "status": "wiki",
+   "basis": "Etrian Odyssey 5"
+  },
+  {
+   "jp": "ナックルドギー",
+   "en": "Savage Knuckles",
+   "type": "item",
+   "group": "Gauntlets",
+   "status": "wiki",
+   "basis": "Etrian Odyssey 5"
+  },
+  {
+   "jp": "ソニッククロー",
+   "en": "Sonic Claw",
+   "type": "item",
+   "group": "Gauntlets",
+   "status": "wiki",
+   "basis": "Etrian Odyssey 2 / Etrian Odyssey 2 Untold"
+  },
+  {
+   "jp": "スファイライ",
+   "en": "Sphairai",
+   "type": "item",
+   "group": "Gauntlets",
+   "status": "wiki",
+   "basis": "Etrian Odyssey 5"
+  },
+  {
+   "jp": "棘付きバンテージ",
+   "en": "Spiked Bandages",
+   "type": "item",
+   "group": "Gauntlets",
+   "status": "wiki",
+   "basis": "Etrian Odyssey 5"
+  },
+  {
+   "jp": "風斬りの爪",
+   "en": "Wind Claw",
+   "type": "item",
+   "group": "Gauntlets",
+   "status": "wiki",
+   "basis": "Etrian Odyssey 2 / Etrian Odyssey 2 Untold"
+  },
+  {
+   "jp": "ウォルフラムネイル",
+   "en": "Wolfram Nail",
+   "type": "item",
+   "group": "Gauntlets",
+   "status": "wiki",
+   "basis": "Etrian Odyssey 2 Untold / Is called Sten Nail in Etrian Odyssey 2"
+  },
+  {
+   "jp": "世界樹の拳",
+   "en": "Yggdrasil Fist",
+   "type": "item",
+   "group": "Gauntlets",
+   "status": "wiki",
+   "basis": "unofficial (wiki)"
+  },
+  {
+   "jp": "アグネア",
+   "en": "Agnea",
+   "type": "item",
+   "group": "Guns",
+   "status": "wiki",
+   "basis": "Etrian Odyssey 2 / Etrian Odyssey 2 Untold"
+  },
+  {
+   "jp": "天麻迦古弓",
+   "en": "Ameno Makagoyumi",
+   "type": "item",
+   "group": "Guns",
+   "status": "wiki",
+   "basis": "Etrian Mystery Dungeon"
+  },
+  {
+   "jp": "エンジェルクライ",
+   "en": "Angel Cry",
+   "type": "item",
+   "group": "Guns",
+   "status": "wiki",
+   "basis": "Etrian Odyssey 2 / Etrian Odyssey 2 Untold"
+  },
+  {
+   "jp": "アークウィバス",
+   "en": "Arquebus",
+   "type": "item",
+   "group": "Guns",
+   "status": "wiki",
+   "basis": "Etrian Mystery Dungeon"
+  },
+  {
+   "jp": "氷竜の小銃",
+   "en": "Blizzard Rifle",
+   "type": "item",
+   "group": "Guns",
+   "status": "wiki",
+   "basis": "unofficial (wiki)"
+  },
+  {
+   "jp": "ブリューナク",
+   "en": "Brionac",
+   "type": "item",
+   "group": "Guns",
+   "status": "wiki",
+   "basis": "Etrian Mystery Dungeon"
+  },
+  {
+   "jp": "バタフライバレル",
+   "en": "Butterfly Barrel",
+   "type": "item",
+   "group": "Guns",
+   "status": "wiki",
+   "basis": "Etrian Odyssey 2 Untold"
+  },
+  {
+   "jp": "シャドウキャノン",
+   "en": "Dark Saker",
+   "type": "item",
+   "group": "Guns",
+   "status": "wiki",
+   "basis": "Etrian Mystery Dungeon"
+  },
+  {
+   "jp": "赤竜の銃",
+   "en": "Dragon's Gun",
+   "type": "item",
+   "group": "Guns",
+   "status": "wiki",
+   "basis": "Etrian Mystery Dungeon"
+  },
+  {
+   "jp": "ドラグーン",
+   "en": "Dragoon",
+   "type": "item",
+   "group": "Guns",
+   "status": "wiki",
+   "basis": "Etrian Mystery Dungeon"
+  },
+  {
+   "jp": "エレファント",
+   "en": "Elephant Gun",
+   "type": "item",
+   "group": "Guns",
+   "status": "wiki",
+   "basis": "Etrian Odyssey 3"
+  },
+  {
+   "jp": "ファイアカノン",
+   "en": "Fire Cannon",
+   "type": "item",
+   "group": "Guns",
+   "status": "wiki",
+   "basis": "Etrian Odyssey 3"
+  },
+  {
+   "jp": "神槍銃",
+   "en": "Godhunter",
+   "type": "item",
+   "group": "Guns",
+   "status": "wiki",
+   "basis": "Etrian Mystery Dungeon"
+  },
+  {
+   "jp": "剛雷砲",
+   "en": "Gourai Cannon",
+   "type": "item",
+   "group": "Guns",
+   "status": "wiki",
+   "basis": "Etrian Mystery Dungeon"
+  },
+  {
+   "jp": "グングニル",
+   "en": "Gungnir",
+   "type": "item",
+   "group": "Guns",
+   "status": "wiki",
+   "basis": "Etrian Mystery Dungeon"
+  },
+  {
+   "jp": "ハーケンビュクゼ",
+   "en": "Hakenbuechse",
+   "type": "item",
+   "group": "Guns",
+   "status": "wiki",
+   "basis": "Etrian Mystery Dungeon"
+  },
+  {
+   "jp": "ハンドキャノン",
+   "en": "Handcannon",
+   "type": "item",
+   "group": "Guns",
+   "status": "wiki",
+   "basis": "Etrian Mystery Dungeon"
+  },
+  {
+   "jp": "青龍砲",
+   "en": "Blue Dragon Gun",
+   "type": "item",
+   "group": "Guns",
+   "status": "wiki",
+   "basis": "Etrian Mystery Dungeon",
+   "note": "wiki qualifier removed or name made distinct for in-game use"
+  },
+  {
+   "jp": "アイスカノン",
+   "en": "Ice Cannon",
+   "type": "item",
+   "group": "Guns",
+   "status": "wiki",
+   "basis": "Etrian Odyssey 3",
+   "note": "wiki qualifier removed or name made distinct for in-game use"
+  },
+  {
+   "jp": "アイアンキャノン",
+   "en": "Iron Saker",
+   "type": "item",
+   "group": "Guns",
+   "status": "wiki",
+   "basis": "Etrian Mystery Dungeon"
+  },
+  {
+   "jp": "国崩し",
+   "en": "Kuni-kuzushi",
+   "type": "item",
+   "group": "Guns",
+   "status": "wiki",
+   "basis": "Etrian Odyssey 5 / Etrian Odyssey Untold"
+  },
+  {
+   "jp": "脚喰い",
+   "en": "Leg Eater",
+   "type": "item",
+   "group": "Guns",
+   "status": "wiki",
+   "basis": "Etrian Mystery Dungeon"
+  },
+  {
+   "jp": "マドファ",
+   "en": "Madfa",
+   "type": "item",
+   "group": "Guns",
+   "status": "wiki",
+   "basis": "Etrian Mystery Dungeon"
+  },
+  {
+   "jp": "マルテ",
+   "en": "Marute",
+   "type": "item",
+   "group": "Guns",
+   "status": "wiki",
+   "basis": "Etrian Mystery Dungeon"
+  },
+  {
+   "jp": "ナルナリ",
+   "en": "Nalnari",
+   "type": "item",
+   "group": "Guns",
+   "status": "wiki",
+   "basis": "Etrian Mystery Dungeon"
+  },
+  {
+   "jp": "ペッパーボックス",
+   "en": "Pepperbox",
+   "type": "item",
+   "group": "Guns",
+   "status": "wiki",
+   "basis": "Etrian Mystery Dungeon"
+  },
+  {
+   "jp": "サレナ",
+   "en": "Selena",
+   "type": "item",
+   "group": "Guns",
+   "status": "wiki",
+   "basis": "Etrian Mystery Dungeon"
+  },
+  {
+   "jp": "影撃ち",
+   "en": "Shadow Piercer",
+   "type": "item",
+   "group": "Guns",
+   "status": "wiki",
+   "basis": "Etrian Odyssey 3"
+  },
+  {
+   "jp": "シルバーバスター",
+   "en": "Silver Buster",
+   "type": "item",
+   "group": "Guns",
+   "status": "wiki",
+   "basis": "Etrian Mystery Dungeon"
+  },
+  {
+   "jp": "種子島",
+   "en": "Tanegashima",
+   "type": "item",
+   "group": "Guns",
+   "status": "wiki",
+   "basis": "Etrian Mystery Dungeon"
+  },
+  {
+   "jp": "サンダーカノン",
+   "en": "Thunder Cannon",
+   "type": "item",
+   "group": "Guns",
+   "status": "wiki",
+   "basis": "Etrian Odyssey 3"
+  },
+  {
+   "jp": "トラドール",
+   "en": "Torador",
+   "type": "item",
+   "group": "Guns",
+   "status": "wiki",
+   "basis": "Etrian Mystery Dungeon"
+  },
+  {
+   "jp": "トロイメライ",
+   "en": "Traumerei",
+   "type": "item",
+   "group": "Guns",
+   "status": "wiki",
+   "basis": "Etrian Mystery Dungeon"
+  },
+  {
+   "jp": "飛天毒槍銃",
+   "en": "Venom Gun",
+   "type": "item",
+   "group": "Guns",
+   "status": "wiki",
+   "basis": "Etrian Odyssey 3"
+  },
+  {
+   "jp": "ヤタガラス",
+   "en": "Yatagarasu",
+   "type": "item",
+   "group": "Guns",
+   "status": "wiki",
+   "basis": "Etrian Mystery Dungeon"
+  },
+  {
+   "jp": "世界樹の魔銃",
+   "en": "Yggdrasil Rifle",
+   "type": "item",
+   "group": "Guns",
+   "status": "wiki",
+   "basis": "Etrian Mystery Dungeon"
+  },
+  {
+   "jp": "アンゼリカキャップ",
+   "en": "Angel Helm",
+   "type": "item",
+   "group": "Headgear",
+   "status": "wiki",
+   "basis": "Etrian Mystery Dungeon"
+  },
+  {
+   "jp": "アーメット",
+   "en": "Armet",
+   "type": "item",
+   "group": "Headgear",
+   "status": "wiki",
+   "basis": "Etrian Mystery Dungeon"
+  },
+  {
+   "jp": "バーブート",
+   "en": "Barbute",
+   "type": "item",
+   "group": "Headgear",
+   "status": "wiki",
+   "basis": "Etrian Mystery Dungeon"
+  },
+  {
+   "jp": "バレッタ",
+   "en": "Barrette",
+   "type": "item",
+   "group": "Headgear",
+   "status": "wiki",
+   "basis": "Etrian Mystery Dungeon"
+  },
+  {
+   "jp": "バシニット",
+   "en": "Bascinet",
+   "type": "item",
+   "group": "Headgear",
+   "status": "wiki",
+   "basis": "Etrian Mystery Dungeon"
+  },
+  {
+   "jp": "カレーシュ",
+   "en": "Caresche",
+   "type": "item",
+   "group": "Headgear",
+   "status": "wiki",
+   "basis": "Etrian Mystery Dungeon"
+  },
+  {
+   "jp": "カフヴァール",
+   "en": "Cathbharr",
+   "type": "item",
+   "group": "Headgear",
+   "status": "wiki",
+   "basis": "Etrian Mystery Dungeon"
+  },
+  {
+   "jp": "チェインヘルム",
+   "en": "Chain Helm",
+   "type": "item",
+   "group": "Headgear",
+   "status": "wiki",
+   "basis": "Etrian Mystery Dungeon"
+  },
+  {
+   "jp": "ルーンサークレット",
+   "en": "Circlet",
+   "type": "item",
+   "group": "Headgear",
+   "status": "wiki",
+   "basis": "Etrian Mystery Dungeon"
+  },
+  {
+   "jp": "クラウンハット",
+   "en": "Crown Hat",
+   "type": "item",
+   "group": "Headgear",
+   "status": "wiki",
+   "basis": "Etrian Mystery Dungeon"
+  },
+  {
+   "jp": "眼帯",
+   "en": "Eyepatch",
+   "type": "item",
+   "group": "Headgear",
+   "status": "wiki",
+   "basis": "unofficial (wiki)"
+  },
+  {
+   "jp": "羽根付き帽子",
+   "en": "Feathered Hat",
+   "type": "item",
+   "group": "Headgear",
+   "status": "wiki",
+   "basis": "Etrian Mystery Dungeon"
+  },
+  {
+   "jp": "グレートヘルム",
+   "en": "Great Helm",
+   "type": "item",
+   "group": "Headgear",
+   "status": "wiki",
+   "basis": "Etrian Mystery Dungeon"
+  },
+  {
+   "jp": "はちがね",
+   "en": "Hachigane",
+   "type": "item",
+   "group": "Headgear",
+   "status": "wiki",
+   "basis": "Etrian Odyssey 2 Untold"
+  },
+  {
+   "jp": "木彫りの髪飾り",
+   "en": "Hairpin",
+   "type": "item",
+   "group": "Headgear",
+   "status": "wiki",
+   "basis": "Etrian Mystery Dungeon"
+  },
+  {
+   "jp": "レザーハット",
+   "en": "Hide Hat",
+   "type": "item",
+   "group": "Headgear",
+   "status": "wiki",
+   "basis": "Etrian Odyssey 1 / Etrian Odyssey Untold"
+  },
+  {
+   "jp": "ケットルハット",
+   "en": "Kettle Hat",
+   "type": "item",
+   "group": "Headgear",
+   "status": "wiki",
+   "basis": "Etrian Mystery Dungeon"
+  },
+  {
+   "jp": "モリオン",
+   "en": "Morion",
+   "type": "item",
+   "group": "Headgear",
+   "status": "wiki",
+   "basis": "Etrian Mystery Dungeon"
+  },
+  {
+   "jp": "ナイトキャップ",
+   "en": "Nightcap",
+   "type": "item",
+   "group": "Headgear",
+   "status": "wiki",
+   "basis": "Etrian Mystery Dungeon"
+  },
+  {
+   "jp": "かんざし",
+   "en": "Ornate Hairpin",
+   "type": "item",
+   "group": "Headgear",
+   "status": "wiki",
+   "basis": "unofficial (wiki)"
+  },
+  {
+   "jp": "ピクシーハット",
+   "en": "Pixie Hat",
+   "type": "item",
+   "group": "Headgear",
+   "status": "wiki",
+   "basis": "Etrian Odyssey Untold"
+  },
+  {
+   "jp": "とんがり帽子",
+   "en": "Pointy Hat",
+   "type": "item",
+   "group": "Headgear",
+   "status": "wiki",
+   "basis": "Etrian Odyssey 2 Untold"
+  },
+  {
+   "jp": "パンプキンヘッド",
+   "en": "Pumpkinhead",
+   "type": "item",
+   "group": "Headgear",
+   "status": "wiki",
+   "basis": "Etrian Mystery Dungeon"
+  },
+  {
+   "jp": "モンテフォルティノ",
+   "en": "Round Helm",
+   "type": "item",
+   "group": "Headgear",
+   "status": "wiki",
+   "basis": "Etrian Mystery Dungeon"
+  },
+  {
+   "jp": "旅烏の妻折笠",
+   "en": "Sandogasa",
+   "type": "item",
+   "group": "Headgear",
+   "status": "wiki",
+   "basis": "Etrian Mystery Dungeon"
+  },
+  {
+   "jp": "スカルヘルム",
+   "en": "Skull Helm",
+   "type": "item",
+   "group": "Headgear",
+   "status": "wiki",
+   "basis": "Etrian Odyssey 5"
+  },
+  {
+   "jp": "トライコーン",
+   "en": "Tricorn",
+   "type": "item",
+   "group": "Headgear",
+   "status": "wiki",
+   "basis": "unofficial (wiki)"
+  },
+  {
+   "jp": "ヴィーキングヘルム",
+   "en": "Viking Helm",
+   "type": "item",
+   "group": "Headgear",
+   "status": "wiki",
+   "basis": "Etrian Mystery Dungeon"
+  },
+  {
+   "jp": "アダマーの硬鎧",
+   "en": "Adama Armor",
+   "type": "item",
+   "group": "Heavy Armors",
+   "status": "wiki",
+   "basis": "Etrian Odyssey 3 / trian Odyssey 4 / Etrian Odyssey Untold"
+  },
+  {
+   "jp": "アラロマーナ",
+   "en": "Alla Romana",
+   "type": "item",
+   "group": "Heavy Armors",
+   "status": "wiki",
+   "basis": "Etrian Mystery Dungeon"
+  },
+  {
+   "jp": "ブラッドチェイン",
+   "en": "Blood Mail",
+   "type": "item",
+   "group": "Heavy Armors",
+   "status": "wiki",
+   "basis": "Etrian Odyssey 1 / Etrian Odyssey Untold"
+  },
+  {
+   "jp": "血濡れの鎧",
+   "en": "Bloody Armor",
+   "type": "item",
+   "group": "Heavy Armors",
+   "status": "wiki",
+   "basis": "Etrian Odyssey 2 Untold"
+  },
+  {
+   "jp": "ブレストプレート",
+   "en": "Breastplate",
+   "type": "item",
+   "group": "Heavy Armors",
+   "status": "wiki",
+   "basis": "Etrian Odyssey Untold / Etrian Odyssey 2 Untold / Etrian Odyssey 5 / Is called Plate in Etrian Odyssey 1 and Etrian Odyssey 2"
+  },
+  {
+   "jp": "ブリガンダイン",
+   "en": "Brigandine",
+   "type": "item",
+   "group": "Heavy Armors",
+   "status": "wiki",
+   "basis": "Etrian Mystery Dungeon"
+  },
+  {
+   "jp": "ブリュンヒルト",
+   "en": "Brunhild",
+   "type": "item",
+   "group": "Heavy Armors",
+   "status": "wiki",
+   "basis": "Etrian Odyssey Untold"
+  },
+  {
+   "jp": "チェインメイル",
+   "en": "Chain Mail",
+   "type": "item",
+   "group": "Heavy Armors",
+   "status": "wiki",
+   "basis": "Etrian Odyssey 1 / Etrian Odyssey 2 / Etrian Odyssey Untold / Etrian Odyssey 2 Untold"
+  },
+  {
+   "jp": "コンポジットアーマー",
+   "en": "Composite Armor",
+   "type": "item",
+   "group": "Heavy Armors",
+   "status": "wiki",
+   "basis": "Etrian Mystery Dungeon"
+  },
+  {
+   "jp": "バーサーカーメイル",
+   "en": "Demon Mail",
+   "type": "item",
+   "group": "Heavy Armors",
+   "status": "wiki",
+   "basis": "Etrian Mystery Dungeon"
+  },
+  {
+   "jp": "フィールドアーマー",
+   "en": "Field Armor",
+   "type": "item",
+   "group": "Heavy Armors",
+   "status": "wiki",
+   "basis": "Etrian Mystery Dungeon"
+  },
+  {
+   "jp": "フリューテッド",
+   "en": "Fluted Armor",
+   "type": "item",
+   "group": "Heavy Armors",
+   "status": "wiki",
+   "basis": "Etrian Mystery Dungeon"
+  },
+  {
+   "jp": "フルコンバット",
+   "en": "Full Plate",
+   "type": "item",
+   "group": "Heavy Armors",
+   "status": "wiki",
+   "basis": "Etrian Mystery Dungeon"
+  },
+  {
+   "jp": "ヘヴィアーマー",
+   "en": "Heavy Armor",
+   "type": "item",
+   "group": "Heavy Armors",
+   "status": "wiki",
+   "basis": "Etrian Mystery Dungeon"
+  },
+  {
+   "jp": "聖騎士の鎧",
+   "en": "Holy Armor",
+   "type": "item",
+   "group": "Heavy Armors",
+   "status": "wiki",
+   "basis": "Etrian Mystery Dungeon"
+  },
+  {
+   "jp": "黒金の鎧",
+   "en": "Iron Armor",
+   "type": "item",
+   "group": "Heavy Armors",
+   "status": "wiki",
+   "basis": "unofficial (wiki)"
+  },
+  {
+   "jp": "レースドメイル",
+   "en": "Laced Mail",
+   "type": "item",
+   "group": "Heavy Armors",
+   "status": "wiki",
+   "basis": "Etrian Odyssey 3 / Etrian Odyssey Untold"
+  },
+  {
+   "jp": "ロリカスクワマタ",
+   "en": "Lorica Squamata",
+   "type": "item",
+   "group": "Heavy Armors",
+   "status": "wiki",
+   "basis": "Etrian Mystery Dungeon"
+  },
+  {
+   "jp": "プレートコート",
+   "en": "Plate Coat",
+   "type": "item",
+   "group": "Heavy Armors",
+   "status": "wiki",
+   "basis": "Etrian Mystery Dungeon"
+  },
+  {
+   "jp": "ロリカセグメンタータ",
+   "en": "Plate Mail",
+   "type": "item",
+   "group": "Heavy Armors",
+   "status": "wiki",
+   "basis": "Etrian Mystery Dungeon"
+  },
+  {
+   "jp": "リングメイル",
+   "en": "Ring Mail",
+   "type": "item",
+   "group": "Heavy Armors",
+   "status": "wiki",
+   "basis": "Etrian Mystery Dungeon"
+  },
+  {
+   "jp": "ロイヤルバーニー",
+   "en": "Royal Byrnie",
+   "type": "item",
+   "group": "Heavy Armors",
+   "status": "wiki",
+   "basis": "Etrian Mystery Dungeon"
+  },
+  {
+   "jp": "スケイルメイル",
+   "en": "Scale Mail",
+   "type": "item",
+   "group": "Heavy Armors",
+   "status": "wiki",
+   "basis": "Etrian Mystery Dungeon"
+  },
+  {
+   "jp": "シェルアーマー",
+   "en": "Shell Armor",
+   "type": "item",
+   "group": "Heavy Armors",
+   "status": "wiki",
+   "basis": "Etrian Mystery Dungeon"
+  },
+  {
+   "jp": "スパイクドレザー",
+   "en": "Spiked Leather",
+   "type": "item",
+   "group": "Heavy Armors",
+   "status": "wiki",
+   "basis": "Etrian Mystery Dungeon"
+  },
+  {
+   "jp": "スタデッドメイル",
+   "en": "Studded Mail",
+   "type": "item",
+   "group": "Heavy Armors",
+   "status": "wiki",
+   "basis": "Etrian Mystery Dungeon"
+  },
+  {
+   "jp": "ティルトアーマー",
+   "en": "Tilled Armor",
+   "type": "item",
+   "group": "Heavy Armors",
+   "status": "wiki",
+   "basis": "Etrian Mystery Dungeon"
+  },
+  {
+   "jp": "トーナメントメイル",
+   "en": "Tourney Mail",
+   "type": "item",
+   "group": "Heavy Armors",
+   "status": "wiki",
+   "basis": "Etrian Mystery Dungeon"
+  },
+  {
+   "jp": "世界樹の小刀",
+   "en": "Yggdrasil Kogatana",
+   "type": "item",
+   "group": "Katanas",
+   "status": "wiki",
+   "basis": "unofficial (wiki)"
+  },
+  {
+   "jp": "天羽々斬",
+   "en": "Ameno Habakiri",
+   "type": "item",
+   "group": "Katanas",
+   "status": "wiki",
+   "basis": "Etrian Mystery Dungeon"
+  },
+  {
+   "jp": "雷切千鳥",
+   "en": "Chidori",
+   "type": "item",
+   "group": "Katanas",
+   "status": "wiki",
+   "basis": "Etrian Mystery Dungeon"
+  },
+  {
+   "jp": "八丁念仏団子刺し",
+   "en": "Dangosashi",
+   "type": "item",
+   "group": "Katanas",
+   "status": "wiki",
+   "basis": "Etrian Odyssey 3 / Etrian Odyssey 4"
+  },
+  {
+   "jp": "童子切",
+   "en": "Doujigiri",
+   "type": "item",
+   "group": "Katanas",
+   "status": "wiki",
+   "basis": "Etrian Odyssey 2 / Etrian Odyssey Untold / Etrian Odyssey 2 Untold"
+  },
+  {
+   "jp": "胴太貫",
+   "en": "Doutanuki",
+   "type": "item",
+   "group": "Katanas",
+   "status": "wiki",
+   "basis": "Etrian Mystery Dungeon"
+  },
+  {
+   "jp": "風迅",
+   "en": "Fuujin",
+   "type": "item",
+   "group": "Katanas",
+   "status": "wiki",
+   "basis": "Etrian Mystery Dungeon"
+  },
+  {
+   "jp": "八葉七福",
+   "en": "Hachi",
+   "type": "item",
+   "group": "Katanas",
+   "status": "wiki",
+   "basis": "Etrian Odyssey 1 / Etrian Odyssey 2 / Is called Hachiyou in Etrian Odyssey 3"
+  },
+  {
+   "jp": "ヘシキリ",
+   "en": "Heshikiri",
+   "type": "item",
+   "group": "Katanas",
+   "status": "wiki",
+   "basis": "Etrian Odyssey 2 Untold"
+  },
+  {
+   "jp": "屠暮",
+   "en": "Hofukure",
+   "type": "item",
+   "group": "Katanas",
+   "status": "wiki",
+   "basis": "unofficial (wiki)"
+  },
+  {
+   "jp": "焔刀",
+   "en": "Honogatana",
+   "type": "item",
+   "group": "Katanas",
+   "status": "wiki",
+   "basis": "unofficial (wiki)"
+  },
+  {
+   "jp": "人斬り包丁",
+   "en": "Houcho",
+   "type": "item",
+   "group": "Katanas",
+   "status": "wiki",
+   "basis": "Etrian Mystery Dungeon"
+  },
+  {
+   "jp": "姫鶴一文字",
+   "en": "Ichimonji",
+   "type": "item",
+   "group": "Katanas",
+   "status": "wiki",
+   "basis": "Etrian Mystery Dungeon"
+  },
+  {
+   "jp": "数珠丸",
+   "en": "Juzumaru",
+   "type": "item",
+   "group": "Katanas",
+   "status": "wiki",
+   "basis": "Etrian Mystery Dungeon"
+  },
+  {
+   "jp": "鬼神大王",
+   "en": "Kijin Daiou",
+   "type": "item",
+   "group": "Katanas",
+   "status": "wiki",
+   "basis": "Etrian Mystery Dungeon"
+  },
+  {
+   "jp": "小太刀",
+   "en": "Kodachi",
+   "type": "item",
+   "group": "Katanas",
+   "status": "wiki",
+   "basis": "Etrian Mystery Dungeon"
+  },
+  {
+   "jp": "腰鉈",
+   "en": "Koshinata",
+   "type": "item",
+   "group": "Katanas",
+   "status": "wiki",
+   "basis": "unofficial (wiki)"
+  },
+  {
+   "jp": "骨食",
+   "en": "Kotsujiki",
+   "type": "item",
+   "group": "Katanas",
+   "status": "wiki",
+   "basis": "Etrian Odyssey 2 / Etrian Odyssey Untold / Etrian Odyssey 2 Untold"
+  },
+  {
+   "jp": "雲おとし",
+   "en": "Kumo Otoshi",
+   "type": "item",
+   "group": "Katanas",
+   "status": "wiki",
+   "basis": "Etrian Mystery Dungeon"
+  },
+  {
+   "jp": "黒漆大太刀",
+   "en": "Kurourushi",
+   "type": "item",
+   "group": "Katanas",
+   "status": "wiki",
+   "basis": "Etrian Mystery Dungeon"
+  },
+  {
+   "jp": "九字乃定",
+   "en": "Kuzunosada",
+   "type": "item",
+   "group": "Katanas",
+   "status": "wiki",
+   "basis": "Etrian Odyssey 1 / Etrian Odyssey 2 / Etrian Odyssey Untold"
+  },
+  {
+   "jp": "モノホシ竿",
+   "en": "Monohoshizao",
+   "type": "item",
+   "group": "Katanas",
+   "status": "wiki",
+   "basis": "Etrian Mystery Dungeon"
+  },
+  {
+   "jp": "無銘刀",
+   "en": "Mumeitou",
+   "type": "item",
+   "group": "Katanas",
+   "status": "wiki",
+   "basis": "Etrian Mystery Dungeon"
+  },
+  {
+   "jp": "波文蛭巻大太刀",
+   "en": "Nenekirimaru",
+   "type": "item",
+   "group": "Katanas",
+   "status": "wiki",
+   "basis": "Etrian Odyssey 3 / Etrian Odyssey 4 / Is called Nenekiri in Etrian Odyssey 2 / Is called Hamonhirumaki in Etrian Odyssey 2 Untold"
+  },
+  {
+   "jp": "妖刀ニヒル",
+   "en": "Nihil Youtou",
+   "type": "item",
+   "group": "Katanas",
+   "status": "wiki",
+   "basis": "Etrian Mystery Dungeon"
+  },
+  {
+   "jp": "野太刀",
+   "en": "Nodachi",
+   "type": "item",
+   "group": "Katanas",
+   "status": "wiki",
+   "basis": "Etrian Mystery Dungeon"
+  },
+  {
+   "jp": "雷迅",
+   "en": "Raijin",
+   "type": "item",
+   "group": "Katanas",
+   "status": "wiki",
+   "basis": "Etrian Mystery Dungeon"
+  },
+  {
+   "jp": "雷竜の刀",
+   "en": "Rairyuunotou",
+   "type": "item",
+   "group": "Katanas",
+   "status": "wiki",
+   "basis": "Etrian Mystery Dungeon"
+  },
+  {
+   "jp": "龍鱗砕き",
+   "en": "Ryu Uroko Kudaki",
+   "type": "item",
+   "group": "Katanas",
+   "status": "wiki",
+   "basis": "unofficial (wiki)"
+  },
+  {
+   "jp": "泉水",
+   "en": "Sensui",
+   "type": "item",
+   "group": "Katanas",
+   "status": "wiki",
+   "basis": "Etrian Odyssey Untold"
+  },
+  {
+   "jp": "忍刀",
+   "en": "Shinobigatana",
+   "type": "item",
+   "group": "Katanas",
+   "status": "wiki",
+   "basis": "Etrian Mystery Dungeon"
+  },
+  {
+   "jp": "獅子の子",
+   "en": "Shishinoko",
+   "type": "item",
+   "group": "Katanas",
+   "status": "wiki",
+   "basis": "Etrian Odyssey 2 / Etrian Odyssey 2 Untold"
+  },
+  {
+   "jp": "世界樹の霊刀",
+   "en": "Yggdrasil Katana",
+   "type": "item",
+   "group": "Katanas",
+   "status": "wiki",
+   "basis": "Etrian Mystery Dungeon"
+  },
+  {
+   "jp": "鎧砕き",
+   "en": "Yoroi Kudaki",
+   "type": "item",
+   "group": "Katanas",
+   "status": "wiki",
+   "basis": "unofficial (wiki)"
+  },
+  {
+   "jp": "斬魔刀",
+   "en": "Zanmatou",
+   "type": "item",
+   "group": "Katanas",
+   "status": "wiki",
+   "basis": "Etrian Mystery Dungeon"
+  },
+  {
+   "jp": "イージスの盾の奥義書",
+   "en": "Aegis Shield Manual",
+   "type": "item",
+   "group": "Key Items",
+   "status": "wiki",
+   "basis": "Etrian Mystery Dungeon"
+  },
+  {
+   "jp": "アナライズの奥義書",
+   "en": "Analyze Manual",
+   "type": "item",
+   "group": "Key Items",
+   "status": "wiki",
+   "basis": "Etrian Mystery Dungeon"
+  },
+  {
+   "jp": "黒霧の奥義書",
+   "en": "Black Mist Manual",
+   "type": "item",
+   "group": "Key Items",
+   "status": "wiki",
+   "basis": "Etrian Mystery Dungeon"
+  },
+  {
+   "jp": "祝福の奥義書",
+   "en": "Blessing Manual",
+   "type": "item",
+   "group": "Key Items",
+   "status": "wiki",
+   "basis": "Etrian Mystery Dungeon"
+  },
+  {
+   "jp": "命中のハンマー",
+   "en": "Bullseye Hammer",
+   "type": "item",
+   "group": "Key Items",
+   "status": "wiki",
+   "basis": "Etrian Mystery Dungeon"
+  },
+  {
+   "jp": "武息の奥義書",
+   "en": "Calm Breath Manual",
+   "type": "item",
+   "group": "Key Items",
+   "status": "wiki",
+   "basis": "Etrian Mystery Dungeon"
+  },
+  {
+   "jp": "全員指揮の奥義書",
+   "en": "Command All Manual",
+   "type": "item",
+   "group": "Key Items",
+   "status": "wiki",
+   "basis": "Etrian Mystery Dungeon"
+  },
+  {
+   "jp": "耐炎のハンマー",
+   "en": "Cooling Hammer",
+   "type": "item",
+   "group": "Key Items",
+   "status": "wiki",
+   "basis": "Etrian Mystery Dungeon"
+  },
+  {
+   "jp": "アイテム感知の奥義書",
+   "en": "Detect Items Manual",
+   "type": "item",
+   "group": "Key Items",
+   "status": "wiki",
+   "basis": "Etrian Mystery Dungeon"
+  },
+  {
+   "jp": "モンスター感知の奥義書",
+   "en": "Detect Monsters Manual",
+   "type": "item",
+   "group": "Key Items",
+   "status": "wiki",
+   "basis": "Etrian Mystery Dungeon"
+  },
+  {
+   "jp": "運命のダイスの奥義書",
+   "en": "Dice of Fate Manual",
+   "type": "item",
+   "group": "Key Items",
+   "status": "wiki",
+   "basis": "unofficial (wiki)"
+  },
+  {
+   "jp": "散開命令の奥義書",
+   "en": "Disperse! Manual",
+   "type": "item",
+   "group": "Key Items",
+   "status": "wiki",
+   "basis": "Etrian Mystery Dungeon"
+  },
+  {
+   "jp": "大地の恵みの奥義書",
+   "en": "Earth’s Blessing Manual",
+   "type": "item",
+   "group": "Key Items",
+   "status": "wiki",
+   "basis": "unofficial (wiki)"
+  },
+  {
+   "jp": "追従命令の奥義書",
+   "en": "Follow! Manual",
+   "type": "item",
+   "group": "Key Items",
+   "status": "wiki",
+   "basis": "Etrian Mystery Dungeon"
+  },
+  {
+   "jp": "フルゲインの奥義書",
+   "en": "Full Gain Manual",
+   "type": "item",
+   "group": "Key Items",
+   "status": "wiki",
+   "basis": "Etrian Mystery Dungeon"
+  },
+  {
+   "jp": "全力逃走の奥義書",
+   "en": "Full Retreat Manual",
+   "type": "item",
+   "group": "Key Items",
+   "status": "wiki",
+   "basis": "Etrian Mystery Dungeon"
+  },
+  {
+   "jp": "守りのハンマー",
+   "en": "Guardian Hammer",
+   "type": "item",
+   "group": "Key Items",
+   "status": "wiki",
+   "basis": "Etrian Mystery Dungeon"
+  },
+  {
+   "jp": "待機命令の奥義書",
+   "en": "Halt! Manual",
+   "type": "item",
+   "group": "Key Items",
+   "status": "wiki",
+   "basis": "Etrian Mystery Dungeon"
+  },
+  {
+   "jp": "天撃の奥義書",
+   "en": "Heavenly Wrath Manual",
+   "type": "item",
+   "group": "Key Items",
+   "status": "wiki",
+   "basis": "unofficial (wiki)"
+  },
+  {
+   "jp": "ホーリーギフトの奥義書",
+   "en": "Holy Gift Manual",
+   "type": "item",
+   "group": "Key Items",
+   "status": "wiki",
+   "basis": "Etrian Mystery Dungeon"
+  },
+  {
+   "jp": "アイテム辞典",
+   "en": "Item Almanac",
+   "type": "item",
+   "group": "Key Items",
+   "status": "wiki",
+   "basis": "Etrian Mystery Dungeon"
+  },
+  {
+   "jp": "迷宮の地図",
+   "en": "Map",
+   "type": "item",
+   "group": "Key Items",
+   "status": "wiki",
+   "basis": "Etrian Odyssey 1 / Etrian Odyssey Untold / Etrian Odyssey 5 / Is called Labyrinth Map in Etrian Odyssey 2 Untold"
+  },
+  {
+   "jp": "超医術の奥義書",
+   "en": "Medical Miracle Manual",
+   "type": "item",
+   "group": "Key Items",
+   "status": "wiki",
+   "basis": "Etrian Mystery Dungeon"
+  },
+  {
+   "jp": "霞斬りの奥義書",
+   "en": "Mist Cutter Manual",
+   "type": "item",
+   "group": "Key Items",
+   "status": "wiki",
+   "basis": "Etrian Mystery Dungeon"
+  },
+  {
+   "jp": "モンスター図鑑",
+   "en": "Monster Tome",
+   "type": "item",
+   "group": "Key Items",
+   "status": "wiki",
+   "basis": "Etrian Mystery Dungeon"
+  },
+  {
+   "jp": "ミュージックボックス",
+   "en": "Music Box",
+   "type": "item",
+   "group": "Key Items",
+   "status": "wiki",
+   "basis": "Etrian Mystery Dungeon"
+  },
+  {
+   "jp": "黄幡の呪言の奥義書",
+   "en": "Oban's Curse Manual",
+   "type": "item",
+   "group": "Key Items",
+   "status": "wiki",
+   "basis": "Etrian Mystery Dungeon"
+  },
+  {
+   "jp": "チャクラ開放の奥義書",
+   "en": "Open Chakra Manual",
+   "type": "item",
+   "group": "Key Items",
+   "status": "wiki",
+   "basis": "unofficial (wiki)"
+  },
+  {
+   "jp": "始原の印術の奥義書",
+   "en": "Origin Rune Manual",
+   "type": "item",
+   "group": "Key Items",
+   "status": "wiki",
+   "basis": "Etrian Mystery Dungeon"
+  },
+  {
+   "jp": "命令解除の奥義書",
+   "en": "Revoke Orders Manual",
+   "type": "item",
+   "group": "Key Items",
+   "status": "wiki",
+   "basis": "Etrian Mystery Dungeon"
+  },
+  {
+   "jp": "暴走の術式の奥義書",
+   "en": "Riot Formula Manual",
+   "type": "item",
+   "group": "Key Items",
+   "status": "wiki",
+   "basis": "unofficial (wiki)"
+  },
+  {
+   "jp": "ソニックダンスの奥義書",
+   "en": "Sonic Dance Manual",
+   "type": "item",
+   "group": "Key Items",
+   "status": "wiki",
+   "basis": "Etrian Mystery Dungeon"
+  },
+  {
+   "jp": "太古の呪縛の奥義書",
+   "en": "Spectral Cage Manual",
+   "type": "item",
+   "group": "Key Items",
+   "status": "wiki",
+   "basis": "Etrian Mystery Dungeon"
+  },
+  {
+   "jp": "突風の奥義書",
+   "en": "Sudden Squall Manual",
+   "type": "item",
+   "group": "Key Items",
+   "status": "wiki",
+   "basis": "Etrian Mystery Dungeon"
+  },
+  {
+   "jp": "至高の魔弾の奥義書",
+   "en": "Supreme Bolt Manual",
+   "type": "item",
+   "group": "Key Items",
+   "status": "wiki",
+   "basis": "Etrian Mystery Dungeon"
+  },
+  {
+   "jp": "必勝の号令の奥義書",
+   "en": "Victory Order Manual",
+   "type": "item",
+   "group": "Key Items",
+   "status": "wiki",
+   "basis": "Etrian Mystery Dungeon"
+  },
+  {
+   "jp": "耐氷のハンマー",
+   "en": "Warming Hammer",
+   "type": "item",
+   "group": "Key Items",
+   "status": "wiki",
+   "basis": "Etrian Mystery Dungeon"
+  },
+  {
+   "jp": "知識のハンマー",
+   "en": "Wisdom Hammer",
+   "type": "item",
+   "group": "Key Items",
+   "status": "wiki",
+   "basis": "Etrian Mystery Dungeon"
+  },
+  {
+   "jp": "フロアの地図",
+   "en": "Zone Map",
+   "type": "item",
+   "group": "Key Items",
+   "status": "wiki",
+   "basis": "unofficial (wiki)"
+  },
+  {
+   "jp": "アクトン",
+   "en": "Aketon",
+   "type": "item",
+   "group": "Light Armors",
+   "status": "wiki",
+   "basis": "Etrian Mystery Dungeon"
+  },
+  {
+   "jp": "ベルセルクレザー",
+   "en": "Berserk Leather",
+   "type": "item",
+   "group": "Light Armors",
+   "status": "wiki",
+   "basis": "Etrian Odyssey 3"
+  },
+  {
+   "jp": "クロースアーマー",
+   "en": "Cloth Armor",
+   "type": "item",
+   "group": "Light Armors",
+   "status": "wiki",
+   "basis": "Etrian Mystery Dungeon"
+  },
+  {
+   "jp": "キュイラッサー",
+   "en": "Cuirassair",
+   "type": "item",
+   "group": "Light Armors",
+   "status": "wiki",
+   "basis": "Etrian Mystery Dungeon"
+  },
+  {
+   "jp": "肩当",
+   "en": "Epaulet",
+   "type": "item",
+   "group": "Light Armors",
+   "status": "wiki",
+   "basis": "unofficial (wiki)"
+  },
+  {
+   "jp": "フェアリーチェイン",
+   "en": "Fairy Chain",
+   "type": "item",
+   "group": "Light Armors",
+   "status": "wiki",
+   "basis": "Etrian Mystery Dungeon"
+  },
+  {
+   "jp": "フースカンプ",
+   "en": "Fusskampf",
+   "type": "item",
+   "group": "Light Armors",
+   "status": "wiki",
+   "basis": "Etrian Mystery Dungeon"
+  },
+  {
+   "jp": "ジェネラルレザー",
+   "en": "General Leather",
+   "type": "item",
+   "group": "Light Armors",
+   "status": "wiki",
+   "basis": "Etrian Mystery Dungeon"
+  },
+  {
+   "jp": "ハーフアーマー",
+   "en": "Half Armor",
+   "type": "item",
+   "group": "Light Armors",
+   "status": "wiki",
+   "basis": "Etrian Mystery Dungeon"
+  },
+  {
+   "jp": "ホバルジェオン",
+   "en": "Haubergeon",
+   "type": "item",
+   "group": "Light Armors",
+   "status": "wiki",
+   "basis": "Etrian Mystery Dungeon"
+  },
+  {
+   "jp": "ハイドアーマー",
+   "en": "Hide Armor",
+   "type": "item",
+   "group": "Light Armors",
+   "status": "wiki",
+   "basis": "Etrian Mystery Dungeon",
+   "note": "wiki qualifier removed or name made distinct for in-game use"
+  },
+  {
+   "jp": "ハードレザーアーマー",
+   "en": "Hard Leather",
+   "type": "item",
+   "group": "Light Armors",
+   "status": "wiki",
+   "basis": "Etrian Odyssey / Etrian Odyssey 2",
+   "note": "wiki qualifier removed or name made distinct for in-game use"
+  },
+  {
+   "jp": "インディゴチェイン",
+   "en": "Indigo Chain",
+   "type": "item",
+   "group": "Light Armors",
+   "status": "wiki",
+   "basis": "Etrian Mystery Dungeon"
+  },
+  {
+   "jp": "アイアンブレスト",
+   "en": "Iron Plate",
+   "type": "item",
+   "group": "Light Armors",
+   "status": "wiki",
+   "basis": "Etrian Mystery Dungeon"
+  },
+  {
+   "jp": "裁きの胸当て",
+   "en": "Judgement Plate",
+   "type": "item",
+   "group": "Light Armors",
+   "status": "wiki",
+   "basis": "Etrian Odyssey 3"
+  },
+  {
+   "jp": "ラメラアーマー",
+   "en": "Lamellar Armor",
+   "type": "item",
+   "group": "Light Armors",
+   "status": "wiki",
+   "basis": "Etrian Odyssey 2 Untold"
+  },
+  {
+   "jp": "リーフチュニック",
+   "en": "Leaf Tunic",
+   "type": "item",
+   "group": "Light Armors",
+   "status": "wiki",
+   "basis": "Etrian Mystery Dungeon"
+  },
+  {
+   "jp": "レザーベスト",
+   "en": "Leather Vest",
+   "type": "item",
+   "group": "Light Armors",
+   "status": "wiki",
+   "basis": "Etrian Mystery Dungeon"
+  },
+  {
+   "jp": "ロリカハマタ",
+   "en": "Lorica Hamata",
+   "type": "item",
+   "group": "Light Armors",
+   "status": "wiki",
+   "basis": "Etrian Mystery Dungeon"
+  },
+  {
+   "jp": "大袖",
+   "en": "Oosode",
+   "type": "item",
+   "group": "Light Armors",
+   "status": "wiki",
+   "basis": "unofficial (wiki)"
+  },
+  {
+   "jp": "パッディングアーマー",
+   "en": "Padded Armor",
+   "type": "item",
+   "group": "Light Armors",
+   "status": "wiki",
+   "basis": "Etrian Mystery Dungeon"
+  },
+  {
+   "jp": "パナケアベスト",
+   "en": "Panacea Vest",
+   "type": "item",
+   "group": "Light Armors",
+   "status": "wiki",
+   "basis": "Etrian Mystery Dungeon"
+  },
+  {
+   "jp": "スニークブレスト",
+   "en": "Sneaking Plate",
+   "type": "item",
+   "group": "Light Armors",
+   "status": "wiki",
+   "basis": "Etrian Mystery Dungeon"
+  },
+  {
+   "jp": "スタデッドレザー",
+   "en": "Studded Leather",
+   "type": "item",
+   "group": "Light Armors",
+   "status": "wiki",
+   "basis": "Etrian Mystery Dungeon"
+  },
+  {
+   "jp": "シルフィードベスト",
+   "en": "Sylpheed",
+   "type": "item",
+   "group": "Light Armors",
+   "status": "wiki",
+   "basis": "Etrian Mystery Dungeon"
+  },
+  {
+   "jp": "明王の衣",
+   "en": "Vajrayana Robe",
+   "type": "item",
+   "group": "Light Armors",
+   "status": "wiki",
+   "basis": "Etrian Odyssey 3"
+  },
+  {
+   "jp": "純白の胸当て",
+   "en": "White Plate",
+   "type": "item",
+   "group": "Light Armors",
+   "status": "wiki",
+   "basis": "Etrian Mystery Dungeon"
+  },
+  {
+   "jp": "ウィングブレスト",
+   "en": "Wing Plate",
+   "type": "item",
+   "group": "Light Armors",
+   "status": "wiki",
+   "basis": "Etrian Mystery Dungeon"
+  },
+  {
+   "jp": "アイムール",
+   "en": "Aymur",
+   "type": "item",
+   "group": "Maces",
+   "status": "wiki",
+   "basis": "Etrian Mystery Dungeon"
+  },
+  {
+   "jp": "血濡れの大槌",
+   "en": "Blood-red Mallet",
+   "type": "item",
+   "group": "Maces",
+   "status": "wiki",
+   "basis": "unofficial (wiki)"
+  },
+  {
+   "jp": "ボーンハンマー",
+   "en": "Bone Hammer",
+   "type": "item",
+   "group": "Maces",
+   "status": "wiki",
+   "basis": "Etrian Mystery Dungeon"
+  },
+  {
+   "jp": "ロックブレイカー",
+   "en": "Breaker",
+   "type": "item",
+   "group": "Maces",
+   "status": "wiki",
+   "basis": "Etrian Mystery Dungeon"
+  },
+  {
+   "jp": "ウォーピック",
+   "en": "Broad Pick",
+   "type": "item",
+   "group": "Maces",
+   "status": "wiki",
+   "basis": "Etrian Mystery Dungeon"
+  },
+  {
+   "jp": "ちしたたり",
+   "en": "Chishitatari",
+   "type": "item",
+   "group": "Maces",
+   "status": "wiki",
+   "basis": "unofficial (wiki)"
+  },
+  {
+   "jp": "破砕棍",
+   "en": "Crushing Club",
+   "type": "item",
+   "group": "Maces",
+   "status": "wiki",
+   "basis": "Etrian Mystery Dungeon"
+  },
+  {
+   "jp": "ドランボルレグ",
+   "en": "Dramborleg",
+   "type": "item",
+   "group": "Maces",
+   "status": "wiki",
+   "basis": "Etrian Mystery Dungeon"
+  },
+  {
+   "jp": "エリミネイター",
+   "en": "Eliminator",
+   "type": "item",
+   "group": "Maces",
+   "status": "wiki",
+   "basis": "Etrian Odyssey 3 / Etrian Odyssey 4"
+  },
+  {
+   "jp": "邪眼の鎚",
+   "en": "Evil-Eye Club",
+   "type": "item",
+   "group": "Maces",
+   "status": "wiki",
+   "basis": "Etrian Mystery Dungeon"
+  },
+  {
+   "jp": "金のつるはし",
+   "en": "Golden Pick-axe",
+   "type": "item",
+   "group": "Maces",
+   "status": "wiki",
+   "basis": "Etrian Mystery Dungeon"
+  },
+  {
+   "jp": "ゴーデンダッグ",
+   "en": "Goudendag",
+   "type": "item",
+   "group": "Maces",
+   "status": "wiki",
+   "basis": "Etrian Mystery Dungeon"
+  },
+  {
+   "jp": "ヘビーメイス",
+   "en": "Heavy Mace",
+   "type": "item",
+   "group": "Maces",
+   "status": "wiki",
+   "basis": "Etrian Mystery Dungeon"
+  },
+  {
+   "jp": "ジャ・ダグナ",
+   "en": "Jadagna",
+   "type": "item",
+   "group": "Maces",
+   "status": "wiki",
+   "basis": "Etrian Mystery Dungeon"
+  },
+  {
+   "jp": "金砕棒",
+   "en": "Kanasaibou",
+   "type": "item",
+   "group": "Maces",
+   "status": "wiki",
+   "basis": "Etrian Mystery Dungeon"
+  },
+  {
+   "jp": "コモドハンマー",
+   "en": "Komodo Hammer",
+   "type": "item",
+   "group": "Maces",
+   "status": "wiki",
+   "basis": "Etrian Odyssey 4"
+  },
+  {
+   "jp": "狼牙棒",
+   "en": "Langyabang",
+   "type": "item",
+   "group": "Maces",
+   "status": "wiki",
+   "basis": "Etrian Mystery Dungeon"
+  },
+  {
+   "jp": "ライトメイス",
+   "en": "Light Mace",
+   "type": "item",
+   "group": "Maces",
+   "status": "wiki",
+   "basis": "Etrian Mystery Dungeon"
+  },
+  {
+   "jp": "マレット",
+   "en": "Mallet",
+   "type": "item",
+   "group": "Maces",
+   "status": "wiki",
+   "basis": "unofficial (wiki)"
+  },
+  {
+   "jp": "モーニングスター",
+   "en": "Morningstar",
+   "type": "item",
+   "group": "Maces",
+   "status": "wiki",
+   "basis": "Etrian Mystery Dungeon"
+  },
+  {
+   "jp": "ニリ・リ",
+   "en": "Nirrti",
+   "type": "item",
+   "group": "Maces",
+   "status": "wiki",
+   "basis": "Etrian Mystery Dungeon"
+  },
+  {
+   "jp": "鬼の金棒",
+   "en": "Ogre Club",
+   "type": "item",
+   "group": "Maces",
+   "status": "wiki",
+   "basis": "Etrian Mystery Dungeon"
+  },
+  {
+   "jp": "つるはし",
+   "en": "Pick-axe",
+   "type": "item",
+   "group": "Maces",
+   "status": "wiki",
+   "basis": "Etrian Mystery Dungeon"
+  },
+  {
+   "jp": "シャルウル",
+   "en": "Sharur",
+   "type": "item",
+   "group": "Maces",
+   "status": "wiki",
+   "basis": "Etrian Mystery Dungeon"
+  },
+  {
+   "jp": "頭蓋割り",
+   "en": "Skullcrusher",
+   "type": "item",
+   "group": "Maces",
+   "status": "wiki",
+   "basis": "Etrian Mystery Dungeon"
+  },
+  {
+   "jp": "スパイクドクラブ",
+   "en": "Spiked Club",
+   "type": "item",
+   "group": "Maces",
+   "status": "wiki",
+   "basis": "Etrian Mystery Dungeon"
+  },
+  {
+   "jp": "カブキリ",
+   "en": "Stalk Cutter",
+   "type": "item",
+   "group": "Maces",
+   "status": "wiki",
+   "basis": "Etrian Odyssey 3"
+  },
+  {
+   "jp": "スターダスト",
+   "en": "Stardust",
+   "type": "item",
+   "group": "Maces",
+   "status": "wiki",
+   "basis": "Etrian Mystery Dungeon"
+  },
+  {
+   "jp": "雷竜の鎚",
+   "en": "Storm Mace",
+   "type": "item",
+   "group": "Maces",
+   "status": "wiki",
+   "basis": "Etrian Mystery Dungeon"
+  },
+  {
+   "jp": "トゥハ・トゥハ",
+   "en": "Tewhatewha",
+   "type": "item",
+   "group": "Maces",
+   "status": "wiki",
+   "basis": "Etrian Odyssey 3"
+  },
+  {
+   "jp": "ヴォルカニック",
+   "en": "Volcanic",
+   "type": "item",
+   "group": "Maces",
+   "status": "wiki",
+   "basis": "Etrian Mystery Dungeon"
+  },
+  {
+   "jp": "ウォーハンマー",
+   "en": "Warhammer",
+   "type": "item",
+   "group": "Maces",
+   "status": "wiki",
+   "basis": "Etrian Mystery Dungeon"
+  },
+  {
+   "jp": "ヤグルシ",
+   "en": "Yagrush",
+   "type": "item",
+   "group": "Maces",
+   "status": "wiki",
+   "basis": "Etrian Mystery Dungeon"
+  },
+  {
+   "jp": "世界樹の鍬",
+   "en": "Yggdrasil Hoe",
+   "type": "item",
+   "group": "Maces",
+   "status": "wiki",
+   "basis": "unofficial (wiki)"
+  },
+  {
+   "jp": "世界樹の戦鎚",
+   "en": "Yggdrasil Mace",
+   "type": "item",
+   "group": "Maces",
+   "status": "wiki",
+   "basis": "Etrian Mystery Dungeon"
+  },
+  {
+   "jp": "タカロカイ",
+   "en": "Aloe",
+   "type": "item",
+   "group": "Harvesting Spots",
+   "status": "wiki",
+   "basis": "Etrian Mystery Dungeon"
+  },
+  {
+   "jp": "アンブロシア",
+   "en": "Ambrosia",
+   "type": "item",
+   "group": "Harvesting Spots",
+   "status": "wiki",
+   "basis": "Etrian Mystery Dungeon"
+  },
+  {
+   "jp": "冬中夏草",
+   "en": "Caterpillar Fungus",
+   "type": "item",
+   "group": "Harvesting Spots",
+   "status": "wiki",
+   "basis": "unofficial (wiki)"
+  },
+  {
+   "jp": "姫リンゴ",
+   "en": "Crabapple",
+   "type": "item",
+   "group": "Harvesting Spots",
+   "status": "wiki",
+   "basis": "Etrian Mystery Dungeon"
+  },
+  {
+   "jp": "仙鶴人参",
+   "en": "Crane Ginseng",
+   "type": "item",
+   "group": "Harvesting Spots",
+   "status": "wiki",
+   "basis": "Etrian Mystery Dungeon"
+  },
+  {
+   "jp": "破滅のつぼみ",
+   "en": "Deathly Bud",
+   "type": "item",
+   "group": "Harvesting Spots",
+   "status": "wiki",
+   "basis": "Etrian Mystery Dungeon"
+  },
+  {
+   "jp": "ウイ香",
+   "en": "Fennel",
+   "type": "item",
+   "group": "Harvesting Spots",
+   "status": "wiki",
+   "basis": "Etrian Mystery Dungeon"
+  },
+  {
+   "jp": "樹海アロエ",
+   "en": "Forest Aloe",
+   "type": "item",
+   "group": "Harvesting Spots",
+   "status": "wiki",
+   "basis": "Etrian Mystery Dungeon"
+  },
+  {
+   "jp": "深森の花",
+   "en": "Forest Flower",
+   "type": "item",
+   "group": "Harvesting Spots",
+   "status": "wiki",
+   "basis": "Etrian Odyssey 2 Untold / Is called Deep Bloom in Etrian Odyssey 2"
+  },
+  {
+   "jp": "テブクロ群草",
+   "en": "Glove Grass",
+   "type": "item",
+   "group": "Harvesting Spots",
+   "status": "wiki",
+   "basis": "Etrian Mystery Dungeon"
+  },
+  {
+   "jp": "綿の実",
+   "en": "Green Nut",
+   "type": "item",
+   "group": "Harvesting Spots",
+   "status": "wiki",
+   "basis": "Etrian Mystery Dungeon"
+  },
+  {
+   "jp": "蜜の塊",
+   "en": "Honey Lump",
+   "type": "item",
+   "group": "Harvesting Spots",
+   "status": "wiki",
+   "basis": "unofficial (wiki)"
+  },
+  {
+   "jp": "氷花",
+   "en": "Icy Flower",
+   "type": "item",
+   "group": "Harvesting Spots",
+   "status": "wiki",
+   "basis": "Etrian Odyssey 2 / Etrian Odyssey 2 Untold"
+  },
+  {
+   "jp": "観音竹",
+   "en": "Lady Palm",
+   "type": "item",
+   "group": "Harvesting Spots",
+   "status": "wiki",
+   "basis": "Etrian Odyssey Untold"
+  },
+  {
+   "jp": "命の蜂蜜",
+   "en": "Life Honey",
+   "type": "item",
+   "group": "Harvesting Spots",
+   "status": "wiki",
+   "basis": "Etrian Mystery Dungeon"
+  },
+  {
+   "jp": "ヒカリゴケ",
+   "en": "Luminous Moss",
+   "type": "item",
+   "group": "Harvesting Spots",
+   "status": "wiki",
+   "basis": "Etrian Mystery Dungeon"
+  },
+  {
+   "jp": "金属のかけら",
+   "en": "Metal Scrap",
+   "type": "item",
+   "group": "Harvesting Spots",
+   "status": "wiki",
+   "basis": "unofficial (wiki)"
+  },
+  {
+   "jp": "ミント草",
+   "en": "Mint",
+   "type": "item",
+   "group": "Harvesting Spots",
+   "status": "wiki",
+   "basis": "Etrian Mystery Dungeon"
+  },
+  {
+   "jp": "苦ヨモギ",
+   "en": "Mugwort",
+   "type": "item",
+   "group": "Harvesting Spots",
+   "status": "wiki",
+   "basis": "Etrian Odyssey 1 / Etrian Odyssey 2 / Etrian Odyssey Untold / Etrian Odyssey 2 Untold"
+  },
+  {
+   "jp": "水仙人掌",
+   "en": "Narcissus",
+   "type": "item",
+   "group": "Harvesting Spots",
+   "status": "wiki",
+   "basis": "Etrian Mystery Dungeon"
+  },
+  {
+   "jp": "奇怪な果実",
+   "en": "Odd Fruit",
+   "type": "item",
+   "group": "Harvesting Spots",
+   "status": "wiki",
+   "basis": "Etrian Mystery Dungeon"
+  },
+  {
+   "jp": "ゼンマイ茎",
+   "en": "Osmunda Frond",
+   "type": "item",
+   "group": "Harvesting Spots",
+   "status": "wiki",
+   "basis": "Etrian Mystery Dungeon"
+  },
+  {
+   "jp": "パピルス草",
+   "en": "Papyrus Plant",
+   "type": "item",
+   "group": "Harvesting Spots",
+   "status": "wiki",
+   "basis": "Etrian Mystery Dungeon"
+  },
+  {
+   "jp": "玄奥の極実",
+   "en": "Profound Fruit",
+   "type": "item",
+   "group": "Harvesting Spots",
+   "status": "wiki",
+   "basis": "Etrian Odyssey 2 Untold"
+  },
+  {
+   "jp": "緋衣草",
+   "en": "Scarlet Sage",
+   "type": "item",
+   "group": "Harvesting Spots",
+   "status": "wiki",
+   "basis": "Etrian Mystery Dungeon"
+  },
+  {
+   "jp": "シアの実",
+   "en": "Shea Fruit",
+   "type": "item",
+   "group": "Harvesting Spots",
+   "status": "wiki",
+   "basis": "Etrian Mystery Dungeon"
+  },
+  {
+   "jp": "小さな花",
+   "en": "Small Flower",
+   "type": "item",
+   "group": "Harvesting Spots",
+   "status": "wiki",
+   "basis": "Etrian Mystery Dungeon"
+  },
+  {
+   "jp": "すっぱい実",
+   "en": "Sour Fruit",
+   "type": "item",
+   "group": "Harvesting Spots",
+   "status": "wiki",
+   "basis": "Etrian Odyssey 2 / Etrian Odyssey 2 Untold"
+  },
+  {
+   "jp": "コケイチゴ",
+   "en": "Strawberry",
+   "type": "item",
+   "group": "Harvesting Spots",
+   "status": "wiki",
+   "basis": "Etrian Odyssey 1 / Etrian Odyssey 2 / Etrian Odyssey Untold / Etrian Odyssey 2 Untold / Is called Moss Strawberry in Etrian Odyssey 3 and 4"
+  },
+  {
+   "jp": "ロサカリナ",
+   "en": "Wild Rose",
+   "type": "item",
+   "group": "Harvesting Spots",
+   "status": "wiki",
+   "basis": "Etrian Odyssey 2 / Etrian Odyssey 2 Untold"
+  },
+  {
+   "jp": "しなる枝",
+   "en": "Bent Twig",
+   "type": "item",
+   "group": "Logging Spots",
+   "status": "wiki",
+   "basis": "Etrian Odyssey 2 / Etrian Odyssey 2 Untold / Is called Supple Branch in Etrian Odyssey 3 and 4"
+  },
+  {
+   "jp": "洞窟椰子の樹皮",
+   "en": "Cave Palm Bark",
+   "type": "item",
+   "group": "Logging Spots",
+   "status": "wiki",
+   "basis": "Etrian Mystery Dungeon"
+  },
+  {
+   "jp": "黄柏の樹皮",
+   "en": "Cork Tree Bark",
+   "type": "item",
+   "group": "Logging Spots",
+   "status": "wiki",
+   "basis": "Etrian Mystery Dungeon"
+  },
+  {
+   "jp": "死色の細茎",
+   "en": "Deathly Vine",
+   "type": "item",
+   "group": "Logging Spots",
+   "status": "wiki",
+   "basis": "Etrian Mystery Dungeon"
+  },
+  {
+   "jp": "乾いたツタ",
+   "en": "Dried Vine",
+   "type": "item",
+   "group": "Logging Spots",
+   "status": "wiki",
+   "basis": "Etrian Mystery Dungeon"
+  },
+  {
+   "jp": "邪悪な香木",
+   "en": "Evil Copal",
+   "type": "item",
+   "group": "Logging Spots",
+   "status": "wiki",
+   "basis": "Etrian Mystery Dungeon"
+  },
+  {
+   "jp": "深森の枝材",
+   "en": "Forest Branch",
+   "type": "item",
+   "group": "Logging Spots",
+   "status": "wiki",
+   "basis": "Etrian Odyssey 2 Untold / Is called Deep Leaf in Etrian Odyssey 2"
+  },
+  {
+   "jp": "光る木材",
+   "en": "Glow Wood",
+   "type": "item",
+   "group": "Logging Spots",
+   "status": "wiki",
+   "basis": "Etrian Odyssey 2 / Etrian Odyssey 2 Untold"
+  },
+  {
+   "jp": "癒瘡木",
+   "en": "Guaiacum Wood",
+   "type": "item",
+   "group": "Logging Spots",
+   "status": "wiki",
+   "basis": "Etrian Mystery Dungeon"
+  },
+  {
+   "jp": "かたい根っこ",
+   "en": "Hard Root",
+   "type": "item",
+   "group": "Logging Spots",
+   "status": "wiki",
+   "basis": "Etrian Odyssey 2 / Etrian Odyssey 2 Untold"
+  },
+  {
+   "jp": "ヒイラギの幹材",
+   "en": "Holly Lumber",
+   "type": "item",
+   "group": "Logging Spots",
+   "status": "wiki",
+   "basis": "Etrian Mystery Dungeon"
+  },
+  {
+   "jp": "氷結晶の枝",
+   "en": "Ice Branch",
+   "type": "item",
+   "group": "Logging Spots",
+   "status": "wiki",
+   "basis": "Etrian Odyssey 2 / Etrian Odyssey 2 Untold"
+  },
+  {
+   "jp": "氷銀の棒杭",
+   "en": "Ice Stake",
+   "type": "item",
+   "group": "Logging Spots",
+   "status": "wiki",
+   "basis": "Etrian Mystery Dungeon"
+  },
+  {
+   "jp": "鉄木",
+   "en": "Ironwood",
+   "type": "item",
+   "group": "Logging Spots",
+   "status": "wiki",
+   "basis": "Etrian Odyssey 2 / Etrian Odyssey 2 Untold"
+  },
+  {
+   "jp": "漆黒檀の心材",
+   "en": "Jet-black Pith",
+   "type": "item",
+   "group": "Logging Spots",
+   "status": "wiki",
+   "basis": "Etrian Mystery Dungeon"
+  },
+  {
+   "jp": "軽い鉄片",
+   "en": "Light Chip",
+   "type": "item",
+   "group": "Logging Spots",
+   "status": "wiki",
+   "basis": "Etrian Odyssey 2 / Etrian Odyssey 2 Untold"
+  },
+  {
+   "jp": "桃花心木",
+   "en": "Mahogany",
+   "type": "item",
+   "group": "Logging Spots",
+   "status": "wiki",
+   "basis": "Etrian Mystery Dungeon"
+  },
+  {
+   "jp": "亜阿相界の塊茎",
+   "en": "Pachypodium",
+   "type": "item",
+   "group": "Logging Spots",
+   "status": "wiki",
+   "basis": "Etrian Mystery Dungeon"
+  },
+  {
+   "jp": "火槐の分枝",
+   "en": "Pagoda Branch",
+   "type": "item",
+   "group": "Logging Spots",
+   "status": "wiki",
+   "basis": "Etrian Mystery Dungeon"
+  },
+  {
+   "jp": "白桐の樹皮",
+   "en": "Paulownia Bark",
+   "type": "item",
+   "group": "Logging Spots",
+   "status": "wiki",
+   "basis": "Etrian Mystery Dungeon"
+  },
+  {
+   "jp": "突き出した根",
+   "en": "Protruding Root",
+   "type": "item",
+   "group": "Logging Spots",
+   "status": "wiki",
+   "basis": "Etrian Odyssey 2 Untold"
+  },
+  {
+   "jp": "深海樹の枝",
+   "en": "Sea Branch",
+   "type": "item",
+   "group": "Logging Spots",
+   "status": "wiki",
+   "basis": "Etrian Odyssey 1 / Etrian Odyssey 2 / Etrian Odyssey Untold / Etrian Odyssey 2 Untold / Is called Abyssal Twig in Etrian Odyssey 3"
+  },
+  {
+   "jp": "水晶のツル",
+   "en": "Shiny Vine",
+   "type": "item",
+   "group": "Logging Spots",
+   "status": "wiki",
+   "basis": "Etrian Odyssey 1 / Etrian Odyssey 2 / Etrian Odyssey Untold / Is called Crystal Vine in Etrian Odyssey 2 Untold"
+  },
+  {
+   "jp": "丈夫な木片",
+   "en": "Sturdy Timber",
+   "type": "item",
+   "group": "Logging Spots",
+   "status": "wiki",
+   "basis": "Etrian Mystery Dungeon"
+  },
+  {
+   "jp": "チーク材",
+   "en": "Teak Wood",
+   "type": "item",
+   "group": "Logging Spots",
+   "status": "wiki",
+   "basis": "Etrian Mystery Dungeon"
+  },
+  {
+   "jp": "阿天の根",
+   "en": "Thujopsis Root",
+   "type": "item",
+   "group": "Logging Spots",
+   "status": "wiki",
+   "basis": "Etrian Mystery Dungeon"
+  },
+  {
+   "jp": "強靭なツタ",
+   "en": "Tough Vine",
+   "type": "item",
+   "group": "Logging Spots",
+   "status": "wiki",
+   "basis": "Etrian Mystery Dungeon"
+  },
+  {
+   "jp": "枳殻の茎針",
+   "en": "Trileaf Stalk",
+   "type": "item",
+   "group": "Logging Spots",
+   "status": "wiki",
+   "basis": "Etrian Mystery Dungeon"
+  },
+  {
+   "jp": "淡紫藤の若枝",
+   "en": "Wisteria Branch",
+   "type": "item",
+   "group": "Logging Spots",
+   "status": "wiki",
+   "basis": "Etrian Mystery Dungeon"
+  },
+  {
+   "jp": "千年樹の幹",
+   "en": "Yggdrasil Trunk",
+   "type": "item",
+   "group": "Logging Spots",
+   "status": "wiki",
+   "basis": "Etrian Mystery Dungeon"
+  },
+  {
+   "jp": "氷長石",
+   "en": "Adularia",
+   "type": "item",
+   "group": "Mining Spots",
+   "status": "wiki",
+   "basis": "Etrian Odyssey 2 / Etrian Odyssey 2 Untold"
+  },
+  {
+   "jp": "猫目石",
+   "en": "Cat's Eye",
+   "type": "item",
+   "group": "Mining Spots",
+   "status": "wiki",
+   "basis": "Etrian Odyssey 2 / Etrian Odyssey 2 Untold"
+  },
+  {
+   "jp": "玉髄",
+   "en": "Chalcedony",
+   "type": "item",
+   "group": "Mining Spots",
+   "status": "wiki",
+   "basis": "Etrian Mystery Dungeon"
+  },
+  {
+   "jp": "鋼玉",
+   "en": "Corundum",
+   "type": "item",
+   "group": "Mining Spots",
+   "status": "wiki",
+   "basis": "Etrian Mystery Dungeon"
+  },
+  {
+   "jp": "藍結晶",
+   "en": "Cyanite",
+   "type": "item",
+   "group": "Mining Spots",
+   "status": "wiki",
+   "basis": "Etrian Mystery Dungeon"
+  },
+  {
+   "jp": "黒輝岩",
+   "en": "Dark Pyroxenite",
+   "type": "item",
+   "group": "Mining Spots",
+   "status": "wiki",
+   "basis": "Etrian Mystery Dungeon"
+  },
+  {
+   "jp": "白雲岩",
+   "en": "Dolomite",
+   "type": "item",
+   "group": "Mining Spots",
+   "status": "wiki",
+   "basis": "Etrian Mystery Dungeon"
+  },
+  {
+   "jp": "榴輝岩",
+   "en": "Eclogite",
+   "type": "item",
+   "group": "Mining Spots",
+   "status": "wiki",
+   "basis": "Etrian Mystery Dungeon"
+  },
+  {
+   "jp": "螢石",
+   "en": "Fluorite",
+   "type": "item",
+   "group": "Mining Spots",
+   "status": "wiki",
+   "basis": "Etrian Mystery Dungeon"
+  },
+  {
+   "jp": "柘榴石",
+   "en": "Garnet",
+   "type": "item",
+   "group": "Mining Spots",
+   "status": "wiki",
+   "basis": "Etrian Odyssey 2 / Etrian Odyssey 2 Untold"
+  },
+  {
+   "jp": "雪花石膏",
+   "en": "Ice Sheet",
+   "type": "item",
+   "group": "Mining Spots",
+   "status": "wiki",
+   "basis": "Etrian Odyssey 2 / Etrian Odyssey 2 Untold"
+  },
+  {
+   "jp": "虹翼の欠片",
+   "en": "Iridescent Ore",
+   "type": "item",
+   "group": "Mining Spots",
+   "status": "wiki",
+   "basis": "Etrian Mystery Dungeon"
+  },
+  {
+   "jp": "緑玉髄",
+   "en": "Jade Thews",
+   "type": "item",
+   "group": "Mining Spots",
+   "status": "wiki",
+   "basis": "Etrian Odyssey 2 / Etrian Odyssey 2 Untold"
+  },
+  {
+   "jp": "孔雀石",
+   "en": "Malachite",
+   "type": "item",
+   "group": "Mining Spots",
+   "status": "wiki",
+   "basis": "Etrian Odyssey 2 / Etrian Odyssey 2 Untold"
+  },
+  {
+   "jp": "月長石",
+   "en": "Moonstone",
+   "type": "item",
+   "group": "Mining Spots",
+   "status": "wiki",
+   "basis": "Etrian Odyssey 2 / Etrian Odyssey 2 Untold"
+  },
+  {
+   "jp": "翡翠軟玉",
+   "en": "Nephrite",
+   "type": "item",
+   "group": "Mining Spots",
+   "status": "wiki",
+   "basis": "Etrian Mystery Dungeon"
+  },
+  {
+   "jp": "赤碧玉",
+   "en": "Red Jasper",
+   "type": "item",
+   "group": "Mining Spots",
+   "status": "wiki",
+   "basis": "Etrian Mystery Dungeon"
+  },
+  {
+   "jp": "バラ石英",
+   "en": "Rose Quartz",
+   "type": "item",
+   "group": "Mining Spots",
+   "status": "wiki",
+   "basis": "Etrian Mystery Dungeon"
+  },
+  {
+   "jp": "紅玉",
+   "en": "Ruby",
+   "type": "item",
+   "group": "Mining Spots",
+   "status": "wiki",
+   "basis": "Etrian Odyssey 2 Untold / Is called Red Ball in Etrian Odyssey 2"
+  },
+  {
+   "jp": "蛇紋岩",
+   "en": "Serpentinite",
+   "type": "item",
+   "group": "Mining Spots",
+   "status": "wiki",
+   "basis": "Etrian Mystery Dungeon"
+  },
+  {
+   "jp": "夜光石",
+   "en": "Shine Rock",
+   "type": "item",
+   "group": "Mining Spots",
+   "status": "wiki",
+   "basis": "Etrian Odyssey 2 / Etrian Odyssey 2 Untold"
+  },
+  {
+   "jp": "印石の原鉱",
+   "en": "Sigil Ore",
+   "type": "item",
+   "group": "Mining Spots",
+   "status": "wiki",
+   "basis": "Etrian Mystery Dungeon"
+  },
+  {
+   "jp": "スレート石",
+   "en": "Slate",
+   "type": "item",
+   "group": "Mining Spots",
+   "status": "wiki",
+   "basis": "Etrian Mystery Dungeon"
+  },
+  {
+   "jp": "銀星石",
+   "en": "Star Rock",
+   "type": "item",
+   "group": "Mining Spots",
+   "status": "wiki",
+   "basis": "Etrian Odyssey 2 / Etrian Odyssey 2 Untold"
+  },
+  {
+   "jp": "ダマスカス鋼片",
+   "en": "Steel Chip",
+   "type": "item",
+   "group": "Mining Spots",
+   "status": "wiki",
+   "basis": "Etrian Mystery Dungeon"
+  },
+  {
+   "jp": "鉄ばん土",
+   "en": "Steel Earth",
+   "type": "item",
+   "group": "Mining Spots",
+   "status": "wiki",
+   "basis": "Etrian Mystery Dungeon"
+  },
+  {
+   "jp": "感応石",
+   "en": "Sympathy Stone",
+   "type": "item",
+   "group": "Mining Spots",
+   "status": "wiki",
+   "basis": "Etrian Mystery Dungeon"
+  },
+  {
+   "jp": "虎目石",
+   "en": "Tiger's Eye",
+   "type": "item",
+   "group": "Mining Spots",
+   "status": "wiki",
+   "basis": "Etrian Mystery Dungeon"
+  },
+  {
+   "jp": "電気石",
+   "en": "Tourmaline",
+   "type": "item",
+   "group": "Mining Spots",
+   "status": "wiki",
+   "basis": "Etrian Mystery Dungeon"
+  },
+  {
+   "jp": "三色混石",
+   "en": "Tricolor Stone",
+   "type": "item",
+   "group": "Mining Spots",
+   "status": "wiki",
+   "basis": "Etrian Mystery Dungeon"
+  },
+  {
+   "jp": "石化鳥の嘴",
+   "en": "Ancient Beak",
+   "type": "item",
+   "group": "Monster Drops",
+   "status": "wiki",
+   "basis": "Etrian Odyssey 2 Untold / Is called Stone Beak in Etrian Odyssey 2"
+  },
+  {
+   "jp": "エンゼルウィング",
+   "en": "Angel Wing",
+   "type": "item",
+   "group": "Monster Drops",
+   "status": "wiki",
+   "basis": "Etrian Mystery Dungeon"
+  },
+  {
+   "jp": "鎧竜甲",
+   "en": "Ankylosaur Skin",
+   "type": "item",
+   "group": "Monster Drops",
+   "status": "wiki",
+   "basis": "Etrian Odyssey 2 Untold / Is called Armor Hull in Etrian Odyssey 2"
+  },
+  {
+   "jp": "鎧甲の破片",
+   "en": "Armor Shard",
+   "type": "item",
+   "group": "Monster Drops",
+   "status": "wiki",
+   "basis": "Etrian Mystery Dungeon"
+  },
+  {
+   "jp": "狒狒の大骨",
+   "en": "Baboon Bone",
+   "type": "item",
+   "group": "Monster Drops",
+   "status": "wiki",
+   "basis": "Etrian Mystery Dungeon"
+  },
+  {
+   "jp": "狒狒の獣皮",
+   "en": "Baboon Skin",
+   "type": "item",
+   "group": "Monster Drops",
+   "status": "wiki",
+   "basis": "Etrian Mystery Dungeon"
+  },
+  {
+   "jp": "雷竜のヒゲ",
+   "en": "Barbel",
+   "type": "item",
+   "group": "Monster Drops",
+   "status": "wiki",
+   "basis": "Etrian Mystery Dungeon"
+  },
+  {
+   "jp": "コウモリのキバ",
+   "en": "Bat Fangs",
+   "type": "item",
+   "group": "Monster Drops",
+   "status": "wiki",
+   "basis": "Etrian Odyssey 2 / Etrian Odyssey 2 Untold"
+  },
+  {
+   "jp": "コウモリの赤膜",
+   "en": "Bat Membrane",
+   "type": "item",
+   "group": "Monster Drops",
+   "status": "wiki",
+   "basis": "Etrian Odyssey 2 Untold / Is called Bat Skin in Etrian Odyssey Untold"
+  },
+  {
+   "jp": "熊の毛皮",
+   "en": "Bear Fur",
+   "type": "item",
+   "group": "Monster Drops",
+   "status": "wiki",
+   "basis": "Etrian Odyssey 1 / Etrian Odyssey Untold"
+  },
+  {
+   "jp": "怪物の大腿骨",
+   "en": "Beast Femur",
+   "type": "item",
+   "group": "Monster Drops",
+   "status": "wiki",
+   "basis": "Etrian Odyssey 2 Untold / Is called Brute Bone in Etrian Odyssey 2 / Is called Monster Bone in Etrian Odyssey 3"
+  },
+  {
+   "jp": "跳獣の鉄拳",
+   "en": "Beast Fist",
+   "type": "item",
+   "group": "Monster Drops",
+   "status": "wiki",
+   "basis": "Etrian Mystery Dungeon"
+  },
+  {
+   "jp": "密林蜂の毒針",
+   "en": "Bee Needle",
+   "type": "item",
+   "group": "Monster Drops",
+   "status": "wiki",
+   "basis": "Etrian Odyssey 2 / Etrian Odyssey 2 Untold"
+  },
+  {
+   "jp": "弾力あるツル",
+   "en": "Bendy Tool",
+   "type": "item",
+   "group": "Monster Drops",
+   "status": "wiki",
+   "basis": "Etrian Odyssey 2"
+  },
+  {
+   "jp": "曲がった大爪",
+   "en": "Bent Claw",
+   "type": "item",
+   "group": "Monster Drops",
+   "status": "wiki",
+   "basis": "Etrian Mystery Dungeon"
+  },
+  {
+   "jp": "獣王の鉤爪",
+   "en": "Berserker Claw",
+   "type": "item",
+   "group": "Monster Drops",
+   "status": "wiki",
+   "basis": "Etrian Mystery Dungeon"
+  },
+  {
+   "jp": "逆立つ獣王皮",
+   "en": "Berserker Skin",
+   "type": "item",
+   "group": "Monster Drops",
+   "status": "wiki",
+   "basis": "Etrian Mystery Dungeon"
+  },
+  {
+   "jp": "朱色の剛毛",
+   "en": "Bison Fur",
+   "type": "item",
+   "group": "Monster Drops",
+   "status": "wiki",
+   "basis": "Etrian Mystery Dungeon"
+  },
+  {
+   "jp": "朱色野牛の巨角",
+   "en": "Bison Horn",
+   "type": "item",
+   "group": "Monster Drops",
+   "status": "wiki",
+   "basis": "Etrian Mystery Dungeon"
+  },
+  {
+   "jp": "黒甲羅",
+   "en": "Black Carapace",
+   "type": "item",
+   "group": "Monster Drops",
+   "status": "wiki",
+   "basis": "Etrian Odyssey 2 Untold / Is called Black Husk in Etrian Odyssey 2"
+  },
+  {
+   "jp": "黒銀の蟹甲羅",
+   "en": "Black Crab Shell",
+   "type": "item",
+   "group": "Monster Drops",
+   "status": "wiki",
+   "basis": "Etrian Mystery Dungeon"
+  },
+  {
+   "jp": "玉鋼の塊",
+   "en": "Black Ingot",
+   "type": "item",
+   "group": "Monster Drops",
+   "status": "wiki",
+   "basis": "Etrian Odyssey 2 Untold"
+  },
+  {
+   "jp": "悪魔の黒根",
+   "en": "Black Root",
+   "type": "item",
+   "group": "Monster Drops",
+   "status": "wiki",
+   "basis": "Etrian Mystery Dungeon"
+  },
+  {
+   "jp": "黒銀の断頭鋏",
+   "en": "Black Scissors",
+   "type": "item",
+   "group": "Monster Drops",
+   "status": "wiki",
+   "basis": "Etrian Mystery Dungeon"
+  },
+  {
+   "jp": "玉鋼のカケラ",
+   "en": "Black Steel",
+   "type": "item",
+   "group": "Monster Drops",
+   "status": "wiki",
+   "basis": "Etrian Odyssey 2 Untold / Is called Gem Chip in Etrian Odyssey 2"
+  },
+  {
+   "jp": "切裂魚の螺旋角",
+   "en": "Blade Spiral",
+   "type": "item",
+   "group": "Monster Drops",
+   "status": "wiki",
+   "basis": "Etrian Odyssey Untold"
+  },
+  {
+   "jp": "光失の魔眼",
+   "en": "Blind Eye",
+   "type": "item",
+   "group": "Monster Drops",
+   "status": "wiki",
+   "basis": "unofficial (wiki)"
+  },
+  {
+   "jp": "血塗れの大刃",
+   "en": "Bloody Blade",
+   "type": "item",
+   "group": "Monster Drops",
+   "status": "wiki",
+   "basis": "Etrian Mystery Dungeon"
+  },
+  {
+   "jp": "赤跳獣の剛拳",
+   "en": "Bloody Fist",
+   "type": "item",
+   "group": "Monster Drops",
+   "status": "wiki",
+   "basis": "Etrian Mystery Dungeon"
+  },
+  {
+   "jp": "青生生魂の血晶",
+   "en": "Blue Blood",
+   "type": "item",
+   "group": "Monster Drops",
+   "status": "wiki",
+   "basis": "Etrian Odyssey Untold"
+  },
+  {
+   "jp": "蒼の結晶",
+   "en": "Blue Crystal",
+   "type": "item",
+   "group": "Monster Drops",
+   "status": "wiki",
+   "basis": "Etrian Odyssey 1 Untold / Is called Azure Ore in Etrian Odyssey"
+  },
+  {
+   "jp": "青毛の長耳",
+   "en": "Blue Ear",
+   "type": "item",
+   "group": "Monster Drops",
+   "status": "wiki",
+   "basis": "Etrian Mystery Dungeon"
+  },
+  {
+   "jp": "青い魚鱗",
+   "en": "Blue Scale",
+   "type": "item",
+   "group": "Monster Drops",
+   "status": "wiki",
+   "basis": "Etrian Odyssey 2 Untold"
+  },
+  {
+   "jp": "青生生魂の頭蓋",
+   "en": "Blue Skull",
+   "type": "item",
+   "group": "Monster Drops",
+   "status": "wiki",
+   "basis": "Etrian Odyssey 2 Untold"
+  },
+  {
+   "jp": "青生生魂の胸骨",
+   "en": "Blue Sternum",
+   "type": "item",
+   "group": "Monster Drops",
+   "status": "wiki",
+   "basis": "Etrian Odyssey Untold"
+  },
+  {
+   "jp": "鋼鉄の骨片",
+   "en": "Bone Shard",
+   "type": "item",
+   "group": "Monster Drops",
+   "status": "wiki",
+   "basis": "Etrian Odyssey 1 / Etrian Odyssey Untold"
+  },
+  {
+   "jp": "魔竜の骨鱗",
+   "en": "Bony Scale",
+   "type": "item",
+   "group": "Monster Drops",
+   "status": "wiki",
+   "basis": "Etrian Odyssey 2 Untold"
+  },
+  {
+   "jp": "破壊者の拘束腕",
+   "en": "Bound Arm",
+   "type": "item",
+   "group": "Monster Drops",
+   "status": "wiki",
+   "basis": "Etrian Odyssey Untold"
+  },
+  {
+   "jp": "封じられた俊足",
+   "en": "Bound Feet",
+   "type": "item",
+   "group": "Monster Drops",
+   "status": "wiki",
+   "basis": "Etrian Odyssey Untold"
+  },
+  {
+   "jp": "封じられた鋏角",
+   "en": "Bound Mandible",
+   "type": "item",
+   "group": "Monster Drops",
+   "status": "wiki",
+   "basis": "Etrian Odyssey 2 Untold"
+  },
+  {
+   "jp": "封じられた赤角",
+   "en": "Bound Red Horn",
+   "type": "item",
+   "group": "Monster Drops",
+   "status": "wiki",
+   "basis": "Etrian Odyssey 2 Untold"
+  },
+  {
+   "jp": "封じられた根",
+   "en": "Bound Root",
+   "type": "item",
+   "group": "Monster Drops",
+   "status": "wiki",
+   "basis": "Etrian Odyssey 2 Untold"
+  },
+  {
+   "jp": "封じられた漆黒片",
+   "en": "Bound Shard",
+   "type": "item",
+   "group": "Monster Drops",
+   "status": "wiki",
+   "basis": "Etrian Odyssey 2 Untold"
+  },
+  {
+   "jp": "折れた翼骨",
+   "en": "Broken Wing",
+   "type": "item",
+   "group": "Monster Drops",
+   "status": "wiki",
+   "basis": "Etrian Odyssey Untold"
+  },
+  {
+   "jp": "球根の歯牙",
+   "en": "Bud Tusk",
+   "type": "item",
+   "group": "Monster Drops",
+   "status": "wiki",
+   "basis": "Etrian Mystery Dungeon"
+  },
+  {
+   "jp": "蝶のリンプン",
+   "en": "Bug Scale",
+   "type": "item",
+   "group": "Monster Drops",
+   "status": "wiki",
+   "basis": "Etrian Odyssey 1 / Etrian Odyssey Untold"
+  },
+  {
+   "jp": "灼熱の竜角",
+   "en": "Burning Horn",
+   "type": "item",
+   "group": "Monster Drops",
+   "status": "wiki",
+   "basis": "Etrian Mystery Dungeon"
+  },
+  {
+   "jp": "焼け焦げた赤鉄",
+   "en": "Burnt Iron",
+   "type": "item",
+   "group": "Monster Drops",
+   "status": "wiki",
+   "basis": "Etrian Odyssey 2 Untold"
+  },
+  {
+   "jp": "サボテンの棘",
+   "en": "Cactus Spine",
+   "type": "item",
+   "group": "Monster Drops",
+   "status": "wiki",
+   "basis": "Etrian Odyssey 2 Untold / Is called Cactus Pin in Etrian Odyssey 2"
+  },
+  {
+   "jp": "殻のカケラ",
+   "en": "Carapace Piece",
+   "type": "item",
+   "group": "Monster Drops",
+   "status": "wiki",
+   "basis": "Etrian Odyssey 2 Untold / Is called Husk Shard in Etrian Odyssey 2"
+  },
+  {
+   "jp": "赤玉石",
+   "en": "Carminite",
+   "type": "item",
+   "group": "Monster Drops",
+   "status": "wiki",
+   "basis": "Etrian Mystery Dungeon"
+  },
+  {
+   "jp": "百年甲羅",
+   "en": "Century Shell",
+   "type": "item",
+   "group": "Monster Drops",
+   "status": "wiki",
+   "basis": "Etrian Odyssey Untold / Etrian Odyssey 2 Untold"
+  },
+  {
+   "jp": "混沌の大複眼",
+   "en": "Chaos Eyes",
+   "type": "item",
+   "group": "Monster Drops",
+   "status": "wiki",
+   "basis": "Etrian Odyssey Untold"
+  },
+  {
+   "jp": "震えた前歯",
+   "en": "Chattering Tooth",
+   "type": "item",
+   "group": "Monster Drops",
+   "status": "wiki",
+   "basis": "Etrian Odyssey 2 Untold"
+  },
+  {
+   "jp": "澄んだ水晶核",
+   "en": "Clear Core",
+   "type": "item",
+   "group": "Monster Drops",
+   "status": "wiki",
+   "basis": "Etrian Odyssey Untold"
+  },
+  {
+   "jp": "黒灰の骨片",
+   "en": "Coal Bone",
+   "type": "item",
+   "group": "Monster Drops",
+   "status": "wiki",
+   "basis": "Etrian Odyssey 2 / Etrian Odyssey 2 Untold"
+  },
+  {
+   "jp": "毒染めの雷角",
+   "en": "Coated Horn",
+   "type": "item",
+   "group": "Monster Drops",
+   "status": "wiki",
+   "basis": "Etrian Odyssey 2 Untold"
+  },
+  {
+   "jp": "凍土竜の柔皮",
+   "en": "Cold Skin",
+   "type": "item",
+   "group": "Monster Drops",
+   "status": "wiki",
+   "basis": "Etrian Odyssey 4"
+  },
+  {
+   "jp": "エリマキ状の皮",
+   "en": "Collar Fur",
+   "type": "item",
+   "group": "Monster Drops",
+   "status": "wiki",
+   "basis": "Etrian Odyssey 2 / Etrian Odyssey 2 Untold"
+  },
+  {
+   "jp": "凝縮された粘液",
+   "en": "Condensed Mucus",
+   "type": "item",
+   "group": "Monster Drops",
+   "status": "wiki",
+   "basis": "Etrian Odyssey Untold"
+  },
+  {
+   "jp": "畏縮する真白銀",
+   "en": "Cowering Silver",
+   "type": "item",
+   "group": "Monster Drops",
+   "status": "wiki",
+   "basis": "Etrian Odyssey 2 Untold"
+  },
+  {
+   "jp": "宿貝のカケラ",
+   "en": "Crabshell",
+   "type": "item",
+   "group": "Monster Drops",
+   "status": "wiki",
+   "basis": "Etrian Odyssey 2 Untold / Is called Shell Piece in Etrian Odyssey 3 / Is called Shell Chip in Etrian Odyssey 2"
+  },
+  {
+   "jp": "狂った球根",
+   "en": "Crazed Bulb",
+   "type": "item",
+   "group": "Monster Drops",
+   "status": "wiki",
+   "basis": "Etrian Odyssey 2 Untold"
+  },
+  {
+   "jp": "狂い針",
+   "en": "Crazed Stinger",
+   "type": "item",
+   "group": "Monster Drops",
+   "status": "wiki",
+   "basis": "Etrian Odyssey 2 Untold"
+  },
+  {
+   "jp": "深紅の羽皮",
+   "en": "Crimson Hide",
+   "type": "item",
+   "group": "Monster Drops",
+   "status": "wiki",
+   "basis": "Etrian Odyssey Nexus"
+  },
+  {
+   "jp": "潰れた天鉄殻",
+   "en": "Crushed Carapace",
+   "type": "item",
+   "group": "Monster Drops",
+   "status": "wiki",
+   "basis": "Etrian Odyssey 2 Untold"
+  },
+  {
+   "jp": "大牙鰐の皮",
+   "en": "Crusher's Hide",
+   "type": "item",
+   "group": "Monster Drops",
+   "status": "wiki",
+   "basis": "Etrian Mystery Dungeon"
+  },
+  {
+   "jp": "特大の水晶体",
+   "en": "Crystal Lens",
+   "type": "item",
+   "group": "Monster Drops",
+   "status": "wiki",
+   "basis": "Etrian Odyssey 2 Untold"
+  },
+  {
+   "jp": "呪いのまだら牙",
+   "en": "Curse Tusk",
+   "type": "item",
+   "group": "Monster Drops",
+   "status": "wiki",
+   "basis": "Etrian Mystery Dungeon"
+  },
+  {
+   "jp": "呪われた白角",
+   "en": "Cursed Horn",
+   "type": "item",
+   "group": "Monster Drops",
+   "status": "wiki",
+   "basis": "Etrian Odyssey 2 Untold"
+  },
+  {
+   "jp": "呪茸の菌糸",
+   "en": "Cursed Hypha",
+   "type": "item",
+   "group": "Monster Drops",
+   "status": "wiki",
+   "basis": "Etrian Mystery Dungeon"
+  },
+  {
+   "jp": "呪われた後足",
+   "en": "Cursed Leg",
+   "type": "item",
+   "group": "Monster Drops",
+   "status": "wiki",
+   "basis": "Etrian Odyssey Untold"
+  },
+  {
+   "jp": "呪われた根",
+   "en": "Cursed Root",
+   "type": "item",
+   "group": "Monster Drops",
+   "status": "wiki",
+   "basis": "Etrian Odyssey Untold"
+  },
+  {
+   "jp": "呪いの羊毛",
+   "en": "Cursed Wool",
+   "type": "item",
+   "group": "Monster Drops",
+   "status": "wiki",
+   "basis": "Etrian Odyssey 3 / Etrian Odyssey 4"
+  },
+  {
+   "jp": "湾曲した爪",
+   "en": "Curved Claw",
+   "type": "item",
+   "group": "Monster Drops",
+   "status": "wiki",
+   "basis": "Etrian Odyssey Untold"
+  },
+  {
+   "jp": "ダマスカスの短爪",
+   "en": "Damascus Claw",
+   "type": "item",
+   "group": "Monster Drops",
+   "status": "wiki",
+   "basis": "Etrian Odyssey 2 Untold / Is called Short Nail in Etrian Odyssey 2"
+  },
+  {
+   "jp": "漆黒の短爪",
+   "en": "Dark Claw",
+   "type": "item",
+   "group": "Monster Drops",
+   "status": "wiki",
+   "basis": "Etrian Odyssey 2 Untold"
+  },
+  {
+   "jp": "邪竜の紫鱗",
+   "en": "Dark Scale",
+   "type": "item",
+   "group": "Monster Drops",
+   "status": "wiki",
+   "basis": "Etrian Odyssey 2 / Etrian Odyssey 2 Untold / Is called Volt Scale in Etrian Odyssey 3"
+  },
+  {
+   "jp": "鹿の毛皮",
+   "en": "Deer Skin",
+   "type": "item",
+   "group": "Monster Drops",
+   "status": "wiki",
+   "basis": "Etrian Mystery Dungeon"
+  },
+  {
+   "jp": "委縮した濃蜜",
+   "en": "Dense Syrup",
+   "type": "item",
+   "group": "Monster Drops",
+   "status": "wiki",
+   "basis": "Etrian Odyssey 2 Untold"
+  },
+  {
+   "jp": "発達したアギト",
+   "en": "Developed Jaw",
+   "type": "item",
+   "group": "Monster Drops",
+   "status": "wiki",
+   "basis": "Etrian Odyssey Untold"
+  },
+  {
+   "jp": "悪魔の骨翼",
+   "en": "Devil Wing",
+   "type": "item",
+   "group": "Monster Drops",
+   "status": "wiki",
+   "basis": "Etrian Odyssey 2"
+  },
+  {
+   "jp": "硬質なワニ皮",
+   "en": "Dinogator Skin",
+   "type": "item",
+   "group": "Monster Drops",
+   "status": "wiki",
+   "basis": "Etrian Mystery Dungeon"
+  },
+  {
+   "jp": "破滅の花弁",
+   "en": "Doom Petal",
+   "type": "item",
+   "group": "Monster Drops",
+   "status": "wiki",
+   "basis": "Etrian Odyssey Untold"
+  },
+  {
+   "jp": "骨竜の尾",
+   "en": "Dragon Tail",
+   "type": "item",
+   "group": "Monster Drops",
+   "status": "wiki",
+   "basis": "Etrian Odyssey Untold"
+  },
+  {
+   "jp": "土色のヌメ皮",
+   "en": "Earthy Skin",
+   "type": "item",
+   "group": "Monster Drops",
+   "status": "wiki",
+   "basis": "Etrian Mystery Dungeon"
+  },
+  {
+   "jp": "弾力のある皮",
+   "en": "Elastic Skin",
+   "type": "item",
+   "group": "Monster Drops",
+   "status": "wiki",
+   "basis": "Etrian Odyssey 3 / Is called Elastic in Etrian Odyssey 1"
+  },
+  {
+   "jp": "雷王の背ビレ",
+   "en": "Electric Crest",
+   "type": "item",
+   "group": "Monster Drops",
+   "status": "wiki",
+   "basis": "Etrian Odyssey 2 Untold / Is called Spinal Fin in Etrian Odyssey 2"
+  },
+  {
+   "jp": "電気を帯びた殻",
+   "en": "Electric Shell",
+   "type": "item",
+   "group": "Monster Drops",
+   "status": "wiki",
+   "basis": "Etrian Odyssey 2 Untold"
+  },
+  {
+   "jp": "太古の大羽根",
+   "en": "Emperor Feather",
+   "type": "item",
+   "group": "Monster Drops",
+   "status": "wiki",
+   "basis": "Etrian Odyssey 4"
+  },
+  {
+   "jp": "角付きの傘",
+   "en": "Eryngii Cap",
+   "type": "item",
+   "group": "Monster Drops",
+   "status": "wiki",
+   "basis": "Etrian Mystery Dungeon"
+  },
+  {
+   "jp": "痺茸の菌糸",
+   "en": "Eryngii Hypha",
+   "type": "item",
+   "group": "Monster Drops",
+   "status": "wiki",
+   "basis": "Etrian Mystery Dungeon"
+  },
+  {
+   "jp": "邪悪な香花",
+   "en": "Evil Flower",
+   "type": "item",
+   "group": "Monster Drops",
+   "status": "wiki",
+   "basis": "Etrian Odyssey Untold"
+  },
+  {
+   "jp": "戦慄の尾針",
+   "en": "Fearful Stinger",
+   "type": "item",
+   "group": "Monster Drops",
+   "status": "wiki",
+   "basis": "Etrian Odyssey 2 Untold / Is called Shiver Stinger in Etrian Odyssey Untold"
+  },
+  {
+   "jp": "爛れた肩殻",
+   "en": "Festering Shoulder Plate",
+   "type": "item",
+   "group": "Monster Drops",
+   "status": "wiki",
+   "basis": "unofficial (wiki)"
+  },
+  {
+   "jp": "爆弾葛の果皮",
+   "en": "Fiery Rind",
+   "type": "item",
+   "group": "Monster Drops",
+   "status": "wiki",
+   "basis": "Etrian Mystery Dungeon"
+  },
+  {
+   "jp": "爆弾葛の種",
+   "en": "Fiery Seed",
+   "type": "item",
+   "group": "Monster Drops",
+   "status": "wiki",
+   "basis": "Etrian Mystery Dungeon"
+  },
+  {
+   "jp": "火竜の牙",
+   "en": "Fire Fang",
+   "type": "item",
+   "group": "Monster Drops",
+   "status": "wiki",
+   "basis": "Etrian Mystery Dungeon"
+  },
+  {
+   "jp": "炎鳥の飾り羽",
+   "en": "Fire Feather",
+   "type": "item",
+   "group": "Monster Drops",
+   "status": "wiki",
+   "basis": "Etrian Odyssey Untold"
+  },
+  {
+   "jp": "火竜の逆鱗",
+   "en": "Fire Scale",
+   "type": "item",
+   "group": "Monster Drops",
+   "status": "wiki",
+   "basis": "Etrian Mystery Dungeon"
+  },
+  {
+   "jp": "炎獣の背骨",
+   "en": "Firebeast Spine",
+   "type": "item",
+   "group": "Monster Drops",
+   "status": "wiki",
+   "basis": "unofficial (wiki)"
+  },
+  {
+   "jp": "剣魚のウロコ",
+   "en": "Fish Scale",
+   "type": "item",
+   "group": "Monster Drops",
+   "status": "wiki",
+   "basis": "Etrian Odyssey 1 / Etrian Odyssey Untold / Is called Swordfish Skin in Etrian Odyssey 3"
+  },
+  {
+   "jp": "火鼠の頭蓋",
+   "en": "Flamerat Skull",
+   "type": "item",
+   "group": "Monster Drops",
+   "status": "wiki",
+   "basis": "Etrian Odyssey Untold"
+  },
+  {
+   "jp": "刹那の長棘",
+   "en": "Fleeting Thorn",
+   "type": "item",
+   "group": "Monster Drops",
+   "status": "wiki",
+   "basis": "Etrian Odyssey 2 Untold"
+  },
+  {
+   "jp": "凍てつく大鎌",
+   "en": "Frigid Sickle",
+   "type": "item",
+   "group": "Monster Drops",
+   "status": "wiki",
+   "basis": "Etrian Mystery Dungeon"
+  },
+  {
+   "jp": "蛙のホホ皮",
+   "en": "Frog Cheek",
+   "type": "item",
+   "group": "Monster Drops",
+   "status": "wiki",
+   "basis": "Etrian Mystery Dungeon"
+  },
+  {
+   "jp": "蛙の体液",
+   "en": "Frog Fluid",
+   "type": "item",
+   "group": "Monster Drops",
+   "status": "wiki",
+   "basis": "Etrian Mystery Dungeon"
+  },
+  {
+   "jp": "凍った翼竜骨",
+   "en": "Frozen Bone",
+   "type": "item",
+   "group": "Monster Drops",
+   "status": "wiki",
+   "basis": "Etrian Odyssey 2 Untold"
+  },
+  {
+   "jp": "氷王の頭角",
+   "en": "Frozen Horn",
+   "type": "item",
+   "group": "Monster Drops",
+   "status": "wiki",
+   "basis": "Etrian Odyssey 2 Untold / Is called Ice Horn in Etrian Odyssey 2"
+  },
+  {
+   "jp": "凍った青花弁",
+   "en": "Frozen Petal",
+   "type": "item",
+   "group": "Monster Drops",
+   "status": "wiki",
+   "basis": "Etrian Odyssey 2 Untold"
+  },
+  {
+   "jp": "凍てつく竜翼",
+   "en": "Frozen Wings",
+   "type": "item",
+   "group": "Monster Drops",
+   "status": "wiki",
+   "basis": "Etrian Mystery Dungeon"
+  },
+  {
+   "jp": "ウーズの水晶核",
+   "en": "Gem Core",
+   "type": "item",
+   "group": "Monster Drops",
+   "status": "wiki",
+   "basis": "Etrian Odyssey 1"
+  },
+  {
+   "jp": "大きな花びら",
+   "en": "Giant Petal",
+   "type": "item",
+   "group": "Monster Drops",
+   "status": "wiki",
+   "basis": "Etrian Mystery Dungeon"
+  },
+  {
+   "jp": "澄んだ巨翅",
+   "en": "Giant Wing",
+   "type": "item",
+   "group": "Monster Drops",
+   "status": "wiki",
+   "basis": "Etrian Odyssey Untold"
+  },
+  {
+   "jp": "凝氷核",
+   "en": "Glacier Core",
+   "type": "item",
+   "group": "Monster Drops",
+   "status": "wiki",
+   "basis": "Etrian Mystery Dungeon"
+  },
+  {
+   "jp": "煌めく灯影石",
+   "en": "Glimmer Stone",
+   "type": "item",
+   "group": "Monster Drops",
+   "status": "wiki",
+   "basis": "Etrian Odyssey Untold"
+  },
+  {
+   "jp": "来光鳥の輝嘴",
+   "en": "Glow Beak",
+   "type": "item",
+   "group": "Monster Drops",
+   "status": "wiki",
+   "basis": "Etrian Odyssey Untold"
+  },
+  {
+   "jp": "来光鳥の光爪",
+   "en": "Glow Talon",
+   "type": "item",
+   "group": "Monster Drops",
+   "status": "wiki",
+   "basis": "Etrian Odyssey Untold"
+  },
+  {
+   "jp": "粘つく薄皮",
+   "en": "Glue Hide",
+   "type": "item",
+   "group": "Monster Drops",
+   "status": "wiki",
+   "basis": "Etrian Odyssey 2 / Etrian Odyssey 2 Untold"
+  },
+  {
+   "jp": "黄金鹿の毛皮",
+   "en": "Gold Pelt",
+   "type": "item",
+   "group": "Monster Drops",
+   "status": "wiki",
+   "basis": "Etrian Odyssey Untold"
+  },
+  {
+   "jp": "金剛鉄の殻",
+   "en": "Gold Shell",
+   "type": "item",
+   "group": "Monster Drops",
+   "status": "wiki",
+   "basis": "Etrian Odyssey 2 / Etrian Odyssey 2 Untold"
+  },
+  {
+   "jp": "黄金鹿の角",
+   "en": "Golden Antler",
+   "type": "item",
+   "group": "Monster Drops",
+   "status": "wiki",
+   "basis": "Etrian Mystery Untold"
+  },
+  {
+   "jp": "金色の角",
+   "en": "Golden Horn",
+   "type": "item",
+   "group": "Monster Drops",
+   "status": "wiki",
+   "basis": "Etrian Odyssey 2 Untold"
+  },
+  {
+   "jp": "黄金の甲殻",
+   "en": "Golden Shell",
+   "type": "item",
+   "group": "Monster Drops",
+   "status": "wiki",
+   "basis": "Etrian Mystery Dungeon"
+  },
+  {
+   "jp": "飛蝗の大顎",
+   "en": "Grasseater Jaw",
+   "type": "item",
+   "group": "Monster Drops",
+   "status": "wiki",
+   "basis": "Etrian Mystery Dungeon"
+  },
+  {
+   "jp": "飛蝗の脚",
+   "en": "Grasseater Leg",
+   "type": "item",
+   "group": "Monster Drops",
+   "status": "wiki",
+   "basis": "Etrian Mystery Dungeon"
+  },
+  {
+   "jp": "大王の牙",
+   "en": "Great Tusk",
+   "type": "item",
+   "group": "Monster Drops",
+   "status": "wiki",
+   "basis": "Etrian Mystery Dungeon"
+  },
+  {
+   "jp": "巨鳥の緑羽",
+   "en": "Green Feather",
+   "type": "item",
+   "group": "Monster Drops",
+   "status": "wiki",
+   "basis": "Etrian Odyssey 3 / Etrian Odyssey 4"
+  },
+  {
+   "jp": "番獣の石甲",
+   "en": "Guardian Shell",
+   "type": "item",
+   "group": "Monster Drops",
+   "status": "wiki",
+   "basis": "Etrian Odyssey 4"
+  },
+  {
+   "jp": "伸縮する皮",
+   "en": "Gum Hide",
+   "type": "item",
+   "group": "Monster Drops",
+   "status": "wiki",
+   "basis": "Etrian Odyssey 1 / Etrian Odyssey 2 / Etrian Odyssey Untold / Etrian Odyssey 2 Untold / Is called Elastic Skin in Etrian Odyssey 4"
+  },
+  {
+   "jp": "金属糸",
+   "en": "Gum String",
+   "type": "item",
+   "group": "Monster Drops",
+   "status": "wiki",
+   "basis": "Etrian Mystery Dungeon"
+  },
+  {
+   "jp": "しなやかなツル",
+   "en": "Gum Vine",
+   "type": "item",
+   "group": "Monster Drops",
+   "status": "wiki",
+   "basis": "Etrian Odyssey 1 / Etrian Odyssey 2 / Is called Flex Vine in Etrian Odyssey Untold"
+  },
+  {
+   "jp": "硬化した樹皮",
+   "en": "Hard Bark",
+   "type": "item",
+   "group": "Monster Drops",
+   "status": "wiki",
+   "basis": "Etrian Mystery Dungeon"
+  },
+  {
+   "jp": "硬質の殻",
+   "en": "Hard Shell",
+   "type": "item",
+   "group": "Monster Drops",
+   "status": "wiki",
+   "basis": "Etrian Mystery Dungeon"
+  },
+  {
+   "jp": "重い鉄球",
+   "en": "Heavy Iron Ball",
+   "type": "item",
+   "group": "Monster Drops",
+   "status": "wiki",
+   "basis": "Etrian Mystery Dungeon"
+  },
+  {
+   "jp": "呪言を宿す牙",
+   "en": "Hex Tusk",
+   "type": "item",
+   "group": "Monster Drops",
+   "status": "wiki",
+   "basis": "Etrian Odyssey Untold"
+  },
+  {
+   "jp": "琥珀色の蜜結晶",
+   "en": "Honey Crystal",
+   "type": "item",
+   "group": "Monster Drops",
+   "status": "wiki",
+   "basis": "Etrian Odyssey Untold"
+  },
+  {
+   "jp": "バッタの内翅",
+   "en": "Hopper Wing",
+   "type": "item",
+   "group": "Monster Drops",
+   "status": "wiki",
+   "basis": "Etrian Mystery Dungeon"
+  },
+  {
+   "jp": "鉄角のカケラ",
+   "en": "Horn Shard",
+   "type": "item",
+   "group": "Monster Drops",
+   "status": "wiki",
+   "basis": "Etrian Odyssey 2 / Etrian Odyssey 2 Untold"
+  },
+  {
+   "jp": "惨劇の溜息",
+   "en": "Horrific Breath",
+   "type": "item",
+   "group": "Monster Drops",
+   "status": "wiki",
+   "basis": "Etrian Odyssey 4 / Is called Atrocity Sigh in Etrian Odyssey 3"
+  },
+  {
+   "jp": "巨翼の羽根",
+   "en": "Huge Feather",
+   "type": "item",
+   "group": "Monster Drops",
+   "status": "wiki",
+   "basis": "Etrian Odyssey 4"
+  },
+  {
+   "jp": "氷獣の骨髄",
+   "en": "Icebeast Medulla",
+   "type": "item",
+   "group": "Monster Drops",
+   "status": "wiki",
+   "basis": "unofficial (wiki)"
+  },
+  {
+   "jp": "氷爆葛の果皮",
+   "en": "Icy Rind",
+   "type": "item",
+   "group": "Monster Drops",
+   "status": "wiki",
+   "basis": "Etrian Mystery Dungeon"
+  },
+  {
+   "jp": "鋼鉄の薄骨殻",
+   "en": "Iron Exoskeleton",
+   "type": "item",
+   "group": "Monster Drops",
+   "status": "wiki",
+   "basis": "Etrian Odyssey Untold"
+  },
+  {
+   "jp": "真鉄の殻",
+   "en": "Iron Shell",
+   "type": "item",
+   "group": "Monster Drops",
+   "status": "wiki",
+   "basis": "Etrian Odyssey 1 / Etrian Odyssey Untold"
+  },
+  {
+   "jp": "黒金の巻き爪",
+   "en": "Iron Toenail",
+   "type": "item",
+   "group": "Monster Drops",
+   "status": "wiki",
+   "basis": "Etrian Odyssey 2 Untold"
+  },
+  {
+   "jp": "漆黒の鉄鋼片",
+   "en": "Jet Black Iron",
+   "type": "item",
+   "group": "Monster Drops",
+   "status": "wiki",
+   "basis": "Etrian Odyssey 2 Untold / Is called Jet Shard in Etrian Odyssey 2 / Is called Ebony Shard in Etrian Odyssey 3"
+  },
+  {
+   "jp": "執行者の剛刃",
+   "en": "Killer Blade",
+   "type": "item",
+   "group": "Monster Drops",
+   "status": "wiki",
+   "basis": "Etrian Odyssey 4"
+  },
+  {
+   "jp": "巨鳥の大骨",
+   "en": "Largebill Bone",
+   "type": "item",
+   "group": "Monster Drops",
+   "status": "wiki",
+   "basis": "Etrian Odyssey 4"
+  },
+  {
+   "jp": "薄藍の花蔦",
+   "en": "Lilac Vine",
+   "type": "item",
+   "group": "Monster Drops",
+   "status": "wiki",
+   "basis": "Etrian Odyssey 2 Untold"
+  },
+  {
+   "jp": "大獅子の鋭爪",
+   "en": "Lion Claw",
+   "type": "item",
+   "group": "Monster Drops",
+   "status": "wiki",
+   "basis": "Etrian Mystery Dungeon"
+  },
+  {
+   "jp": "大トカゲの背ビレ",
+   "en": "Lizard Back Fin",
+   "type": "item",
+   "group": "Monster Drops",
+   "status": "wiki",
+   "basis": "Etrian Mystery Dungeon"
+  },
+  {
+   "jp": "バッタの腿節",
+   "en": "Locust Leg",
+   "type": "item",
+   "group": "Monster Drops",
+   "status": "wiki",
+   "basis": "Etrian Mystery Dungeon"
+  },
+  {
+   "jp": "バッタの薄羽",
+   "en": "Locust Wing",
+   "type": "item",
+   "group": "Monster Drops",
+   "status": "wiki",
+   "basis": "Etrian Mystery Dungeon"
+  },
+  {
+   "jp": "熔鉄核",
+   "en": "Magma Core",
+   "type": "item",
+   "group": "Monster Drops",
+   "status": "wiki",
+   "basis": "Etrian Mystery Dungeon"
+  },
+  {
+   "jp": "火成岩の欠片",
+   "en": "Magma Shard",
+   "type": "item",
+   "group": "Monster Drops",
+   "status": "wiki",
+   "basis": "Etrian Mystery Dungeon"
+  },
+  {
+   "jp": "マンドレイクの根",
+   "en": "Mandrake Root",
+   "type": "item",
+   "group": "Monster Drops",
+   "status": "wiki",
+   "basis": "Etrian Mystery Dungeon"
+  },
+  {
+   "jp": "殺戮者の鋭爪",
+   "en": "Massacre Claw",
+   "type": "item",
+   "group": "Monster Drops",
+   "status": "wiki",
+   "basis": "Etrian Odyssey 2 Untold / Is called Sharp Nail in Etrian Odyssey 2"
+  },
+  {
+   "jp": "融解した氷核",
+   "en": "Melted Core",
+   "type": "item",
+   "group": "Monster Drops",
+   "status": "wiki",
+   "basis": "Etrian Mystery Dungeon"
+  },
+  {
+   "jp": "金属質の殻",
+   "en": "Metal Hull",
+   "type": "item",
+   "group": "Monster Drops",
+   "status": "wiki",
+   "basis": "Etrian Odyssey 2 / Etrian Odyssey 2 Untold"
+  },
+  {
+   "jp": "金属質の突角",
+   "en": "Metallic Horn",
+   "type": "item",
+   "group": "Monster Drops",
+   "status": "wiki",
+   "basis": "Etrian Mystery Dungeon"
+  },
+  {
+   "jp": "千年甲羅",
+   "en": "Millennial Shell",
+   "type": "item",
+   "group": "Monster Drops",
+   "status": "wiki",
+   "basis": "Etrian Odyssey Untold"
+  },
+  {
+   "jp": "大鳥の足腱",
+   "en": "Moa Tendon",
+   "type": "item",
+   "group": "Monster Drops",
+   "status": "wiki",
+   "basis": "Etrian Mystery Dungeon"
+  },
+  {
+   "jp": "土竜のカギ爪",
+   "en": "Mole Claw",
+   "type": "item",
+   "group": "Monster Drops",
+   "status": "wiki",
+   "basis": "Etrian Odyssey 2 Untold / Is called Earth Nail in Etrian Odyssey 2"
+  },
+  {
+   "jp": "縞猿の骨",
+   "en": "Monkey Bone",
+   "type": "item",
+   "group": "Monster Drops",
+   "status": "wiki",
+   "basis": "Etrian Odyssey Untold"
+  },
+  {
+   "jp": "苔生した宿貝",
+   "en": "Mossy Shell",
+   "type": "item",
+   "group": "Monster Drops",
+   "status": "wiki",
+   "basis": "Etrian Odyssey 2 Untold / Is called Moss Shell in Etrian Odyssey 2"
+  },
+  {
+   "jp": "山猫の黒爪",
+   "en": "Mountain Claw",
+   "type": "item",
+   "group": "Monster Drops",
+   "status": "wiki",
+   "basis": "Etrian Mystery Dungeon"
+  },
+  {
+   "jp": "乱茸の菌糸",
+   "en": "Muddle Hypha",
+   "type": "item",
+   "group": "Monster Drops",
+   "status": "wiki",
+   "basis": "Etrian Mystery Dungeon"
+  },
+  {
+   "jp": "謎の破片",
+   "en": "Mystery Shard",
+   "type": "item",
+   "group": "Monster Drops",
+   "status": "wiki",
+   "basis": "Etrian Mystery Dungeon"
+  },
+  {
+   "jp": "純白銅の外殻",
+   "en": "Nickel Shell",
+   "type": "item",
+   "group": "Monster Drops",
+   "status": "wiki",
+   "basis": "Etrian Odyssey 2 Untold"
+  },
+  {
+   "jp": "黒耀の巨牙",
+   "en": "Obsidian Fang",
+   "type": "item",
+   "group": "Monster Drops",
+   "status": "wiki",
+   "basis": "Etrian Odyssey Untold"
+  },
+  {
+   "jp": "巨駝鳥の足腱",
+   "en": "Ostrich Tendon",
+   "type": "item",
+   "group": "Monster Drops",
+   "status": "wiki",
+   "basis": "Etrian Odyssey 2 Untold"
+  },
+  {
+   "jp": "青白い呪骨",
+   "en": "Pale Bone",
+   "type": "item",
+   "group": "Monster Drops",
+   "status": "wiki",
+   "basis": "Etrian Mystery Dungeon"
+  },
+  {
+   "jp": "痺れた尻尾",
+   "en": "Paralyzed Tail",
+   "type": "item",
+   "group": "Monster Drops",
+   "status": "wiki",
+   "basis": "Etrian Odyssey Untold"
+  },
+  {
+   "jp": "桃色の羽根",
+   "en": "Peach Feather",
+   "type": "item",
+   "group": "Monster Drops",
+   "status": "wiki",
+   "basis": "Etrian Odyssey 4"
+  },
+  {
+   "jp": "傷の無い黒獣皮",
+   "en": "Perfect Hide",
+   "type": "item",
+   "group": "Monster Drops",
+   "status": "wiki",
+   "basis": "unofficial (wiki)"
+  },
+  {
+   "jp": "無傷の宿貝",
+   "en": "Perfect Shell",
+   "type": "item",
+   "group": "Monster Drops",
+   "status": "wiki",
+   "basis": "Etrian Odyssey 2 Untold / Is called Whole Hull in Etrian Odyssey 2 / Is called Flawless Shell in Etrian Odyssey 3"
+  },
+  {
+   "jp": "ペタル石",
+   "en": "Petal Stone",
+   "type": "item",
+   "group": "Monster Drops",
+   "status": "wiki",
+   "basis": "Etrian Mystery Dungeon"
+  },
+  {
+   "jp": "石化した七首",
+   "en": "Petrified Heads",
+   "type": "item",
+   "group": "Monster Drops",
+   "status": "wiki",
+   "basis": "Etrian Odyssey 2 Untold"
+  },
+  {
+   "jp": "石化した紫鱗",
+   "en": "Petrified Scale",
+   "type": "item",
+   "group": "Monster Drops",
+   "status": "wiki",
+   "basis": "Etrian Odyssey 2 Untold"
+  },
+  {
+   "jp": "突き落とされた牙",
+   "en": "Pierced Fang",
+   "type": "item",
+   "group": "Monster Drops",
+   "status": "wiki",
+   "basis": "Etrian Odyssey 2 Untold"
+  },
+  {
+   "jp": "桃色烏の重脚",
+   "en": "Pink Bird's Leg",
+   "type": "item",
+   "group": "Monster Drops",
+   "status": "wiki",
+   "basis": "Etrian Odyssey 3"
+  },
+  {
+   "jp": "しなやかなツタ",
+   "en": "Pliant Vine",
+   "type": "item",
+   "group": "Monster Drops",
+   "status": "wiki",
+   "basis": "Etrian Mystery Dungeon"
+  },
+  {
+   "jp": "薄紫の翅",
+   "en": "Plum Quill",
+   "type": "item",
+   "group": "Monster Drops",
+   "status": "wiki",
+   "basis": "Etrian Odyssey 2 Untold"
+  },
+  {
+   "jp": "毒茸の石突き",
+   "en": "Poison Ferrule",
+   "type": "item",
+   "group": "Monster Drops",
+   "status": "wiki",
+   "basis": "Etrian Mystery Dungeon"
+  },
+  {
+   "jp": "毒茸の菌糸",
+   "en": "Poison Hypha",
+   "type": "item",
+   "group": "Monster Drops",
+   "status": "wiki",
+   "basis": "Etrian Mystery Dungeon"
+  },
+  {
+   "jp": "毒果ての樹心",
+   "en": "Poison Pith",
+   "type": "item",
+   "group": "Monster Drops",
+   "status": "wiki",
+   "basis": "Etrian Odyssey Untold"
+  },
+  {
+   "jp": "毒まみれの南瓜",
+   "en": "Poison Pumpkin",
+   "type": "item",
+   "group": "Monster Drops",
+   "status": "wiki",
+   "basis": "Etrian Odyssey 2 Untold"
+  },
+  {
+   "jp": "毒染めの柔皮",
+   "en": "Poisoned Hide",
+   "type": "item",
+   "group": "Monster Drops",
+   "status": "wiki",
+   "basis": "unofficial (wiki)"
+  },
+  {
+   "jp": "練磨された宿貝",
+   "en": "Polished Shell",
+   "type": "item",
+   "group": "Monster Drops",
+   "status": "wiki",
+   "basis": "Etrian Odyssey 2 Untold"
+  },
+  {
+   "jp": "プーカのしっぽ",
+   "en": "Pooka Tail",
+   "type": "item",
+   "group": "Monster Drops",
+   "status": "wiki",
+   "basis": "unofficial (wiki)"
+  },
+  {
+   "jp": "虹色の薄殻",
+   "en": "Prism Shell",
+   "type": "item",
+   "group": "Monster Drops",
+   "status": "wiki",
+   "basis": "Etrian Odyssey 2 Untold / Is called Color Hull in Etrian Odyssey 2"
+  },
+  {
+   "jp": "変種祓い根",
+   "en": "Pure Root",
+   "type": "item",
+   "group": "Monster Drops",
+   "status": "wiki",
+   "basis": "Etrian Odyssey 1 / Etrian Odyssey Untold"
+  },
+  {
+   "jp": "純白の角質",
+   "en": "Pure White Horn",
+   "type": "item",
+   "group": "Monster Drops",
+   "status": "wiki",
+   "basis": "Etrian Odyssey 2 Untold / Is called Pure Horn in Etrian Odyssey 2"
+  },
+  {
+   "jp": "紫避役の舌滑",
+   "en": "Purple Hyoid",
+   "type": "item",
+   "group": "Monster Drops",
+   "status": "wiki",
+   "basis": "Etrian Mystery Dungeon"
+  },
+  {
+   "jp": "薄紫の花蔓",
+   "en": "Purple Vine",
+   "type": "item",
+   "group": "Monster Drops",
+   "status": "wiki",
+   "basis": "Etrian Odyssey 2 Untold"
+  },
+  {
+   "jp": "森兎の前歯",
+   "en": "Rabbit Tooth",
+   "type": "item",
+   "group": "Monster Drops",
+   "status": "wiki",
+   "basis": "Etrian Odyssey Untold"
+  },
+  {
+   "jp": "虹色ゼラチン",
+   "en": "Rainbow Gel",
+   "type": "item",
+   "group": "Monster Drops",
+   "status": "wiki",
+   "basis": "Etrian Odyssey Untold"
+  },
+  {
+   "jp": "ニジプーカの帽子",
+   "en": "Rainbow Pooka Hat",
+   "type": "item",
+   "group": "Monster Drops",
+   "status": "wiki",
+   "basis": "unofficial (wiki)"
+  },
+  {
+   "jp": "虹色の皮",
+   "en": "Rainbow Skin",
+   "type": "item",
+   "group": "Monster Drops",
+   "status": "wiki",
+   "basis": "Etrian Mystery Dungeon"
+  },
+  {
+   "jp": "赤いヒレ",
+   "en": "Red Fin",
+   "type": "item",
+   "group": "Monster Drops",
+   "status": "wiki",
+   "basis": "Etrian Odyssey 2 / Etrian Odyssey 2 Untold"
+  },
+  {
+   "jp": "赤鉄の前脚",
+   "en": "Red Foreleg",
+   "type": "item",
+   "group": "Monster Drops",
+   "status": "wiki",
+   "basis": "Etrian Odyssey 2 Untold"
+  },
+  {
+   "jp": "赤角の欠片",
+   "en": "Red Horn Shard",
+   "type": "item",
+   "group": "Monster Drops",
+   "status": "wiki",
+   "basis": "Etrian Odyssey 2 Untold"
+  },
+  {
+   "jp": "赤鉄のカケラ",
+   "en": "Red Iron Shard",
+   "type": "item",
+   "group": "Monster Drops",
+   "status": "wiki",
+   "basis": "Etrian Odyssey 2 Untold / Is called Red Metal in Etrian Odyssey 2"
+  },
+  {
+   "jp": "赤獅子の猛牙",
+   "en": "Red Lion Fang",
+   "type": "item",
+   "group": "Monster Drops",
+   "status": "wiki",
+   "basis": "Etrian Mystery Dungeon"
+  },
+  {
+   "jp": "赤獅子の剛皮",
+   "en": "Red Lion Hide",
+   "type": "item",
+   "group": "Monster Drops",
+   "status": "wiki",
+   "basis": "Etrian Mystery Dungeon"
+  },
+  {
+   "jp": "赤鳥の羽毛",
+   "en": "Red Plume",
+   "type": "item",
+   "group": "Monster Drops",
+   "status": "wiki",
+   "basis": "Etrian Mystery Dungeon"
+  },
+  {
+   "jp": "薄赤の翅",
+   "en": "Red Quill",
+   "type": "item",
+   "group": "Monster Drops",
+   "status": "wiki",
+   "basis": "Etrian Odyssey 2 Untold"
+  },
+  {
+   "jp": "切り裂き爪",
+   "en": "Rending Claw",
+   "type": "item",
+   "group": "Monster Drops",
+   "status": "wiki",
+   "basis": "Etrian Mystery Dungeon"
+  },
+  {
+   "jp": "氷竜の逆鱗",
+   "en": "Reverse Scale",
+   "type": "item",
+   "group": "Monster Drops",
+   "status": "wiki",
+   "basis": "Etrian Mystery Dungeon"
+  },
+  {
+   "jp": "蛇腹状の舌",
+   "en": "Rickrack Tongue",
+   "type": "item",
+   "group": "Monster Drops",
+   "status": "wiki",
+   "basis": "Etrian Mystery Dungeon"
+  },
+  {
+   "jp": "ロイヤルハニー",
+   "en": "Royal Honey",
+   "type": "item",
+   "group": "Monster Drops",
+   "status": "wiki",
+   "basis": "unofficial (wiki)"
+  },
+  {
+   "jp": "竜宮の真珠",
+   "en": "Ryuguu Pearl",
+   "type": "item",
+   "group": "Monster Drops",
+   "status": "wiki",
+   "basis": "Etrian Odyssey Untold"
+  },
+  {
+   "jp": "砂目魚の水晶体",
+   "en": "Sandfish Crystal",
+   "type": "item",
+   "group": "Monster Drops",
+   "status": "wiki",
+   "basis": "Etrian Odyssey Untold"
+  },
+  {
+   "jp": "砂目魚の眼球",
+   "en": "Sandfish Eye",
+   "type": "item",
+   "group": "Monster Drops",
+   "status": "wiki",
+   "basis": "Etrian Odyssey Untold"
+  },
+  {
+   "jp": "樹液の滴るツル",
+   "en": "Sap Vine",
+   "type": "item",
+   "group": "Monster Drops",
+   "status": "wiki",
+   "basis": "Etrian Odyssey Untold"
+  },
+  {
+   "jp": "獰黒獣の突牙",
+   "en": "Savage Fang",
+   "type": "item",
+   "group": "Monster Drops",
+   "status": "wiki",
+   "basis": "Etrian Odyssey 2 Untold / Is called Savage Tusk in Etrian Odyssey Untold"
+  },
+  {
+   "jp": "鋸歯状の刃ヒレ",
+   "en": "Saw Fin",
+   "type": "item",
+   "group": "Monster Drops",
+   "status": "wiki",
+   "basis": "Etrian Odyssey Untold"
+  },
+  {
+   "jp": "鋸魚の楯鱗",
+   "en": "Sawfish Scale",
+   "type": "item",
+   "group": "Monster Drops",
+   "status": "wiki",
+   "basis": "Etrian Odyssey Untold"
+  },
+  {
+   "jp": "黄鱗の甲板",
+   "en": "Scale Plate",
+   "type": "item",
+   "group": "Monster Drops",
+   "status": "wiki",
+   "basis": "unofficial (wiki)"
+  },
+  {
+   "jp": "緋色のたてがみ",
+   "en": "Scarlet Mane",
+   "type": "item",
+   "group": "Monster Drops",
+   "status": "wiki",
+   "basis": "Etrian Odyssey Untold"
+  },
+  {
+   "jp": "緋鉱の小塊",
+   "en": "Scarlet Ore",
+   "type": "item",
+   "group": "Monster Drops",
+   "status": "wiki",
+   "basis": "Etrian Odyssey Untold"
+  },
+  {
+   "jp": "封じられた傘",
+   "en": "Sealed Cap",
+   "type": "item",
+   "group": "Monster Drops",
+   "status": "wiki",
+   "basis": "Etrian Mystery Dungeon"
+  },
+  {
+   "jp": "封じられた黒爪",
+   "en": "Sealed Claw",
+   "type": "item",
+   "group": "Monster Drops",
+   "status": "wiki",
+   "basis": "Etrian Mystery Dungeon"
+  },
+  {
+   "jp": "封じられた梟頭殻",
+   "en": "Sealed Skull",
+   "type": "item",
+   "group": "Monster Drops",
+   "status": "wiki",
+   "basis": "Etrian Mystery Dungeon"
+  },
+  {
+   "jp": "切断された鹿角",
+   "en": "Severed Antler",
+   "type": "item",
+   "group": "Monster Drops",
+   "status": "wiki",
+   "basis": "Etrian Odyssey 2 Untold"
+  },
+  {
+   "jp": "斬られた前翅",
+   "en": "Severed Wing",
+   "type": "item",
+   "group": "Monster Drops",
+   "status": "wiki",
+   "basis": "Etrian Odyssey 2 Untold"
+  },
+  {
+   "jp": "乱れた氷剣骨",
+   "en": "Shabby Bone",
+   "type": "item",
+   "group": "Monster Drops",
+   "status": "wiki",
+   "basis": "Etrian Odyssey 2 Untold"
+  },
+  {
+   "jp": "闇猫の鋭爪",
+   "en": "Sharp Claw",
+   "type": "item",
+   "group": "Monster Drops",
+   "status": "wiki",
+   "basis": "Etrian Mystery Dungeon"
+  },
+  {
+   "jp": "甲殻の突起",
+   "en": "Shell Wart",
+   "type": "item",
+   "group": "Monster Drops",
+   "status": "wiki",
+   "basis": "Etrian Odyssey 2 / Etrian Odyssey 2 Untold"
+  },
+  {
+   "jp": "発光する尾羽根",
+   "en": "Shining Rectrix",
+   "type": "item",
+   "group": "Monster Drops",
+   "status": "wiki",
+   "basis": "Etrian Mystery Dungeon"
+  },
+  {
+   "jp": "複眼",
+   "en": "Shocked Eye",
+   "type": "item",
+   "group": "Monster Drops",
+   "status": "wiki",
+   "basis": "Etrian Mystery Dungeon"
+  },
+  {
+   "jp": "感電した鳥爪",
+   "en": "Shocked Talon",
+   "type": "item",
+   "group": "Monster Drops",
+   "status": "wiki",
+   "basis": "Etrian Mystery Dungeon"
+  },
+  {
+   "jp": "黒い焼結体",
+   "en": "Sintered Body",
+   "type": "item",
+   "group": "Monster Drops",
+   "status": "wiki",
+   "basis": "Etrian Odyssey 4"
+  },
+  {
+   "jp": "天鉄の大爪",
+   "en": "Sky Iron Nail",
+   "type": "item",
+   "group": "Monster Drops",
+   "status": "wiki",
+   "basis": "Etrian Mystery Dungeon"
+  },
+  {
+   "jp": "天鉄の甲殻",
+   "en": "Sky Iron Shell",
+   "type": "item",
+   "group": "Monster Drops",
+   "status": "wiki",
+   "basis": "Etrian Mystery Dungeon"
+  },
+  {
+   "jp": "緋緋色金の剣片",
+   "en": "Sky Metal Shard",
+   "type": "item",
+   "group": "Monster Drops",
+   "status": "wiki",
+   "basis": "Etrian Odyssey 2 Untold / Is called Sword Chip in Etrian Odyssey 2"
+  },
+  {
+   "jp": "虐殺者の鉤爪",
+   "en": "Slaughter Claw",
+   "type": "item",
+   "group": "Monster Drops",
+   "status": "wiki",
+   "basis": "Etrian Odyssey 2 Untold / Is called Ruin Talon in Etrian Odyssey 2"
+  },
+  {
+   "jp": "まどろむ眼球",
+   "en": "Sleepy Eyeball",
+   "type": "item",
+   "group": "Monster Drops",
+   "status": "wiki",
+   "basis": "Etrian Odyssey Untold"
+  },
+  {
+   "jp": "赤ウロコ",
+   "en": "Slimy Scale",
+   "type": "item",
+   "group": "Monster Drops",
+   "status": "wiki",
+   "basis": "Etrian Odyssey 2 Untold"
+  },
+  {
+   "jp": "小さな牙",
+   "en": "Small Fang",
+   "type": "item",
+   "group": "Monster Drops",
+   "status": "wiki",
+   "basis": "Etrian Odyssey 1 / Etrian Odyssey Untold"
+  },
+  {
+   "jp": "小さな鉄爪",
+   "en": "Small Nail",
+   "type": "item",
+   "group": "Monster Drops",
+   "status": "wiki",
+   "basis": "Etrian Odyssey 2 / Etrian Odyssey 2 Untold"
+  },
+  {
+   "jp": "柔らかな黒皮",
+   "en": "Soft Black Hide",
+   "type": "item",
+   "group": "Monster Drops",
+   "status": "wiki",
+   "basis": "Etrian Odyssey 2 Untold / Is called Ebon Skin in Etrian Odyssey 2"
+  },
+  {
+   "jp": "柔らかい皮",
+   "en": "Soft Hide",
+   "type": "item",
+   "group": "Monster Drops",
+   "status": "wiki",
+   "basis": "Etrian Odyssey 1 / Etrian Odyssey Untold"
+  },
+  {
+   "jp": "柔らかな羽毛",
+   "en": "Soft Plume",
+   "type": "item",
+   "group": "Monster Drops",
+   "status": "wiki",
+   "basis": "Etrian Mystery Dungeon"
+  },
+  {
+   "jp": "やわらかな大鎌",
+   "en": "Soft Scythe",
+   "type": "item",
+   "group": "Monster Drops",
+   "status": "wiki",
+   "basis": "Etrian Odyssey 2 Untold / Etrian Odyssey 3 / Is called Soft Sickle in Etrian Odyssey 4 / Is called Scythe in Etrian Odyssey 1, Etrian Odyssey 2 and Etrian Odyssey Untold"
+  },
+  {
+   "jp": "トゲつき鉄球",
+   "en": "Spiked Ball",
+   "type": "item",
+   "group": "Monster Drops",
+   "status": "wiki",
+   "basis": "Etrian Mystery Dungeon"
+  },
+  {
+   "jp": "炎王の背角",
+   "en": "Spiny Horn",
+   "type": "item",
+   "group": "Monster Drops",
+   "status": "wiki",
+   "basis": "Etrian Odyssey 2 Untold / Is called Spine Horn Horn in Etrian Odyssey 2"
+  },
+  {
+   "jp": "先の分かれた尻尾",
+   "en": "Split Tail",
+   "type": "item",
+   "group": "Monster Drops",
+   "status": "wiki",
+   "basis": "Etrian Odyssey Untold"
+  },
+  {
+   "jp": "ナナホシの甲殻",
+   "en": "Spotted Carapace",
+   "type": "item",
+   "group": "Monster Drops",
+   "status": "wiki",
+   "basis": "Etrian Odyssey 2 Untold / Is called Bug Shell in Etrian Odyssey 2"
+  },
+  {
+   "jp": "殿様蛙の舌",
+   "en": "Spotted Tongue",
+   "type": "item",
+   "group": "Monster Drops",
+   "status": "wiki",
+   "basis": "Etrian Mystery Dungeon"
+  },
+  {
+   "jp": "石像の剛腕",
+   "en": "Statue Arm",
+   "type": "item",
+   "group": "Monster Drops",
+   "status": "wiki",
+   "basis": "unofficial (wiki)"
+  },
+  {
+   "jp": "石像のカケラ",
+   "en": "Statue Shard",
+   "type": "item",
+   "group": "Monster Drops",
+   "status": "wiki",
+   "basis": "Etrian Odyssey 2 Untold / Is called Golem Rock in Etrian Odyssey 1 and Etrian Odyssey 2"
+  },
+  {
+   "jp": "鋼鉄の小骨片",
+   "en": "Steel Chitin",
+   "type": "item",
+   "group": "Monster Drops",
+   "status": "wiki",
+   "basis": "Etrian Odyssey Untold / Is called Steel Bone in Etrian Odyssey 1"
+  },
+  {
+   "jp": "真鉄の牙",
+   "en": "Steel Fang",
+   "type": "item",
+   "group": "Monster Drops",
+   "status": "wiki",
+   "basis": "Etrian Odyssey 2 / Etrian Odyssey 2 Untold / Is called Iron Tusk in Etrian Odyssey 3"
+  },
+  {
+   "jp": "鋼質の口吻",
+   "en": "Steel Proboscis",
+   "type": "item",
+   "group": "Monster Drops",
+   "status": "wiki",
+   "basis": "unofficial (wiki)"
+  },
+  {
+   "jp": "骨竜の胸殻",
+   "en": "Sternum",
+   "type": "item",
+   "group": "Monster Drops",
+   "status": "wiki",
+   "basis": "Etrian Mystery Dungeon"
+  },
+  {
+   "jp": "ねばつく液体",
+   "en": "Sticky Goo",
+   "type": "item",
+   "group": "Monster Drops",
+   "status": "wiki",
+   "basis": "Etrian Odyssey 1 / Etrian Odyssey Untold"
+  },
+  {
+   "jp": "粘着質の糸",
+   "en": "Sticky Web",
+   "type": "item",
+   "group": "Monster Drops",
+   "status": "wiki",
+   "basis": "Etrian Mystery Dungeon"
+  },
+  {
+   "jp": "石造りの牙",
+   "en": "Stone Fang",
+   "type": "item",
+   "group": "Monster Drops",
+   "status": "wiki",
+   "basis": "Etrian Odyssey 4"
+  },
+  {
+   "jp": "石化した心臓",
+   "en": "Stone Heart",
+   "type": "item",
+   "group": "Monster Drops",
+   "status": "wiki",
+   "basis": "Etrian Odyssey Untold"
+  },
+  {
+   "jp": "石の獣牙",
+   "en": "Stone Tusk",
+   "type": "item",
+   "group": "Monster Drops",
+   "status": "wiki",
+   "basis": "Etrian Odyssey 4"
+  },
+  {
+   "jp": "伸縮性の強い皮",
+   "en": "Stretchy Skin",
+   "type": "item",
+   "group": "Monster Drops",
+   "status": "wiki",
+   "basis": "Etrian Odyssey Untold"
+  },
+  {
+   "jp": "濃蜂毒の膠化体",
+   "en": "Strong Poison",
+   "type": "item",
+   "group": "Monster Drops",
+   "status": "wiki",
+   "basis": "Etrian Mystery Dungeon"
+  },
+  {
+   "jp": "痺れた舌筋",
+   "en": "Stunned Tongue",
+   "type": "item",
+   "group": "Monster Drops",
+   "status": "wiki",
+   "basis": "Etrian Mystery Dungeon"
+  },
+  {
+   "jp": "練磨された甲羅",
+   "en": "Tempered Shell",
+   "type": "item",
+   "group": "Monster Drops",
+   "status": "wiki",
+   "basis": "Etrian Odyssey Untold"
+  },
+  {
+   "jp": "圧した猪皮",
+   "en": "Thick Boar Skin",
+   "type": "item",
+   "group": "Monster Drops",
+   "status": "wiki",
+   "basis": "Etrian Odyssey 2 Untold"
+  },
+  {
+   "jp": "硬質のトゲ",
+   "en": "Thorn",
+   "type": "item",
+   "group": "Monster Drops",
+   "status": "wiki",
+   "basis": "Etrian Odyssey 1 / Etrian Odyssey Untold"
+  },
+  {
+   "jp": "嘆きの棘茎",
+   "en": "Thorn Stem",
+   "type": "item",
+   "group": "Monster Drops",
+   "status": "wiki",
+   "basis": "Etrian Odyssey Untold"
+  },
+  {
+   "jp": "呪詛の棘骨",
+   "en": "Thorny Bone",
+   "type": "item",
+   "group": "Monster Drops",
+   "status": "wiki",
+   "basis": "Etrian Mystery Dungeon"
+  },
+  {
+   "jp": "堅王の棘甲",
+   "en": "Thorny Shell",
+   "type": "item",
+   "group": "Monster Drops",
+   "status": "wiki",
+   "basis": "Etrian Mystery Dungeon"
+  },
+  {
+   "jp": "霹靂の竜眼",
+   "en": "Thunder Eye",
+   "type": "item",
+   "group": "Monster Drops",
+   "status": "wiki",
+   "basis": "Etrian Mystery Dungeon"
+  },
+  {
+   "jp": "雷竜の逆鱗",
+   "en": "Thunder Scale",
+   "type": "item",
+   "group": "Monster Drops",
+   "status": "wiki",
+   "basis": "Etrian Mystery Dungeon"
+  },
+  {
+   "jp": "雷兎の鋭歯",
+   "en": "Thunder Tooth",
+   "type": "item",
+   "group": "Monster Drops",
+   "status": "wiki",
+   "basis": "Etrian Mystery Dungeon"
+  },
+  {
+   "jp": "雷獣のウロコ",
+   "en": "Thunderbeast Scale",
+   "type": "item",
+   "group": "Monster Drops",
+   "status": "wiki",
+   "basis": "unofficial (wiki)"
+  },
+  {
+   "jp": "縛られた大鎌",
+   "en": "Tied Scythe",
+   "type": "item",
+   "group": "Monster Drops",
+   "status": "wiki",
+   "basis": "Etrian Odyssey Untold"
+  },
+  {
+   "jp": "極小の鋭歯",
+   "en": "Tiny Tooth",
+   "type": "item",
+   "group": "Monster Drops",
+   "status": "wiki",
+   "basis": "Etrian Mystery Dungeon"
+  },
+  {
+   "jp": "掻きむしった心臓",
+   "en": "Torn Heart",
+   "type": "item",
+   "group": "Monster Drops",
+   "status": "wiki",
+   "basis": "Etrian Odyssey Untold"
+  },
+  {
+   "jp": "強靭な脚殻",
+   "en": "Tough Leg",
+   "type": "item",
+   "group": "Monster Drops",
+   "status": "wiki",
+   "basis": "Etrian Mystery Dungeon"
+  },
+  {
+   "jp": "毒縮の瞳孔",
+   "en": "Toxic Eye",
+   "type": "item",
+   "group": "Monster Drops",
+   "status": "wiki",
+   "basis": "Etrian Odyssey 4"
+  },
+  {
+   "jp": "危険な樹目",
+   "en": "Tree Eye",
+   "type": "item",
+   "group": "Monster Drops",
+   "status": "wiki",
+   "basis": "Etrian Odyssey Untold"
+  },
+  {
+   "jp": "真白銀のカケラ",
+   "en": "True Shard",
+   "type": "item",
+   "group": "Monster Drops",
+   "status": "wiki",
+   "basis": "Etrian Odyssey 2 Untold / Is called True Shard in Etrian Odyssey 2"
+  },
+  {
+   "jp": "傘状の塊",
+   "en": "Umbrella Lump",
+   "type": "item",
+   "group": "Monster Drops",
+   "status": "wiki",
+   "basis": "Etrian Mystery Dungeon"
+  },
+  {
+   "jp": "謎の金属片",
+   "en": "Unusual Metal",
+   "type": "item",
+   "group": "Monster Drops",
+   "status": "wiki",
+   "basis": "Etrian Odyssey 4"
+  },
+  {
+   "jp": "堅紫の太尾針",
+   "en": "Venom Barb",
+   "type": "item",
+   "group": "Monster Drops",
+   "status": "wiki",
+   "basis": "Etrian Odyssey Untold"
+  },
+  {
+   "jp": "毒蝶の翅",
+   "en": "Venomous Wing",
+   "type": "item",
+   "group": "Monster Drops",
+   "status": "wiki",
+   "basis": "Etrian Odyssey 2 Untold / Is called Poison Wing in Etrian Odyssey Untold"
+  },
+  {
+   "jp": "菫鉱の小塊",
+   "en": "Violet Ore",
+   "type": "item",
+   "group": "Monster Drops",
+   "status": "wiki",
+   "basis": "Etrian Odyssey Untold"
+  },
+  {
+   "jp": "雷光放つ蟹甲羅",
+   "en": "Volt Shell",
+   "type": "item",
+   "group": "Monster Drops",
+   "status": "wiki",
+   "basis": "Etrian Odyssey Untold"
+  },
+  {
+   "jp": "青跳獣の鉄拳",
+   "en": "Wallaby Fist",
+   "type": "item",
+   "group": "Monster Drops",
+   "status": "wiki",
+   "basis": "Etrian Mystery Dungeon"
+  },
+  {
+   "jp": "氷漬けの象牙",
+   "en": "Warm Ivory",
+   "type": "item",
+   "group": "Monster Drops",
+   "status": "wiki",
+   "basis": "Etrian Mystery Dungeon"
+  },
+  {
+   "jp": "白鉄のカケラ",
+   "en": "White Metal",
+   "type": "item",
+   "group": "Monster Drops",
+   "status": "wiki",
+   "basis": "Etrian Odyssey 2 Untold / Is called White Chip in Etrian Odyssey 2"
+  },
+  {
+   "jp": "氷竜の翼骨",
+   "en": "Wing Bone",
+   "type": "item",
+   "group": "Monster Drops",
+   "status": "wiki",
+   "basis": "Etrian Mystery Dungeon"
+  },
+  {
+   "jp": "枯れ果てた棘",
+   "en": "Withered Spine",
+   "type": "item",
+   "group": "Monster Drops",
+   "status": "wiki",
+   "basis": "Etrian Odyssey 2 Untold / Is called Dry Thorn in Etrian Odyssey 2"
+  },
+  {
+   "jp": "ウーツ鋼のカケラ",
+   "en": "Wootz Shard",
+   "type": "item",
+   "group": "Monster Drops",
+   "status": "wiki",
+   "basis": "Etrian Odyssey 2 Untold / Is called Damask Bit in Etrian Odyssey 2"
+  },
+  {
+   "jp": "うごめく樹材",
+   "en": "Writhing Wood",
+   "type": "item",
+   "group": "Monster Drops",
+   "status": "wiki",
+   "basis": "Etrian Mystery Dungeon"
+  },
+  {
+   "jp": "翼竜の頭骨",
+   "en": "Wyvern Skull",
+   "type": "item",
+   "group": "Monster Drops",
+   "status": "wiki",
+   "basis": "Etrian Odyssey 2 Untold / Is called Wing Skull in Etrian Odyssey 2"
+  },
+  {
+   "jp": "電気蛙の皮",
+   "en": "Zapper Skin",
+   "type": "item",
+   "group": "Monster Drops",
+   "status": "wiki",
+   "basis": "Etrian Mystery Dungeon"
+  },
+  {
+   "jp": "電気蛙の舌",
+   "en": "Zapper Tongue",
+   "type": "item",
+   "group": "Monster Drops",
+   "status": "wiki",
+   "basis": "Etrian Mystery Dungeon"
+  },
+  {
+   "jp": "アリアドネの糸",
+   "en": "Ariadne Thread",
+   "type": "item",
+   "group": "Miscellaneous Items",
+   "status": "wiki",
+   "basis": "Etrian Mystery Dungeon"
+  },
+  {
+   "jp": "金の宝箱",
+   "en": "Gold Box",
+   "type": "item",
+   "group": "Miscellaneous Items",
+   "status": "wiki",
+   "basis": "unofficial (wiki)"
+  },
+  {
+   "jp": "扉の鍵",
+   "en": "Key",
+   "type": "item",
+   "group": "Miscellaneous Items",
+   "status": "wiki",
+   "basis": "Etrian Mystery Dungeon"
+  },
+  {
+   "jp": "さまよう宝箱",
+   "en": "Wandering Box",
+   "type": "item",
+   "group": "Miscellaneous Items",
+   "status": "wiki",
+   "basis": "Etrian Mystery Dungeon"
+  },
+  {
+   "jp": "アスカロン",
+   "en": "Ascalon",
+   "type": "item",
+   "group": "Rapiers",
+   "status": "wiki",
+   "basis": "Etrian Odyssey 3 / Etrian Odyssey 4"
+  },
+  {
+   "jp": "アゾット",
+   "en": "Azoth",
+   "type": "item",
+   "group": "Rapiers",
+   "status": "wiki",
+   "basis": "Etrian Mystery Dungeon"
+  },
+  {
+   "jp": "バゼラード",
+   "en": "Baselard",
+   "type": "item",
+   "group": "Rapiers",
+   "status": "wiki",
+   "basis": "Etrian Mystery Dungeon"
+  },
+  {
+   "jp": "氷竜の突剣",
+   "en": "Blizzard Rapier",
+   "type": "item",
+   "group": "Rapiers",
+   "status": "wiki",
+   "basis": "Etrian Mystery Dungeon"
+  },
+  {
+   "jp": "ボアスピアソード",
+   "en": "Boar Spear",
+   "type": "item",
+   "group": "Rapiers",
+   "status": "wiki",
+   "basis": "Etrian Odyssey 1 / Etrian Odyssey 2 / Etrian Odyssey Untold / Is called Pigsticker in Etrian Odyssey 4 / Is called Sauschwert in Etrian Odyssey 2 Untold"
+  },
+  {
+   "jp": "カルンウェナン",
+   "en": "Carnwennan",
+   "type": "item",
+   "group": "Rapiers",
+   "status": "wiki",
+   "basis": "Etrian Mystery Dungeon"
+  },
+  {
+   "jp": "コリシュマルド",
+   "en": "Colichemarde",
+   "type": "item",
+   "group": "Rapiers",
+   "status": "wiki",
+   "basis": "Etrian Mystery Dungeon"
+  },
+  {
+   "jp": "ダガー",
+   "en": "Dagger",
+   "type": "item",
+   "group": "Rapiers",
+   "status": "wiki",
+   "basis": "Etrian Mystery Dungeon"
+  },
+  {
+   "jp": "エルキイン",
+   "en": "Egeking",
+   "type": "item",
+   "group": "Rapiers",
+   "status": "wiki",
+   "basis": "Etrian Mystery Dungeon"
+  },
+  {
+   "jp": "エペタム",
+   "en": "Epetam",
+   "type": "item",
+   "group": "Rapiers",
+   "status": "wiki",
+   "basis": "Etrian Mystery Dungeon"
+  },
+  {
+   "jp": "エストック",
+   "en": "Estoc",
+   "type": "item",
+   "group": "Rapiers",
+   "status": "wiki",
+   "basis": "Etrian Mystery Dungeon"
+  },
+  {
+   "jp": "畏怖の短剣",
+   "en": "Fear Dagger",
+   "type": "item",
+   "group": "Rapiers",
+   "status": "wiki",
+   "basis": "unofficial (wiki)"
+  },
+  {
+   "jp": "フランベルク",
+   "en": "Flamberge",
+   "type": "item",
+   "group": "Rapiers",
+   "status": "wiki",
+   "basis": "Etrian Mystery Dungeon"
+  },
+  {
+   "jp": "フルーレ",
+   "en": "Fleuret",
+   "type": "item",
+   "group": "Rapiers",
+   "status": "wiki",
+   "basis": "Etrian Mystery Dungeon"
+  },
+  {
+   "jp": "フラガラッハ",
+   "en": "Fragarach",
+   "type": "item",
+   "group": "Rapiers",
+   "status": "wiki",
+   "basis": "Etrian Odyssey 4"
+  },
+  {
+   "jp": "布都御魂",
+   "en": "Futsuno Mitama",
+   "type": "item",
+   "group": "Rapiers",
+   "status": "wiki",
+   "basis": "Etrian Mystery Dungeon"
+  },
+  {
+   "jp": "ゴーム・グラス",
+   "en": "Gorm Glas",
+   "type": "item",
+   "group": "Rapiers",
+   "status": "wiki",
+   "basis": "Etrian Odyssey 3"
+  },
+  {
+   "jp": "オートクレール",
+   "en": "Hauteclaire",
+   "type": "item",
+   "group": "Rapiers",
+   "status": "wiki",
+   "basis": "Etrian Mystery Dungeon"
+  },
+  {
+   "jp": "氷牙の剣",
+   "en": "Ice Fang",
+   "type": "item",
+   "group": "Rapiers",
+   "status": "wiki",
+   "basis": "Etrian Mystery Dungeon"
+  },
+  {
+   "jp": "ジュワユース",
+   "en": "Joyeuse",
+   "type": "item",
+   "group": "Rapiers",
+   "status": "wiki",
+   "basis": "Etrian Mystery Dungeon"
+  },
+  {
+   "jp": "メルパッターベモー",
+   "en": "Melputteh",
+   "type": "item",
+   "group": "Rapiers",
+   "status": "wiki",
+   "basis": "Etrian Odyssey 2 / Etrian Odyssey 2 Untold / Is called Melputtahbehmo in Etrian Odyssey 3"
+  },
+  {
+   "jp": "ミセリコルデ",
+   "en": "Misericorde",
+   "type": "item",
+   "group": "Rapiers",
+   "status": "wiki",
+   "basis": "Etrian Mystery Dungeon"
+  },
+  {
+   "jp": "ナルコレプス",
+   "en": "Narcoleps",
+   "type": "item",
+   "group": "Rapiers",
+   "status": "wiki",
+   "basis": "Etrian Mystery Dungeon"
+  },
+  {
+   "jp": "肉夜叉",
+   "en": "Night Pitchfork",
+   "type": "item",
+   "group": "Rapiers",
+   "status": "wiki",
+   "basis": "unofficial (wiki)"
+  },
+  {
+   "jp": "パニックフルーレ",
+   "en": "Panic Fleuret",
+   "type": "item",
+   "group": "Rapiers",
+   "status": "wiki",
+   "basis": "Etrian Mystery Dungeon"
+  },
+  {
+   "jp": "パラゾニウム",
+   "en": "Parazonium",
+   "type": "item",
+   "group": "Rapiers",
+   "status": "wiki",
+   "basis": "Etrian Mystery Dungeon"
+  },
+  {
+   "jp": "ピッチフォーク",
+   "en": "Pitchfork",
+   "type": "item",
+   "group": "Rapiers",
+   "status": "wiki",
+   "basis": "Etrian Odyssey 3"
+  },
+  {
+   "jp": "グラディウス",
+   "en": "Pugio",
+   "type": "item",
+   "group": "Rapiers",
+   "status": "wiki",
+   "basis": "Etrian Mystery Dungeon"
+  },
+  {
+   "jp": "レイピア",
+   "en": "Rapier",
+   "type": "item",
+   "group": "Rapiers",
+   "status": "wiki",
+   "basis": "Etrian Mystery Dungeon"
+  },
+  {
+   "jp": "ロイヤルレイピア",
+   "en": "Royal Rapier",
+   "type": "item",
+   "group": "Rapiers",
+   "status": "wiki",
+   "basis": "Etrian Mystery Dungeon"
+  },
+  {
+   "jp": "スティレット",
+   "en": "Stiletto",
+   "type": "item",
+   "group": "Rapiers",
+   "status": "wiki",
+   "basis": "Etrian Mystery Dungeon"
+  },
+  {
+   "jp": "ヴェルダン",
+   "en": "Verdun",
+   "type": "item",
+   "group": "Rapiers",
+   "status": "wiki",
+   "basis": "Etrian Mystery Dungeon"
+  },
+  {
+   "jp": "世界樹の小剣",
+   "en": "Yggdrasil Rapier",
+   "type": "item",
+   "group": "Rapiers",
+   "status": "wiki",
+   "basis": "Etrian Mystery Dungeon"
+  },
+  {
+   "jp": "予防の巻物",
+   "en": "Aid Scroll",
+   "type": "item",
+   "group": "Scrolls",
+   "status": "wiki",
+   "basis": "Etrian Mystery Dungeon"
+  },
+  {
+   "jp": "猛き戦いの巻物",
+   "en": "Armory Scroll",
+   "type": "item",
+   "group": "Scrolls",
+   "status": "wiki",
+   "basis": "Etrian Mystery Dungeon"
+  },
+  {
+   "jp": "識別の巻物",
+   "en": "Assess Scroll",
+   "type": "item",
+   "group": "Scrolls",
+   "status": "wiki",
+   "basis": "Etrian Mystery Dungeon"
+  },
+  {
+   "jp": "おハライの巻物",
+   "en": "Blessed Scroll",
+   "type": "item",
+   "group": "Scrolls",
+   "status": "wiki",
+   "basis": "Etrian Mystery Dungeon"
+  },
+  {
+   "jp": "混乱の巻物",
+   "en": "Confuse Scroll",
+   "type": "item",
+   "group": "Scrolls",
+   "status": "wiki",
+   "basis": "Etrian Mystery Dungeon"
+  },
+  {
+   "jp": "タタリの巻物",
+   "en": "Curse Scroll",
+   "type": "item",
+   "group": "Scrolls",
+   "status": "wiki",
+   "basis": "Etrian Mystery Dungeon"
+  },
+  {
+   "jp": "拾えずの巻物",
+   "en": "Fumble Scroll",
+   "type": "item",
+   "group": "Scrolls",
+   "status": "wiki",
+   "basis": "Etrian Mystery Dungeon"
+  },
+  {
+   "jp": "メッキの巻物",
+   "en": "Gilding Scroll",
+   "type": "item",
+   "group": "Scrolls",
+   "status": "wiki",
+   "basis": "Etrian Mystery Dungeon"
+  },
+  {
+   "jp": "聖なる守護の巻物",
+   "en": "Guard Scroll",
+   "type": "item",
+   "group": "Scrolls",
+   "status": "wiki",
+   "basis": "Etrian Mystery Dungeon"
+  },
+  {
+   "jp": "ＨＰ回復の巻物",
+   "en": "Healing Scroll",
+   "type": "item",
+   "group": "Scrolls",
+   "status": "wiki",
+   "basis": "Etrian Mystery Dungeon"
+  },
+  {
+   "jp": "アイテム寄せの巻物",
+   "en": "Hoard Scroll",
+   "type": "item",
+   "group": "Scrolls",
+   "status": "wiki",
+   "basis": "Etrian Mystery Dungeon"
+  },
+  {
+   "jp": "遠吠えの巻物",
+   "en": "Howling Scroll",
+   "type": "item",
+   "group": "Scrolls",
+   "status": "wiki",
+   "basis": "Etrian Mystery Dungeon"
+  },
+  {
+   "jp": "あかりの巻物",
+   "en": "Light Scroll",
+   "type": "item",
+   "group": "Scrolls",
+   "status": "wiki",
+   "basis": "Etrian Mystery Dungeon"
+  },
+  {
+   "jp": "満月の巻物",
+   "en": "Lunacy Scroll",
+   "type": "item",
+   "group": "Scrolls",
+   "status": "wiki",
+   "basis": "Etrian Mystery Dungeon"
+  },
+  {
+   "jp": "強化解除の巻物",
+   "en": "Nullify Scroll",
+   "type": "item",
+   "group": "Scrolls",
+   "status": "wiki",
+   "basis": "Etrian Mystery Dungeon"
+  },
+  {
+   "jp": "呼び寄せの巻物",
+   "en": "Recall Scroll",
+   "type": "item",
+   "group": "Scrolls",
+   "status": "wiki",
+   "basis": "Etrian Mystery Dungeon"
+  },
+  {
+   "jp": "異常解除の巻物",
+   "en": "Recover Scroll",
+   "type": "item",
+   "group": "Scrolls",
+   "status": "wiki",
+   "basis": "Etrian Mystery Dungeon"
+  },
+  {
+   "jp": "弱体解除の巻物",
+   "en": "Restore Scroll",
+   "type": "item",
+   "group": "Scrolls",
+   "status": "wiki",
+   "basis": "Etrian Mystery Dungeon"
+  },
+  {
+   "jp": "罠破壊の巻物",
+   "en": "Safety Scroll",
+   "type": "item",
+   "group": "Scrolls",
+   "status": "wiki",
+   "basis": "Etrian Mystery Dungeon"
+  },
+  {
+   "jp": "睡眠の巻物",
+   "en": "Sleep Scroll",
+   "type": "item",
+   "group": "Scrolls",
+   "status": "wiki",
+   "basis": "Etrian Mystery Dungeon"
+  },
+  {
+   "jp": "ゾワゾワの巻物",
+   "en": "Spectre Scroll",
+   "type": "item",
+   "group": "Scrolls",
+   "status": "wiki",
+   "basis": "Etrian Mystery Dungeon"
+  },
+  {
+   "jp": "強肩の巻物",
+   "en": "Strong Arm Scroll",
+   "type": "item",
+   "group": "Scrolls",
+   "status": "wiki",
+   "basis": "unofficial (wiki)"
+  },
+  {
+   "jp": "罠の巻物",
+   "en": "Trapper Scroll",
+   "type": "item",
+   "group": "Scrolls",
+   "status": "wiki",
+   "basis": "Etrian Mystery Dungeon"
+  },
+  {
+   "jp": "頭封じの巻物",
+   "en": "Trauma Scroll",
+   "type": "item",
+   "group": "Scrolls",
+   "status": "wiki",
+   "basis": "Etrian Mystery Dungeon"
+  },
+  {
+   "jp": "真空破の巻物",
+   "en": "Whirl Scroll",
+   "type": "item",
+   "group": "Scrolls",
+   "status": "wiki",
+   "basis": "Etrian Mystery Dungeon"
+  },
+  {
+   "jp": "パンの巻物",
+   "en": "Yeast Scroll",
+   "type": "item",
+   "group": "Scrolls",
+   "status": "wiki",
+   "basis": "Etrian Mystery Dungeon"
+  },
+  {
+   "jp": "アダーガ",
+   "en": "Adarga",
+   "type": "item",
+   "group": "Shields",
+   "status": "wiki",
+   "basis": "Etrian Mystery Dungeon"
+  },
+  {
+   "jp": "天使の盾",
+   "en": "Angel Shield",
+   "type": "item",
+   "group": "Shields",
+   "status": "wiki",
+   "basis": "Etrian Mystery Dungeon"
+  },
+  {
+   "jp": "アスピス",
+   "en": "Aspis",
+   "type": "item",
+   "group": "Shields",
+   "status": "wiki",
+   "basis": "Etrian Mystery Dungeon"
+  },
+  {
+   "jp": "バトルカウンター",
+   "en": "Battle Counter",
+   "type": "item",
+   "group": "Shields",
+   "status": "wiki",
+   "basis": "Etrian Mystery Dungeon"
+  },
+  {
+   "jp": "バックラー",
+   "en": "Buckler",
+   "type": "item",
+   "group": "Shields",
+   "status": "wiki",
+   "basis": "Etrian Mystery Dungeon"
+  },
+  {
+   "jp": "カエトラ",
+   "en": "Caetra",
+   "type": "item",
+   "group": "Shields",
+   "status": "wiki",
+   "basis": "Etrian Mystery Dungeon"
+  },
+  {
+   "jp": "竜皮の盾",
+   "en": "Dragon Shield",
+   "type": "item",
+   "group": "Shields",
+   "status": "wiki",
+   "basis": "Etrian Mystery Dungeon"
+  },
+  {
+   "jp": "皇帝の盾",
+   "en": "Emperor Shield",
+   "type": "item",
+   "group": "Shields",
+   "status": "wiki",
+   "basis": "Etrian Mystery Dungeon"
+  },
+  {
+   "jp": "ヒーターシールド",
+   "en": "Heater Shield",
+   "type": "item",
+   "group": "Shields",
+   "status": "wiki",
+   "basis": "Etrian Mystery Dungeon"
+  },
+  {
+   "jp": "ヒルデブラント",
+   "en": "Hildebrand",
+   "type": "item",
+   "group": "Shields",
+   "status": "wiki",
+   "basis": "Etrian Mystery Dungeon"
+  },
+  {
+   "jp": "聖騎士の盾",
+   "en": "Holy Shield",
+   "type": "item",
+   "group": "Shields",
+   "status": "wiki",
+   "basis": "Etrian Mystery Dungeon"
+  },
+  {
+   "jp": "真鉄の盾",
+   "en": "Iron Shield",
+   "type": "item",
+   "group": "Shields",
+   "status": "wiki",
+   "basis": "Etrian Odyssey 2 Untold"
+  },
+  {
+   "jp": "カイトシールド",
+   "en": "Kite Shield",
+   "type": "item",
+   "group": "Shields",
+   "status": "wiki",
+   "basis": "Etrian Mystery Dungeon"
+  },
+  {
+   "jp": "ナイトシールド",
+   "en": "Knight Shield",
+   "type": "item",
+   "group": "Shields",
+   "status": "wiki",
+   "basis": "Etrian Mystery Dungeon"
+  },
+  {
+   "jp": "光の円盾",
+   "en": "Light Shield",
+   "type": "item",
+   "group": "Shields",
+   "status": "wiki",
+   "basis": "Etrian Mystery Dungeon"
+  },
+  {
+   "jp": "月虹之盾",
+   "en": "Lunar Shield",
+   "type": "item",
+   "group": "Shields",
+   "status": "wiki",
+   "basis": "Etrian Mystery Dungeon"
+  },
+  {
+   "jp": "殺戮の盾",
+   "en": "Pain Shield",
+   "type": "item",
+   "group": "Shields",
+   "status": "wiki",
+   "basis": "Etrian Mystery Dungeon"
+  },
+  {
+   "jp": "パビス",
+   "en": "Pavis",
+   "type": "item",
+   "group": "Shields",
+   "status": "wiki",
+   "basis": "Etrian Odyssey 3"
+  },
+  {
+   "jp": "腐竜の盾",
+   "en": "Rotten Dragon Shield",
+   "type": "item",
+   "group": "Shields",
+   "status": "wiki",
+   "basis": "unofficial (wiki)"
+  },
+  {
+   "jp": "ラウンドシールド",
+   "en": "Round Shield",
+   "type": "item",
+   "group": "Shields",
+   "status": "wiki",
+   "basis": "Etrian Mystery Dungeon"
+  },
+  {
+   "jp": "スクトゥム",
+   "en": "Scutum",
+   "type": "item",
+   "group": "Shields",
+   "status": "wiki",
+   "basis": "Etrian Mystery Dungeon"
+  },
+  {
+   "jp": "セントリーシールド",
+   "en": "Sentry Shield",
+   "type": "item",
+   "group": "Shields",
+   "status": "wiki",
+   "basis": "Etrian Mystery Dungeon"
+  },
+  {
+   "jp": "真竜の盾",
+   "en": "Shinryu Shield",
+   "type": "item",
+   "group": "Shields",
+   "status": "wiki",
+   "basis": "Etrian Mystery Dungeon"
+  },
+  {
+   "jp": "ソマテマス",
+   "en": "Somatemus",
+   "type": "item",
+   "group": "Shields",
+   "status": "wiki",
+   "basis": "Etrian Mystery Dungeon"
+  },
+  {
+   "jp": "硬皮の盾",
+   "en": "Studded Shield",
+   "type": "item",
+   "group": "Shields",
+   "status": "wiki",
+   "basis": "Etrian Mystery Dungeon"
+  },
+  {
+   "jp": "ソードシールド",
+   "en": "Sword Shield",
+   "type": "item",
+   "group": "Shields",
+   "status": "wiki",
+   "basis": "Etrian Mystery Dungeon"
+  },
+  {
+   "jp": "タージェ",
+   "en": "Targe",
+   "type": "item",
+   "group": "Shields",
+   "status": "wiki",
+   "basis": "Etrian Mystery Dungeon"
+  },
+  {
+   "jp": "タワーシールド",
+   "en": "Tower Shield",
+   "type": "item",
+   "group": "Shields",
+   "status": "wiki",
+   "basis": "Etrian Mystery Dungeon"
+  },
+  {
+   "jp": "羊毛玉",
+   "en": "Wool Ball",
+   "type": "item",
+   "group": "Shields",
+   "status": "wiki",
+   "basis": "unofficial (wiki)"
+  },
+  {
+   "jp": "世界樹の盾",
+   "en": "Yggdrasil Shield",
+   "type": "item",
+   "group": "Shields",
+   "status": "wiki",
+   "basis": "Etrian Mystery Dungeon"
+  },
+  {
+   "jp": "辻風の印石",
+   "en": "Blowback Sigil",
+   "type": "item",
+   "group": "Sigils",
+   "status": "wiki",
+   "basis": "Etrian Mystery Dungeon"
+  },
+  {
+   "jp": "鈍足の印石",
+   "en": "Delaying Sigil",
+   "type": "item",
+   "group": "Sigils",
+   "status": "wiki",
+   "basis": "Etrian Mystery Dungeon"
+  },
+  {
+   "jp": "はずしの印石",
+   "en": "Disarm Sigil",
+   "type": "item",
+   "group": "Sigils",
+   "status": "wiki",
+   "basis": "Etrian Mystery Dungeon"
+  },
+  {
+   "jp": "属性強化の印石",
+   "en": "Elemental Strengthening Sigil",
+   "type": "item",
+   "group": "Sigils",
+   "status": "wiki",
+   "basis": "unofficial (wiki)"
+  },
+  {
+   "jp": "属性弱化の印石",
+   "en": "Elemental Weakening Sigil",
+   "type": "item",
+   "group": "Sigils",
+   "status": "wiki",
+   "basis": "unofficial (wiki)"
+  },
+  {
+   "jp": "一時しのぎの印石",
+   "en": "Escape Sigil",
+   "type": "item",
+   "group": "Sigils",
+   "status": "wiki",
+   "basis": "Etrian Mystery Dungeon"
+  },
+  {
+   "jp": "火球の印石",
+   "en": "Fireball Sigil",
+   "type": "item",
+   "group": "Sigils",
+   "status": "wiki",
+   "basis": "Etrian Mystery Dungeon"
+  },
+  {
+   "jp": "加速の印石",
+   "en": "Haste Sigil",
+   "type": "item",
+   "group": "Sigils",
+   "status": "wiki",
+   "basis": "Etrian Mystery Dungeon"
+  },
+  {
+   "jp": "氷槍の印石",
+   "en": "Icicle Sigil",
+   "type": "item",
+   "group": "Sigils",
+   "status": "wiki",
+   "basis": "Etrian Mystery Dungeon"
+  },
+  {
+   "jp": "痛み分けの印石",
+   "en": "Pain Sigil",
+   "type": "item",
+   "group": "Sigils",
+   "status": "wiki",
+   "basis": "Etrian Mystery Dungeon"
+  },
+  {
+   "jp": "物理強化の印石",
+   "en": "Physical Strengthening Sigil",
+   "type": "item",
+   "group": "Sigils",
+   "status": "wiki",
+   "basis": "unofficial (wiki)"
+  },
+  {
+   "jp": "物理弱化の印石",
+   "en": "Physical Weakening Sigil",
+   "type": "item",
+   "group": "Sigils",
+   "status": "wiki",
+   "basis": "unofficial (wiki)"
+  },
+  {
+   "jp": "スキル封じの印石",
+   "en": "Sealing Sigil",
+   "type": "item",
+   "group": "Sigils",
+   "status": "wiki",
+   "basis": "Etrian Mystery Dungeon"
+  },
+  {
+   "jp": "影縫いの印石",
+   "en": "Sewing Sigil",
+   "type": "item",
+   "group": "Sigils",
+   "status": "wiki",
+   "basis": "Etrian Mystery Dungeon"
+  },
+  {
+   "jp": "雷撃の印石",
+   "en": "Shocking Sigil",
+   "type": "item",
+   "group": "Sigils",
+   "status": "wiki",
+   "basis": "Etrian Mystery Dungeon"
+  },
+  {
+   "jp": "麻痺の印石",
+   "en": "Stun Sigil",
+   "type": "item",
+   "group": "Sigils",
+   "status": "wiki",
+   "basis": "Etrian Mystery Dungeon"
+  },
+  {
+   "jp": "変わり身の印石",
+   "en": "Swapping Sigil",
+   "type": "item",
+   "group": "Sigils",
+   "status": "wiki",
+   "basis": "Etrian Mystery Dungeon"
+  },
+  {
+   "jp": "抜け駆けの印石",
+   "en": "Teleport Sigil",
+   "type": "item",
+   "group": "Sigils",
+   "status": "wiki",
+   "basis": "Etrian Mystery Dungeon"
+  },
+  {
+   "jp": "アムードの杖",
+   "en": "Amud Staff",
+   "type": "item",
+   "group": "Staves",
+   "status": "wiki",
+   "basis": "Etrian Odyssey 2 / Etrian Odyssey 4 / Etrian Odyssey Untold / Etrian Odyssey 2 Untold / Etrian Odyssey 5"
+  },
+  {
+   "jp": "アルカナワンド",
+   "en": "Arcana Rod",
+   "type": "item",
+   "group": "Staves",
+   "status": "wiki",
+   "basis": "Etrian Mystery Dungeon"
+  },
+  {
+   "jp": "黒核の王錫",
+   "en": "Black Scepter",
+   "type": "item",
+   "group": "Staves",
+   "status": "wiki",
+   "basis": "Etrian Odyssey 2 Untold"
+  },
+  {
+   "jp": "氷竜の杖",
+   "en": "Blizzard Staff",
+   "type": "item",
+   "group": "Staves",
+   "status": "wiki",
+   "basis": "Etrian Mystery Dungeon"
+  },
+  {
+   "jp": "ボーンステッキ",
+   "en": "Bone Staff",
+   "type": "item",
+   "group": "Staves",
+   "status": "wiki",
+   "basis": "Etrian Mystery Dungeon"
+  },
+  {
+   "jp": "死者の杖",
+   "en": "Death Wand",
+   "type": "item",
+   "group": "Staves",
+   "status": "wiki",
+   "basis": "Etrian Mystery Dungeon"
+  },
+  {
+   "jp": "悪魔の杖",
+   "en": "Demon Staff",
+   "type": "item",
+   "group": "Staves",
+   "status": "wiki",
+   "basis": "Etrian Mystery Dungeon"
+  },
+  {
+   "jp": "羽扇",
+   "en": "Flabellum",
+   "type": "item",
+   "group": "Staves",
+   "status": "wiki",
+   "basis": "Etrian Mystery Dungeon"
+  },
+  {
+   "jp": "香気の杖",
+   "en": "Fragrant Wand",
+   "type": "item",
+   "group": "Staves",
+   "status": "wiki",
+   "basis": "Etrian Odyssey 4"
+  },
+  {
+   "jp": "ブルーライトロッド",
+   "en": "Gleaming Rod",
+   "type": "item",
+   "group": "Staves",
+   "status": "wiki",
+   "basis": "Etrian Odyssey 2 Untold / Is called Haze Rod in Etrian Odyssey 2"
+  },
+  {
+   "jp": "黄金の杖",
+   "en": "Golden Staff",
+   "type": "item",
+   "group": "Staves",
+   "status": "wiki",
+   "basis": "Etrian Mystery Dungeon"
+  },
+  {
+   "jp": "軍配",
+   "en": "Gunbai",
+   "type": "item",
+   "group": "Staves",
+   "status": "wiki",
+   "basis": "Etrian Mystery Dungeon"
+  },
+  {
+   "jp": "ケリケイオン",
+   "en": "Kerykeion",
+   "type": "item",
+   "group": "Staves",
+   "status": "wiki",
+   "basis": "Etrian Mystery Dungeon"
+  },
+  {
+   "jp": "カッカラ",
+   "en": "Khakkhara",
+   "type": "item",
+   "group": "Staves",
+   "status": "wiki",
+   "basis": "Etrian Mystery Dungeon"
+  },
+  {
+   "jp": "幸運の杖",
+   "en": "Luck Staff",
+   "type": "item",
+   "group": "Staves",
+   "status": "wiki",
+   "basis": "Etrian Mystery Dungeon"
+  },
+  {
+   "jp": "深紅の魔杖",
+   "en": "Malice Rod",
+   "type": "item",
+   "group": "Staves",
+   "status": "wiki",
+   "basis": "Etrian Mystery Dungeon"
+  },
+  {
+   "jp": "ミラージュロッド",
+   "en": "Mirage Rod",
+   "type": "item",
+   "group": "Staves",
+   "status": "wiki",
+   "basis": "Etrian Mystery Dungeon"
+  },
+  {
+   "jp": "ムーンスタッフ",
+   "en": "Moon Staff",
+   "type": "item",
+   "group": "Staves",
+   "status": "wiki",
+   "basis": "Etrian Mystery Dungeon"
+  },
+  {
+   "jp": "クリスタルロッド",
+   "en": "Mystic Rod",
+   "type": "item",
+   "group": "Staves",
+   "status": "wiki",
+   "basis": "Etrian Mystery Dungeon"
+  },
+  {
+   "jp": "鬼面金剛杵",
+   "en": "Ogre Vajra",
+   "type": "item",
+   "group": "Staves",
+   "status": "wiki",
+   "basis": "Etrian Mystery Dungeon"
+  },
+  {
+   "jp": "虹扇",
+   "en": "Rainbow Fan",
+   "type": "item",
+   "group": "Staves",
+   "status": "wiki",
+   "basis": "unofficial (wiki)"
+  },
+  {
+   "jp": "ロッド",
+   "en": "Rod",
+   "type": "item",
+   "group": "Staves",
+   "status": "wiki",
+   "basis": "Etrian Mystery Dungeon"
+  },
+  {
+   "jp": "薔薇玻璃の杖",
+   "en": "Rose Quartz Staff",
+   "type": "item",
+   "group": "Staves",
+   "status": "wiki",
+   "basis": "Etrian Odyssey 2 Untold"
+  },
+  {
+   "jp": "賢者の杖",
+   "en": "Sage Wand",
+   "type": "item",
+   "group": "Staves",
+   "status": "wiki",
+   "basis": "Etrian Mystery Dungeon"
+  },
+  {
+   "jp": "錫杖",
+   "en": "Shakujo",
+   "type": "item",
+   "group": "Staves",
+   "status": "wiki",
+   "basis": "Etrian Mystery Dungeon"
+  },
+  {
+   "jp": "太陽の光杖",
+   "en": "Solar Staff",
+   "type": "item",
+   "group": "Staves",
+   "status": "wiki",
+   "basis": "Etrian Mystery Dungeon"
+  },
+  {
+   "jp": "スタッフ",
+   "en": "Staff",
+   "type": "item",
+   "group": "Staves",
+   "status": "wiki",
+   "basis": "Etrian Mystery Dungeon"
+  },
+  {
+   "jp": "軍師の扇",
+   "en": "Tactician Fan",
+   "type": "item",
+   "group": "Staves",
+   "status": "wiki",
+   "basis": "Etrian Mystery Dungeon"
+  },
+  {
+   "jp": "テュルソス",
+   "en": "Thyrsos",
+   "type": "item",
+   "group": "Staves",
+   "status": "wiki",
+   "basis": "Etrian Odyssey 4"
+  },
+  {
+   "jp": "独鈷杵",
+   "en": "Vajra",
+   "type": "item",
+   "group": "Staves",
+   "status": "wiki",
+   "basis": "Etrian Mystery Dungeon"
+  },
+  {
+   "jp": "ワンド",
+   "en": "Wand",
+   "type": "item",
+   "group": "Staves",
+   "status": "wiki",
+   "basis": "Etrian Mystery Dungeon"
+  },
+  {
+   "jp": "白の錫杖",
+   "en": "White Khakkhara",
+   "type": "item",
+   "group": "Staves",
+   "status": "wiki",
+   "basis": "Etrian Odyssey 2 Untold / Is called White Rod in Etrian Odyssey 2"
+  },
+  {
+   "jp": "世界樹の金枝",
+   "en": "Yggdrasil Branch",
+   "type": "item",
+   "group": "Staves",
+   "status": "wiki",
+   "basis": "Etrian Mystery Dungeon"
+  },
+  {
+   "jp": "バルムンク",
+   "en": "Balmung",
+   "type": "item",
+   "group": "Swords",
+   "status": "wiki",
+   "basis": "Etrian Mystery Dungeon"
+  },
+  {
+   "jp": "バスタードソード",
+   "en": "Bastard Sword",
+   "type": "item",
+   "group": "Swords",
+   "status": "wiki",
+   "basis": "Etrian Mystery Dungeon"
+  },
+  {
+   "jp": "ベガルタ",
+   "en": "Beagalltach",
+   "type": "item",
+   "group": "Swords",
+   "status": "wiki",
+   "basis": "Etrian Mystery Dungeon"
+  },
+  {
+   "jp": "血濡れた大剣",
+   "en": "Bloody Sword",
+   "type": "item",
+   "group": "Swords",
+   "status": "wiki",
+   "basis": "Etrian Mystery Dungeon"
+  },
+  {
+   "jp": "ブロードソード",
+   "en": "Broadsword",
+   "type": "item",
+   "group": "Swords",
+   "status": "wiki",
+   "basis": "Etrian Mystery Dungeon"
+  },
+  {
+   "jp": "カラドボルグ",
+   "en": "Caladbolg",
+   "type": "item",
+   "group": "Swords",
+   "status": "wiki",
+   "basis": "Etrian Mystery Dungeon"
+  },
+  {
+   "jp": "キャバリエキラー",
+   "en": "Cavalier Killer",
+   "type": "item",
+   "group": "Swords",
+   "status": "wiki",
+   "basis": "Etrian Mystery Dungeon"
+  },
+  {
+   "jp": "クレイモア",
+   "en": "Claymore",
+   "type": "item",
+   "group": "Swords",
+   "status": "wiki",
+   "basis": "Etrian Odyssey / Etrian Odyssey 2"
+  },
+  {
+   "jp": "ダーインスレイブ",
+   "en": "Dainsleif",
+   "type": "item",
+   "group": "Swords",
+   "status": "wiki",
+   "basis": "Etrian Mystery Dungeon"
+  },
+  {
+   "jp": "真竜の剣",
+   "en": "Dragonbane",
+   "type": "item",
+   "group": "Swords",
+   "status": "wiki",
+   "basis": "Etrian Mystery Dungeon"
+  },
+  {
+   "jp": "ドラグヴァンディル",
+   "en": "Dragvandil",
+   "type": "item",
+   "group": "Swords",
+   "status": "wiki",
+   "basis": "Etrian Odyssey 2 / Etrian Odyssey 2 Untold"
+  },
+  {
+   "jp": "デュランダル",
+   "en": "Durandal",
+   "type": "item",
+   "group": "Swords",
+   "status": "wiki",
+   "basis": "Etrian Mystery Dungeon"
+  },
+  {
+   "jp": "ドヴェルグの魔剣",
+   "en": "Dvergr Sword",
+   "type": "item",
+   "group": "Swords",
+   "status": "wiki",
+   "basis": "Etrian Mystery Dungeon"
+  },
+  {
+   "jp": "ファルシオン",
+   "en": "Falchion",
+   "type": "item",
+   "group": "Swords",
+   "status": "wiki",
+   "basis": "Etrian Mystery Dungeon"
+  },
+  {
+   "jp": "グラム",
+   "en": "Gram",
+   "type": "item",
+   "group": "Swords",
+   "status": "wiki",
+   "basis": "Etrian Mystery Dungeon"
+  },
+  {
+   "jp": "グレートソード",
+   "en": "Greatsword",
+   "type": "item",
+   "group": "Swords",
+   "status": "wiki",
+   "basis": "Etrian Mystery Dungeon"
+  },
+  {
+   "jp": "ハルパー",
+   "en": "Harpe",
+   "type": "item",
+   "group": "Swords",
+   "status": "wiki",
+   "basis": "Etrian Odyssey 2 Untold / Etrian Odyssey 5"
+  },
+  {
+   "jp": "大ナタ",
+   "en": "Hatchet",
+   "type": "item",
+   "group": "Swords",
+   "status": "wiki",
+   "basis": "Etrian Mystery Dungeon"
+  },
+  {
+   "jp": "フルンティング",
+   "en": "Hrunting",
+   "type": "item",
+   "group": "Swords",
+   "status": "wiki",
+   "basis": "Etrian Mystery Dungeon"
+  },
+  {
+   "jp": "氷刃アルマス",
+   "en": "Icy Almace",
+   "type": "item",
+   "group": "Swords",
+   "status": "wiki",
+   "basis": "Etrian Mystery Dungeon"
+  },
+  {
+   "jp": "カッツバルゲル",
+   "en": "Katzbalger",
+   "type": "item",
+   "group": "Swords",
+   "status": "wiki",
+   "basis": "Etrian Mystery Dungeon"
+  },
+  {
+   "jp": "クレワング",
+   "en": "Klewang",
+   "type": "item",
+   "group": "Swords",
+   "status": "wiki",
+   "basis": "Etrian Mystery Dungeon"
+  },
+  {
+   "jp": "ナイフ",
+   "en": "Knife",
+   "type": "item",
+   "group": "Swords",
+   "status": "wiki",
+   "basis": "Etrian Mystery Dungeon"
+  },
+  {
+   "jp": "レヴァンティン",
+   "en": "Laevateinn",
+   "type": "item",
+   "group": "Swords",
+   "status": "wiki",
+   "basis": "Etrian Odyssey 2 Untold / Is called Levantine in Etrian Odyssey 2"
+  },
+  {
+   "jp": "マクアフティル",
+   "en": "Macuahuitl",
+   "type": "item",
+   "group": "Swords",
+   "status": "wiki",
+   "basis": "Etrian Mystery Dungeon"
+  },
+  {
+   "jp": "モラルタ",
+   "en": "Moralltach",
+   "type": "item",
+   "group": "Swords",
+   "status": "wiki",
+   "basis": "Etrian Mystery Dungeon"
+  },
+  {
+   "jp": "ミュルグレス",
+   "en": "Murgleis",
+   "type": "item",
+   "group": "Swords",
+   "status": "wiki",
+   "basis": "Etrian Mystery Dungeon"
+  },
+  {
+   "jp": "ポイズンナイフ",
+   "en": "Poison Knife",
+   "type": "item",
+   "group": "Swords",
+   "status": "wiki",
+   "basis": "Etrian Mystery Dungeon"
+  },
+  {
+   "jp": "緋緋色金の光剣",
+   "en": "Rubylight",
+   "type": "item",
+   "group": "Swords",
+   "status": "wiki",
+   "basis": "Etrian Mystery Dungeon"
+  },
+  {
+   "jp": "七星宝刀",
+   "en": "Saptarishi",
+   "type": "item",
+   "group": "Swords",
+   "status": "wiki",
+   "basis": "Etrian Mystery Dungeon"
+  },
+  {
+   "jp": "シャムシール",
+   "en": "Shamshir",
+   "type": "item",
+   "group": "Swords",
+   "status": "wiki",
+   "basis": "Etrian Mystery Dungeon"
+  },
+  {
+   "jp": "ショートソード",
+   "en": "Short Sword",
+   "type": "item",
+   "group": "Swords",
+   "status": "wiki",
+   "basis": "Etrian Mystery Dungeon"
+  },
+  {
+   "jp": "ショーテル",
+   "en": "Shotel",
+   "type": "item",
+   "group": "Swords",
+   "status": "wiki",
+   "basis": "Etrian Odyssey Untold"
+  },
+  {
+   "jp": "ダマスカスブレード",
+   "en": "Steel Sword",
+   "type": "item",
+   "group": "Swords",
+   "status": "wiki",
+   "basis": "Etrian Mystery Dungeon"
+  },
+  {
+   "jp": "パライズドソード",
+   "en": "Stunning Sword",
+   "type": "item",
+   "group": "Swords",
+   "status": "wiki",
+   "basis": "Etrian Mystery Dungeon"
+  },
+  {
+   "jp": "タルワール",
+   "en": "Talwar",
+   "type": "item",
+   "group": "Swords",
+   "status": "wiki",
+   "basis": "Etrian Mystery Dungeon"
+  },
+  {
+   "jp": "ヴィーキングソード",
+   "en": "Viking Sword",
+   "type": "item",
+   "group": "Swords",
+   "status": "wiki",
+   "basis": "Etrian Mystery Dungeon"
+  },
+  {
+   "jp": "ワルーンソード",
+   "en": "Walloon Sword",
+   "type": "item",
+   "group": "Swords",
+   "status": "wiki",
+   "basis": "Etrian Mystery Dungeon"
+  },
+  {
+   "jp": "ヤタガン",
+   "en": "Yataghan",
+   "type": "item",
+   "group": "Swords",
+   "status": "wiki",
+   "basis": "Etrian Mystery Dungeon"
+  },
+  {
+   "jp": "世界樹の剣",
+   "en": "Yggdrasil Sword",
+   "type": "item",
+   "group": "Swords",
+   "status": "wiki",
+   "basis": "Etrian Mystery Dungeon"
+  }
+ ]
+}

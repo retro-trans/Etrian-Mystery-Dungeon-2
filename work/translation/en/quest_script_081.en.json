@@ -1,0 +1,74 @@
+{
+ "0B9D6478": {
+  "en": "This is a quest from the {C102}belongings\ncollectors{C1FF}.",
+  "status": "reviewed"
+ },
+ "12865539": {
+  "en": "You fell on an earlier adventure,\nright?{EB00} The collectors are keeping\nthe equipment you lost there.",
+  "status": "reviewed"
+ },
+ "20B037BB": {
+  "en": "They walk the dungeons day after\nday, looking for the belongings of\nfallen explorers.",
+  "status": "reviewed"
+ },
+ "39AB06FA": {
+  "en": "They're in charge of collection for\nthe Dark Merchant's group...",
+  "status": "reviewed"
+ },
+ "44DCF2BF": {
+  "en": "If your bag is full of items, you can't\ntake them when the time comes.",
+  "status": "reviewed"
+ },
+ "5DC7C3FE": {
+  "en": "Oh, but you'd better have some\nroom in your bag when you pick up\nyour belongings.",
+  "status": "reviewed"
+ },
+ "6FF1A17C": {
+  "en": "If you go see the collector, you may\nbe able to get your lost equipment\nback.",
+  "status": "reviewed"
+ },
+ "76EA903D": {
+  "en": "It seems the collector is waiting on\n{C102}B{FD05:0006}F{C1FF} of {C102}{F804:0005}{C1FF}.",
+  "status": "reviewed"
+ },
+ "8B1A1E4B": {
+  "en": "Oh, you met the collector!{EB00} And got\nyour equipment back too. Good for\nyou!",
+  "status": "reviewed"
+ },
+ "92012F0A": {
+  "en": "There you are at last. I got tired of\nwaiting.",
+  "status": "reviewed"
+ },
+ "A0374D88": {
+  "en": "I've been keeping your belongings.",
+  "status": "reviewed"
+ },
+ "B92C7CC9": {
+  "en": "You fell in a labyrinth before, right?\nI've been keeping the belongings\nyou lost there.",
+  "status": "reviewed"
+ },
+ "C344EE70": {
+  "en": "Also, the collectors dress the same\nas the Dark Merchant.",
+  "status": "reviewed"
+ },
+ "C45B888C": {
+  "en": "Good luck on your adventure. Bye.",
+  "status": "reviewed"
+ },
+ "DA5FDF31": {
+  "en": "Talking to the Dark Merchant won't\nget your belongings back, so don't\nmix them up.",
+  "status": "reviewed"
+ },
+ "DD40B9CD": {
+  "en": "Here you go! Take it!",
+  "status": "reviewed"
+ },
+ "EF76DB4F": {
+  "en": "I'd like to hand them over right away,\nbut... your bag's so full, it doesn't\nlook like you can hold them.",
+  "status": "reviewed"
+ },
+ "F66DEA0E": {
+  "en": "Make room for {FD00:0001} items in\nyour bag.{EB00} It's a hassle to do it bit by\nbit, so take them all at once.",
+  "status": "reviewed"
+ }
+}

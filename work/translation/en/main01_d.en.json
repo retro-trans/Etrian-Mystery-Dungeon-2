@@ -1,0 +1,258 @@
+{
+ "0183687F": {
+  "en": "{C200}Once you have beaten the enemy...",
+  "status": "reviewed"
+ },
+ "0A2DF6D0": {
+  "en": "{C200}Time flows in its own way inside a\n{C200}mystery dungeon...",
+  "status": "reviewed"
+ },
+ "0C917157": {
+  "en": "{C200}If you forget the controls, see the\n{C200}{C10A}control guide{C1FF} at the lower right.",
+  "status": "reviewed"
+ },
+ "0DCD0326": {
+  "en": "{C200}{D053} marks an {C10A}item{C1FF}.",
+  "status": "reviewed"
+ },
+ "0FC56460": {
+  "en": "{C200}If you change leaders, take control\n{C200}of the weaker member, and flee...",
+  "status": "reviewed"
+ },
+ "1336C791": {
+  "en": "{C200}You and your enemies take turns\n{C200}moving.",
+  "status": "reviewed"
+ },
+ "14D63267": {
+  "en": "{C200}The {C10A}flashing{C1FF} {D051} is {C10A}your character{C1FF}. {D055} is\n{C200}{C10A}upward stairs{C1FF}, {D054} {C10A}downward stairs{C1FF}.",
+  "status": "reviewed"
+ },
+ "158A4016": {
+  "en": "{C200}It covers nearly everything you can\n{C200}do.",
+  "status": "reviewed"
+ },
+ "16DE5521": {
+  "en": "{C200}...you can escape the onslaught for\n{C200}the time being.",
+  "status": "reviewed"
+ },
+ "1898593E": {
+  "en": "{C200}Even against many enemies, stay calm\n{C200}and think carefully before you act.",
+  "status": "reviewed"
+ },
+ "2100A513": {
+  "en": "{C200}...it becomes the enemy's turn, and\n{C200}the enemy moves 1 space too.",
+  "status": "reviewed"
+ },
+ "24E837A3": {
+  "en": "{C200}At this rate, that member will take\n{C200}the brunt of every attack.",
+  "status": "reviewed"
+ },
+ "26E050E5": {
+  "en": "{C200}- About the {C10A}Floor Map{C1FF} -",
+  "status": "reviewed"
+ },
+ "29FA2E8B": {
+  "en": "{C200}Danger lies ahead.",
+  "status": "reviewed"
+ },
+ "2AAE3BBC": {
+  "en": "{C200}...go to the {C10A}downward staircase{C1FF} marked\n{C200}{D054} and move on to the next floor.",
+  "status": "reviewed"
+ },
+ "30E11FCA": {
+  "en": "{C200}You know this, because the monster\n{C200}you fought before is in there.",
+  "status": "reviewed"
+ },
+ "33B50AFD": {
+  "en": "{C200}You have run into 2 enemies in a\n{C200}room.",
+  "status": "reviewed"
+ },
+ "381B9452": {
+  "en": "{C200}For example, if you {C10A}move 1 space{C1FF}...",
+  "status": "reviewed"
+ },
+ "3DF306E2": {
+  "en": "{C200}Say one of your weaker members\n{C200}is surrounded by enemies.",
+  "status": "reviewed"
+ },
+ "3FFB61A4": {
+  "en": "{C200}The bottom screen shows the {C10A}floor\n{C200}map{C1FF}.",
+  "status": "reviewed"
+ },
+ "4084F2A7": {
+  "en": "{C200}You can change leaders at any time\n{C200}without using up a turn.",
+  "status": "reviewed"
+ },
+ "428C95E1": {
+  "en": "{C200}There is a {D053} item lying in the room\n{C200}you are in now.",
+  "status": "reviewed"
+ },
+ "456C6017": {
+  "en": "{C200}Before you fight, let's go over how\n{C200}turns work.",
+  "status": "reviewed"
+ },
+ "4EC2FEB8": {
+  "en": "{C200}That is the turn system.",
+  "status": "reviewed"
+ },
+ "57D9CFF9": {
+  "en": "{C200}In a mystery dungeon, enemies do\n{C200}not move unless you do.",
+  "status": "reviewed"
+ },
+ "599FC3E6": {
+  "en": "{C200}- About Changing Leaders -",
+  "status": "reviewed"
+ },
+ "5B97A4A0": {
+  "en": "{C200}Pick it up first, then move on.",
+  "status": "reviewed"
+ },
+ "5C775156": {
+  "en": "{C200}You have run into an enemy.{EB00} The\n{C200}{D052} on the floor map is a monster.",
+  "status": "reviewed"
+ },
+ "65EFAD7B": {
+  "en": "{C200}Think of it as something like a board\n{C200}game...",
+  "status": "reviewed"
+ },
+ "69A1C622": {
+  "en": "{C200}For now, let's explore the dungeon\n{C200}instead of heading straight back.",
+  "status": "reviewed"
+ },
+ "6BA9A164": {
+  "en": "{C200}Changing leaders can get you out of\n{C200}a tight spot...",
+  "status": "reviewed"
+ },
+ "6E4133D4": {
+  "en": "{C200}...then go to \"{C10A}Items{C1FF}\" and select the\n{C200}weapon you picked up to equip it.",
+  "status": "reviewed"
+ },
+ "70BAF763": {
+  "en": "{C200}An {C10A}upward staircase{C1FF} ends your\n{C200}exploration and leads to town.",
+  "status": "reviewed"
+ },
+ "72B29025": {
+  "en": "{C200}Once you get used to it, you will\n{C200}have far more options in battle.",
+  "status": "reviewed"
+ },
+ "775A0295": {
+  "en": "{C200}You can also change it with \"{C10A}Equip{C1FF}\"\n{C200}under \"{C10A}Party{C1FF}\".",
+  "status": "reviewed"
+ },
+ "7CF49C3A": {
+  "en": "{C200}In other words, everyone waits for\n{C200}their own turn before they act...",
+  "status": "reviewed"
+ },
+ "854F6187": {
+  "en": "{C200}- About Boss Battles -",
+  "status": "reviewed"
+ },
+ "885D78AF": {
+  "en": "{C200}Change leaders wisely to gain\n{C200}the upper hand in your adventure.",
+  "status": "reviewed"
+ },
+ "8B096D98": {
+  "en": "{C200}...so you can safely do it even in\n{C200}battle.",
+  "status": "reviewed"
+ },
+ "914649EE": {
+  "en": "{C200}To change leaders, hold the {D0E9}\n{C200}{C10A}Button{C1FF} and press the {D0EA} {C10A}Button{C1FF}.",
+  "status": "reviewed"
+ },
+ "92125CD9": {
+  "en": "{C200}Assigning skill points does not use\n{C200}up a turn...",
+  "status": "reviewed"
+ },
+ "9C5450C6": {
+  "en": "{C200}Until now, everyone but the leader\n{C200}has acted on their own judgment...",
+  "status": "reviewed"
+ },
+ "A0243E5B": {
+  "en": "{C200}This is where you assign your\n{C200}points.",
+  "status": "reviewed"
+ },
+ "A698B9DC": {
+  "en": "{C200}If you {C10A}attack{C1FF} an enemy...",
+  "status": "reviewed"
+ },
+ "AD362773": {
+  "en": "{C200}Skills are special moves that cost\n{C200}{C10A}TP{C1FF} to use.",
+  "status": "reviewed"
+ },
+ "AE623244": {
+  "en": "{C200}Command them well and lead them\n{C200}to victory!",
+  "status": "reviewed"
+ },
+ "B42D1632": {
+  "en": "{C200}If a battle looks tough, using {C10A}skills{C1FF} is\n{C200}one way to handle it.",
+  "status": "reviewed"
+ },
+ "B7790305": {
+  "en": "{C200}In a boss battle, you control each\n{C200}and every member yourself.",
+  "status": "reviewed"
+ },
+ "B93F0F1A": {
+  "en": "{C200}{C10A}SKILL POINT{C1FF} at the top left of the\n{C200}tree shows the points you have.",
+  "status": "reviewed"
+ },
+ "BF83889D": {
+  "en": "{C200}...it becomes the enemy's turn, and\n{C200}the enemy attacks too.",
+  "status": "reviewed"
+ },
+ "C1A069EF": {
+  "en": "{C200}Which means he can only be here, in\n{C200}the deepest part.",
+  "status": "reviewed"
+ },
+ "C448FB5F": {
+  "en": "{C200}Assign {C10A}skill points{C1FF} to learn all sorts\n{C200}of skills.",
+  "status": "reviewed"
+ },
+ "CA0EF740": {
+  "en": "{C200}Then it dawns on you! You should\n{C200}never have set foot in here...!",
+  "status": "reviewed"
+ },
+ "D315C601": {
+  "en": "{C200}A smell all its own...!",
+  "status": "reviewed"
+ },
+ "D8BB58AE": {
+  "en": "{C200}Take heart, and rise to the\n{C200}challenge...!",
+  "status": "reviewed"
+ },
+ "DD53CA1E": {
+  "en": "{C200}Select {C10A}Skills{C1FF} from the {D0E7} {C10A}Button{C1FF} menu to\n{C200}open the skill screen shown below.",
+  "status": "reviewed"
+ },
+ "E123A483": {
+  "en": "{C200}Reaching the deepest part of the\n{C200}dungeon, you notice a foul smell.",
+  "status": "reviewed"
+ },
+ "EA8D3A2C": {
+  "en": "{C200}You have seen no sign of the boy\n{C200}named Razim on your way here.",
+  "status": "reviewed"
+ },
+ "EE39DAED": {
+  "en": "{C200}The weapon you just picked up is\n{C200}stronger than the one equipped.",
+  "status": "reviewed"
+ },
+ "EF65A89C": {
+  "en": "{C200}...to open the {C10A}skill setup screen{C1FF},\n{C200}which shows their skill tree.",
+  "status": "reviewed"
+ },
+ "F3960B6D": {
+  "en": "{C200}Even so... you have to go.",
+  "status": "reviewed"
+ },
+ "F67E99DD": {
+  "en": "{C200}Press the {D0E7} {C10A}Button{C1FF} on this skill\n{C200}screen...",
+  "status": "reviewed"
+ },
+ "F722EBAC": {
+  "en": "{C200}To change equipment, open the\n{C200}menu with the {D0E7} {C10A}Button{C1FF}...",
+  "status": "reviewed"
+ },
+ "F83895C2": {
+  "en": "{C200}It is like... rotting beetles...",
+  "status": "reviewed"
+ }
+}

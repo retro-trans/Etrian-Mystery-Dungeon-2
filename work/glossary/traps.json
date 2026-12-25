@@ -1,0 +1,193 @@
+{
+ "_meta": {
+  "source": "https://mysterydungeonwiki.com/wiki/Etrian_2:Rosetta_Stone_(Traps)",
+  "retrieved": "2026-12-23",
+  "note": "Names only. Not matched against game text. status=tbd: the wiki gives no English."
+ },
+ "entries": [
+  {
+   "jp": "木の矢の罠",
+   "en": "Arrow Trap",
+   "type": "trap",
+   "group": "Names",
+   "status": "wiki",
+   "basis": "Etrian Mystery Dungeon"
+  },
+  {
+   "jp": "部位封じの罠",
+   "en": "Binding Trap",
+   "type": "trap",
+   "group": "Names",
+   "status": "wiki",
+   "basis": "Etrian Mystery Dungeon"
+  },
+  {
+   "jp": "落石の罠",
+   "en": "Boulder Trap",
+   "type": "trap",
+   "group": "Names",
+   "status": "wiki",
+   "basis": "Etrian Mystery Dungeon"
+  },
+  {
+   "jp": "アイテム呪いの罠",
+   "en": "Curse Trap",
+   "type": "trap",
+   "group": "Names",
+   "status": "wiki",
+   "basis": "Etrian Mystery Dungeon"
+  },
+  {
+   "jp": "毒矢の罠",
+   "en": "Dart Trap",
+   "type": "trap",
+   "group": "Names",
+   "status": "wiki",
+   "basis": "Etrian Mystery Dungeon"
+  },
+  {
+   "jp": "魔物活性化の罠",
+   "en": "Demon Gate",
+   "type": "trap",
+   "group": "Names",
+   "status": "wiki",
+   "basis": "Etrian Mystery Dungeon"
+  },
+  {
+   "jp": "装備外しの罠",
+   "en": "Disarm Trap",
+   "type": "trap",
+   "group": "Names",
+   "status": "wiki",
+   "basis": "Etrian Mystery Dungeon"
+  },
+  {
+   "jp": "属性弱化の罠",
+   "en": "Elemental Weakening Trap",
+   "type": "trap",
+   "group": "Names",
+   "status": "wiki",
+   "basis": "unofficial (wiki)"
+  },
+  {
+   "jp": "TPマイナスの罠",
+   "en": "Enervation Trap",
+   "type": "trap",
+   "group": "Names",
+   "status": "wiki",
+   "basis": "Etrian Mystery Dungeon"
+  },
+  {
+   "jp": "大爆発の罠",
+   "en": "Giant Bomb",
+   "type": "trap",
+   "group": "Names",
+   "status": "wiki",
+   "basis": "Etrian Mystery Dungeon"
+  },
+  {
+   "jp": "スキル封じの罠",
+   "en": "Mute Trap",
+   "type": "trap",
+   "group": "Names",
+   "status": "wiki",
+   "basis": "Etrian Mystery Dungeon"
+  },
+  {
+   "jp": "物理弱化の罠",
+   "en": "Physical Weakening Trap",
+   "type": "trap",
+   "group": "Names",
+   "status": "wiki",
+   "basis": "unofficial (wiki)"
+  },
+  {
+   "jp": "サビの罠",
+   "en": "Rust Trap",
+   "type": "trap",
+   "group": "Names",
+   "status": "wiki",
+   "basis": "Etrian Mystery Dungeon"
+  },
+  {
+   "jp": "鈍足の罠",
+   "en": "Slowness Trap",
+   "type": "trap",
+   "group": "Names",
+   "status": "wiki",
+   "basis": "Etrian Mystery Dungeon"
+  },
+  {
+   "jp": "睡眠の罠",
+   "en": "Slumber Trap",
+   "type": "trap",
+   "group": "Names",
+   "status": "wiki",
+   "basis": "Etrian Mystery Dungeon"
+  },
+  {
+   "jp": "爆発の罠",
+   "en": "Small Bomb",
+   "type": "trap",
+   "group": "Names",
+   "status": "wiki",
+   "basis": "Etrian Mystery Dungeon"
+  },
+  {
+   "jp": "回転床の罠",
+   "en": "Spinning Trap",
+   "type": "trap",
+   "group": "Names",
+   "status": "wiki",
+   "basis": "Etrian Mystery Dungeon"
+  },
+  {
+   "jp": "魔物召喚の罠",
+   "en": "Summon Trap",
+   "type": "trap",
+   "group": "Names",
+   "status": "wiki",
+   "basis": "Etrian Mystery Dungeon"
+  },
+  {
+   "jp": "ワープの罠",
+   "en": "Teleport Trap",
+   "type": "trap",
+   "group": "Names",
+   "status": "wiki",
+   "basis": "Etrian Mystery Dungeon"
+  },
+  {
+   "jp": "魔物変化の罠",
+   "en": "Transmogrifier",
+   "type": "trap",
+   "group": "Names",
+   "status": "wiki",
+   "basis": "Etrian Mystery Dungeon"
+  },
+  {
+   "jp": "罠増えの罠",
+   "en": "Trap Multiplier",
+   "type": "trap",
+   "group": "Names",
+   "status": "wiki",
+   "basis": "Etrian Mystery Dungeon"
+  },
+  {
+   "jp": "影縛りの罠",
+   "en": "Vine Trap",
+   "type": "trap",
+   "group": "Names",
+   "status": "wiki",
+   "basis": "Etrian Mystery Dungeon"
+  },
+  {
+   "jp": "鉄球の罠",
+   "en": "Wrecker Trap",
+   "type": "trap",
+   "group": "Names",
+   "status": "wiki",
+   "basis": "Etrian Mystery Dungeon"
+  }
+ ]
+}

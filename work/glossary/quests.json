@@ -1,0 +1,673 @@
+{
+ "_meta": {
+  "source": "https://mysterydungeonwiki.com/wiki/Etrian_2:Rosetta_Stone_(Quests)",
+  "retrieved": "2026-12-23",
+  "note": "Names only. Not matched against game text. status=tbd: the wiki gives no English."
+ },
+ "entries": [
+  {
+   "jp": "フーライの心は風まかせ",
+   "en": "A True Wanderer Leaves their Fate to the Wind",
+   "type": "quest",
+   "group": "Names",
+   "status": "wiki",
+   "basis": "unofficial (wiki)"
+  },
+  {
+   "jp": "伝説の三竜 赤竜に挑む！",
+   "en": "Challenge the Legendary Red Dragon!",
+   "type": "quest",
+   "group": "Names",
+   "status": "wiki",
+   "basis": "unofficial (wiki)"
+  },
+  {
+   "jp": "打倒！ 第四の竜！",
+   "en": "Defeat the Fourth Dragon!",
+   "type": "quest",
+   "group": "Names",
+   "status": "wiki",
+   "basis": "unofficial (wiki)"
+  },
+  {
+   "jp": "伝説の三竜 黄竜を倒して！",
+   "en": "Defeat the Legendary Yellow Dragon!",
+   "type": "quest",
+   "group": "Names",
+   "status": "wiki",
+   "basis": "unofficial (wiki)"
+  },
+  {
+   "jp": "ガンナーの奥義 ここにあり！",
+   "en": "Here It Is! The Secret Technique of a Gunner!",
+   "type": "quest",
+   "group": "Names",
+   "status": "wiki",
+   "basis": "unofficial (wiki)"
+  },
+  {
+   "jp": "王家の方に迎えにきてほしいの",
+   "en": "I Request a Noble to Be My Escort",
+   "type": "quest",
+   "group": "Names",
+   "status": "wiki",
+   "basis": "unofficial (wiki)"
+  },
+  {
+   "jp": "ルーンマスターの攻撃魔術授けよう",
+   "en": "I’ll Teach You an Offensive Technique of a Runemaster",
+   "type": "quest",
+   "group": "Names",
+   "status": "wiki",
+   "basis": "unofficial (wiki)"
+  },
+  {
+   "jp": "ファーマーの必殺技教えるだよ！",
+   "en": "I’ll Teach You the Special Skill of a Farmer!",
+   "type": "quest",
+   "group": "Names",
+   "status": "wiki",
+   "basis": "unofficial (wiki)"
+  },
+  {
+   "jp": "踊りの極意知りたキャ会いにきニャ",
+   "en": "If Ya Wanna Learn the Secret to Dancin’, Come See Me!",
+   "type": "quest",
+   "group": "Names",
+   "status": "wiki",
+   "basis": "unofficial (wiki)"
+  },
+  {
+   "jp": "ラスト究極弁当！",
+   "en": "Last Ultimate Lunch!",
+   "type": "quest",
+   "group": "Names",
+   "status": "wiki",
+   "basis": "unofficial (wiki)"
+  },
+  {
+   "jp": "メディックの超医術を教えよう",
+   "en": "Learn How to Perform a Medical Miracle",
+   "type": "quest",
+   "group": "Names",
+   "status": "wiki",
+   "basis": "unofficial (wiki)"
+  },
+  {
+   "jp": "錬金術師の奥義授けよう！",
+   "en": "Learn the Secret Technique of an Alchemist!",
+   "type": "quest",
+   "group": "Names",
+   "status": "wiki",
+   "basis": "unofficial (wiki)"
+  },
+  {
+   "jp": "剣を極めし者の技を伝授しよう",
+   "en": "Learn the Skills of a Master Swordsman",
+   "type": "quest",
+   "group": "Names",
+   "status": "wiki",
+   "basis": "unofficial (wiki)"
+  },
+  {
+   "jp": "ソードマンの必殺技をさずけよう",
+   "en": "Learn the Special Attack of Landsknechts",
+   "type": "quest",
+   "group": "Names",
+   "status": "wiki",
+   "basis": "unofficial (wiki)"
+  },
+  {
+   "jp": "闇に動くがシノビの極意",
+   "en": "Moving in the Dark Is the Art of the Ninja",
+   "type": "quest",
+   "group": "Names",
+   "status": "wiki",
+   "basis": "unofficial (wiki)"
+  },
+  {
+   "jp": "伝説の三竜 青き竜討伐依頼",
+   "en": "Request to Subdue the Legendary Blue Dragon",
+   "type": "quest",
+   "group": "Names",
+   "status": "wiki",
+   "basis": "unofficial (wiki)"
+  },
+  {
+   "jp": "カースメーカーの秘術知るべし",
+   "en": "The Secret Technique All Hexers Must Know",
+   "type": "quest",
+   "group": "Names",
+   "status": "wiki",
+   "basis": "unofficial (wiki)"
+  },
+  {
+   "jp": "格闘！究極の秘奥義！",
+   "en": "The Ultimate Hand-to-Hand Technique",
+   "type": "quest",
+   "group": "Names",
+   "status": "wiki",
+   "basis": "unofficial (wiki)"
+  },
+  {
+   "jp": "これがパラディンの魂だ！",
+   "en": "This is the Spirit of a Protector!",
+   "type": "quest",
+   "group": "Names",
+   "status": "wiki",
+   "basis": "unofficial (wiki)"
+  },
+  {
+   "jp": "海賊の心意気を教えよう",
+   "en": "What It Means to be a Pirate",
+   "type": "quest",
+   "group": "Names",
+   "status": "wiki",
+   "basis": "unofficial (wiki)"
+  },
+  {
+   "jp": "ねばつく液体！ 買い取るよ！",
+   "en": "Sticky Goo! I'm Buying!",
+   "type": "quest",
+   "group": "Names",
+   "status": "draft",
+   "basis": "project draft 2026-12-23"
+  },
+  {
+   "jp": "軍隊バチを倒してくれ！ 頼む！",
+   "en": "Take Out the Soldier Bees! Please!",
+   "type": "quest",
+   "group": "Names",
+   "status": "draft",
+   "basis": "project draft 2026-12-23"
+  },
+  {
+   "jp": "兄を探してけろ！",
+   "en": "Find My Big Brother fer Me!",
+   "type": "quest",
+   "group": "Names",
+   "status": "draft",
+   "basis": "project draft 2026-12-23"
+  },
+  {
+   "jp": "シアの実を調達してくれ",
+   "en": "Get Me Some Shea Fruit",
+   "type": "quest",
+   "group": "Names",
+   "status": "draft",
+   "basis": "project draft 2026-12-23"
+  },
+  {
+   "jp": "アクセサリーに必要なの！",
+   "en": "I Need It for an Accessory!",
+   "type": "quest",
+   "group": "Names",
+   "status": "draft",
+   "basis": "project draft 2026-12-23"
+  },
+  {
+   "jp": "Ｄ.Ｏ.Ｅ『ビッグモス』討伐",
+   "en": "Slay the D.O.E. \"Big Moth\"",
+   "type": "quest",
+   "group": "Names",
+   "status": "draft",
+   "basis": "project draft 2026-12-23"
+  },
+  {
+   "jp": "魔物退治にチャレンジだ！",
+   "en": "Try Your Hand at Monster Slaying!",
+   "type": "quest",
+   "group": "Names",
+   "status": "draft",
+   "basis": "project draft 2026-12-23"
+  },
+  {
+   "jp": "人探しにチャレンジだ！",
+   "en": "Try Your Hand at a Search!",
+   "type": "quest",
+   "group": "Names",
+   "status": "draft",
+   "basis": "project draft 2026-12-23"
+  },
+  {
+   "jp": "チャレンジ！ Ｄ.Ｏ.Ｅ討伐！",
+   "en": "Challenge! Slay the D.O.E.!",
+   "type": "quest",
+   "group": "Names",
+   "status": "draft",
+   "basis": "project draft 2026-12-23"
+  },
+  {
+   "jp": "拙者の妹を探して候",
+   "en": "I Prithee, Find Mine Sister",
+   "type": "quest",
+   "group": "Names",
+   "status": "draft",
+   "basis": "project draft 2026-12-23"
+  },
+  {
+   "jp": "誰か砦を建ててくれ",
+   "en": "Somebody Build Me a Fort",
+   "type": "quest",
+   "group": "Names",
+   "status": "draft",
+   "basis": "project draft 2026-12-23"
+  },
+  {
+   "jp": "耐氷のハンマーで鍛冶したい！",
+   "en": "I Want to Forge with a Warming Hammer!",
+   "type": "quest",
+   "group": "Names",
+   "status": "draft",
+   "basis": "project draft 2026-12-23"
+  },
+  {
+   "jp": "すばらしき守りの人生",
+   "en": "A Splendid Life as a Guardian",
+   "type": "quest",
+   "group": "Names",
+   "status": "draft",
+   "basis": "project draft 2026-12-23"
+  },
+  {
+   "jp": "知識のハンマーあげる！",
+   "en": "I'll Give You a Wisdom Hammer!",
+   "type": "quest",
+   "group": "Names",
+   "status": "draft",
+   "basis": "project draft 2026-12-23"
+  },
+  {
+   "jp": "闇の女商人さんのファンです！",
+   "en": "I'm the Dark Merchant's Biggest Fan!",
+   "type": "quest",
+   "group": "Names",
+   "status": "draft",
+   "basis": "project draft 2026-12-23"
+  },
+  {
+   "jp": "ファーマーを探してほしいんだ",
+   "en": "I Need You to Find a Farmer",
+   "type": "quest",
+   "group": "Names",
+   "status": "draft",
+   "basis": "project draft 2026-12-23"
+  },
+  {
+   "jp": "すごい料理ができそうなんだ！",
+   "en": "I'm on the Verge of a Great Dish!",
+   "type": "quest",
+   "group": "Names",
+   "status": "draft",
+   "basis": "project draft 2026-12-23"
+  },
+  {
+   "jp": "急にハンバーグ！",
+   "en": "A Sudden Hamburg Steak!",
+   "type": "quest",
+   "group": "Names",
+   "status": "draft",
+   "basis": "project draft 2026-12-23"
+  },
+  {
+   "jp": "甘いのが食べたい！",
+   "en": "I Want Something Sweet!",
+   "type": "quest",
+   "group": "Names",
+   "status": "draft",
+   "basis": "project draft 2026-12-23"
+  },
+  {
+   "jp": "ニジプーカ大量発生！",
+   "en": "Rainbow Pooka Outbreak!",
+   "type": "quest",
+   "group": "Names",
+   "status": "draft",
+   "basis": "project draft 2026-12-23"
+  },
+  {
+   "jp": "温泉宿をレベル２にしたいです！",
+   "en": "I Want the Inn at Level 2!",
+   "type": "quest",
+   "group": "Names",
+   "status": "draft",
+   "basis": "project draft 2026-12-23"
+  },
+  {
+   "jp": "温泉宿をレベル３に！",
+   "en": "Take the Inn to Level 3!",
+   "type": "quest",
+   "group": "Names",
+   "status": "draft",
+   "basis": "project draft 2026-12-23"
+  },
+  {
+   "jp": "新しいお弁当を作りたい",
+   "en": "I Want to Make a New Lunch",
+   "type": "quest",
+   "group": "Names",
+   "status": "draft",
+   "basis": "project draft 2026-12-23"
+  },
+  {
+   "jp": "温泉宿レベル５を目指して！",
+   "en": "Help the Inn Aim for Level 5!",
+   "type": "quest",
+   "group": "Names",
+   "status": "draft",
+   "basis": "project draft 2026-12-23"
+  },
+  {
+   "jp": "新しいお弁当第２弾",
+   "en": "New Lunch, Part 2",
+   "type": "quest",
+   "group": "Names",
+   "status": "draft",
+   "basis": "project draft 2026-12-23"
+  },
+  {
+   "jp": "温泉宿をレベル７に！",
+   "en": "Take the Inn to Level 7!",
+   "type": "quest",
+   "group": "Names",
+   "status": "draft",
+   "basis": "project draft 2026-12-23"
+  },
+  {
+   "jp": "温泉宿から最後のお願い",
+   "en": "The Inn's Final Request",
+   "type": "quest",
+   "group": "Names",
+   "status": "draft",
+   "basis": "project draft 2026-12-23"
+  },
+  {
+   "jp": "工房をレベル２にしたい！",
+   "en": "I Want the Studio at Level 2!",
+   "type": "quest",
+   "group": "Names",
+   "status": "draft",
+   "basis": "project draft 2026-12-23"
+  },
+  {
+   "jp": "工房をレベル３に！",
+   "en": "Take the Studio to Level 3!",
+   "type": "quest",
+   "group": "Names",
+   "status": "draft",
+   "basis": "project draft 2026-12-23"
+  },
+  {
+   "jp": "工房レベル４！",
+   "en": "Studio Level 4!",
+   "type": "quest",
+   "group": "Names",
+   "status": "draft",
+   "basis": "project draft 2026-12-23"
+  },
+  {
+   "jp": "工房レベル５！",
+   "en": "Studio Level 5!",
+   "type": "quest",
+   "group": "Names",
+   "status": "draft",
+   "basis": "project draft 2026-12-23"
+  },
+  {
+   "jp": "工房をレベル６にしたい！",
+   "en": "I Want the Studio at Level 6!",
+   "type": "quest",
+   "group": "Names",
+   "status": "draft",
+   "basis": "project draft 2026-12-23"
+  },
+  {
+   "jp": "工房をレベル７に！",
+   "en": "Take the Studio to Level 7!",
+   "type": "quest",
+   "group": "Names",
+   "status": "draft",
+   "basis": "project draft 2026-12-23"
+  },
+  {
+   "jp": "できればお願い！",
+   "en": "Only If You Can, Please!",
+   "type": "quest",
+   "group": "Names",
+   "status": "draft",
+   "basis": "project draft 2026-12-23"
+  },
+  {
+   "jp": "工房ラストクエスト！",
+   "en": "The Studio's Last Quest!",
+   "type": "quest",
+   "group": "Names",
+   "status": "draft",
+   "basis": "project draft 2026-12-23"
+  },
+  {
+   "jp": "酒場をレベル２にしたいのだが",
+   "en": "I'd Like the Alehouse at Level 2",
+   "type": "quest",
+   "group": "Names",
+   "status": "draft",
+   "basis": "project draft 2026-12-23"
+  },
+  {
+   "jp": "酒場をレベル３にしたい",
+   "en": "I Want the Alehouse at Level 3",
+   "type": "quest",
+   "group": "Names",
+   "status": "draft",
+   "basis": "project draft 2026-12-23"
+  },
+  {
+   "jp": "酒場をレベル４に！",
+   "en": "Take the Alehouse to Level 4!",
+   "type": "quest",
+   "group": "Names",
+   "status": "draft",
+   "basis": "project draft 2026-12-23"
+  },
+  {
+   "jp": "ソードマンを探してほしい",
+   "en": "Find Me a Landsknecht",
+   "type": "quest",
+   "group": "Names",
+   "status": "draft",
+   "basis": "project draft 2026-12-23"
+  },
+  {
+   "jp": "酒場をレベル６に！",
+   "en": "Take the Alehouse to Level 6!",
+   "type": "quest",
+   "group": "Names",
+   "status": "draft",
+   "basis": "project draft 2026-12-23"
+  },
+  {
+   "jp": "酒場をレベル７にしたいんだ",
+   "en": "I Want the Alehouse at Level 7",
+   "type": "quest",
+   "group": "Names",
+   "status": "draft",
+   "basis": "project draft 2026-12-23"
+  },
+  {
+   "jp": "酒場レベル８に挑戦！",
+   "en": "Alehouse Level 8 Challenge!",
+   "type": "quest",
+   "group": "Names",
+   "status": "draft",
+   "basis": "project draft 2026-12-23"
+  },
+  {
+   "jp": "酒場ラストクエスト！",
+   "en": "The Alehouse's Last Quest!",
+   "type": "quest",
+   "group": "Names",
+   "status": "draft",
+   "basis": "project draft 2026-12-23"
+  },
+  {
+   "jp": "冒険者ギルド レベル２への道",
+   "en": "Explorers Guild: Road to Level 2",
+   "type": "quest",
+   "group": "Names",
+   "status": "draft",
+   "basis": "project draft 2026-12-23"
+  },
+  {
+   "jp": "冒険者ギルド レベル３への道",
+   "en": "Explorers Guild: Road to Level 3",
+   "type": "quest",
+   "group": "Names",
+   "status": "draft",
+   "basis": "project draft 2026-12-23"
+  },
+  {
+   "jp": "冒険者ギルド レベル４への道",
+   "en": "Explorers Guild: Road to Level 4",
+   "type": "quest",
+   "group": "Names",
+   "status": "draft",
+   "basis": "project draft 2026-12-23"
+  },
+  {
+   "jp": "冒険者ギルド レベル５への道",
+   "en": "Explorers Guild: Road to Level 5",
+   "type": "quest",
+   "group": "Names",
+   "status": "draft",
+   "basis": "project draft 2026-12-23"
+  },
+  {
+   "jp": "冒険者ギルド レベル６への道",
+   "en": "Explorers Guild: Road to Level 6",
+   "type": "quest",
+   "group": "Names",
+   "status": "draft",
+   "basis": "project draft 2026-12-23"
+  },
+  {
+   "jp": "冒険者ギルド レベル７への道",
+   "en": "Explorers Guild: Road to Level 7",
+   "type": "quest",
+   "group": "Names",
+   "status": "draft",
+   "basis": "project draft 2026-12-23"
+  },
+  {
+   "jp": "冒険者ギルド レベル８ 修羅場",
+   "en": "Explorers Guild Level 8: Bloodbath",
+   "type": "quest",
+   "group": "Names",
+   "status": "draft",
+   "basis": "project draft 2026-12-23"
+  },
+  {
+   "jp": "冒険者ギルド ラストクエスト",
+   "en": "Explorers Guild: Last Quest",
+   "type": "quest",
+   "group": "Names",
+   "status": "draft",
+   "basis": "project draft 2026-12-23"
+  },
+  {
+   "jp": "キリュウ山道調査依頼",
+   "en": "Kiryu Mountain Trail Survey",
+   "type": "quest",
+   "group": "Names",
+   "status": "draft",
+   "basis": "project draft 2026-12-23"
+  },
+  {
+   "jp": "私の分身を討伐されたし",
+   "en": "Slay My Other Self",
+   "type": "quest",
+   "group": "Names",
+   "status": "draft",
+   "basis": "project draft 2026-12-23"
+  },
+  {
+   "jp": "アンタの遺品を預かっている",
+   "en": "I'm Holding Your Belongings",
+   "type": "quest",
+   "group": "Names",
+   "status": "draft",
+   "basis": "project draft 2026-12-23"
+  },
+  {
+   "jp": "魔物退治をお願いします！",
+   "en": "Please Slay Some Monsters!",
+   "type": "quest",
+   "group": "Names",
+   "status": "draft",
+   "basis": "project draft 2026-12-23"
+  },
+  {
+   "jp": "採ってきてほしいのです",
+   "en": "I'd Like You to Gather Something",
+   "type": "quest",
+   "group": "Names",
+   "status": "draft",
+   "basis": "project draft 2026-12-23"
+  },
+  {
+   "jp": "お礼はお金でお支払いします",
+   "en": "I'll Pay You in Cash",
+   "type": "quest",
+   "group": "Names",
+   "status": "draft",
+   "basis": "project draft 2026-12-23"
+  },
+  {
+   "jp": "強敵がいて困ってるんだ！",
+   "en": "A Tough Foe Is Giving Me Trouble!",
+   "type": "quest",
+   "group": "Names",
+   "status": "draft",
+   "basis": "project draft 2026-12-23"
+  },
+  {
+   "jp": "どうしても素材が欲しいんだ",
+   "en": "I Really Need Those Materials",
+   "type": "quest",
+   "group": "Names",
+   "status": "draft",
+   "basis": "project draft 2026-12-23"
+  },
+  {
+   "jp": "クリアで賞金ゲット！",
+   "en": "Clear It and Win a Prize!",
+   "type": "quest",
+   "group": "Names",
+   "status": "draft",
+   "basis": "project draft 2026-12-23"
+  },
+  {
+   "jp": "頼む！ Ｄ.Ｏ.Ｅ討伐！",
+   "en": "Please! Slay the D.O.E.!",
+   "type": "quest",
+   "group": "Names",
+   "status": "draft",
+   "basis": "project draft 2026-12-23"
+  },
+  {
+   "jp": "幻の素材がほしい……！",
+   "en": "I Want a Legendary Material...!",
+   "type": "quest",
+   "group": "Names",
+   "status": "draft",
+   "basis": "project draft 2026-12-23"
+  },
+  {
+   "jp": "ゴールドプーカに大懸賞金！",
+   "en": "Big Bounty on the Gold Pooka!",
+   "type": "quest",
+   "group": "Names",
+   "status": "draft",
+   "basis": "project draft 2026-12-23"
+  }
+ ]
+}

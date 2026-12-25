@@ -1,0 +1,54 @@
+{
+ "4E3D419F": {
+  "en": "With {C102}sigils{C1FF}, {C102}hit a monster{C1FF}, then {C102}name{C1FF}\nthem. That's how to work out which\nis which.",
+  "status": "reviewed"
+ },
+ "6510125C": {
+  "en": "Hit a monster with one and see how\nit reacts.{EB00} Once you've figured out\nthe effect, \"{C102}Name{C1FF}\" it.",
+  "status": "reviewed"
+ },
+ "6C42C8B6": {
+  "en": "Last, {C102}sigils{C1FF}.",
+  "status": "reviewed"
+ },
+ "7559F9F7": {
+  "en": "...you can take the stairs at your\nfeet and get out of there right away.",
+  "status": "reviewed"
+ },
+ "7C0B231D": {
+  "en": "{C102}Sigils{C1FF} are the only ones that using\nwon't identify...{EB00} But there's still a\nway to tell.",
+  "status": "reviewed"
+ },
+ "8FB6117D": {
+  "en": "So this time, let me show you a few\nways to do it.",
+  "status": "reviewed"
+ },
+ "96AD203C": {
+  "en": "First, {C102}potions{C1FF} and {C102}scrolls{C1FF}.{EB00} Use one\njust once, and it's identified.",
+  "status": "reviewed"
+ },
+ "A49B42BE": {
+  "en": "You can identify some {C102}unidentified\nitems{C1FF} by using them, and make a\ngood guess at the rest.",
+  "status": "reviewed"
+ },
+ "BD8073FF": {
+  "en": "Sometimes you pick up items in a\nlabyrinth and can't tell what they\nare.{EB00} Those are {C102}unidentified items{C1FF}.",
+  "status": "reviewed"
+ },
+ "C0F787BA": {
+  "en": "Even if it's a Sleeping or Confusion\nPotion, you'll get by as long as there\nare no monsters near.",
+  "status": "reviewed"
+ },
+ "D9ECB6FB": {
+  "en": "It's best to drink a {C102}potion{C1FF} quietly,\nsomewhere with no monsters\naround.",
+  "status": "reviewed"
+ },
+ "EBDAD479": {
+  "en": "It's best to read a {C102}scroll{C1FF} on top of a\nstaircase.",
+  "status": "reviewed"
+ },
+ "F2C1E538": {
+  "en": "Even if you read a bad one and\nthings get ugly...",
+  "status": "reviewed"
+ }
+}

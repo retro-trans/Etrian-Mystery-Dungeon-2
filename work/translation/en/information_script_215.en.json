@@ -1,0 +1,26 @@
+{
+ "286F3F21": {
+  "en": "Press the {D0E8} {C102}Button{C1FF} to put an {C102}OFF{C1FF}\nmark on a skill, and it won't be used.",
+  "status": "reviewed"
+ },
+ "31740E60": {
+  "en": "Narrow down the skills you want\nused, and your adventure will go\nmore smoothly.",
+  "status": "reviewed"
+ },
+ "4C03FA25": {
+  "en": "Do your members go and use skills\nyou'd rather they didn't...?",
+  "status": "reviewed"
+ },
+ "5518CB64": {
+  "en": "Or use costly skills nonstop and run\nout of TP in no time?{EB00} Ever had that\nproblem?",
+  "status": "reviewed"
+ },
+ "672EA9E6": {
+  "en": "You see where it says \"{D0E8}Turn Off\"?",
+  "status": "reviewed"
+ },
+ "7E3598A7": {
+  "en": "If so, turn those skills off.{EB00} Go to the\nskill screen with the {D0E7} {C102}Button{C1FF}...",
+  "status": "reviewed"
+ }
+}

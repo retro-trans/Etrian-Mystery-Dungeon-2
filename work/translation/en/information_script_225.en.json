@@ -1,0 +1,30 @@
+{
+ "88C792BD": {
+  "en": "But if you leave the shop without\npaying, you're in big trouble.",
+  "status": "reviewed"
+ },
+ "91DCA3FC": {
+  "en": "You'll be taken for a thief, and a\nwhole horde of Zebratheriums will\nattack you.",
+  "status": "reviewed"
+ },
+ "BAF1F03F": {
+  "en": "You have almost no chance against\nthem. You might reach another\nfloor, but...{EB00} better not steal.",
+  "status": "reviewed"
+ },
+ "C786047A": {
+  "en": "Buying an item is easy. Pick up the\ngoods in the shop and talk to the\nmerchant.",
+  "status": "reviewed"
+ },
+ "DE9D353B": {
+  "en": "But they buy and sell items and do\nfusion on weapons and shields, so\nyou may as well use them.",
+  "status": "reviewed"
+ },
+ "ECAB57B9": {
+  "en": "In a labyrinth, you may come across\na shop run by the Dark Merchant.\nThat's a {C102}labyrinth shop{C1FF}.",
+  "status": "reviewed"
+ },
+ "F5B066F8": {
+  "en": "What kind of group they are, and\nwhy they run shops in labyrinths, is\na complete mystery.",
+  "status": "reviewed"
+ }
+}

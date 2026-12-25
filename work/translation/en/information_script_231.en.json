@@ -1,0 +1,42 @@
+{
+ "25D88141": {
+  "en": "You don't get the box, and the\nmonster gets stronger. It doesn't\nget much worse than that.",
+  "status": "reviewed"
+ },
+ "3CC3B000": {
+  "en": "Always keep track of the crystal's\ncount while you fight.",
+  "status": "reviewed"
+ },
+ "896DCE4D": {
+  "en": "Large crystals drop better boxes...{EB00}\nand once in a while, even a {C102}Gold\nBox{C1FF}.",
+  "status": "reviewed"
+ },
+ "9076FF0C": {
+  "en": "They say really good items can\ncome out of Gold Boxes, so if you\nfind one, be sure to grab it.",
+  "status": "reviewed"
+ },
+ "A2409D8E": {
+  "en": "If a monster breaks a crystal, {C102}no box\ndrops{C1FF}, and {C102}the monster gets\nstronger{C1FF} too.",
+  "status": "reviewed"
+ },
+ "BB5BACCF": {
+  "en": "But {C102}monsters attack{C1FF} the crystals\ntoo.",
+  "status": "reviewed"
+ },
+ "C62C588A": {
+  "en": "Attack it that many times, and the\ncrystal breaks and a {C102}treasure box{C1FF}\npops out.",
+  "status": "reviewed"
+ },
+ "DF3769CB": {
+  "en": "Look closely, and you'll see a {C102}small\nnumber{C1FF} on each crystal.{EB00} It's the\n{C102}count until it breaks{C1FF}.",
+  "status": "reviewed"
+ },
+ "ED010B49": {
+  "en": "In rare cases, you'll find places in a\nlabyrinth where {C102}crystals{C1FF} have\ngathered.",
+  "status": "reviewed"
+ },
+ "F41A3A08": {
+  "en": "Those are {C102}crystal spots{C1FF}.",
+  "status": "reviewed"
+ }
+}

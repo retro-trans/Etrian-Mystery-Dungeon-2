@@ -1,0 +1,30 @@
+# game images and anything derived from them
+*.cia
+*.3ds
+*.cci
+*.cxi
+*.app
+incoming/
+work/source/
+work/output/
+work/emulator/
+
+# translation working files that still hold Japanese script text;
+# commit only the *.en.json copies written by tools/strip_jp.py
+work/translation/**/*.json
+!work/translation/**/*.en.json
+# first drafts, replaced by the files above
+work/translation/en/batches/
+# English only
+!work/translation/en/overrides.json
+
+__pycache__/
+
+# extracted text and console keys, in case they are copied elsewhere
+aes_keys.txt
+seeddb.bin
+*.ncch
+*.sav
+
+# test screenshots, about 400 MB
+work/ui/playthrough/

@@ -1,0 +1,30 @@
+{
+ "0038B152": {
+  "en": "Use an Ariadne Thread before a\nwipeout, and you can return to town\n{C102}without losing your belongings{C1FF}.",
+  "status": "reviewed"
+ },
+ "19238013": {
+  "en": "Now that's harsh!{EB00} To avoid it, you\nneed an {C102}Ariadne Thread{C1FF}.",
+  "status": "reviewed"
+ },
+ "2B15E291": {
+  "en": "So have an Ariadne Thread ready\nwhen you go on an adventure.",
+  "status": "reviewed"
+ },
+ "4F792795": {
+  "en": "When that happens, you're sent\nback to town, but...{EB00} here's the thing...!",
+  "status": "reviewed"
+ },
+ "566216D4": {
+  "en": "Your {C102}items and money may be gone{C1FF}!",
+  "status": "reviewed"
+ },
+ "64547456": {
+  "en": "What you want to watch out for\nmost is having your party wiped out\nin a labyrinth.",
+  "status": "reviewed"
+ },
+ "7D4F4517": {
+  "en": "These are mystery dungeons.{EB00} The\nlayout and items change every time,\nwhich is a pain, but...",
+  "status": "reviewed"
+ }
+}
